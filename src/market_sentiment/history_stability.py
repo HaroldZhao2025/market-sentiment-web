@@ -118,9 +118,16 @@ def preserve_spx_rows(previous: list[dict], fresh: list[dict], as_of: date, *,
     new = row_map(fresh)
     latest = max(new, default="")
     cutoff = cutoff_day(as_of)
-    for day, current in new.items():
-        prior = old.get(day)
-        if (day != latest and prior and finite(prior.get("sentiment_cap_weighted"))
+    if not latest or (old and latest < max(old)):
+        raise ValueError("Fresh SPX price window is empty or regressed")
+    for day, prior in old.items():
+        if day not in new:
+            # A rolling price window or temporary provider gap must not erase
+            # already published dates and their observed sentiment.
+            new[day] = prior
+            continue
+        current = new[day]
+        if (day != latest and finite(prior.get("sentiment_cap_weighted"))
                 and (day < cutoff or not finite(current.get("sentiment_cap_weighted")))
                 and all(field in prior for field in SPX_FIELDS)):
             current.update({field: prior[field] for field in SPX_FIELDS})

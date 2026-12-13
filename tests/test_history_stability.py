@@ -43,6 +43,23 @@ class HistoryStabilityTests(unittest.TestCase):
         self.assertEqual(next_merged[0]["sentiment_cap_weighted"], .6)
         self.assertEqual(next_merged[0]["close"], 115)
 
+    def test_spx_rolling_window_and_missing_dates_are_retained(self):
+        def row(day, score, close):
+            return {"date": day, "close": close, **{key: score for key in SPX_FIELDS}}
+        old = [row("2026-10-01", .2, 100), row("2026-10-02", .3, 101),
+               row("2026-10-05", .4, 102)]
+        fresh = [row("2026-10-02", .7, 111), row("2026-12-11", .8, 112)]
+        merged = preserve_spx_rows(old, fresh, date(2026, 12, 12))
+        self.assertEqual([r["date"] for r in merged],
+                         ["2026-10-01", "2026-10-02", "2026-10-05", "2026-12-11"])
+        self.assertEqual(merged[0], old[0])
+        self.assertEqual(merged[2], old[2])
+        self.assertEqual(merged[1]["sentiment_cap_weighted"], .3)
+        self.assertEqual(merged[1]["close"], 111)
+        self.assertEqual(preserve_spx_rows(merged, fresh, date(2026, 12, 12)), merged)
+        with self.assertRaisesRegex(ValueError, "regressed"):
+            preserve_spx_rows(merged, fresh[:1], date(2026, 12, 12))
+
     def test_duplicate_dates_fail_closed(self):
         row = {"date": "2026-12-01", "sentiment_equal_weighted": .3}
         with self.assertRaisesRegex(ValueError, "Duplicate"):
