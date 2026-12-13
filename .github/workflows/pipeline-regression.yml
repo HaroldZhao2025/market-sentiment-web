@@ -5,10 +5,16 @@ on:
     branches: ["main"]
     paths:
       - ".github/workflows/pipeline.yml"
+      - ".github/workflows/company-data-fulfillment.yml"
+      - ".github/workflows/extended-intelligence.yml"
+      - ".github/workflows/earnings-call-fulfillment.yml"
       - ".github/workflows/pipeline-regression.yml"
   pull_request:
     paths:
       - ".github/workflows/pipeline.yml"
+      - ".github/workflows/company-data-fulfillment.yml"
+      - ".github/workflows/extended-intelligence.yml"
+      - ".github/workflows/earnings-call-fulfillment.yml"
       - ".github/workflows/pipeline-regression.yml"
   workflow_dispatch: {}
 
@@ -31,6 +37,50 @@ jobs:
           python-version: "3.11"
       - name: Install YAML parser
         run: python -m pip install --disable-pip-version-check "PyYAML==6.0.2"
+      - name: Production data writer isolation regression
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import yaml
+
+          root = Path(".github/workflows")
+          writers = {
+              "pipeline.yml": "build",
+              "company-data-fulfillment.yml": "fulfill",
+              "extended-intelligence.yml": "refresh",
+              "earnings-call-fulfillment.yml": "fulfill",
+          }
+          outer_groups = set()
+          for file, job_name in writers.items():
+              workflow = yaml.safe_load((root / file).read_text())
+              outer = workflow["concurrency"]
+              # Coalesce repeated runs of the same workflow, never cancel an
+              # active transaction and never coalesce other kinds of writer.
+              assert outer["cancel-in-progress"] is False, file
+              assert outer.get("queue", "single") == "single", file
+              assert outer["group"] != "market-data-main-writer", file
+              assert outer["group"] not in outer_groups, file
+              outer_groups.add(outer["group"])
+              job = workflow["jobs"][job_name]
+              assert job["concurrency"] == {
+                  "group": "market-data-main-writer",
+                  "queue": "max",
+                  "cancel-in-progress": False,
+              }, file
+              checkouts = [
+                  step for step in job["steps"]
+                  if step.get("uses", "").startswith("actions/checkout@")
+              ]
+              assert checkouts and checkouts[0]["with"]["ref"] == "main", file
+              assert job["steps"][0] is checkouts[0], file
+              assert any("git push origin HEAD:main" in step.get("run", "")
+                         for step in job["steps"]), file
+          pipeline = yaml.safe_load((root / "pipeline.yml").read_text())
+          assert pipeline["jobs"]["deploy"]["needs"] == "build"
+          names = [step.get("name") for step in pipeline["jobs"]["build"]["steps"]]
+          assert names.index("Persist validated data and regular source upgrades") < names.index("Upload validated Pages artifact")
+          print("Production data writers share a queued transaction lock, with checkout inside the lock and persistence before publication.")
+          PY
       - name: Pipeline regression tests
         run: |
           python - <<'TEST'
