@@ -1497,7 +1497,8 @@ jobs:
                   prior = json.loads(baseline_path.read_text(encoding="utf-8"))
                   if not isinstance(prior.get("daily"), list) or not prior["daily"]:
                       raise RuntimeError("Invalid retained SPX history")
-                  daily_out = preserve_spx_rows(prior["daily"], revised_daily, datetime.now(timezone.utc).date())
+                  daily_out = preserve_spx_rows(prior["daily"], revised_daily, datetime.now(timezone.utc).date(),
+                                                legacy_boundary=prior.get("history_policy") != HISTORY_POLICY)
               latest = daily_out[-1]
               asof = latest["date"]
               sentiment_asof = next((row["date"] for row in reversed(daily_out)

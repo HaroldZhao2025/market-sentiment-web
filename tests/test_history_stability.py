@@ -33,11 +33,15 @@ class HistoryStabilityTests(unittest.TestCase):
             return {"date": day, "close": close, **{key: score for key in SPX_FIELDS}}
         old = [row("2026-10-01", .2, 100), row("2026-10-02", .3, 101), row("2026-12-11", .4, 102)]
         fresh = [row("2026-10-01", .6, 110), row("2026-10-02", .7, 111), row("2026-12-11", .8, 112)]
-        merged = preserve_spx_rows(old, fresh, date(2026, 12, 12))
+        merged = preserve_spx_rows(old, fresh, date(2026, 12, 12), legacy_boundary=True)
         self.assertEqual(merged[0], fresh[0])
         self.assertEqual(merged[1]["sentiment_cap_weighted"], .3)
         self.assertEqual(merged[1]["close"], 111)
         self.assertEqual(merged[-1], fresh[-1])
+        next_fresh = [row("2026-10-01", .9, 115), *fresh[1:]]
+        next_merged = preserve_spx_rows(merged, next_fresh, date(2026, 12, 13))
+        self.assertEqual(next_merged[0]["sentiment_cap_weighted"], .6)
+        self.assertEqual(next_merged[0]["close"], 115)
 
     def test_duplicate_dates_fail_closed(self):
         row = {"date": "2026-12-01", "sentiment_equal_weighted": .3}

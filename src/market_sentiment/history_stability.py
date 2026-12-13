@@ -105,14 +105,15 @@ SPX_FIELDS = ("sentiment_cap_weighted", "sentiment_equal_weighted",
               "sentiment_coverage_tickers", "sentiment_unique_news_count")
 
 
-def preserve_spx_rows(previous: list[dict], fresh: list[dict], as_of: date) -> list[dict]:
+def preserve_spx_rows(previous: list[dict], fresh: list[dict], as_of: date, *,
+                      legacy_boundary: bool = False) -> list[dict]:
     """Keep historical sentiment/coverage together while allowing price corrections.
     The newest trading date remains provisional and agrees with the live heatmap.
     Do not freeze the first row of a legacy rolling window: older news was
     incorrectly mapped into that boundary by earlier builders.
     """
     old = row_map(previous)
-    if old:
+    if legacy_boundary and old:
         old.pop(min(old))
     new = row_map(fresh)
     latest = max(new, default="")

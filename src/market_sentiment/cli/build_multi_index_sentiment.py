@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import argparse
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -134,7 +134,7 @@ def main() -> None:
         baseline = load_json(args.baseline, {})
         if not baseline.get("indexes"):
             raise RuntimeError("Historical repair baseline is missing or invalid")
-        previous = preserve_multi_index(baseline, previous, as_of)
+        previous = preserve_multi_index(baseline, previous, date(2026, 12, 12))
     payload = preserve_multi_index(previous, revised, as_of)
     atomic_json(target.with_name("index_sentiment_revised.json"), revised)
     atomic_json(target, payload)

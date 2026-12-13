@@ -22,6 +22,13 @@ def _write(path: Path, value: dict[str, Any]) -> None:
 
 
 def _ensure_list_field(path: Path, field: str) -> None:
+    # An existing event archive is evidence, not a disposable cache. Never
+    # silently replace a corrupt archive with an empty skeleton.
+    if field == "events" and path.exists():
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(payload, dict) or not isinstance(payload.get(field), list):
+            raise RuntimeError(f"Invalid retained event archive: {path}")
+        return
     payload = _load(path)
     if not isinstance(payload.get(field), list):
         payload[field] = []
