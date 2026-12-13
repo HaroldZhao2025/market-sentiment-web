@@ -1,17 +1,29 @@
 {
-  "schema_version": 8,
+  "schema_version": 6,
   "symbol": "BF A",
   "earnings_history": [],
   "calls": [],
-  "call_links": [],
+  "call_links": [
+    {
+      "title": "What Brown Forman (BF.A) Said on Its Q2 Earnings Call - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZV9GMDFRRGJPMzhqM2cxMkdDUUxQRGxsTFhLcExXRXpTVWNhbWNpb3ppc3BJelllalAxMWNDZFJaNXdrYVVwdkVJQ1k0NjQ0UjQwUlg3VDlvcVJfTmI1bmtIdFRoNWc3MXZheWlDb01HcFJpbTRwbDRHMlJReVFIVlBMeEdfa205cjZGWFVjSzZxUQ?oc=5",
+      "ts": "2026-12-03T17:15:55+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "What Brown Forman (BF.A) Said on Its Q2 Earnings Call - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWU04YkVRNTBKSTJCV08yVzF1RldidVk5MjVUVWtWcG1XQUJDY014bHNpcTRWMmZwVjVxQ1dZOTRZeko4ZUdVR1paMXBiTnlDd1hocWI0TWxGcGpQeXJXSlk1NF9CQjlIY2dVd3NSS0lrcGpXX01pRmMzM3ZNSWMzdjRudmhCUQ?oc=5",
+      "ts": "2026-12-03T17:15:00+00:00",
+      "source": "Nasdaq",
+      "provider": "google_news_rss"
+    }
+  ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
-  },
-  "updated_at_utc": "2026-12-13T13:39:57.748526+00:00"
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
+  }
 }
