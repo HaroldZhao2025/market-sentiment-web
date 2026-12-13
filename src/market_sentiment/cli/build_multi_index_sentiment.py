@@ -2,11 +2,12 @@ from __future__ import annotations
 
 import argparse
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from market_sentiment.cli.build_v5_market import atomic_json, finite, load_json
+from market_sentiment.history_stability import HISTORY_POLICY, preserve_multi_index
 
 
 INDEX_DEFINITIONS: tuple[tuple[str, str, tuple[str, ...] | None], ...] = (
@@ -122,10 +123,20 @@ def build(public_root: Path) -> dict[str, Any]:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build observed-sentiment histories for multiple U.S. equity index universes.")
     parser.add_argument("--public-root", default="apps/web/public")
+    parser.add_argument("--baseline", type=Path, help="One-time pre-regression publication snapshot")
     args = parser.parse_args()
     public_root = Path(args.public_root)
-    payload = build(public_root)
+    revised = build(public_root)
     target = public_root / "data" / "v5" / "index_sentiment.json"
+    previous = load_json(target, {})
+    as_of = datetime.now(timezone.utc).date()
+    if args.baseline and previous.get("history_policy") != HISTORY_POLICY:
+        baseline = load_json(args.baseline, {})
+        if not baseline.get("indexes"):
+            raise RuntimeError("Historical repair baseline is missing or invalid")
+        previous = preserve_multi_index(baseline, previous, date(2026, 12, 12))
+    payload = preserve_multi_index(previous, revised, as_of)
+    atomic_json(target.with_name("index_sentiment_revised.json"), revised)
     atomic_json(target, payload)
     print(
         "MULTI INDEX SENTIMENT OK | "

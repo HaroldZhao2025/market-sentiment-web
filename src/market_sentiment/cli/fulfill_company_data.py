@@ -18,6 +18,7 @@ from bs4 import BeautifulSoup
 from market_sentiment.cli.build_v5_market import atomic_json, close_series, finite, load_json
 from market_sentiment.v5_news import PUBLIC_UA, collect_company_news, deduplicate_news
 from market_sentiment.v6_news import ReusableNewsScorer
+from market_sentiment.history_stability import merge_company_history
 from market_sentiment.news_freshness import latest_article_timestamp, news_refresh_metadata
 
 GOOGLE_NEWS_RSS = "https://news.google.com/rss/search"
@@ -441,7 +442,12 @@ def main() -> None:
         date_price = prices.get(symbol)
         if date_price:
             dates, price_values = date_price
-            atomic_json(history_dir / f"{symbol}.json", history_payload(symbol, dates, price_values, combined))
+            history_path = history_dir / f"{symbol}.json"
+            prior_history = load_json(history_path, {})
+            fresh_history = history_payload(symbol, dates, price_values, combined)
+            stable_history = merge_company_history(prior_history, fresh_history, now.date())
+            atomic_json(history_path, stable_history)
+            dates = stable_history["date"]
         else:
             old_history = load_json(history_dir / f"{symbol}.json", {})
             dates = old_history.get("date") if isinstance(old_history, dict) else []
