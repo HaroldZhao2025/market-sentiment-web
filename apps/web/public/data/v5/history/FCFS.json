@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "FCFS",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-08T16:47:36.472635+00:00",
+  "updated_at_utc": "2026-12-13T14:30:42.139068+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,10 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "price": [
     64.69999694824219,
@@ -2517,7 +2520,10 @@
     179.8699951171875,
     179.99000549316406,
     179.25999450683594,
-    179.2899932861328
+    176.3800048828125,
+    175.0399932861328,
+    173.0,
+    180.6300048828125
   ],
   "sentiment": [
     null,
@@ -3477,7 +3483,7 @@
     null,
     null,
     null,
-    null,
+    0.039462,
     null,
     null,
     null,
@@ -3774,7 +3780,10 @@
     0.702571,
     0.909034,
     null,
-    0.785285
+    0.785285,
+    null,
+    0.920924,
+    0.89877
   ],
   "sentiment_observed": [
     false,
@@ -4734,7 +4743,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5031,6 +5040,11 @@
     true,
     true,
     false,
+    true,
+    false,
+    true,
     true
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

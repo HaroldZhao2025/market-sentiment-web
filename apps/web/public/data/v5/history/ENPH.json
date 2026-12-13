@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "ENPH",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-08T16:38:09.144691+00:00",
+  "updated_at_utc": "2026-12-13T14:22:32.285297+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,10 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "price": [
     225.61000061035156,
@@ -2517,7 +2520,10 @@
     22.799999237060547,
     21.8799991607666,
     21.1299991607666,
-    20.295799255371094
+    20.700000762939453,
+    20.68000030517578,
+    19.700000762939453,
+    20.280000686645508
   ],
   "sentiment": [
     null,
@@ -3531,7 +3537,7 @@
     null,
     -0.91142,
     null,
-    null,
+    0.861228,
     null,
     null,
     null,
@@ -3774,7 +3780,10 @@
     0.463292,
     0.567492,
     0.491611,
-    0.859119
+    0.859119,
+    0.665031,
+    -0.050847,
+    -0.376082
   ],
   "sentiment_observed": [
     false,
@@ -4788,7 +4797,7 @@
     false,
     true,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5003,6 +5012,9 @@
     false,
     false,
     false,
+    true,
+    true,
+    true,
     true,
     true,
     true,
@@ -5032,5 +5044,7 @@
     true,
     true,
     true
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
