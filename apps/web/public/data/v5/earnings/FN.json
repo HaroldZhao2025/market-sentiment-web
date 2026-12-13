@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FN",
   "earnings_history": [
     {
@@ -153,7 +153,759 @@
       "surprise_pct": 5.46
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-02T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/fn/transcripts/735508-q1-2027/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 55,
+        "scored_turn_count": 55,
+        "overall_sentiment": 0.377763,
+        "prepared_sentiment": -0.011284,
+        "qa_sentiment": 0.408276,
+        "qa_tone_shift": 0.41956,
+        "uncertainty_turn_rate": 0.072727,
+        "forward_looking_turn_rate": 0.363636,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 21,
+            "sentiment": -0.018636
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 17,
+            "sentiment": -0.017888
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 7,
+            "sentiment": -0.21733
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 7,
+            "sentiment": -0.109468
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 6,
+            "sentiment": -0.020557
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 4,
+            "sentiment": 0.107503
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.88487,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Garo Toomajanian",
+          "role": "VP of Investor Relations, Fabrinet",
+          "section": "prepared",
+          "sentiment": 0.923593,
+          "word_count": 253,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "prepared",
+          "sentiment": -0.922152,
+          "word_count": 608,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Csaba Sverha",
+          "role": "CFO, Fabrinet",
+          "section": "prepared",
+          "sentiment": -0.931447,
+          "word_count": 867,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910025,
+          "word_count": 80,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Christopher Rolland",
+          "role": "Analyst, Susquehanna",
+          "section": "qa",
+          "sentiment": 0.550749,
+          "word_count": 82,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.77089,
+          "word_count": 174,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Christopher Rolland",
+          "role": "Analyst, Susquehanna",
+          "section": "qa",
+          "sentiment": 0.855268,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.068549,
+          "word_count": 230,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.860024,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Karl Ackerman",
+          "role": "Analyst, BNP Paribas",
+          "section": "qa",
+          "sentiment": 0.458864,
+          "word_count": 71,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.287779,
+          "word_count": 112,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Karl Ackerman",
+          "role": "Analyst, BNP Paribas",
+          "section": "qa",
+          "sentiment": 0.641057,
+          "word_count": 80,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Csaba Sverha",
+          "role": "CFO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.391063,
+          "word_count": 212,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.864349,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Joseph Cardoso",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.672077,
+          "word_count": 94,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.035996,
+          "word_count": 435,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Joseph Cardoso",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.754519,
+          "word_count": 156,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Csaba Sverha",
+          "role": "CFO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.611712,
+          "word_count": 376,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 19,
+          "speaker": "Joseph Cardoso",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": -0.12343,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886743,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Steven Fox",
+          "role": "Analyst, Fox Advisors",
+          "section": "qa",
+          "sentiment": 0.812227,
+          "word_count": 60,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.37934,
+          "word_count": 156,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Steven Fox",
+          "role": "Analyst, Fox Advisors",
+          "section": "qa",
+          "sentiment": 0.607319,
+          "word_count": 87,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.914922,
+          "word_count": 242,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 25,
+          "speaker": "Steven Fox",
+          "role": "Analyst, Fox Advisors",
+          "section": "qa",
+          "sentiment": 0.461954,
+          "word_count": 30,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.696399,
+          "word_count": 89,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Steven Fox",
+          "role": "Analyst, Fox Advisors",
+          "section": "qa",
+          "sentiment": 0.424396,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "One moment for our next question.",
+          "role": "Our next question comes from the line of George Notter of Wolfe Research.",
+          "section": "qa",
+          "sentiment": 0.8675,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "George Notter",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.584657,
+          "word_count": 100,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.472963,
+          "word_count": 671,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "George Notter",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.888965,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.294501,
+          "word_count": 150,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.885148,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Mike Genovese",
+          "role": "Analyst, Rosenblatt Securities",
+          "section": "qa",
+          "sentiment": 0.828815,
+          "word_count": 38,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.874033,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Mike Genovese",
+          "role": "Analyst, Rosenblatt Securities",
+          "section": "qa",
+          "sentiment": 0.871423,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.834106,
+          "word_count": 42,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.926939,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Mike Genovese",
+          "role": "Analyst, Rosenblatt Securities",
+          "section": "qa",
+          "sentiment": 0.880526,
+          "word_count": 44,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Csaba Sverha",
+          "role": "CFO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.150549,
+          "word_count": 201,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888489,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Tim Savageaux",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.317428,
+          "word_count": 123,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 43,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.340405,
+          "word_count": 469,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 44,
+          "speaker": "Tim Savageaux",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.766303,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.314666,
+          "word_count": 102,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.882078,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Ryan Koontz",
+          "role": "Analyst, Needham & Co",
+          "section": "qa",
+          "sentiment": 0.456392,
+          "word_count": 107,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.650453,
+          "word_count": 204,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 49,
+          "speaker": "Ryan Koontz",
+          "role": "Analyst, Needham & Co",
+          "section": "qa",
+          "sentiment": 0.691687,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": 0.269488,
+          "word_count": 35,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Ryan Koontz",
+          "role": "Analyst, Needham & Co",
+          "section": "qa",
+          "sentiment": 0.57388,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913196,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Seamus Grady",
+          "role": "Chairman and CEO, Fabrinet",
+          "section": "qa",
+          "sentiment": -0.857268,
+          "word_count": 75,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 54,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908776,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7442,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Fabrinet Earnings Call Signals Data Center Growth Surge - TipRanks",
@@ -161,13 +913,34 @@
       "ts": "2026-11-15T01:14:10+00:00",
       "source": "TipRanks",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "FN Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/fn/transcripts/735508-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-02T00:00:00+00:00"
+    },
+    {
+      "title": "FN Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/fn/transcripts/660294-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-17T00:00:00+00:00"
+    },
+    {
+      "title": "FN Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/fn/transcripts/550433-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-04T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-13T15:42:22.604607+00:00"
 }

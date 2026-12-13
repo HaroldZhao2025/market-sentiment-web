@@ -1,17 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-13T13:40:27.292515+00:00",
+  "generated_at_utc": "2026-12-13T15:46:58.505101+00:00",
   "source_policy": "free_public_only",
-  "company_count": 2539,
-  "complete_company_count": 2349,
-  "complete_coverage_rate": 0.925167,
+  "company_count": 2549,
+  "complete_company_count": 2350,
+  "complete_coverage_rate": 0.92193,
   "totals": {
-    "complete": 2349,
-    "partial": 77,
-    "link_only": 50,
-    "no_structured_call": 63
+    "complete": 2350,
+    "partial": 75,
+    "link_only": 73,
+    "no_structured_call": 51
   },
   "by_universe": {
+    "Broad U.S. (IWV)": {
+      "total": 1048,
+      "complete": 922,
+      "partial": 40,
+      "link_only": 51,
+      "no_structured_call": 35
+    },
     "S&P 500": {
       "total": 503,
       "complete": 479,
@@ -21,27 +28,29 @@
     },
     "S&P MidCap 400": {
       "total": 400,
-      "complete": 384,
-      "partial": 10,
-      "link_only": 2,
-      "no_structured_call": 4
+      "complete": 385,
+      "partial": 9,
+      "link_only": 3,
+      "no_structured_call": 3
     },
     "S&P SmallCap 600": {
-      "total": 603,
-      "complete": 569,
+      "total": 598,
+      "complete": 564,
       "partial": 12,
-      "link_only": 5,
-      "no_structured_call": 17
-    },
-    "Broad U.S. (IWV)": {
-      "total": 1033,
-      "complete": 917,
-      "partial": 41,
-      "link_only": 34,
-      "no_structured_call": 41
+      "link_only": 10,
+      "no_structured_call": 12
     }
   },
   "companies": [
+    {
+      "ticker": "2200964D",
+      "status": "no_structured_call",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 0,
+      "filings": 0,
+      "source": ""
+    },
     {
       "ticker": "A",
       "status": "complete",
@@ -83,7 +92,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 5,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -110,7 +119,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 7,
       "filings": 0,
       "source": "Yahoo Finance / Motley Fool Transcribing"
     },
@@ -182,7 +191,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -209,7 +218,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 6,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -254,7 +263,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -266,15 +275,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
-    },
-    {
-      "ticker": "ACH",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "Motley Fool"
     },
     {
       "ticker": "ACHC",
@@ -290,18 +290,9 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
-    },
-    {
-      "ticker": "ACHV",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 4,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "ACI",
@@ -371,7 +362,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -404,15 +395,6 @@
     },
     {
       "ticker": "ACTG",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "MarketBeat"
-    },
-    {
-      "ticker": "ACVA",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
@@ -479,7 +461,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -524,7 +506,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -578,7 +560,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 9,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -605,7 +587,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -637,15 +619,6 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "AES",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 5,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
       "ticker": "AESI",
       "status": "complete",
       "complete_calls": 1,
@@ -659,7 +632,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -668,7 +641,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -722,7 +695,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 7,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -731,7 +704,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -740,7 +713,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -776,7 +749,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -794,7 +767,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -803,7 +776,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -839,7 +812,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -848,7 +821,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -893,7 +866,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -938,7 +911,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -956,7 +929,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -965,7 +938,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -983,7 +956,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -992,7 +965,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -1001,7 +974,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1037,7 +1010,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1046,7 +1019,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 7,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1064,7 +1037,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1091,7 +1064,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1100,7 +1073,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -1109,7 +1082,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1154,7 +1127,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -1163,7 +1136,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -1172,7 +1145,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -1181,7 +1154,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1226,7 +1199,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -1235,7 +1208,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1244,7 +1217,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1262,7 +1235,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1280,7 +1253,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 5,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1289,7 +1262,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1298,7 +1271,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1307,7 +1280,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1316,7 +1289,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1325,7 +1298,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 7,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1361,7 +1334,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1379,7 +1352,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1397,7 +1370,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -1406,7 +1379,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1415,7 +1388,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1424,7 +1397,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1487,7 +1460,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -1496,7 +1469,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1505,7 +1478,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1529,10 +1502,10 @@
     },
     {
       "ticker": "ANRO",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -1541,7 +1514,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 9,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1577,7 +1550,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 8,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1586,7 +1559,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1613,7 +1586,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 6,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1622,7 +1595,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -1658,7 +1631,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1667,7 +1640,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -1676,7 +1649,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -1694,7 +1667,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 6,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1703,7 +1676,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -1712,7 +1685,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -1721,7 +1694,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1757,7 +1730,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -1874,7 +1847,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -1942,6 +1915,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "ASND",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "ASO",
       "status": "complete",
       "complete_calls": 1,
@@ -1970,10 +1952,10 @@
     },
     {
       "ticker": "ASST",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -2048,15 +2030,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
-    },
-    {
-      "ticker": "ATKR",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "ATMU",
@@ -2144,7 +2117,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 3,
       "filings": 0,
       "source": ""
     },
@@ -2171,7 +2144,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -2189,7 +2162,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 8,
+      "call_links": 9,
       "filings": 0,
       "source": ""
     },
@@ -2252,7 +2225,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -2279,7 +2252,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -2477,7 +2450,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -2531,7 +2504,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -2549,7 +2522,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -2630,7 +2603,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 3,
+      "call_links": 4,
       "filings": 0,
       "source": ""
     },
@@ -2738,7 +2711,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -2747,7 +2720,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -2780,10 +2753,10 @@
     },
     {
       "ticker": "BF A",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -2792,7 +2765,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 6,
       "filings": 0,
       "source": ""
     },
@@ -2801,7 +2774,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -2846,7 +2819,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 2,
+      "call_links": 4,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -2909,7 +2882,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 7,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -2936,7 +2909,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 3,
+      "call_links": 4,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -2969,10 +2942,10 @@
     },
     {
       "ticker": "BIOA",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -3022,20 +2995,11 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "BKH",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "MarketBeat"
-    },
-    {
       "ticker": "BKNG",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 9,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -3101,15 +3065,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
-    },
-    {
-      "ticker": "BLFS",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "BLK",
@@ -3238,6 +3193,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "BOBS",
+      "status": "link_only",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 3,
+      "filings": 0,
+      "source": ""
+    },
+    {
       "ticker": "BOC",
       "status": "link_only",
       "complete_calls": 0,
@@ -3272,15 +3236,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
-    },
-    {
-      "ticker": "BOW",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 9,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "BOX",
@@ -3431,7 +3386,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -3467,7 +3422,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -3512,7 +3467,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -3562,15 +3517,6 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "BWMN",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 2,
-      "call_links": 10,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
       "ticker": "BWXT",
       "status": "complete",
       "complete_calls": 1,
@@ -3584,7 +3530,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -3596,6 +3542,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "BXDC",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 4,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "BXMT",
@@ -3632,15 +3587,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
-    },
-    {
-      "ticker": "BZH",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 2,
-      "call_links": 10,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "C",
@@ -3841,6 +3787,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "CASK",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "CASS",
       "status": "partial",
       "complete_calls": 0,
@@ -3890,7 +3845,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -3917,9 +3872,18 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
+    },
+    {
+      "ticker": "CBIO",
+      "status": "no_structured_call",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 0,
+      "filings": 0,
+      "source": ""
     },
     {
       "ticker": "CBL",
@@ -3994,15 +3958,6 @@
       "source": "Stock Analysis / Quartr"
     },
     {
-      "ticker": "CBZ",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
       "ticker": "CC",
       "status": "complete",
       "complete_calls": 1,
@@ -4016,7 +3971,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -4061,7 +4016,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -4071,15 +4026,6 @@
       "complete_calls": 1,
       "structured_calls": 2,
       "call_links": 10,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
-      "ticker": "CCO",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 2,
-      "call_links": 5,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -4187,7 +4133,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -4205,7 +4151,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -4241,7 +4187,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -4358,7 +4304,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 3,
+      "call_links": 4,
       "filings": 0,
       "source": ""
     },
@@ -4448,7 +4394,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 11,
       "filings": 0,
       "source": ""
     },
@@ -4484,7 +4430,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -4574,7 +4520,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 11,
       "filings": 0,
       "source": ""
     },
@@ -4907,7 +4853,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -4946,6 +4892,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "COAG",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 5,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "COCO",
@@ -4988,7 +4943,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -5078,7 +5033,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 3,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -5132,7 +5087,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -5141,7 +5096,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 17,
+      "call_links": 14,
       "filings": 0,
       "source": ""
     },
@@ -5167,8 +5122,8 @@
       "ticker": "CPB",
       "status": "partial",
       "complete_calls": 0,
-      "structured_calls": 2,
-      "call_links": 15,
+      "structured_calls": 3,
+      "call_links": 14,
       "filings": 0,
       "source": ""
     },
@@ -5339,7 +5294,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 3,
-      "call_links": 13,
+      "call_links": 12,
       "filings": 0,
       "source": ""
     },
@@ -5447,7 +5402,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 6,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -5484,6 +5439,15 @@
       "complete_calls": 1,
       "structured_calls": 1,
       "call_links": 10,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
+      "ticker": "CSQR",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 6,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -5726,7 +5690,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -5798,18 +5762,9 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
-    },
-    {
-      "ticker": "CWEN-A",
-      "status": "link_only",
-      "complete_calls": 0,
-      "structured_calls": 0,
-      "call_links": 2,
-      "filings": 0,
-      "source": ""
     },
     {
       "ticker": "CWH",
@@ -5897,7 +5852,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -5906,7 +5861,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -5915,7 +5870,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -5924,7 +5879,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6010,15 +5965,6 @@
       "source": "Stock Analysis / Quartr"
     },
     {
-      "ticker": "DBRG",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 5,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
       "ticker": "DBX",
       "status": "complete",
       "complete_calls": 1,
@@ -6032,7 +5978,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 3,
       "filings": 0,
       "source": ""
     },
@@ -6041,7 +5987,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -6069,6 +6015,15 @@
       "complete_calls": 1,
       "structured_calls": 1,
       "call_links": 10,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
+      "ticker": "DCTH",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 7,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6158,7 +6113,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -6203,7 +6158,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -6257,7 +6212,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 14,
+      "call_links": 12,
       "filings": 0,
       "source": ""
     },
@@ -6302,7 +6257,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6329,7 +6284,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6347,7 +6302,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6374,7 +6329,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -6383,7 +6338,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6419,7 +6374,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6437,7 +6392,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 2,
+      "call_links": 4,
       "filings": 0,
       "source": ""
     },
@@ -6496,15 +6451,6 @@
       "source": "Stock Analysis / Quartr"
     },
     {
-      "ticker": "DOMO",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 9,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
       "ticker": "DORM",
       "status": "complete",
       "complete_calls": 1,
@@ -6518,7 +6464,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6539,6 +6485,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "Benzinga"
+    },
+    {
+      "ticker": "DPC",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 2,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "DPZ",
@@ -6563,7 +6518,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6575,15 +6530,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
-    },
-    {
-      "ticker": "DRUG",
-      "status": "partial",
-      "complete_calls": 0,
-      "structured_calls": 1,
-      "call_links": 1,
-      "filings": 0,
-      "source": ""
     },
     {
       "ticker": "DRVN",
@@ -6599,18 +6545,9 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 5,
-      "filings": 0,
-      "source": ""
-    },
-    {
-      "ticker": "DSGR",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
       "call_links": 8,
       "filings": 0,
-      "source": "Stock Analysis / Quartr"
+      "source": ""
     },
     {
       "ticker": "DSP",
@@ -6671,7 +6608,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6680,7 +6617,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -6752,7 +6689,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -6776,10 +6713,10 @@
     },
     {
       "ticker": "EBF",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -6833,7 +6770,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6887,7 +6824,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -6959,7 +6896,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -6977,7 +6914,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -7022,7 +6959,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 11,
       "filings": 0,
       "source": ""
     },
@@ -7130,7 +7067,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -7211,7 +7148,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -7220,7 +7157,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 11,
       "filings": 0,
       "source": ""
     },
@@ -7229,7 +7166,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 14,
+      "call_links": 13,
       "filings": 0,
       "source": ""
     },
@@ -7283,7 +7220,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 11,
       "filings": 0,
       "source": ""
     },
@@ -7346,7 +7283,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -7418,7 +7355,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -7427,7 +7364,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -7535,7 +7472,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -7823,7 +7760,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -7859,7 +7796,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -7886,7 +7823,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 2,
+      "call_links": 8,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -7900,11 +7837,29 @@
       "source": "Stock Analysis / Quartr"
     },
     {
+      "ticker": "FEIM",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 9,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "FELE",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
       "call_links": 10,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
+      "ticker": "FENC",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 7,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -8174,9 +8129,9 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 10,
+      "call_links": 9,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FLS",
@@ -8201,16 +8156,16 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 9,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FLY",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -8219,25 +8174,25 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 10,
+      "call_links": 9,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FMAO",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
     {
       "ticker": "FMBH",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -8246,16 +8201,16 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 10,
+      "call_links": 9,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FMNB",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -8264,27 +8219,27 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 10,
+      "call_links": 4,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FNB",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 10,
+      "call_links": 9,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FND",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 10,
+      "call_links": 9,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FNF",
@@ -8300,7 +8255,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -8309,7 +8264,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 2,
+      "call_links": 7,
       "filings": 0,
       "source": ""
     },
@@ -8330,6 +8285,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "FOSL",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FOUR",
@@ -8381,7 +8345,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 9,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -8483,6 +8447,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "FRVO",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "FSBC",
@@ -8615,7 +8588,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -8642,7 +8615,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -8651,7 +8624,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 7,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -8719,15 +8692,6 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "GBTG",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 7,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
       "ticker": "GBX",
       "status": "complete",
       "complete_calls": 1,
@@ -8759,7 +8723,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 3,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -8822,7 +8786,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 6,
+      "call_links": 8,
       "filings": 0,
       "source": ""
     },
@@ -8921,7 +8885,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 2,
+      "call_links": 7,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -8993,7 +8957,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -9002,7 +8966,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -9011,7 +8975,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 3,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -9029,7 +8993,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -9047,7 +9011,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -9065,7 +9029,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -9290,7 +9254,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -9515,7 +9479,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 11,
       "filings": 0,
       "source": ""
     },
@@ -9740,7 +9704,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 3,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -9857,7 +9821,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 12,
       "filings": 0,
       "source": ""
     },
@@ -9875,7 +9839,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -9956,7 +9920,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -9983,7 +9947,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 7,
       "filings": 0,
       "source": ""
     },
@@ -10010,7 +9974,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 9,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -10217,7 +10181,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -10229,6 +10193,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "HUCK",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "HUM",
@@ -10339,6 +10312,15 @@
       "source": "Stock Analysis / Quartr"
     },
     {
+      "ticker": "HZN",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "HZO",
       "status": "complete",
       "complete_calls": 1,
@@ -10364,6 +10346,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "IBEX",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 6,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "IBKR",
@@ -10397,7 +10388,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10442,7 +10433,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10451,7 +10442,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10523,7 +10514,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 3,
       "filings": 0,
       "source": ""
     },
@@ -10586,7 +10577,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -10622,7 +10613,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 6,
       "filings": 0,
       "source": ""
     },
@@ -10658,7 +10649,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 6,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10712,7 +10703,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -10757,7 +10748,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 7,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10811,7 +10802,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10838,7 +10829,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 9,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -10847,7 +10838,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10874,7 +10865,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -10901,7 +10892,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10937,7 +10928,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -10982,7 +10973,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -11072,7 +11063,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -11081,7 +11072,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -11090,7 +11081,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -11135,7 +11126,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -11171,7 +11162,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -11195,10 +11186,10 @@
     },
     {
       "ticker": "JBGS",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -11207,7 +11198,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -11243,9 +11234,18 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "JBS",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "JBSS",
@@ -11284,6 +11284,15 @@
       "source": ""
     },
     {
+      "ticker": "JHX",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "JJSF",
       "status": "complete",
       "complete_calls": 1,
@@ -11311,6 +11320,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "JMKE",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "JMSB",
       "status": "complete",
       "complete_calls": 1,
@@ -11333,7 +11351,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -11342,7 +11360,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -11378,7 +11396,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -11459,7 +11477,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -11486,7 +11504,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -11513,7 +11531,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -11801,7 +11819,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 3,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -11876,15 +11894,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
-    },
-    {
-      "ticker": "KVUE",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 2,
-      "call_links": 8,
-      "filings": 0,
-      "source": "Motley Fool"
     },
     {
       "ticker": "KVYO",
@@ -12017,7 +12026,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12026,7 +12035,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 7,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12035,7 +12044,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -12047,6 +12056,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
+    },
+    {
+      "ticker": "LCLN",
+      "status": "link_only",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 4,
+      "filings": 0,
+      "source": ""
     },
     {
       "ticker": "LDOS",
@@ -12076,15 +12094,6 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "LEG",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 2,
-      "call_links": 6,
-      "filings": 0,
-      "source": "Motley Fool"
-    },
-    {
       "ticker": "LEN",
       "status": "complete",
       "complete_calls": 1,
@@ -12098,7 +12107,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 5,
+      "call_links": 7,
       "filings": 0,
       "source": ""
     },
@@ -12128,6 +12137,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "LFTO",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 2,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "LFUS",
@@ -12161,7 +12179,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12215,7 +12233,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12287,7 +12305,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12314,7 +12332,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 7,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12494,7 +12512,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12656,16 +12674,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
-      "filings": 0,
-      "source": "Motley Fool"
-    },
-    {
-      "ticker": "LXFR",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
+      "call_links": 7,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12755,7 +12764,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -12809,7 +12818,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 3,
+      "call_links": 5,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12890,7 +12899,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12917,7 +12926,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -12926,7 +12935,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -12953,7 +12962,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -13043,7 +13052,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -13124,7 +13133,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -13133,7 +13142,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -13142,7 +13151,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -13214,7 +13223,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -13232,21 +13241,12 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
     {
       "ticker": "MGNI",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "MarketBeat"
-    },
-    {
-      "ticker": "MGPI",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
@@ -13385,7 +13385,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -13435,11 +13435,20 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "MMED",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 5,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "MMI",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -13466,7 +13475,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -13538,7 +13547,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -13547,7 +13556,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -13601,7 +13610,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -13610,7 +13619,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -13709,7 +13718,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -13736,7 +13745,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 5,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -13751,10 +13760,10 @@
     },
     {
       "ticker": "MSEX",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -13777,13 +13786,22 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "MSGS",
+      "ticker": "MSGK",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 10,
+      "call_links": 4,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
+    },
+    {
+      "ticker": "MSGR",
+      "status": "no_structured_call",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 0,
+      "filings": 0,
+      "source": ""
     },
     {
       "ticker": "MSI",
@@ -13817,7 +13835,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -13862,7 +13880,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -13871,7 +13889,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -13889,7 +13907,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -13934,7 +13952,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 6,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -13970,7 +13988,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -13997,7 +14015,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -14078,7 +14096,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -14087,7 +14105,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -14168,7 +14186,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -14326,11 +14344,20 @@
       "source": "Motley Fool"
     },
     {
+      "ticker": "NG",
+      "status": "no_structured_call",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 0,
+      "filings": 0,
+      "source": ""
+    },
+    {
       "ticker": "NGNE",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -14354,10 +14381,10 @@
     },
     {
       "ticker": "NHC",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -14375,7 +14402,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -14435,10 +14462,10 @@
     },
     {
       "ticker": "NKTX",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -14528,7 +14555,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -14555,7 +14582,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -14564,7 +14591,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 9,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -14582,7 +14609,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -14609,7 +14636,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -14630,6 +14657,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "NRGV",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "NRIM",
@@ -14663,7 +14699,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -14681,7 +14717,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -14767,6 +14803,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "NUAI",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "NUE",
       "status": "complete",
       "complete_calls": 1,
@@ -14821,6 +14866,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "NVCT",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 7,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "NVDA",
       "status": "complete",
       "complete_calls": 1,
@@ -14837,6 +14891,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
+    },
+    {
+      "ticker": "NVGS",
+      "status": "link_only",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 4,
+      "filings": 0,
+      "source": ""
     },
     {
       "ticker": "NVR",
@@ -14885,15 +14948,6 @@
     },
     {
       "ticker": "NWBI",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "MarketBeat"
-    },
-    {
-      "ticker": "NWE",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
@@ -14978,7 +15032,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 2,
+      "call_links": 8,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -15032,7 +15086,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 9,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -15059,7 +15113,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 2,
+      "call_links": 3,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -15095,7 +15149,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -15167,7 +15221,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -15356,7 +15410,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -15392,7 +15446,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -15447,6 +15501,15 @@
       "complete_calls": 1,
       "structured_calls": 1,
       "call_links": 10,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
+      "ticker": "OPRT",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 6,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -15509,7 +15572,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 3,
+      "call_links": 9,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -15518,7 +15581,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 3,
+      "call_links": 9,
       "filings": 0,
       "source": ""
     },
@@ -15649,6 +15712,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "OVID",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 1,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "OVV",
       "status": "complete",
       "complete_calls": 1,
@@ -15752,7 +15824,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -15770,7 +15842,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 5,
+      "call_links": 6,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -15892,6 +15964,24 @@
       "source": "Motley Fool"
     },
     {
+      "ticker": "PBLS",
+      "status": "no_structured_call",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 0,
+      "filings": 0,
+      "source": ""
+    },
+    {
+      "ticker": "PBYI",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 8,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "PCAR",
       "status": "complete",
       "complete_calls": 1,
@@ -15950,7 +16040,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -15968,9 +16058,18 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "PDLB",
+      "status": "no_structured_call",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 0,
+      "filings": 0,
+      "source": ""
     },
     {
       "ticker": "PDM",
@@ -16031,7 +16130,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 8,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -16139,7 +16238,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -16157,7 +16256,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 3,
-      "call_links": 15,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -16166,7 +16265,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -16175,7 +16274,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -16184,7 +16283,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -16247,7 +16346,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -16256,7 +16355,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -16283,7 +16382,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -16571,7 +16670,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -16688,7 +16787,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -16805,18 +16904,9 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
-      "ticker": "PSKY",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
       "call_links": 10,
       "filings": 0,
-      "source": "MarketBeat"
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "PSMT",
@@ -16835,15 +16925,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
-    },
-    {
-      "ticker": "PSNL",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "PSTL",
@@ -16949,7 +17030,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -17039,7 +17120,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -17071,11 +17152,20 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "QNT",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 2,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "QRVO",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -17116,11 +17206,20 @@
       "source": "Stock Analysis / Quartr"
     },
     {
+      "ticker": "QUIT",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "QXO",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -17147,7 +17246,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 3,
+      "call_links": 5,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -17207,10 +17306,10 @@
     },
     {
       "ticker": "RBCAA",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -17282,7 +17381,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -17318,7 +17417,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -17381,7 +17480,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 2,
+      "call_links": 8,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -17390,7 +17489,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -17516,7 +17615,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -17525,7 +17624,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 6,
       "filings": 0,
       "source": ""
     },
@@ -17534,7 +17633,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -17552,7 +17651,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -17723,7 +17822,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -17732,7 +17831,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -17791,15 +17890,6 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "ROKU",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 7,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
       "ticker": "ROL",
       "status": "complete",
       "complete_calls": 1,
@@ -17849,7 +17939,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -17867,7 +17957,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -17975,7 +18065,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -17984,7 +18074,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -18092,7 +18182,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -18119,7 +18209,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -18203,6 +18293,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "SATL",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 9,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
     },
     {
       "ticker": "SBAC",
@@ -18317,7 +18416,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -18353,7 +18452,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -18398,7 +18497,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 3,
+      "call_links": 4,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -18605,7 +18704,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -18682,15 +18781,6 @@
       "source": "Motley Fool"
     },
     {
-      "ticker": "SITC",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 4,
-      "filings": 0,
-      "source": "Motley Fool"
-    },
-    {
       "ticker": "SITE",
       "status": "complete",
       "complete_calls": 1,
@@ -18745,6 +18835,15 @@
       "source": "Stock Analysis / Quartr"
     },
     {
+      "ticker": "SKYD",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "SKYW",
       "status": "complete",
       "complete_calls": 1,
@@ -18758,7 +18857,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -18824,15 +18923,6 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
-    },
-    {
-      "ticker": "SLP",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 9,
-      "filings": 0,
-      "source": "Motley Fool"
     },
     {
       "ticker": "SLS",
@@ -19019,7 +19109,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -19028,7 +19118,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -19055,7 +19145,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -19154,7 +19244,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -19388,7 +19478,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -19400,6 +19490,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
+    },
+    {
+      "ticker": "STLN",
+      "status": "link_only",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 5,
+      "filings": 0,
+      "source": ""
     },
     {
       "ticker": "STNG",
@@ -19456,6 +19555,15 @@
       "source": "Motley Fool"
     },
     {
+      "ticker": "STTK",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "STUB",
       "status": "complete",
       "complete_calls": 1,
@@ -19478,7 +19586,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -19505,7 +19613,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -19564,6 +19672,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "SWIM",
+      "status": "link_only",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 7,
+      "filings": 0,
+      "source": ""
+    },
+    {
       "ticker": "SWK",
       "status": "complete",
       "complete_calls": 1,
@@ -19619,10 +19736,10 @@
     },
     {
       "ticker": "SYBT",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -19735,24 +19852,6 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "TBPH",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 4,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
-      "ticker": "TCBI",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "MarketBeat"
-    },
-    {
       "ticker": "TCBK",
       "status": "link_only",
       "complete_calls": 0,
@@ -19784,7 +19883,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -19856,7 +19955,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -19870,20 +19969,11 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "TECH",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "Motley Fool"
-    },
-    {
       "ticker": "TECX",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -19919,7 +20009,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -19937,7 +20027,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -19973,7 +20063,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 3,
+      "call_links": 9,
       "filings": 0,
       "source": ""
     },
@@ -20027,7 +20117,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 3,
+      "call_links": 4,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -20036,16 +20126,16 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
     {
       "ticker": "THO",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -20081,7 +20171,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -20168,10 +20258,10 @@
     },
     {
       "ticker": "TMP",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 1,
       "filings": 0,
       "source": ""
     },
@@ -20189,7 +20279,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -20303,10 +20393,10 @@
     },
     {
       "ticker": "TR",
-      "status": "no_structured_call",
+      "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 0,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -20504,7 +20594,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -20531,7 +20621,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 5,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -20612,7 +20702,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -20671,6 +20761,15 @@
       "source": "MarketBeat"
     },
     {
+      "ticker": "TXCP",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "TXG",
       "status": "complete",
       "complete_calls": 1,
@@ -20693,7 +20792,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 4,
+      "call_links": 5,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -20729,7 +20828,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -20747,7 +20846,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -20765,7 +20864,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 9,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -20774,7 +20873,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -20891,7 +20990,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 2,
+      "call_links": 5,
       "filings": 0,
       "source": ""
     },
@@ -20936,7 +21035,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -20945,7 +21044,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 6,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -20963,7 +21062,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -21053,7 +21152,7 @@
       "status": "link_only",
       "complete_calls": 0,
       "structured_calls": 0,
-      "call_links": 1,
+      "call_links": 2,
       "filings": 0,
       "source": ""
     },
@@ -21062,7 +21161,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 5,
       "filings": 0,
       "source": ""
     },
@@ -21125,7 +21224,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 1,
-      "call_links": 16,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -21229,15 +21328,6 @@
       "source": ""
     },
     {
-      "ticker": "UTZ",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 2,
-      "call_links": 9,
-      "filings": 0,
-      "source": "Stock Analysis / Quartr"
-    },
-    {
       "ticker": "UVE",
       "status": "complete",
       "complete_calls": 1,
@@ -21269,7 +21359,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -21292,15 +21382,6 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "VAL",
-      "status": "partial",
-      "complete_calls": 0,
-      "structured_calls": 1,
-      "call_links": 6,
-      "filings": 0,
-      "source": ""
-    },
-    {
       "ticker": "VC",
       "status": "complete",
       "complete_calls": 1,
@@ -21314,7 +21395,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -21368,7 +21449,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 3,
+      "call_links": 9,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -21395,7 +21476,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -21503,7 +21584,7 @@
       "status": "partial",
       "complete_calls": 0,
       "structured_calls": 2,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": ""
     },
@@ -21548,7 +21629,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 1,
+      "call_links": 7,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -21629,7 +21710,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 5,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -21692,7 +21773,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 8,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -21719,7 +21800,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -21836,7 +21917,16 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 5,
+      "call_links": 6,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
+      "ticker": "VYLR",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 4,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -21931,15 +22021,6 @@
       "source": "MarketBeat"
     },
     {
-      "ticker": "WBD",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "MarketBeat"
-    },
-    {
       "ticker": "WCC",
       "status": "complete",
       "complete_calls": 1,
@@ -21953,7 +22034,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -21962,7 +22043,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 6,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -21977,15 +22058,6 @@
     },
     {
       "ticker": "WDFC",
-      "status": "complete",
-      "complete_calls": 1,
-      "structured_calls": 1,
-      "call_links": 10,
-      "filings": 0,
-      "source": "MarketBeat"
-    },
-    {
-      "ticker": "WEAV",
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
@@ -22088,7 +22160,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -22160,7 +22232,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -22172,6 +22244,15 @@
       "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
+    },
+    {
+      "ticker": "WLTH",
+      "status": "link_only",
+      "complete_calls": 0,
+      "structured_calls": 0,
+      "call_links": 9,
+      "filings": 0,
+      "source": ""
     },
     {
       "ticker": "WLY",
@@ -22538,7 +22619,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -22601,7 +22682,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 8,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -22691,7 +22772,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 9,
+      "call_links": 10,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -22718,7 +22799,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 4,
+      "call_links": 5,
       "filings": 0,
       "source": "Stock Analysis / Quartr"
     },
@@ -22741,6 +22822,15 @@
       "source": "Motley Fool"
     },
     {
+      "ticker": "YSS",
+      "status": "complete",
+      "complete_calls": 1,
+      "structured_calls": 1,
+      "call_links": 3,
+      "filings": 0,
+      "source": "Stock Analysis / Quartr"
+    },
+    {
       "ticker": "YUM",
       "status": "complete",
       "complete_calls": 1,
@@ -22754,7 +22844,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 11,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -22763,7 +22853,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 14,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -22808,7 +22898,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 2,
-      "call_links": 12,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -22844,7 +22934,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 7,
+      "call_links": 10,
       "filings": 0,
       "source": "MarketBeat"
     },
@@ -22871,7 +22961,7 @@
       "status": "complete",
       "complete_calls": 1,
       "structured_calls": 1,
-      "call_links": 13,
+      "call_links": 10,
       "filings": 0,
       "source": "Motley Fool"
     },
@@ -22895,8 +22985,8 @@
     }
   ],
   "search_progress": {
-    "tier1_attempted": 2524,
-    "tier2_attempted": 1468,
-    "tier3_attempted": 953
+    "tier1_attempted": 2534,
+    "tier2_attempted": 1446,
+    "tier3_attempted": 927
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "DCTH",
   "earnings_history": [
     {
@@ -153,7 +153,453 @@
       "surprise_pct": 56.83
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-09T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/dcth/transcripts/726158-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 33,
+        "scored_turn_count": 33,
+        "overall_sentiment": 0.441829,
+        "prepared_sentiment": -0.269749,
+        "qa_sentiment": 0.512987,
+        "qa_tone_shift": 0.782736,
+        "uncertainty_turn_rate": 0.090909,
+        "forward_looking_turn_rate": 0.333333,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 9,
+            "sentiment": 0.288677
+          },
+          {
+            "topic": "Demand",
+            "mentions": 4,
+            "sentiment": -0.305089
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.866607
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": 0.014039
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 1,
+            "sentiment": -0.837324
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": -0.837324
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.923969,
+          "word_count": 413,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 1,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "prepared",
+          "sentiment": -0.895891,
+          "word_count": 644,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 2,
+          "speaker": "Sandra Pennell",
+          "role": "CFO, Delcath Systems",
+          "section": "prepared",
+          "sentiment": -0.837324,
+          "word_count": 329,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.917048,
+          "word_count": 96,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Marie Thibault",
+          "role": "Analyst, BTIG",
+          "section": "qa",
+          "sentiment": 0.564184,
+          "word_count": 98,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.595257,
+          "word_count": 300,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Marie Thibault",
+          "role": "Analyst, BTIG",
+          "section": "qa",
+          "sentiment": 0.508827,
+          "word_count": 113,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Sandra Pennell",
+          "role": "CFO, Delcath Systems",
+          "section": "qa",
+          "sentiment": -0.127874,
+          "word_count": 122,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Marie Thibault",
+          "role": "Analyst, BTIG",
+          "section": "qa",
+          "sentiment": 0.102632,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.877953,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "John Newman",
+          "role": "Analyst, Canaccord",
+          "section": "qa",
+          "sentiment": 0.754358,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.835281,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891065,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Chase Knickerbocker",
+          "role": "Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.774015,
+          "word_count": 71,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.426095,
+          "word_count": 123,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Chase Knickerbocker",
+          "role": "Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.733218,
+          "word_count": 32,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.47133,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Chase Knickerbocker",
+          "role": "Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.870315,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.004032,
+          "word_count": 47,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 19,
+          "speaker": "Chase Knickerbocker",
+          "role": "Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": -0.426357,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.806243,
+          "word_count": 83,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 21,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.525649,
+          "word_count": 113,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910758,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Swayampakula Ramakanth",
+          "role": "Analyst, H.C. Wainwright",
+          "section": "qa",
+          "sentiment": 0.242078,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Swayampakula Ramakanth",
+          "role": "Analyst, H.C. Wainwright",
+          "section": "qa",
+          "sentiment": 0.706372,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.768113,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Kevin Muir",
+          "role": "Chief Commercial Officer, Delcath Systems",
+          "section": "qa",
+          "sentiment": -0.677963,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Swayampakula Ramakanth",
+          "role": "Analyst, H.C. Wainwright",
+          "section": "qa",
+          "sentiment": 0.474726,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Kevin Muir",
+          "role": "Chief Commercial Officer, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.708725,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Swayampakula Ramakanth",
+          "role": "Analyst, H.C. Wainwright",
+          "section": "qa",
+          "sentiment": 0.830227,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Gerard Michel",
+          "role": "CEO, Delcath Systems",
+          "section": "qa",
+          "sentiment": 0.240839,
+          "word_count": 177,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Swayampakula Ramakanth",
+          "role": "Analyst, H.C. Wainwright",
+          "section": "qa",
+          "sentiment": 0.169534,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912934,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 3538,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Delcath Systems Inc (DCTH) (Q3 2026) Earnings Call Highlights: Record Revenue, Raised Guidance ...",
@@ -182,13 +628,34 @@
       "ts": "2026-11-09T15:14:40+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "DCTH Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/dcth/transcripts/726158-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-09T00:00:00+00:00"
+    },
+    {
+      "title": "DCTH Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/dcth/transcripts/662244-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "DCTH Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/dcth/transcripts/571813-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 1
+  },
+  "updated_at_utc": "2026-12-13T15:36:14.571875+00:00"
 }

@@ -1,11 +1,726 @@
 {
-  "schema_version": 5,
+  "schema_version": 8,
   "symbol": "VYLR",
   "earnings_history": [],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-12T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/vylr/transcripts/764921-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 52,
+        "scored_turn_count": 52,
+        "overall_sentiment": 0.441668,
+        "prepared_sentiment": 0.38722,
+        "qa_sentiment": 0.44746,
+        "qa_tone_shift": 0.06024,
+        "uncertainty_turn_rate": 0.153846,
+        "forward_looking_turn_rate": 0.326923,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 16,
+            "sentiment": -0.030898
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 14,
+            "sentiment": 0.208525
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 11,
+            "sentiment": 0.088618
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 5,
+            "sentiment": 0.32638
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 3,
+            "sentiment": -0.227756
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": 0.033255
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": -0.385357
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.888636,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Kim Booth",
+          "role": "Head of Investor Relations, Vylor",
+          "section": "prepared",
+          "sentiment": 0.913786,
+          "word_count": 312,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "prepared",
+          "sentiment": -0.737127,
+          "word_count": 1052,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 3,
+          "speaker": "David Johnson",
+          "role": "CFO, Vylor",
+          "section": "prepared",
+          "sentiment": -0.033588,
+          "word_count": 1585,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Kim Booth",
+          "role": "Head of Investor Relations, Vylor",
+          "section": "prepared",
+          "sentiment": 0.904394,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910464,
+          "word_count": 78,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Chris Parkinson",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.380453,
+          "word_count": 135,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": -0.624476,
+          "word_count": 302,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Judd O'Connor",
+          "role": "Chief Commercial and Operations Officer, Vylor",
+          "section": "qa",
+          "sentiment": -0.665802,
+          "word_count": 140,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.904675,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Vincent Andrews",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": -0.159477,
+          "word_count": 102,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": 0.743586,
+          "word_count": 153,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Judd O'Connor",
+          "role": "Chief Commercial and Operations Officer, Vylor",
+          "section": "qa",
+          "sentiment": -0.802826,
+          "word_count": 342,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903919,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "David Begleiter",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.754391,
+          "word_count": 54,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": -0.376801,
+          "word_count": 334,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902089,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Joel Jackson",
+          "role": "Analyst, BMO Capital Markets",
+          "section": "qa",
+          "sentiment": 0.859683,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": -0.485245,
+          "word_count": 325,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "David Johnson",
+          "role": "CFO, Vylor",
+          "section": "qa",
+          "sentiment": -0.80081,
+          "word_count": 203,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900902,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Kevin McCarthy",
+          "role": "Analyst, Vertical Research Partners",
+          "section": "qa",
+          "sentiment": 0.698594,
+          "word_count": 78,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "David Johnson",
+          "role": "CFO, Vylor",
+          "section": "qa",
+          "sentiment": 0.602771,
+          "word_count": 186,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905223,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Duffy Fischer",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.76463,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": 0.747186,
+          "word_count": 243,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "David Johnson",
+          "role": "CFO, Vylor",
+          "section": "qa",
+          "sentiment": 0.800092,
+          "word_count": 112,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Judd O'Connor",
+          "role": "Chief Commercial and Operations Officer, Vylor",
+          "section": "qa",
+          "sentiment": 0.859917,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.904085,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Kristen Owen",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.866608,
+          "word_count": 52,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "David Johnson",
+          "role": "CFO, Vylor",
+          "section": "qa",
+          "sentiment": -0.454364,
+          "word_count": 34,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": 0.457642,
+          "word_count": 142,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888656,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.826807,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Frank Mitsch",
+          "role": "Analyst, Fermium Research",
+          "section": "qa",
+          "sentiment": -0.357687,
+          "word_count": 91,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "David Johnson",
+          "role": "CFO, Vylor",
+          "section": "qa",
+          "sentiment": 0.721809,
+          "word_count": 182,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89554,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Edlain Rodriguez",
+          "role": "Analyst, Mizuho",
+          "section": "qa",
+          "sentiment": 0.480362,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Judd O'Connor",
+          "role": "Chief Commercial and Operations Officer, Vylor",
+          "section": "qa",
+          "sentiment": 0.153146,
+          "word_count": 281,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": 0.557194,
+          "word_count": 166,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905487,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Lucas Beaumont",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.542114,
+          "word_count": 113,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": 0.441842,
+          "word_count": 457,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905789,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Salvator Tiano",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.870481,
+          "word_count": 60,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 45,
+          "speaker": "Chuck Magro",
+          "role": "CEO, Vylor",
+          "section": "qa",
+          "sentiment": 0.473871,
+          "word_count": 342,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903563,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Arun Viswanathan",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.476678,
+          "word_count": 66,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 48,
+          "speaker": "David Johnson",
+          "role": "CFO, Vylor",
+          "section": "qa",
+          "sentiment": -0.28336,
+          "word_count": 106,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 49,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.915248,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Kim Booth",
+          "role": "Head of Investor Relations, Vylor",
+          "section": "qa",
+          "sentiment": -0.682844,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.898829,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8469,
+      "transcript_text_redistributed": false
+    }
+  ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only"
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 1
   },
   "call_links": [
     {
@@ -28,6 +743,13 @@
       "ts": "2026-11-12T08:00:00+00:00",
       "source": "BigGo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "VYLR Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/vylr/transcripts/764921-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-12T00:00:00+00:00"
     }
-  ]
+  ],
+  "updated_at_utc": "2026-12-13T15:41:26.087548+00:00"
 }

@@ -1,11 +1,13 @@
 {
-  "schema_version": 5,
+  "schema_version": 8,
   "symbol": "SWIM",
   "earnings_history": [],
   "calls": [],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only"
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 1
   },
   "call_links": [
     {
@@ -35,6 +37,25 @@
       "ts": "2026-11-04T03:14:13+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "SWIM Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/swim/transcripts/723939-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "SWIM Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/swim/transcripts/660953-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-04T00:00:00+00:00"
+    },
+    {
+      "title": "SWIM Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/swim/transcripts/579869-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-05T00:00:00+00:00"
     }
-  ]
+  ],
+  "updated_at_utc": "2026-12-13T15:40:56.113424+00:00"
 }

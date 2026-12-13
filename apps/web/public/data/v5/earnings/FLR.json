@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FLR",
   "earnings_history": [
     {
@@ -153,7 +153,827 @@
       "surprise_pct": -165.96
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-06T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/flr/transcripts/727735-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 63,
+        "scored_turn_count": 63,
+        "overall_sentiment": 0.451582,
+        "prepared_sentiment": 0.22048,
+        "qa_sentiment": 0.46725,
+        "qa_tone_shift": 0.24677,
+        "uncertainty_turn_rate": 0.063492,
+        "forward_looking_turn_rate": 0.31746,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 19,
+            "sentiment": 0.021508
+          },
+          {
+            "topic": "Demand",
+            "mentions": 12,
+            "sentiment": 0.036291
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 9,
+            "sentiment": -0.063726
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.3087
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": -0.106067
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": 0.901654
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.91676,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Jason Landkamer",
+          "role": "VP of Investor Relations, Fluor",
+          "section": "prepared",
+          "sentiment": 0.891225,
+          "word_count": 196,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "prepared",
+          "sentiment": -0.088425,
+          "word_count": 1351,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "prepared",
+          "sentiment": -0.837639,
+          "word_count": 1586,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.915997,
+          "word_count": 90,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Sangita Jain",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.55682,
+          "word_count": 51,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.756922,
+          "word_count": 83,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Sangita Jain",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.735217,
+          "word_count": 35,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": -0.823679,
+          "word_count": 217,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 9,
+          "speaker": "Sangita Jain",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": -0.394583,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": -0.511152,
+          "word_count": 82,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902764,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Steven Fisher",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.77595,
+          "word_count": 56,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.135515,
+          "word_count": 234,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Steven Fisher",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.762408,
+          "word_count": 80,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.713684,
+          "word_count": 81,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Steven Fisher",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.883428,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.789371,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903262,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Andy Kaplowitz",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.020359,
+          "word_count": 101,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.792286,
+          "word_count": 225,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": -0.432764,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": 0.669731,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": 0.862208,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Andy Kaplowitz",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": -0.140189,
+          "word_count": 102,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": -0.32044,
+          "word_count": 121,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": -0.426675,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Andy Kaplowitz",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.612499,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": 0.345844,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905882,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Jamie Cook",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.843083,
+          "word_count": 149,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.728977,
+          "word_count": 212,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": 0.751679,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.870588,
+          "word_count": 43,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Jamie Cook",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.625505,
+          "word_count": 60,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.42033,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899112,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Michael Dudas",
+          "role": "Analyst, Vertical Research",
+          "section": "qa",
+          "sentiment": 0.638347,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Michael Dudas",
+          "role": "Analyst, Vertical Research",
+          "section": "qa",
+          "sentiment": 0.359513,
+          "word_count": 132,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": -0.86833,
+          "word_count": 197,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 40,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": -0.92594,
+          "word_count": 46,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 41,
+          "speaker": "Michael Dudas",
+          "role": "Analyst, Vertical Research",
+          "section": "qa",
+          "sentiment": 0.804558,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Michael Dudas",
+          "role": "Analyst, Vertical Research",
+          "section": "qa",
+          "sentiment": 0.872059,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": 0.464422,
+          "word_count": 134,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903729,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Andy Wittmann",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.657265,
+          "word_count": 175,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 46,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": -0.278644,
+          "word_count": 248,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 47,
+          "speaker": "Andy Wittmann",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.296291,
+          "word_count": 157,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 48,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.804447,
+          "word_count": 142,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Andy Wittmann",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": -0.457403,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": 0.86124,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902764,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Steven Fisher",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.520292,
+          "word_count": 39,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": 0.805789,
+          "word_count": 131,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Steven Fisher",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.901654,
+          "word_count": 26,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": 0.877333,
+          "word_count": 32,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Steven Fisher",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.424472,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.9017,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 58,
+          "speaker": "Andy Kaplowitz",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.908345,
+          "word_count": 32,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 59,
+          "speaker": "John Regan",
+          "role": "CFO, Fluor",
+          "section": "qa",
+          "sentiment": 0.912487,
+          "word_count": 13,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 60,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906747,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 61,
+          "speaker": "Jim Breuer",
+          "role": "CEO, Fluor",
+          "section": "qa",
+          "sentiment": -0.66132,
+          "word_count": 45,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 62,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905991,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7359,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Fluor Corporation 2026 Q3 - Results - Earnings Call Presentation (NYSE:FLR) 2026-11-10 - Seeking Alpha",
@@ -196,13 +1016,34 @@
       "ts": "2026-11-06T21:17:53+00:00",
       "source": "GuruFocus.com",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "FLR Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/flr/transcripts/727735-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-06T00:00:00+00:00"
+    },
+    {
+      "title": "FLR Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/flr/transcripts/663987-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-07T00:00:00+00:00"
+    },
+    {
+      "title": "FLR Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/flr/transcripts/558305-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-08T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-13T15:41:57.424275+00:00"
 }

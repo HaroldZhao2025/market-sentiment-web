@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FNB",
   "earnings_history": [
     {
@@ -153,7 +153,1735 @@
       "surprise_pct": 16.06
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-07-17T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/fnb/transcripts/651015-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 135,
+        "scored_turn_count": 135,
+        "overall_sentiment": 0.24455,
+        "prepared_sentiment": -0.243318,
+        "qa_sentiment": 0.267242,
+        "qa_tone_shift": 0.510559,
+        "uncertainty_turn_rate": 0.103704,
+        "forward_looking_turn_rate": 0.192593,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 29,
+            "sentiment": 0.173005
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 24,
+            "sentiment": 0.149761
+          },
+          {
+            "topic": "Demand",
+            "mentions": 23,
+            "sentiment": 0.084197
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 17,
+            "sentiment": -0.185782
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 14,
+            "sentiment": -0.181547
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 7,
+            "sentiment": -0.058475
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": -0.788744
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.913357,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Lisa Hajdu",
+          "role": "Manager of Investor Relations, F.N.B. Corporation",
+          "section": "prepared",
+          "sentiment": 0.927313,
+          "word_count": 155,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Welcome to our second quarter earnings call.",
+          "role": "Joining me today are Vince Calabrese, our Chief Financial Officer, and Gary Guerrieri, our Chief Credit Officer.",
+          "section": "prepared",
+          "sentiment": -0.931715,
+          "word_count": 660,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "prepared",
+          "sentiment": -0.784731,
+          "word_count": 377,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 5,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "prepared",
+          "sentiment": -0.792758,
+          "word_count": 941,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "prepared",
+          "sentiment": -0.791373,
+          "word_count": 245,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913664,
+          "word_count": 84,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Daniel Tamayo",
+          "role": "Director, Raymond James",
+          "section": "qa",
+          "sentiment": 0.529054,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Daniel Tamayo",
+          "role": "Director, Raymond James",
+          "section": "qa",
+          "sentiment": 0.08867,
+          "word_count": 75,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.040685,
+          "word_count": 487,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 10,
+          "speaker": "Daniel Tamayo",
+          "role": "Director, Raymond James",
+          "section": "qa",
+          "sentiment": 0.065976,
+          "word_count": 181,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 11,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.878383,
+          "word_count": 84,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.761062,
+          "word_count": 96,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.474074,
+          "word_count": 169,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.742696,
+          "word_count": 268,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Alfred Cho",
+          "role": "Chief Consumer Banking Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.365196,
+          "word_count": 70,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.804911,
+          "word_count": 44,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Alfred Cho",
+          "role": "Chief Consumer Banking Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.271331,
+          "word_count": 95,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.157651,
+          "word_count": 122,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Daniel Tamayo",
+          "role": "Director, Raymond James",
+          "section": "qa",
+          "sentiment": 0.551847,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886982,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "David Smith",
+          "role": "Analyst, Truist",
+          "section": "qa",
+          "sentiment": 0.012274,
+          "word_count": 87,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.508848,
+          "word_count": 148,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.838215,
+          "word_count": 96,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "David Smith",
+          "role": "Analyst, Truist",
+          "section": "qa",
+          "sentiment": 0.070744,
+          "word_count": 107,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 25,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.53257,
+          "word_count": 91,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.041336,
+          "word_count": 223,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.307672,
+          "word_count": 144,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.170151,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.871394,
+          "word_count": 14,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.812874,
+          "word_count": 7,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.389563,
+          "word_count": 150,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892622,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Casey Haire",
+          "role": "Analyst, Autonomous Research",
+          "section": "qa",
+          "sentiment": 0.803845,
+          "word_count": 61,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.771185,
+          "word_count": 156,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.841552,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.840468,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Casey Haire",
+          "role": "Analyst, Autonomous Research",
+          "section": "qa",
+          "sentiment": 0.850631,
+          "word_count": 99,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 38,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.841222,
+          "word_count": 105,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Frank Schiraldi",
+          "role": "Director of Corporate Strategy, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.251597,
+          "word_count": 145,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888532,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Russell Gunther",
+          "role": "Managing Director and Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.729535,
+          "word_count": 75,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.039882,
+          "word_count": 107,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Russell Gunther",
+          "role": "Managing Director and Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.332136,
+          "word_count": 62,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.607872,
+          "word_count": 130,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.606974,
+          "word_count": 108,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.78827,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Russell Gunther",
+          "role": "Managing Director and Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": -0.621,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Russell Gunther",
+          "role": "Managing Director and Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.847273,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.132837,
+          "word_count": 160,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.559679,
+          "word_count": 151,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 51,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.919005,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.358963,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.882056,
+          "word_count": 19,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.892238,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.912255,
+          "word_count": 73,
+          "topic_hits": [
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.840531,
+          "word_count": 18,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.748874,
+          "word_count": 69,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 58,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.439946,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 59,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.613986,
+          "word_count": 49,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 60,
+          "speaker": "Russell Gunther",
+          "role": "Managing Director and Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.238486,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 61,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.87151,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 62,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.878722,
+          "word_count": 57,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 63,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.759622,
+          "word_count": 191,
+          "topic_hits": [
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 64,
+          "speaker": "Alfred Cho",
+          "role": "Chief Consumer Banking Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.819247,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 65,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.09392,
+          "word_count": 178,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 66,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.897523,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 67,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.909818,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 68,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.588183,
+          "word_count": 56,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 69,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.526161,
+          "word_count": 22,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 70,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.495418,
+          "word_count": 124,
+          "topic_hits": [
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 71,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.925885,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 72,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.885771,
+          "word_count": 20,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 73,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.700906,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 74,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.085816,
+          "word_count": 329,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 75,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.09524,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 76,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.626639,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 77,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.824659,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 78,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.120714,
+          "word_count": 114,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 79,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.707039,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 80,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.721879,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 81,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.383225,
+          "word_count": 18,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 82,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893327,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 83,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": -0.806921,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 84,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": 0.838277,
+          "word_count": 84,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 85,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.763447,
+          "word_count": 85,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 86,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.878423,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 87,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.803783,
+          "word_count": 49,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 88,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": 0.847054,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 89,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.76337,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 90,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.256473,
+          "word_count": 19,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 91,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": -0.584473,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 92,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.927096,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 93,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": -0.271936,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 94,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.704131,
+          "word_count": 27,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 95,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": 0.801781,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 96,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": 0.643269,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 97,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.15596,
+          "word_count": 406,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 98,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.588479,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 99,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.666735,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 100,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.746726,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 101,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": 0.479564,
+          "word_count": 79,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 102,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.698976,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 103,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.729822,
+          "word_count": 31,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 104,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": 0.043664,
+          "word_count": 77,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 105,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.680043,
+          "word_count": 140,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 106,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": 0.345149,
+          "word_count": 85,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 107,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.183505,
+          "word_count": 72,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 108,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.022676,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 109,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.572309,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 110,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.79176,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 111,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.311122,
+          "word_count": 92,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 112,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.866746,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 113,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.444192,
+          "word_count": 99,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 114,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.211245,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 115,
+          "speaker": "Gary Guerrieri",
+          "role": "Chief Credit Officer, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.263937,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 116,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.585454,
+          "word_count": 162,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 117,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": -0.649148,
+          "word_count": 55,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 118,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.763765,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 119,
+          "speaker": "Brian Martin",
+          "role": "Analyst, Brean Capital",
+          "section": "qa",
+          "sentiment": -0.7064,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 120,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.569188,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 121,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.882493,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 122,
+          "speaker": "Kelly Motta",
+          "role": "Managing Director and Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.065032,
+          "word_count": 150,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 123,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.554501,
+          "word_count": 267,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 124,
+          "speaker": "Vince Calabrese",
+          "role": "CFO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.53261,
+          "word_count": 102,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 125,
+          "speaker": "Kelly Motta",
+          "role": "Managing Director and Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.689632,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 126,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.819151,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 127,
+          "speaker": "Kelly Motta",
+          "role": "Managing Director and Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.689921,
+          "word_count": 91,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 128,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.250595,
+          "word_count": 136,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 129,
+          "speaker": "Kelly Motta",
+          "role": "Managing Director and Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.465799,
+          "word_count": 72,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 130,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": 0.701044,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 131,
+          "speaker": "Kelly Motta",
+          "role": "Managing Director and Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.67876,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 132,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.918649,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 133,
+          "speaker": "Vincent Delie",
+          "role": "Chairman, President, and CEO, F.N.B. Corporation",
+          "section": "qa",
+          "sentiment": -0.483916,
+          "word_count": 87,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 134,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891291,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 11580,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "F.N.B. Corp. R (FN2.DU) Q1 FY2026 earnings call transcript - Yahoo Finance",
@@ -196,13 +1924,34 @@
       "ts": "2025-04-17T07:00:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "FNB Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/fnb/transcripts/709996-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-20T00:00:00+00:00"
+    },
+    {
+      "title": "FNB Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/fnb/transcripts/651015-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-17T00:00:00+00:00"
+    },
+    {
+      "title": "FNB Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/fnb/transcripts/544135-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-17T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-13T15:42:54.302428+00:00"
 }

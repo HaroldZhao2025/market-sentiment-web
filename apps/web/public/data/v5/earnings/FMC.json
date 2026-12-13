@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FMC",
   "earnings_history": [
     {
@@ -153,7 +153,536 @@
       "surprise_pct": -2.68
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-30T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/fmc/transcripts/720014-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 36,
+        "scored_turn_count": 36,
+        "overall_sentiment": 0.505812,
+        "prepared_sentiment": 0.119857,
+        "qa_sentiment": 0.568063,
+        "qa_tone_shift": 0.448206,
+        "uncertainty_turn_rate": 0.194444,
+        "forward_looking_turn_rate": 0.416667,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 14,
+            "sentiment": 0.298263
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 13,
+            "sentiment": 0.226576
+          },
+          {
+            "topic": "Demand",
+            "mentions": 12,
+            "sentiment": 0.133521
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 9,
+            "sentiment": 0.341111
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 4,
+            "sentiment": 0.059804
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": 0.427044
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.90277,
+          "word_count": 104,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Curt Brooks",
+          "role": "Director of Investor Relations, FMC Corporation",
+          "section": "prepared",
+          "sentiment": 0.917115,
+          "word_count": 232,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Pierre Brondeau",
+          "role": "Chairman, CEO, and President, FMC Corporation",
+          "section": "prepared",
+          "sentiment": 0.006231,
+          "word_count": 1324,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 4,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Andrew Sandifer",
+          "role": "EVP and CFO, FMC Corporation",
+          "section": "prepared",
+          "sentiment": -0.91109,
+          "word_count": 975,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Pierre Brondeau",
+          "role": "Chairman, CEO, and President, FMC Corporation",
+          "section": "prepared",
+          "sentiment": -0.315742,
+          "word_count": 604,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908511,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Vincent Andrews",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.609029,
+          "word_count": 154,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Andrew Sandifer",
+          "role": "EVP and CFO, FMC Corporation",
+          "section": "qa",
+          "sentiment": -0.020115,
+          "word_count": 449,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911808,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Salvator Tiano",
+          "role": "Analyst, KeyBanc",
+          "section": "qa",
+          "sentiment": 0.843071,
+          "word_count": 148,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Andrew Sandifer",
+          "role": "EVP and CFO, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.657648,
+          "word_count": 311,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 11,
+          "speaker": "Pierre Brondeau",
+          "role": "Chairman, CEO, and President, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.857485,
+          "word_count": 128,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.898983,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Matthew DeYoe",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.689198,
+          "word_count": 145,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Pierre Brondeau",
+          "role": "Chairman, CEO, and President, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.378544,
+          "word_count": 708,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.898134,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Duffy Fischer",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.896356,
+          "word_count": 73,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Andrew Sandifer",
+          "role": "EVP and CFO, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.803818,
+          "word_count": 232,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.901369,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Kevin McCarthy",
+          "role": "Analyst, Vertical Research Partners",
+          "section": "qa",
+          "sentiment": 0.643502,
+          "word_count": 70,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 20,
+          "speaker": "Andrew Sandifer",
+          "role": "EVP and CFO, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.500574,
+          "word_count": 246,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 21,
+          "speaker": "Andrew Sandifer",
+          "role": "EVP and CFO, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.616988,
+          "word_count": 113,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886969,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Laurent Favre",
+          "role": "Analyst, BNP Paribas",
+          "section": "qa",
+          "sentiment": 0.598629,
+          "word_count": 88,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Pierre Brondeau",
+          "role": "Chairman, CEO, and President, FMC Corporation",
+          "section": "qa",
+          "sentiment": -0.011048,
+          "word_count": 321,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 25,
+          "speaker": "Pierre Brondeau",
+          "role": "Chairman, CEO, and President, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.628746,
+          "word_count": 74,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.9077,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Laurence Alexander",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.766135,
+          "word_count": 73,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Pierre Brondeau",
+          "role": "Chairman, CEO, and President, FMC Corporation",
+          "section": "qa",
+          "sentiment": -0.88261,
+          "word_count": 34,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90464,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Lucas Beaumont",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.723607,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Andrew Sandifer",
+          "role": "EVP and CFO, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.782371,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Lucas Beaumont",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.069609,
+          "word_count": 70,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Andrew Sandifer",
+          "role": "EVP and CFO, FMC Corporation",
+          "section": "qa",
+          "sentiment": 0.008373,
+          "word_count": 316,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 34,
+          "speaker": "Pierre Brondeau",
+          "role": "Chairman, CEO, and President, FMC Corporation",
+          "section": "qa",
+          "sentiment": -0.671195,
+          "word_count": 101,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903111,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7406,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "FMC Corp Earnings Call Flags Painful Reset Ahead - The Globe and Mail",
@@ -196,13 +725,34 @@
       "ts": "2026-10-30T14:31:13+00:00",
       "source": "Seeking Alpha",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "FMC Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/fmc/transcripts/720014-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-30T00:00:00+00:00"
+    },
+    {
+      "title": "FMC Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/fmc/transcripts/658115-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-30T00:00:00+00:00"
+    },
+    {
+      "title": "FMC Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/fmc/transcripts/552585-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-30T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-13T15:42:07.310832+00:00"
 }

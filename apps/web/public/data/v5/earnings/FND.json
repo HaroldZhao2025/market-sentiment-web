@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FND",
   "earnings_history": [
     {
@@ -153,7 +153,817 @@
       "surprise_pct": 5.34
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-07-30T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/fnd/transcripts/658606-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 58,
+        "scored_turn_count": 58,
+        "overall_sentiment": 0.458075,
+        "prepared_sentiment": 0.015823,
+        "qa_sentiment": 0.490834,
+        "qa_tone_shift": 0.475011,
+        "uncertainty_turn_rate": 0.172414,
+        "forward_looking_turn_rate": 0.362069,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 17,
+            "sentiment": 0.22904
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 15,
+            "sentiment": 0.3942
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 14,
+            "sentiment": 0.416891
+          },
+          {
+            "topic": "Demand",
+            "mentions": 13,
+            "sentiment": 0.185357
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 7,
+            "sentiment": -0.078082
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 6,
+            "sentiment": 0.244975
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 4,
+            "sentiment": -0.086855
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.890208,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Wayne Hood",
+          "role": "SVP of Investor Relations, Floor & Decor",
+          "section": "prepared",
+          "sentiment": 0.900681,
+          "word_count": 256,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "prepared",
+          "sentiment": -0.890095,
+          "word_count": 1804,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Bryan Langley",
+          "role": "EVP and CFO, Floor & Decor",
+          "section": "prepared",
+          "sentiment": -0.8375,
+          "word_count": 1408,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.914357,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Seth Sigman",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": -0.12093,
+          "word_count": 76,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.749678,
+          "word_count": 116,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Bryan Langley",
+          "role": "EVP and CFO, Floor & Decor",
+          "section": "qa",
+          "sentiment": -0.521318,
+          "word_count": 173,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.785469,
+          "word_count": 214,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Bryan Langley",
+          "role": "EVP and CFO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.77402,
+          "word_count": 78,
+          "topic_hits": [
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Seth Sigman",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.389919,
+          "word_count": 82,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": -0.167071,
+          "word_count": 361,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Bryan Langley",
+          "role": "EVP and CFO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.117035,
+          "word_count": 148,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Bryan Langley",
+          "role": "EVP and CFO, Floor & Decor",
+          "section": "qa",
+          "sentiment": -0.508589,
+          "word_count": 53,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891635,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Simeon Gutman",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.730046,
+          "word_count": 107,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 16,
+          "speaker": "Bryan Langley",
+          "role": "EVP and CFO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.172541,
+          "word_count": 253,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Simeon Gutman",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.555276,
+          "word_count": 92,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": -0.832203,
+          "word_count": 210,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Simeon Gutman",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": -0.549279,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.884786,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Steven Zaccone",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.759336,
+          "word_count": 57,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.202022,
+          "word_count": 285,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Steven Zaccone",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.829898,
+          "word_count": 47,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.549999,
+          "word_count": 183,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Bryan Langley",
+          "role": "EVP and CFO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.527321,
+          "word_count": 84,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 26,
+          "speaker": "Steven Zaccone",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.083394,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891042,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Michael Lasser",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.32497,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.594706,
+          "word_count": 329,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Michael Lasser",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.689594,
+          "word_count": 120,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.682607,
+          "word_count": 216,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Michael Lasser",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": -0.627606,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909765,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Kate McShane",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.707222,
+          "word_count": 118,
+          "topic_hits": [
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.390485,
+          "word_count": 148,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890309,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Steven Forbes",
+          "role": "Analyst, Guggenheim Securities",
+          "section": "qa",
+          "sentiment": 0.630448,
+          "word_count": 91,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.508822,
+          "word_count": 304,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892859,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Christopher Horvers",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.603819,
+          "word_count": 132,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.51285,
+          "word_count": 201,
+          "topic_hits": [
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897813,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Thank you.",
+          "role": "We've talked a good bit about your laminate and LVP product on the call, and it's been underperforming the group average.",
+          "section": "qa",
+          "sentiment": 0.530292,
+          "word_count": 23,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.812617,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 45,
+          "speaker": "Keith Hughes",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.799488,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.486159,
+          "word_count": 76,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 47,
+          "speaker": "Bryan Langley",
+          "role": "EVP and CFO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.259531,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892534,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Peter Keith",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.715216,
+          "word_count": 64,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.447698,
+          "word_count": 191,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.901331,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Max Rakhlenko",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.544805,
+          "word_count": 37,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.472601,
+          "word_count": 190,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 54,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894073,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Jonathan Matuszewski",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.789577,
+          "word_count": 69,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Brad Paulsen",
+          "role": "CEO, Floor & Decor",
+          "section": "qa",
+          "sentiment": 0.327064,
+          "word_count": 92,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 57,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.915014,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 9080,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "The 5 most interesting analyst questions from Floor And Decor’s Q3 earnings call",
@@ -196,13 +1006,34 @@
       "ts": "2026-10-30T13:14:42+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "FND Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/fnd/transcripts/720326-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "title": "FND Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/fnd/transcripts/658606-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-30T00:00:00+00:00"
+    },
+    {
+      "title": "FND Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/fnd/transcripts/560736-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-30T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-13T15:43:10.184947+00:00"
 }

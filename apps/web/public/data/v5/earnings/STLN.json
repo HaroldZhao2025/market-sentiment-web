@@ -1,11 +1,13 @@
 {
-  "schema_version": 5,
+  "schema_version": 8,
   "symbol": "STLN",
   "earnings_history": [],
   "calls": [],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only"
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 1
   },
   "call_links": [
     {
@@ -21,6 +23,25 @@
       "ts": "2026-11-05T08:00:00+00:00",
       "source": "Benzinga",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "STLN Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/stln/transcripts/726842-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "STLN Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/stln/transcripts/662767-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "STLN Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/stln/transcripts/596046-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
-  ]
+  ],
+  "updated_at_utc": "2026-12-13T15:40:45.107928+00:00"
 }

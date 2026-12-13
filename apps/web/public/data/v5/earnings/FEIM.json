@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FEIM",
   "earnings_history": [
     {
@@ -135,7 +135,493 @@
       "surprise_pct": null
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-12-09T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/feim/transcripts/749571-q2-2027/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 37,
+        "scored_turn_count": 37,
+        "overall_sentiment": 0.514911,
+        "prepared_sentiment": 0.058366,
+        "qa_sentiment": 0.57025,
+        "qa_tone_shift": 0.511885,
+        "uncertainty_turn_rate": 0.081081,
+        "forward_looking_turn_rate": 0.108108,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 7,
+            "sentiment": 0.084948
+          },
+          {
+            "topic": "Demand",
+            "mentions": 6,
+            "sentiment": 0.09132
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 2,
+            "sentiment": -0.741072
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.741072
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.831514
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.831514,
+          "word_count": 171,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "prepared",
+          "sentiment": -0.917724,
+          "word_count": 1824,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 2,
+          "speaker": "Allen Kaplan",
+          "role": "CFO, Frequency Electronics",
+          "section": "prepared",
+          "sentiment": -0.56442,
+          "word_count": 957,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "prepared",
+          "sentiment": 0.884093,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909422,
+          "word_count": 81,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Jeffrey Van Rhee",
+          "role": "Analyst, Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.745766,
+          "word_count": 180,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.833688,
+          "word_count": 231,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Jeffrey Van Rhee",
+          "role": "Analyst, Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.770252,
+          "word_count": 54,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": -0.017907,
+          "word_count": 138,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Jeffrey Van Rhee",
+          "role": "Analyst, Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.596357,
+          "word_count": 147,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": -0.506328,
+          "word_count": 84,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Jeffrey Van Rhee",
+          "role": "Analyst, Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.788179,
+          "word_count": 106,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.466398,
+          "word_count": 102,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Jeffrey Van Rhee",
+          "role": "Analyst, Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": -0.739211,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886457,
+          "word_count": 44,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.796322,
+          "word_count": 44,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.69606,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.86696,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.892647,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.874774,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.824548,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.028999,
+          "word_count": 144,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.445705,
+          "word_count": 121,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.019059,
+          "word_count": 122,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "Steve Levinson",
+          "role": "Analyst, Big Rock Research",
+          "section": "qa",
+          "sentiment": 0.883362,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.797685,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Steve Levinson",
+          "role": "Analyst, Big Rock Research",
+          "section": "qa",
+          "sentiment": 0.766831,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Steve Levinson",
+          "role": "Analyst, Big Rock Research",
+          "section": "qa",
+          "sentiment": 0.79946,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Steve Levinson",
+          "role": "Analyst, Big Rock Research",
+          "section": "qa",
+          "sentiment": 0.738814,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Steve Levinson",
+          "role": "Analyst, Big Rock Research",
+          "section": "qa",
+          "sentiment": 0.79528,
+          "word_count": 50,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.541862,
+          "word_count": 109,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Steve Levinson",
+          "role": "Analyst, Big Rock Research",
+          "section": "qa",
+          "sentiment": -0.122862,
+          "word_count": 62,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.607641,
+          "word_count": 85,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Steve Levinson",
+          "role": "Analyst, Big Rock Research",
+          "section": "qa",
+          "sentiment": 0.594495,
+          "word_count": 70,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900909,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Thomas McClelland",
+          "role": "CEO, President, Frequency Electronics",
+          "section": "qa",
+          "sentiment": 0.410062,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.926575,
+          "word_count": 64,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5264,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Frequency Electronics, Inc. Q2 2027 Earnings Call Summary",
@@ -178,13 +664,34 @@
       "ts": "2026-12-10T00:00:17+00:00",
       "source": "GuruFocus",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "FEIM Earnings Call: Q2 2027",
+      "url": "https://stockanalysis.com/stocks/feim/transcripts/749571-q2-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "title": "FEIM Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/feim/transcripts/709001-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-09-10T00:00:00+00:00"
+    },
+    {
+      "title": "FEIM Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/feim/transcripts/591964-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-15T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 1
+  },
+  "updated_at_utc": "2026-12-13T15:36:35.494041+00:00"
 }
