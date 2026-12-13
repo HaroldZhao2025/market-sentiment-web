@@ -1,2728 +1,2775 @@
 {
+  "price_asof": "2026-12-11",
+  "sentiment_asof": "2026-12-11",
+  "sentiment_status": "available",
+  "schema_version": 3,
   "symbol": "SPX",
   "name": "S&P 500 Index",
+  "price_symbol": "^GSPC",
   "price_symbol_candidates": [
     "^GSPC",
-    "^SPX"
-  ],
-  "price_symbol": "^GSPC",
-  "news_symbol_candidates": [
     "^SPX",
-    "^GSPC",
     "SPY"
   ],
+  "sentiment_aggregation": {
+    "article_level": "deduplicate ticker/day news across Finnhub, Yahoo Finance and public RSS, then FinBERT P(pos)-P(neg)",
+    "ticker_day": "equal-weight mean of unique headline scores",
+    "index_day": "current-market-cap snapshot weights, renormalized only across tickers with an observed sentiment that day",
+    "no_news": "missing; never inserted as zero",
+    "weighting_note": "Closed published rows preserve their original sentiment and coverage vintage; recent and revised rows use current-market-cap snapshot weights. This is not a point-in-time historical constituent-weight series."
+  },
   "daily": [
-    {
-      "date": "2025-08-11",
-      "close": 6373.4501953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08659231819395548
-    },
-    {
-      "date": "2025-08-12",
-      "close": 6445.759765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.16200979020418707
-    },
-    {
-      "date": "2025-08-13",
-      "close": 6466.580078125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.13085783104515208
-    },
-    {
-      "date": "2025-08-14",
-      "close": 6468.5400390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09331708807769253
-    },
-    {
-      "date": "2025-08-15",
-      "close": 6449.7998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09966682700130523
-    },
-    {
-      "date": "2025-08-18",
-      "close": 6449.14990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10016100239989759
-    },
-    {
-      "date": "2025-08-19",
-      "close": 6411.3701171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.04864675963328842
-    },
-    {
-      "date": "2025-08-20",
-      "close": 6395.77978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.014750023200347412
-    },
-    {
-      "date": "2025-08-21",
-      "close": 6370.169921875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0198852195637776
-    },
-    {
-      "date": "2025-08-22",
-      "close": 6466.91015625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.13447959374729884
-    },
-    {
-      "date": "2025-08-25",
-      "close": 6439.31982421875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.05770985854132697
-    },
-    {
-      "date": "2025-08-26",
-      "close": 6465.93994140625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11929652036121863
-    },
-    {
-      "date": "2025-08-27",
-      "close": 6481.39990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1426782259714464
-    },
-    {
-      "date": "2025-08-28",
-      "close": 6501.85986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10518332498260352
-    },
-    {
-      "date": "2025-08-29",
-      "close": 6460.259765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.020178837310996105
-    },
-    {
-      "date": "2025-09-02",
-      "close": 6415.5400390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.019273654858512405
-    },
-    {
-      "date": "2025-09-03",
-      "close": 6448.259765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.073694878905391
-    },
-    {
-      "date": "2025-09-04",
-      "close": 6502.080078125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08610108145096529
-    },
-    {
-      "date": "2025-09-05",
-      "close": 6481.5,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.04469786180292301
-    },
-    {
-      "date": "2025-09-08",
-      "close": 6495.14990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0700564696381216
-    },
-    {
-      "date": "2025-09-09",
-      "close": 6512.60986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10231134046994096
-    },
-    {
-      "date": "2025-09-10",
-      "close": 6532.0400390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09285575893970498
-    },
-    {
-      "date": "2025-09-11",
-      "close": 6587.47021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1473469440370098
-    },
-    {
-      "date": "2025-09-12",
-      "close": 6584.2900390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.035581879563376086
-    },
-    {
-      "date": "2025-09-15",
-      "close": 6615.27978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10639576683965982
-    },
-    {
-      "date": "2025-09-16",
-      "close": 6606.759765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12667806482039537
-    },
-    {
-      "date": "2025-09-17",
-      "close": 6600.35009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11709600582543386
-    },
-    {
-      "date": "2025-09-18",
-      "close": 6631.9599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.16162471954015942
-    },
-    {
-      "date": "2025-09-19",
-      "close": 6664.35986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1197680416505257
-    },
-    {
-      "date": "2025-09-22",
-      "close": 6693.75,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07469420645484695
-    },
-    {
-      "date": "2025-09-23",
-      "close": 6656.919921875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.13141709476384722
-    },
-    {
-      "date": "2025-09-24",
-      "close": 6637.97021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12852630002669613
-    },
-    {
-      "date": "2025-09-25",
-      "close": 6604.72021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.04112085883539033
-    },
-    {
-      "date": "2025-09-26",
-      "close": 6643.7001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.17267807305622404
-    },
-    {
-      "date": "2025-09-29",
-      "close": 6661.2099609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09955586299053841
-    },
-    {
-      "date": "2025-09-30",
-      "close": 6688.4599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.15790577843590178
-    },
-    {
-      "date": "2025-10-01",
-      "close": 6711.2001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1440170254789809
-    },
-    {
-      "date": "2025-10-02",
-      "close": 6715.35009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1511155982051647
-    },
-    {
-      "date": "2025-10-03",
-      "close": 6715.7900390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10303931550731871
-    },
-    {
-      "date": "2025-10-06",
-      "close": 6740.27978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14694284255749593
-    },
-    {
-      "date": "2025-10-07",
-      "close": 6714.58984375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1241664729948539
-    },
-    {
-      "date": "2025-10-08",
-      "close": 6753.72021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14804136810264512
-    },
-    {
-      "date": "2025-10-09",
-      "close": 6735.10986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1467829057991634
-    },
-    {
-      "date": "2025-10-10",
-      "close": 6552.509765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.016391600792308482
-    },
-    {
-      "date": "2025-10-13",
-      "close": 6654.72021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.15327790855830858
-    },
-    {
-      "date": "2025-10-14",
-      "close": 6644.31005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1776420386923635
-    },
-    {
-      "date": "2025-10-15",
-      "close": 6671.06005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.17207572129657941
-    },
-    {
-      "date": "2025-10-16",
-      "close": 6629.06982421875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11407216009136575
-    },
-    {
-      "date": "2025-10-17",
-      "close": 6664.009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14277391115618465
-    },
-    {
-      "date": "2025-10-20",
-      "close": 6735.1298828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1393677181203332
-    },
-    {
-      "date": "2025-10-21",
-      "close": 6735.35009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09482594986288899
-    },
-    {
-      "date": "2025-10-22",
-      "close": 6699.39990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0010746817380032536
-    },
-    {
-      "date": "2025-10-23",
-      "close": 6738.43994140625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09751610003393661
-    },
-    {
-      "date": "2025-10-24",
-      "close": 6791.68994140625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12341477312746976
-    },
-    {
-      "date": "2025-10-27",
-      "close": 6875.16015625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14794295496893825
-    },
-    {
-      "date": "2025-10-28",
-      "close": 6890.89013671875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12165571829051254
-    },
-    {
-      "date": "2025-10-29",
-      "close": 6890.58984375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07897609164235218
-    },
-    {
-      "date": "2025-10-30",
-      "close": 6822.33984375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.05880582903973516
-    },
-    {
-      "date": "2025-10-31",
-      "close": 6840.2001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1715060926556459
-    },
-    {
-      "date": "2025-11-03",
-      "close": 6851.97021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14409991790751567
-    },
-    {
-      "date": "2025-11-04",
-      "close": 6771.5498046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0957736364263758
-    },
-    {
-      "date": "2025-11-05",
-      "close": 6796.2900390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.05198448491159087
-    },
-    {
-      "date": "2025-11-06",
-      "close": 6720.31982421875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.0019470775770914156
-    },
-    {
-      "date": "2025-11-07",
-      "close": 6728.7998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09881448634450155
-    },
-    {
-      "date": "2025-11-10",
-      "close": 6832.43017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.15211043970821483
-    },
-    {
-      "date": "2025-11-11",
-      "close": 6846.60986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0627008826398061
-    },
-    {
-      "date": "2025-11-12",
-      "close": 6850.919921875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.00034427141935796946
-    },
-    {
-      "date": "2025-11-13",
-      "close": 6737.490234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.013760837678649508
-    },
-    {
-      "date": "2025-11-14",
-      "close": 6734.10986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.02566888651113333
-    },
-    {
-      "date": "2025-11-17",
-      "close": 6672.41015625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 4.925210812748479e-06
-    },
-    {
-      "date": "2025-11-18",
-      "close": 6617.31982421875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.0034266894288632597
-    },
-    {
-      "date": "2025-11-19",
-      "close": 6642.16015625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10424167129378285
-    },
-    {
-      "date": "2025-11-20",
-      "close": 6538.759765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0718048396249845
-    },
-    {
-      "date": "2025-11-21",
-      "close": 6602.990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.040333022668033854
-    },
-    {
-      "date": "2025-11-24",
-      "close": 6705.1201171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.13055069646996506
-    },
-    {
-      "date": "2025-11-25",
-      "close": 6765.8798828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.03619284160716254
-    },
-    {
-      "date": "2025-11-26",
-      "close": 6812.60986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.05774916042644847
-    },
-    {
-      "date": "2025-11-28",
-      "close": 6849.08984375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.02687320621233283
-    },
-    {
-      "date": "2025-12-01",
-      "close": 6812.6298828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.03658083323510131
-    },
-    {
-      "date": "2025-12-02",
-      "close": 6829.3701171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09722332594302653
-    },
-    {
-      "date": "2025-12-03",
-      "close": 6849.72021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12181478319466302
-    },
-    {
-      "date": "2025-12-04",
-      "close": 6857.1201171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08200277808348903
-    },
-    {
-      "date": "2025-12-05",
-      "close": 6870.39990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12237274103314286
-    },
-    {
-      "date": "2025-12-08",
-      "close": 6846.509765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09248332484700866
-    },
-    {
-      "date": "2025-12-09",
-      "close": 6840.509765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08779276067435246
-    },
-    {
-      "date": "2025-12-10",
-      "close": 6886.68017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10551277270364279
-    },
-    {
-      "date": "2025-12-11",
-      "close": 6901.0,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.047609650263146376
-    },
-    {
-      "date": "2025-12-12",
-      "close": 6827.41015625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.049882436944967405
-    },
     {
       "date": "2025-12-15",
       "close": 6816.509765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.02978442479005075
+      "close_^GSPC": 6816.509765625,
+      "sentiment_cap_weighted": 0.01563132,
+      "sentiment_equal_weighted": 0.02015588,
+      "sentiment_coverage_market_cap": 0.91211114,
+      "sentiment_observed_tickers": 374,
+      "sentiment_coverage_tickers": 0.749499,
+      "sentiment_unique_news_count": 958
     },
     {
       "date": "2025-12-16",
       "close": 6800.259765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08672869384931799
+      "close_^GSPC": 6800.259765625,
+      "sentiment_cap_weighted": 0.17731557,
+      "sentiment_equal_weighted": 0.15576064,
+      "sentiment_coverage_market_cap": 0.93125201,
+      "sentiment_observed_tickers": 377,
+      "sentiment_coverage_tickers": 0.75551102,
+      "sentiment_unique_news_count": 616
     },
     {
       "date": "2025-12-17",
       "close": 6721.43017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.04764102928415533
+      "close_^GSPC": 6721.43017578125,
+      "sentiment_cap_weighted": 0.10370715,
+      "sentiment_equal_weighted": 0.17130798,
+      "sentiment_coverage_market_cap": 0.94764928,
+      "sentiment_observed_tickers": 392,
+      "sentiment_coverage_tickers": 0.78557114,
+      "sentiment_unique_news_count": 996
     },
     {
       "date": "2025-12-18",
       "close": 6774.759765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1616658483997741
+      "close_^GSPC": 6774.759765625,
+      "sentiment_cap_weighted": 0.21654796,
+      "sentiment_equal_weighted": 0.20205813,
+      "sentiment_coverage_market_cap": 0.95368276,
+      "sentiment_observed_tickers": 403,
+      "sentiment_coverage_tickers": 0.80761523,
+      "sentiment_unique_news_count": 752
     },
     {
       "date": "2025-12-19",
       "close": 6834.5,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08296033337534985
+      "close_^GSPC": 6834.5,
+      "sentiment_cap_weighted": 0.10122846,
+      "sentiment_equal_weighted": 0.13053843,
+      "sentiment_coverage_market_cap": 0.9343534,
+      "sentiment_observed_tickers": 357,
+      "sentiment_coverage_tickers": 0.71543086,
+      "sentiment_unique_news_count": 1347
     },
     {
       "date": "2025-12-22",
       "close": 6878.490234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.030628865031045564
+      "close_^GSPC": 6878.490234375,
+      "sentiment_cap_weighted": 0.15915762,
+      "sentiment_equal_weighted": 0.15539388,
+      "sentiment_coverage_market_cap": 0.94385762,
+      "sentiment_observed_tickers": 376,
+      "sentiment_coverage_tickers": 0.75350701,
+      "sentiment_unique_news_count": 2550
     },
     {
       "date": "2025-12-23",
       "close": 6909.7900390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.048587770108485515
+      "close_^GSPC": 6909.7900390625,
+      "sentiment_cap_weighted": 0.10750218,
+      "sentiment_equal_weighted": 0.09951011,
+      "sentiment_coverage_market_cap": 0.90788047,
+      "sentiment_observed_tickers": 334,
+      "sentiment_coverage_tickers": 0.66933868,
+      "sentiment_unique_news_count": 1372
     },
     {
       "date": "2025-12-24",
       "close": 6932.0498046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07247671113123802
+      "close_^GSPC": 6932.0498046875,
+      "sentiment_cap_weighted": 0.11534153,
+      "sentiment_equal_weighted": 0.15292179,
+      "sentiment_coverage_market_cap": 0.8635089,
+      "sentiment_observed_tickers": 264,
+      "sentiment_coverage_tickers": 0.52905812,
+      "sentiment_unique_news_count": 1007
     },
     {
       "date": "2025-12-26",
       "close": 6929.93994140625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07781387537653478
+      "close_^GSPC": 6929.93994140625,
+      "sentiment_cap_weighted": 0.15836025,
+      "sentiment_equal_weighted": 0.16056745,
+      "sentiment_coverage_market_cap": 0.89273287,
+      "sentiment_observed_tickers": 304,
+      "sentiment_coverage_tickers": 0.60921844,
+      "sentiment_unique_news_count": 982
     },
     {
       "date": "2025-12-29",
       "close": 6905.740234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.015064411518084029
+      "close_^GSPC": 6905.740234375,
+      "sentiment_cap_weighted": 0.0793938,
+      "sentiment_equal_weighted": 0.09098743,
+      "sentiment_coverage_market_cap": 0.93471172,
+      "sentiment_observed_tickers": 363,
+      "sentiment_coverage_tickers": 0.72745491,
+      "sentiment_unique_news_count": 1872
     },
     {
       "date": "2025-12-30",
       "close": 6896.240234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06639080750346103
+      "close_^GSPC": 6896.240234375,
+      "sentiment_cap_weighted": 0.05065099,
+      "sentiment_equal_weighted": 0.11140288,
+      "sentiment_coverage_market_cap": 0.91108473,
+      "sentiment_observed_tickers": 330,
+      "sentiment_coverage_tickers": 0.66132265,
+      "sentiment_unique_news_count": 523
     },
     {
       "date": "2025-12-31",
       "close": 6845.5,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1289030058566451
+      "close_^GSPC": 6845.5,
+      "sentiment_cap_weighted": 0.09870918,
+      "sentiment_equal_weighted": 0.08530699,
+      "sentiment_coverage_market_cap": 0.90359793,
+      "sentiment_observed_tickers": 319,
+      "sentiment_coverage_tickers": 0.63927856,
+      "sentiment_unique_news_count": 690
     },
     {
       "date": "2026-01-02",
       "close": 6858.47021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12517454321503443
+      "close_^GSPC": 6858.47021484375,
+      "sentiment_cap_weighted": 0.11342428,
+      "sentiment_equal_weighted": 0.09966246,
+      "sentiment_coverage_market_cap": 0.92193623,
+      "sentiment_observed_tickers": 361,
+      "sentiment_coverage_tickers": 0.72344689,
+      "sentiment_unique_news_count": 1621
     },
     {
       "date": "2026-01-05",
       "close": 6902.0498046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11079541190673926
+      "close_^GSPC": 6902.0498046875,
+      "sentiment_cap_weighted": 0.13454785,
+      "sentiment_equal_weighted": 0.11052671,
+      "sentiment_coverage_market_cap": 0.96126136,
+      "sentiment_observed_tickers": 415,
+      "sentiment_coverage_tickers": 0.83166333,
+      "sentiment_unique_news_count": 1465
     },
     {
       "date": "2026-01-06",
       "close": 6944.81982421875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10331138083697025
+      "close_^GSPC": 6944.81982421875,
+      "sentiment_cap_weighted": 0.16260232,
+      "sentiment_equal_weighted": 0.16519915,
+      "sentiment_coverage_market_cap": 0.94678961,
+      "sentiment_observed_tickers": 388,
+      "sentiment_coverage_tickers": 0.77755511,
+      "sentiment_unique_news_count": 1123
     },
     {
       "date": "2026-01-07",
       "close": 6920.93017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06344638515544947
+      "close_^GSPC": 6920.93017578125,
+      "sentiment_cap_weighted": 0.05017842,
+      "sentiment_equal_weighted": 0.08287703,
+      "sentiment_coverage_market_cap": 0.9549311,
+      "sentiment_observed_tickers": 396,
+      "sentiment_coverage_tickers": 0.79358717,
+      "sentiment_unique_news_count": 734
     },
     {
       "date": "2026-01-08",
       "close": 6921.4599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07969336887047192
+      "close_^GSPC": 6921.4599609375,
+      "sentiment_cap_weighted": 0.04352281,
+      "sentiment_equal_weighted": 0.11833825,
+      "sentiment_coverage_market_cap": 0.95488878,
+      "sentiment_observed_tickers": 402,
+      "sentiment_coverage_tickers": 0.80561122,
+      "sentiment_unique_news_count": 1225
     },
     {
       "date": "2026-01-09",
       "close": 6966.27978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14475412751685485
+      "close_^GSPC": 6966.27978515625,
+      "sentiment_cap_weighted": 0.15712678,
+      "sentiment_equal_weighted": 0.15018222,
+      "sentiment_coverage_market_cap": 0.93622553,
+      "sentiment_observed_tickers": 380,
+      "sentiment_coverage_tickers": 0.76152305,
+      "sentiment_unique_news_count": 644
     },
     {
       "date": "2026-01-12",
       "close": 6977.27001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14267594141686304
+      "close_^GSPC": 6977.27001953125,
+      "sentiment_cap_weighted": 0.1297143,
+      "sentiment_equal_weighted": 0.13344094,
+      "sentiment_coverage_market_cap": 0.97425758,
+      "sentiment_observed_tickers": 438,
+      "sentiment_coverage_tickers": 0.87775551,
+      "sentiment_unique_news_count": 1746
     },
     {
       "date": "2026-01-13",
       "close": 6963.740234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08837397960129023
+      "close_^GSPC": 6963.740234375,
+      "sentiment_cap_weighted": 0.01865655,
+      "sentiment_equal_weighted": 0.09050665,
+      "sentiment_coverage_market_cap": 0.95059676,
+      "sentiment_observed_tickers": 389,
+      "sentiment_coverage_tickers": 0.77955912,
+      "sentiment_unique_news_count": 642
     },
     {
       "date": "2026-01-14",
       "close": 6926.60009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.0046611723740160715
+      "close_^GSPC": 6926.60009765625,
+      "sentiment_cap_weighted": -0.0050073,
+      "sentiment_equal_weighted": 0.12099727,
+      "sentiment_coverage_market_cap": 0.94575655,
+      "sentiment_observed_tickers": 394,
+      "sentiment_coverage_tickers": 0.78957916,
+      "sentiment_unique_news_count": 888
     },
     {
       "date": "2026-01-15",
       "close": 6944.47021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.13203728319944294
+      "close_^GSPC": 6944.47021484375,
+      "sentiment_cap_weighted": 0.10799772,
+      "sentiment_equal_weighted": 0.15156971,
+      "sentiment_coverage_market_cap": 0.95731954,
+      "sentiment_observed_tickers": 417,
+      "sentiment_coverage_tickers": 0.83567134,
+      "sentiment_unique_news_count": 540
     },
     {
       "date": "2026-01-16",
       "close": 6940.009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06740880639392106
+      "close_^GSPC": 6940.009765625,
+      "sentiment_cap_weighted": 0.02215068,
+      "sentiment_equal_weighted": 0.0376158,
+      "sentiment_coverage_market_cap": 0.93745872,
+      "sentiment_observed_tickers": 379,
+      "sentiment_coverage_tickers": 0.75951904,
+      "sentiment_unique_news_count": 861
     },
     {
       "date": "2026-01-20",
       "close": 6796.85986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.008340778999184542
+      "close_^GSPC": 6796.85986328125,
+      "sentiment_cap_weighted": 0.01750751,
+      "sentiment_equal_weighted": 0.09918983,
+      "sentiment_coverage_market_cap": 0.97792745,
+      "sentiment_observed_tickers": 451,
+      "sentiment_coverage_tickers": 0.90380762,
+      "sentiment_unique_news_count": 1837
     },
     {
       "date": "2026-01-21",
       "close": 6875.6201171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.13786778532442454
+      "close_^GSPC": 6875.6201171875,
+      "sentiment_cap_weighted": 0.18901595,
+      "sentiment_equal_weighted": 0.15476384,
+      "sentiment_coverage_market_cap": 0.95559041,
+      "sentiment_observed_tickers": 395,
+      "sentiment_coverage_tickers": 0.79158317,
+      "sentiment_unique_news_count": 756
     },
     {
       "date": "2026-01-22",
       "close": 6913.35009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11373182001885222
+      "close_^GSPC": 6913.35009765625,
+      "sentiment_cap_weighted": 0.04627976,
+      "sentiment_equal_weighted": 0.09222135,
+      "sentiment_coverage_market_cap": 0.9488052,
+      "sentiment_observed_tickers": 391,
+      "sentiment_coverage_tickers": 0.78356713,
+      "sentiment_unique_news_count": 1095
     },
     {
       "date": "2026-01-23",
       "close": 6915.60986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.03188147544333698
+      "close_^GSPC": 6915.60986328125,
+      "sentiment_cap_weighted": -0.01527588,
+      "sentiment_equal_weighted": 0.02556279,
+      "sentiment_coverage_market_cap": 0.94831462,
+      "sentiment_observed_tickers": 383,
+      "sentiment_coverage_tickers": 0.76753507,
+      "sentiment_unique_news_count": 533
     },
     {
       "date": "2026-01-26",
       "close": 6950.22998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.060307315564635214
+      "close_^GSPC": 6950.22998046875,
+      "sentiment_cap_weighted": 0.07694381,
+      "sentiment_equal_weighted": 0.10139159,
+      "sentiment_coverage_market_cap": 0.96913575,
+      "sentiment_observed_tickers": 428,
+      "sentiment_coverage_tickers": 0.85771543,
+      "sentiment_unique_news_count": 1636
     },
     {
       "date": "2026-01-27",
       "close": 6978.60009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07816744529834233
+      "close_^GSPC": 6978.60009765625,
+      "sentiment_cap_weighted": 0.07861958,
+      "sentiment_equal_weighted": 0.13281105,
+      "sentiment_coverage_market_cap": 0.95812715,
+      "sentiment_observed_tickers": 402,
+      "sentiment_coverage_tickers": 0.80561122,
+      "sentiment_unique_news_count": 659
     },
     {
       "date": "2026-01-28",
       "close": 6978.02978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12979112399630488
+      "close_^GSPC": 6978.02978515625,
+      "sentiment_cap_weighted": 0.11454388,
+      "sentiment_equal_weighted": 0.17403471,
+      "sentiment_coverage_market_cap": 0.94716168,
+      "sentiment_observed_tickers": 383,
+      "sentiment_coverage_tickers": 0.76753507,
+      "sentiment_unique_news_count": 930
     },
     {
       "date": "2026-01-29",
       "close": 6969.009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07313641615215773
+      "close_^GSPC": 6969.009765625,
+      "sentiment_cap_weighted": 0.0941935,
+      "sentiment_equal_weighted": 0.1531437,
+      "sentiment_coverage_market_cap": 0.96621777,
+      "sentiment_observed_tickers": 417,
+      "sentiment_coverage_tickers": 0.83567134,
+      "sentiment_unique_news_count": 673
     },
     {
       "date": "2026-01-30",
       "close": 6939.02978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0525556687695509
+      "close_^GSPC": 6939.02978515625,
+      "sentiment_cap_weighted": 0.01096886,
+      "sentiment_equal_weighted": 0.10476038,
+      "sentiment_coverage_market_cap": 0.94425108,
+      "sentiment_observed_tickers": 408,
+      "sentiment_coverage_tickers": 0.81763527,
+      "sentiment_unique_news_count": 895
     },
     {
       "date": "2026-02-02",
       "close": 6976.43994140625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09661896647722999
+      "close_^GSPC": 6976.43994140625,
+      "sentiment_cap_weighted": 0.07810501,
+      "sentiment_equal_weighted": 0.15470707,
+      "sentiment_coverage_market_cap": 0.98355374,
+      "sentiment_observed_tickers": 463,
+      "sentiment_coverage_tickers": 0.92785571,
+      "sentiment_unique_news_count": 1326
     },
     {
       "date": "2026-02-03",
       "close": 6917.81005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10713006232693505
+      "close_^GSPC": 6917.81005859375,
+      "sentiment_cap_weighted": 0.0579805,
+      "sentiment_equal_weighted": 0.16640034,
+      "sentiment_coverage_market_cap": 0.97010458,
+      "sentiment_observed_tickers": 435,
+      "sentiment_coverage_tickers": 0.87174349,
+      "sentiment_unique_news_count": 1009
     },
     {
       "date": "2026-02-04",
       "close": 6882.72021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.14303227969292534
+      "close_^GSPC": 6882.72021484375,
+      "sentiment_cap_weighted": 0.06363827,
+      "sentiment_equal_weighted": 0.09742445,
+      "sentiment_coverage_market_cap": 0.96564457,
+      "sentiment_observed_tickers": 423,
+      "sentiment_coverage_tickers": 0.84769539,
+      "sentiment_unique_news_count": 2983
     },
     {
       "date": "2026-02-05",
       "close": 6798.39990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.013647895669655597
+      "close_^GSPC": 6798.39990234375,
+      "sentiment_cap_weighted": -0.00703302,
+      "sentiment_equal_weighted": 0.14781025,
+      "sentiment_coverage_market_cap": 0.96699867,
+      "sentiment_observed_tickers": 425,
+      "sentiment_coverage_tickers": 0.85170341,
+      "sentiment_unique_news_count": 638
     },
     {
       "date": "2026-02-06",
       "close": 6932.2998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.013135028365248788
+      "close_^GSPC": 6932.2998046875,
+      "sentiment_cap_weighted": 0.01755493,
+      "sentiment_equal_weighted": 0.07826472,
+      "sentiment_coverage_market_cap": 0.95124143,
+      "sentiment_observed_tickers": 404,
+      "sentiment_coverage_tickers": 0.80961924,
+      "sentiment_unique_news_count": 871
     },
     {
       "date": "2026-02-09",
       "close": 6964.81982421875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08907486412283007
+      "close_^GSPC": 6964.81982421875,
+      "sentiment_cap_weighted": 0.10050885,
+      "sentiment_equal_weighted": 0.13985603,
+      "sentiment_coverage_market_cap": 0.98524857,
+      "sentiment_observed_tickers": 458,
+      "sentiment_coverage_tickers": 0.91783567,
+      "sentiment_unique_news_count": 1305
     },
     {
       "date": "2026-02-10",
       "close": 6941.81005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.058578812133191084
+      "close_^GSPC": 6941.81005859375,
+      "sentiment_cap_weighted": 0.0745363,
+      "sentiment_equal_weighted": 0.12064993,
+      "sentiment_coverage_market_cap": 0.96139761,
+      "sentiment_observed_tickers": 420,
+      "sentiment_coverage_tickers": 0.84168337,
+      "sentiment_unique_news_count": 920
     },
     {
       "date": "2026-02-11",
       "close": 6941.47021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07672268502109197
+      "close_^GSPC": 6941.47021484375,
+      "sentiment_cap_weighted": 0.07115944,
+      "sentiment_equal_weighted": 0.10209479,
+      "sentiment_coverage_market_cap": 0.97347432,
+      "sentiment_observed_tickers": 442,
+      "sentiment_coverage_tickers": 0.88577154,
+      "sentiment_unique_news_count": 600
     },
     {
       "date": "2026-02-12",
       "close": 6832.759765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.05086352469090334
+      "close_^GSPC": 6832.759765625,
+      "sentiment_cap_weighted": 0.02125679,
+      "sentiment_equal_weighted": 0.10733077,
+      "sentiment_coverage_market_cap": 0.96309145,
+      "sentiment_observed_tickers": 421,
+      "sentiment_coverage_tickers": 0.84368737,
+      "sentiment_unique_news_count": 853
     },
     {
       "date": "2026-02-13",
       "close": 6836.169921875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.020279187957645422
+      "close_^GSPC": 6836.169921875,
+      "sentiment_cap_weighted": -0.00022269,
+      "sentiment_equal_weighted": 0.09907829,
+      "sentiment_coverage_market_cap": 0.96150206,
+      "sentiment_observed_tickers": 420,
+      "sentiment_coverage_tickers": 0.84168337,
+      "sentiment_unique_news_count": 618
     },
     {
       "date": "2026-02-17",
       "close": 6843.22021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0509856143601434
+      "close_^GSPC": 6843.22021484375,
+      "sentiment_cap_weighted": 0.0735465,
+      "sentiment_equal_weighted": 0.10997814,
+      "sentiment_coverage_market_cap": 0.99510549,
+      "sentiment_observed_tickers": 488,
+      "sentiment_coverage_tickers": 0.97795591,
+      "sentiment_unique_news_count": 1779
     },
     {
       "date": "2026-02-18",
       "close": 6881.31005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0962750695050466
+      "close_^GSPC": 6881.31005859375,
+      "sentiment_cap_weighted": 0.14530039,
+      "sentiment_equal_weighted": 0.14956861,
+      "sentiment_coverage_market_cap": 0.96156336,
+      "sentiment_observed_tickers": 418,
+      "sentiment_coverage_tickers": 0.83767535,
+      "sentiment_unique_news_count": 807
     },
     {
       "date": "2026-02-19",
       "close": 6861.89013671875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08914301865546324
+      "close_^GSPC": 6861.89013671875,
+      "sentiment_cap_weighted": 0.12715659,
+      "sentiment_equal_weighted": 0.14441867,
+      "sentiment_coverage_market_cap": 0.96429969,
+      "sentiment_observed_tickers": 432,
+      "sentiment_coverage_tickers": 0.86573146,
+      "sentiment_unique_news_count": 775
     },
     {
       "date": "2026-02-20",
       "close": 6909.509765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06432971726286332
+      "close_^GSPC": 6909.509765625,
+      "sentiment_cap_weighted": 0.08471959,
+      "sentiment_equal_weighted": 0.08444713,
+      "sentiment_coverage_market_cap": 0.95268597,
+      "sentiment_observed_tickers": 389,
+      "sentiment_coverage_tickers": 0.77955912,
+      "sentiment_unique_news_count": 734
     },
     {
       "date": "2026-02-23",
       "close": 6837.75,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.04507022827073803
+      "close_^GSPC": 6837.75,
+      "sentiment_cap_weighted": 0.0148269,
+      "sentiment_equal_weighted": 0.04025613,
+      "sentiment_coverage_market_cap": 0.97027192,
+      "sentiment_observed_tickers": 440,
+      "sentiment_coverage_tickers": 0.88176353,
+      "sentiment_unique_news_count": 1224
     },
     {
       "date": "2026-02-24",
       "close": 6890.06982421875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08611394149844023
+      "close_^GSPC": 6890.06982421875,
+      "sentiment_cap_weighted": 0.07746848,
+      "sentiment_equal_weighted": 0.17109886,
+      "sentiment_coverage_market_cap": 0.96798024,
+      "sentiment_observed_tickers": 417,
+      "sentiment_coverage_tickers": 0.83567134,
+      "sentiment_unique_news_count": 605
     },
     {
       "date": "2026-02-25",
       "close": 6946.1298828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07716728665313331
+      "close_^GSPC": 6946.1298828125,
+      "sentiment_cap_weighted": 0.06955988,
+      "sentiment_equal_weighted": 0.14930507,
+      "sentiment_coverage_market_cap": 0.95883814,
+      "sentiment_observed_tickers": 417,
+      "sentiment_coverage_tickers": 0.83567134,
+      "sentiment_unique_news_count": 949
     },
     {
       "date": "2026-02-26",
       "close": 6908.85986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.007166789054430601
+      "close_^GSPC": 6908.85986328125,
+      "sentiment_cap_weighted": 0.05035377,
+      "sentiment_equal_weighted": 0.18692071,
+      "sentiment_coverage_market_cap": 0.96264926,
+      "sentiment_observed_tickers": 419,
+      "sentiment_coverage_tickers": 0.83967936,
+      "sentiment_unique_news_count": 776
     },
     {
       "date": "2026-02-27",
       "close": 6878.8798828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.024822897701053403
+      "close_^GSPC": 6878.8798828125,
+      "sentiment_cap_weighted": -0.00011874,
+      "sentiment_equal_weighted": 0.05180843,
+      "sentiment_coverage_market_cap": 0.95926373,
+      "sentiment_observed_tickers": 406,
+      "sentiment_coverage_tickers": 0.81362725,
+      "sentiment_unique_news_count": 892
     },
     {
       "date": "2026-03-02",
       "close": 6881.6201171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.052950535435548785
+      "close_^GSPC": 6881.6201171875,
+      "sentiment_cap_weighted": 0.07919359,
+      "sentiment_equal_weighted": 0.10016746,
+      "sentiment_coverage_market_cap": 0.9828695,
+      "sentiment_observed_tickers": 457,
+      "sentiment_coverage_tickers": 0.91583166,
+      "sentiment_unique_news_count": 1417
     },
     {
       "date": "2026-03-03",
       "close": 6816.6298828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09755764841679564
+      "close_^GSPC": 6816.6298828125,
+      "sentiment_cap_weighted": 0.15937087,
+      "sentiment_equal_weighted": 0.1324807,
+      "sentiment_coverage_market_cap": 0.95326774,
+      "sentiment_observed_tickers": 399,
+      "sentiment_coverage_tickers": 0.7995992,
+      "sentiment_unique_news_count": 903
     },
     {
       "date": "2026-03-04",
       "close": 6869.5,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07168283673318705
+      "close_^GSPC": 6869.5,
+      "sentiment_cap_weighted": 0.06700763,
+      "sentiment_equal_weighted": 0.09039526,
+      "sentiment_coverage_market_cap": 0.95938224,
+      "sentiment_observed_tickers": 421,
+      "sentiment_coverage_tickers": 0.84368737,
+      "sentiment_unique_news_count": 685
     },
     {
       "date": "2026-03-05",
       "close": 6830.7099609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12244814281961747
+      "close_^GSPC": 6830.7099609375,
+      "sentiment_cap_weighted": 0.03013013,
+      "sentiment_equal_weighted": 0.11308171,
+      "sentiment_coverage_market_cap": 0.95779261,
+      "sentiment_observed_tickers": 413,
+      "sentiment_coverage_tickers": 0.82765531,
+      "sentiment_unique_news_count": 735
     },
     {
       "date": "2026-03-06",
       "close": 6740.02001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.02053093322888468
+      "close_^GSPC": 6740.02001953125,
+      "sentiment_cap_weighted": -0.20608238,
+      "sentiment_equal_weighted": -0.07153314,
+      "sentiment_coverage_market_cap": 0.96936748,
+      "sentiment_observed_tickers": 433,
+      "sentiment_coverage_tickers": 0.86773547,
+      "sentiment_unique_news_count": 586
     },
     {
       "date": "2026-03-09",
       "close": 6795.990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.041008255592970035
+      "close_^GSPC": 6795.990234375,
+      "sentiment_cap_weighted": 0.11105903,
+      "sentiment_equal_weighted": 0.1419557,
+      "sentiment_coverage_market_cap": 0.97722026,
+      "sentiment_observed_tickers": 439,
+      "sentiment_coverage_tickers": 0.87975952,
+      "sentiment_unique_news_count": 1351
     },
     {
       "date": "2026-03-10",
       "close": 6781.47998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12187467156926861
+      "close_^GSPC": 6781.47998046875,
+      "sentiment_cap_weighted": 0.22015626,
+      "sentiment_equal_weighted": 0.15117446,
+      "sentiment_coverage_market_cap": 0.95037313,
+      "sentiment_observed_tickers": 399,
+      "sentiment_coverage_tickers": 0.7995992,
+      "sentiment_unique_news_count": 606
     },
     {
       "date": "2026-03-11",
       "close": 6775.7998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11477027887149849
+      "close_^GSPC": 6775.7998046875,
+      "sentiment_cap_weighted": 0.08223105,
+      "sentiment_equal_weighted": 0.06619508,
+      "sentiment_coverage_market_cap": 0.95015324,
+      "sentiment_observed_tickers": 395,
+      "sentiment_coverage_tickers": 0.79158317,
+      "sentiment_unique_news_count": 856
     },
     {
       "date": "2026-03-12",
       "close": 6672.6201171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.037949930811554
+      "close_^GSPC": 6672.6201171875,
+      "sentiment_cap_weighted": 0.05378805,
+      "sentiment_equal_weighted": 0.02627841,
+      "sentiment_coverage_market_cap": 0.95947854,
+      "sentiment_observed_tickers": 405,
+      "sentiment_coverage_tickers": 0.81162325,
+      "sentiment_unique_news_count": 582
     },
     {
       "date": "2026-03-13",
       "close": 6632.18994140625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.03276128579399891
+      "close_^GSPC": 6632.18994140625,
+      "sentiment_cap_weighted": -0.02005292,
+      "sentiment_equal_weighted": 0.08658709,
+      "sentiment_coverage_market_cap": 0.94606868,
+      "sentiment_observed_tickers": 391,
+      "sentiment_coverage_tickers": 0.78356713,
+      "sentiment_unique_news_count": 725
     },
     {
       "date": "2026-03-16",
       "close": 6699.3798828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12584579414817518
+      "close_^GSPC": 6699.3798828125,
+      "sentiment_cap_weighted": 0.09238524,
+      "sentiment_equal_weighted": 0.13092845,
+      "sentiment_coverage_market_cap": 0.97356568,
+      "sentiment_observed_tickers": 447,
+      "sentiment_coverage_tickers": 0.89579158,
+      "sentiment_unique_news_count": 1797
     },
     {
       "date": "2026-03-17",
       "close": 6716.08984375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11666508044515986
+      "close_^GSPC": 6716.08984375,
+      "sentiment_cap_weighted": 0.12418772,
+      "sentiment_equal_weighted": 0.0676375,
+      "sentiment_coverage_market_cap": 0.95866457,
+      "sentiment_observed_tickers": 410,
+      "sentiment_coverage_tickers": 0.82164329,
+      "sentiment_unique_news_count": 952
     },
     {
       "date": "2026-03-18",
       "close": 6624.7001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.053714555271299
+      "close_^GSPC": 6624.7001953125,
+      "sentiment_cap_weighted": 0.08708204,
+      "sentiment_equal_weighted": 0.05270051,
+      "sentiment_coverage_market_cap": 0.96546709,
+      "sentiment_observed_tickers": 455,
+      "sentiment_coverage_tickers": 0.91182365,
+      "sentiment_unique_news_count": 571
     },
     {
       "date": "2026-03-19",
       "close": 6606.490234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.052304711457023
+      "close_^GSPC": 6606.490234375,
+      "sentiment_cap_weighted": 0.07129461,
+      "sentiment_equal_weighted": 0.05495259,
+      "sentiment_coverage_market_cap": 0.95636386,
+      "sentiment_observed_tickers": 405,
+      "sentiment_coverage_tickers": 0.81162325,
+      "sentiment_unique_news_count": 691
     },
     {
       "date": "2026-03-20",
       "close": 6506.47998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.03762645897249139
+      "close_^GSPC": 6506.47998046875,
+      "sentiment_cap_weighted": 0.03594466,
+      "sentiment_equal_weighted": -0.00863833,
+      "sentiment_coverage_market_cap": 0.93609252,
+      "sentiment_observed_tickers": 368,
+      "sentiment_coverage_tickers": 0.73747495,
+      "sentiment_unique_news_count": 915
     },
     {
       "date": "2026-03-23",
       "close": 6581.0,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10592670657224863
+      "close_^GSPC": 6581.0,
+      "sentiment_cap_weighted": 0.12105091,
+      "sentiment_equal_weighted": 0.08327239,
+      "sentiment_coverage_market_cap": 0.97609876,
+      "sentiment_observed_tickers": 443,
+      "sentiment_coverage_tickers": 0.88777555,
+      "sentiment_unique_news_count": 1051
     },
     {
       "date": "2026-03-24",
       "close": 6556.3701171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.13493738472160985
+      "close_^GSPC": 6556.3701171875,
+      "sentiment_cap_weighted": 0.13457119,
+      "sentiment_equal_weighted": 0.12480861,
+      "sentiment_coverage_market_cap": 0.95743686,
+      "sentiment_observed_tickers": 396,
+      "sentiment_coverage_tickers": 0.79358717,
+      "sentiment_unique_news_count": 767
     },
     {
       "date": "2026-03-25",
       "close": 6591.89990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06483144746801413
+      "close_^GSPC": 6591.89990234375,
+      "sentiment_cap_weighted": 0.03455086,
+      "sentiment_equal_weighted": 0.1262649,
+      "sentiment_coverage_market_cap": 0.94726177,
+      "sentiment_observed_tickers": 388,
+      "sentiment_coverage_tickers": 0.77755511,
+      "sentiment_unique_news_count": 576
     },
     {
       "date": "2026-03-26",
       "close": 6477.16015625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.028318331348651526
+      "close_^GSPC": 6477.16015625,
+      "sentiment_cap_weighted": 0.00817936,
+      "sentiment_equal_weighted": 0.06129884,
+      "sentiment_coverage_market_cap": 0.94329239,
+      "sentiment_observed_tickers": 379,
+      "sentiment_coverage_tickers": 0.75951904,
+      "sentiment_unique_news_count": 717
     },
     {
       "date": "2026-03-27",
       "close": 6368.85009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.022360308245290953
+      "close_^GSPC": 6368.85009765625,
+      "sentiment_cap_weighted": -0.082737,
+      "sentiment_equal_weighted": -0.04954043,
+      "sentiment_coverage_market_cap": 0.96136064,
+      "sentiment_observed_tickers": 414,
+      "sentiment_coverage_tickers": 0.82965932,
+      "sentiment_unique_news_count": 549
     },
     {
       "date": "2026-03-30",
       "close": 6343.72021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08629166853890183
+      "close_^GSPC": 6343.72021484375,
+      "sentiment_cap_weighted": 0.03411684,
+      "sentiment_equal_weighted": 0.0789936,
+      "sentiment_coverage_market_cap": 0.96937728,
+      "sentiment_observed_tickers": 422,
+      "sentiment_coverage_tickers": 0.84569138,
+      "sentiment_unique_news_count": 1207
     },
     {
       "date": "2026-03-31",
       "close": 6528.52001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07113891073157733
+      "close_^GSPC": 6528.52001953125,
+      "sentiment_cap_weighted": 0.0480757,
+      "sentiment_equal_weighted": 0.18904971,
+      "sentiment_coverage_market_cap": 0.96239958,
+      "sentiment_observed_tickers": 415,
+      "sentiment_coverage_tickers": 0.83166333,
+      "sentiment_unique_news_count": 624
     },
     {
       "date": "2026-04-01",
       "close": 6575.31982421875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09389597088204268
+      "close_^GSPC": 6575.31982421875,
+      "sentiment_cap_weighted": 0.03091824,
+      "sentiment_equal_weighted": 0.10234539,
+      "sentiment_coverage_market_cap": 0.94216055,
+      "sentiment_observed_tickers": 386,
+      "sentiment_coverage_tickers": 0.77354709,
+      "sentiment_unique_news_count": 711
     },
     {
       "date": "2026-04-02",
       "close": 6582.68994140625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.021917576565903464
+      "close_^GSPC": 6582.68994140625,
+      "sentiment_cap_weighted": 0.05777422,
+      "sentiment_equal_weighted": 0.05062111,
+      "sentiment_coverage_market_cap": 0.95764544,
+      "sentiment_observed_tickers": 438,
+      "sentiment_coverage_tickers": 0.87775551,
+      "sentiment_unique_news_count": 640
     },
     {
       "date": "2026-04-06",
       "close": 6611.830078125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11606716285934993
+      "close_^GSPC": 6611.830078125,
+      "sentiment_cap_weighted": 0.04218101,
+      "sentiment_equal_weighted": 0.1182074,
+      "sentiment_coverage_market_cap": 0.98911783,
+      "sentiment_observed_tickers": 468,
+      "sentiment_coverage_tickers": 0.93787575,
+      "sentiment_unique_news_count": 1398
     },
     {
       "date": "2026-04-07",
       "close": 6616.85009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09387769641484656
+      "close_^GSPC": 6616.85009765625,
+      "sentiment_cap_weighted": 0.09110801,
+      "sentiment_equal_weighted": 0.14901778,
+      "sentiment_coverage_market_cap": 0.95051596,
+      "sentiment_observed_tickers": 400,
+      "sentiment_coverage_tickers": 0.80160321,
+      "sentiment_unique_news_count": 792
     },
     {
       "date": "2026-04-08",
       "close": 6782.81005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12054993162892323
+      "close_^GSPC": 6782.81005859375,
+      "sentiment_cap_weighted": 0.32120064,
+      "sentiment_equal_weighted": 0.35002412,
+      "sentiment_coverage_market_cap": 0.97479359,
+      "sentiment_observed_tickers": 430,
+      "sentiment_coverage_tickers": 0.86172345,
+      "sentiment_unique_news_count": 622
     },
     {
       "date": "2026-04-09",
       "close": 6824.66015625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12878775876997467
+      "close_^GSPC": 6824.66015625,
+      "sentiment_cap_weighted": 0.05901938,
+      "sentiment_equal_weighted": 0.13235805,
+      "sentiment_coverage_market_cap": 0.9409085,
+      "sentiment_observed_tickers": 387,
+      "sentiment_coverage_tickers": 0.7755511,
+      "sentiment_unique_news_count": 755
     },
     {
       "date": "2026-04-10",
       "close": 6816.89013671875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09142494542992995
+      "close_^GSPC": 6816.89013671875,
+      "sentiment_cap_weighted": 0.0833746,
+      "sentiment_equal_weighted": 0.12763653,
+      "sentiment_coverage_market_cap": 0.95805154,
+      "sentiment_observed_tickers": 403,
+      "sentiment_coverage_tickers": 0.80761523,
+      "sentiment_unique_news_count": 647
     },
     {
       "date": "2026-04-13",
       "close": 6886.240234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10545343361382789
+      "close_^GSPC": 6886.240234375,
+      "sentiment_cap_weighted": 0.08079121,
+      "sentiment_equal_weighted": 0.13075824,
+      "sentiment_coverage_market_cap": 0.97648948,
+      "sentiment_observed_tickers": 437,
+      "sentiment_coverage_tickers": 0.8757515,
+      "sentiment_unique_news_count": 1429
     },
     {
       "date": "2026-04-14",
       "close": 6967.3798828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1569073910314837
+      "close_^GSPC": 6967.3798828125,
+      "sentiment_cap_weighted": 0.25236017,
+      "sentiment_equal_weighted": 0.21511125,
+      "sentiment_coverage_market_cap": 0.94829709,
+      "sentiment_observed_tickers": 412,
+      "sentiment_coverage_tickers": 0.8256513,
+      "sentiment_unique_news_count": 699
     },
     {
       "date": "2026-04-15",
       "close": 7022.9501953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11082732662656751
+      "close_^GSPC": 7022.9501953125,
+      "sentiment_cap_weighted": 0.14362041,
+      "sentiment_equal_weighted": 0.14948462,
+      "sentiment_coverage_market_cap": 0.93119525,
+      "sentiment_observed_tickers": 365,
+      "sentiment_coverage_tickers": 0.73146293,
+      "sentiment_unique_news_count": 2291
     },
     {
       "date": "2026-04-16",
       "close": 7041.27978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.15745739909798018
+      "close_^GSPC": 7041.27978515625,
+      "sentiment_cap_weighted": 0.20523001,
+      "sentiment_equal_weighted": 0.19227287,
+      "sentiment_coverage_market_cap": 0.95692261,
+      "sentiment_observed_tickers": 403,
+      "sentiment_coverage_tickers": 0.80761523,
+      "sentiment_unique_news_count": 742
     },
     {
       "date": "2026-04-17",
       "close": 7126.06005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14072344493877623
+      "close_^GSPC": 7126.06005859375,
+      "sentiment_cap_weighted": 0.22526591,
+      "sentiment_equal_weighted": 0.2473162,
+      "sentiment_coverage_market_cap": 0.964766,
+      "sentiment_observed_tickers": 411,
+      "sentiment_coverage_tickers": 0.82364729,
+      "sentiment_unique_news_count": 613
     },
     {
       "date": "2026-04-20",
       "close": 7109.14013671875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0797503796570186
+      "close_^GSPC": 7109.14013671875,
+      "sentiment_cap_weighted": 0.02788406,
+      "sentiment_equal_weighted": 0.1020587,
+      "sentiment_coverage_market_cap": 0.98096459,
+      "sentiment_observed_tickers": 457,
+      "sentiment_coverage_tickers": 0.91583166,
+      "sentiment_unique_news_count": 1506
     },
     {
       "date": "2026-04-21",
       "close": 7064.009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11842380132497042
+      "close_^GSPC": 7064.009765625,
+      "sentiment_cap_weighted": 0.16122397,
+      "sentiment_equal_weighted": 0.16689186,
+      "sentiment_coverage_market_cap": 0.970094,
+      "sentiment_observed_tickers": 427,
+      "sentiment_coverage_tickers": 0.85571142,
+      "sentiment_unique_news_count": 795
     },
     {
       "date": "2026-04-22",
       "close": 7137.89990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.17081041910640005
+      "close_^GSPC": 7137.89990234375,
+      "sentiment_cap_weighted": 0.24483696,
+      "sentiment_equal_weighted": 0.20249644,
+      "sentiment_coverage_market_cap": 0.9750757,
+      "sentiment_observed_tickers": 441,
+      "sentiment_coverage_tickers": 0.88376754,
+      "sentiment_unique_news_count": 677
     },
     {
       "date": "2026-04-23",
       "close": 7108.39990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.047672225724256154
+      "close_^GSPC": 7108.39990234375,
+      "sentiment_cap_weighted": -0.00264572,
+      "sentiment_equal_weighted": 0.09145001,
+      "sentiment_coverage_market_cap": 0.97156071,
+      "sentiment_observed_tickers": 433,
+      "sentiment_coverage_tickers": 0.86773547,
+      "sentiment_unique_news_count": 766
     },
     {
       "date": "2026-04-24",
       "close": 7165.080078125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09876013302312224
+      "close_^GSPC": 7165.080078125,
+      "sentiment_cap_weighted": 0.07252229,
+      "sentiment_equal_weighted": 0.12288722,
+      "sentiment_coverage_market_cap": 0.9771043,
+      "sentiment_observed_tickers": 438,
+      "sentiment_coverage_tickers": 0.87775551,
+      "sentiment_unique_news_count": 691
     },
     {
       "date": "2026-04-27",
       "close": 7173.91015625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08612061387880031
+      "close_^GSPC": 7173.91015625,
+      "sentiment_cap_weighted": 0.08838049,
+      "sentiment_equal_weighted": 0.13890471,
+      "sentiment_coverage_market_cap": 0.98744262,
+      "sentiment_observed_tickers": 461,
+      "sentiment_coverage_tickers": 0.9238477,
+      "sentiment_unique_news_count": 1898
     },
     {
       "date": "2026-04-28",
       "close": 7138.7998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0201437938041781
+      "close_^GSPC": 7138.7998046875,
+      "sentiment_cap_weighted": -0.00884856,
+      "sentiment_equal_weighted": 0.11054842,
+      "sentiment_coverage_market_cap": 0.96455021,
+      "sentiment_observed_tickers": 433,
+      "sentiment_coverage_tickers": 0.86773547,
+      "sentiment_unique_news_count": 1320
     },
     {
       "date": "2026-04-29",
       "close": 7135.9501953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09298386333903555
+      "close_^GSPC": 7135.9501953125,
+      "sentiment_cap_weighted": 0.15144286,
+      "sentiment_equal_weighted": 0.15651298,
+      "sentiment_coverage_market_cap": 0.97066097,
+      "sentiment_observed_tickers": 438,
+      "sentiment_coverage_tickers": 0.87775551,
+      "sentiment_unique_news_count": 1336
     },
     {
       "date": "2026-04-30",
       "close": 7209.009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12928361594426485
+      "close_^GSPC": 7209.009765625,
+      "sentiment_cap_weighted": 0.14534697,
+      "sentiment_equal_weighted": 0.19725128,
+      "sentiment_coverage_market_cap": 0.97416031,
+      "sentiment_observed_tickers": 438,
+      "sentiment_coverage_tickers": 0.87775551,
+      "sentiment_unique_news_count": 1153
     },
     {
       "date": "2026-05-01",
       "close": 7230.1201171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.15318379804493543
+      "close_^GSPC": 7230.1201171875,
+      "sentiment_cap_weighted": 0.17385676,
+      "sentiment_equal_weighted": 0.19597156,
+      "sentiment_coverage_market_cap": 0.95319805,
+      "sentiment_observed_tickers": 401,
+      "sentiment_coverage_tickers": 0.80360721,
+      "sentiment_unique_news_count": 639
     },
     {
       "date": "2026-05-04",
       "close": 7200.75,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08576410205129227
+      "close_^GSPC": 7200.75,
+      "sentiment_cap_weighted": 0.08372272,
+      "sentiment_equal_weighted": 0.14440108,
+      "sentiment_coverage_market_cap": 0.99032983,
+      "sentiment_observed_tickers": 474,
+      "sentiment_coverage_tickers": 0.9498998,
+      "sentiment_unique_news_count": 1804
     },
     {
       "date": "2026-05-05",
       "close": 7259.22021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12093620126924129
+      "close_^GSPC": 7259.22021484375,
+      "sentiment_cap_weighted": 0.17493245,
+      "sentiment_equal_weighted": 0.20475857,
+      "sentiment_coverage_market_cap": 0.96279724,
+      "sentiment_observed_tickers": 424,
+      "sentiment_coverage_tickers": 0.8496994,
+      "sentiment_unique_news_count": 933
     },
     {
       "date": "2026-05-06",
       "close": 7365.1201171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14062158348962356
+      "close_^GSPC": 7365.1201171875,
+      "sentiment_cap_weighted": 0.1713725,
+      "sentiment_equal_weighted": 0.20624594,
+      "sentiment_coverage_market_cap": 0.96628852,
+      "sentiment_observed_tickers": 419,
+      "sentiment_coverage_tickers": 0.83967936,
+      "sentiment_unique_news_count": 1173
     },
     {
       "date": "2026-05-07",
       "close": 7337.10986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.14400292257773853
+      "close_^GSPC": 7337.10986328125,
+      "sentiment_cap_weighted": 0.11840138,
+      "sentiment_equal_weighted": 0.2061582,
+      "sentiment_coverage_market_cap": 0.95966044,
+      "sentiment_observed_tickers": 422,
+      "sentiment_coverage_tickers": 0.84569138,
+      "sentiment_unique_news_count": 996
     },
     {
       "date": "2026-05-08",
       "close": 7398.93017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09873096489131364
+      "close_^GSPC": 7398.93017578125,
+      "sentiment_cap_weighted": 0.14352014,
+      "sentiment_equal_weighted": 0.12434217,
+      "sentiment_coverage_market_cap": 0.94100144,
+      "sentiment_observed_tickers": 393,
+      "sentiment_coverage_tickers": 0.78757515,
+      "sentiment_unique_news_count": 878
     },
     {
       "date": "2026-05-11",
       "close": 7412.83984375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1352725198203637
+      "close_^GSPC": 7412.83984375,
+      "sentiment_cap_weighted": 0.12348805,
+      "sentiment_equal_weighted": 0.14977952,
+      "sentiment_coverage_market_cap": 0.97218387,
+      "sentiment_observed_tickers": 433,
+      "sentiment_coverage_tickers": 0.86773547,
+      "sentiment_unique_news_count": 1339
     },
     {
       "date": "2026-05-12",
       "close": 7400.9599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06826784186333418
+      "close_^GSPC": 7400.9599609375,
+      "sentiment_cap_weighted": 0.05464523,
+      "sentiment_equal_weighted": 0.09988297,
+      "sentiment_coverage_market_cap": 0.96245243,
+      "sentiment_observed_tickers": 411,
+      "sentiment_coverage_tickers": 0.82364729,
+      "sentiment_unique_news_count": 865
     },
     {
       "date": "2026-05-13",
       "close": 7444.25,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11332592610445855
+      "close_^GSPC": 7444.25,
+      "sentiment_cap_weighted": 0.17072561,
+      "sentiment_equal_weighted": 0.15808183,
+      "sentiment_coverage_market_cap": 0.94764753,
+      "sentiment_observed_tickers": 390,
+      "sentiment_coverage_tickers": 0.78156313,
+      "sentiment_unique_news_count": 1116
     },
     {
       "date": "2026-05-14",
       "close": 7501.240234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08173328705562555
+      "close_^GSPC": 7501.240234375,
+      "sentiment_cap_weighted": 0.09517323,
+      "sentiment_equal_weighted": 0.10749448,
+      "sentiment_coverage_market_cap": 0.95577592,
+      "sentiment_observed_tickers": 419,
+      "sentiment_coverage_tickers": 0.83967936,
+      "sentiment_unique_news_count": 1006
     },
     {
       "date": "2026-05-15",
       "close": 7408.5,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.03130103024981019
+      "close_^GSPC": 7408.5,
+      "sentiment_cap_weighted": -0.0391783,
+      "sentiment_equal_weighted": 0.07198478,
+      "sentiment_coverage_market_cap": 0.9435734,
+      "sentiment_observed_tickers": 385,
+      "sentiment_coverage_tickers": 0.77154309,
+      "sentiment_unique_news_count": 751
     },
     {
       "date": "2026-05-18",
       "close": 7403.0498046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.03814263633981613
+      "close_^GSPC": 7403.0498046875,
+      "sentiment_cap_weighted": 0.05709932,
+      "sentiment_equal_weighted": 0.12208936,
+      "sentiment_coverage_market_cap": 0.97410176,
+      "sentiment_observed_tickers": 435,
+      "sentiment_coverage_tickers": 0.87174349,
+      "sentiment_unique_news_count": 1533
     },
     {
       "date": "2026-05-19",
       "close": 7353.60986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.03708833390337529
+      "close_^GSPC": 7353.60986328125,
+      "sentiment_cap_weighted": -0.03186106,
+      "sentiment_equal_weighted": 0.07094946,
+      "sentiment_coverage_market_cap": 0.95581513,
+      "sentiment_observed_tickers": 404,
+      "sentiment_coverage_tickers": 0.80961924,
+      "sentiment_unique_news_count": 1147
     },
     {
       "date": "2026-05-20",
       "close": 7432.97021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11992348265219127
+      "close_^GSPC": 7432.97021484375,
+      "sentiment_cap_weighted": 0.1745238,
+      "sentiment_equal_weighted": 0.22886103,
+      "sentiment_coverage_market_cap": 0.95974619,
+      "sentiment_observed_tickers": 410,
+      "sentiment_coverage_tickers": 0.82164329,
+      "sentiment_unique_news_count": 1075
     },
     {
       "date": "2026-05-21",
       "close": 7445.72021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09326798818465898
+      "close_^GSPC": 7445.72021484375,
+      "sentiment_cap_weighted": 0.14701319,
+      "sentiment_equal_weighted": 0.15242845,
+      "sentiment_coverage_market_cap": 0.94527349,
+      "sentiment_observed_tickers": 387,
+      "sentiment_coverage_tickers": 0.7755511,
+      "sentiment_unique_news_count": 971
     },
     {
       "date": "2026-05-22",
       "close": 7473.47021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10980058450681408
+      "close_^GSPC": 7473.47021484375,
+      "sentiment_cap_weighted": 0.14529754,
+      "sentiment_equal_weighted": 0.1605874,
+      "sentiment_coverage_market_cap": 0.94525848,
+      "sentiment_observed_tickers": 372,
+      "sentiment_coverage_tickers": 0.74549098,
+      "sentiment_unique_news_count": 765
     },
     {
       "date": "2026-05-26",
       "close": 7519.1201171875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09461098755587564
+      "close_^GSPC": 7519.1201171875,
+      "sentiment_cap_weighted": 0.08569028,
+      "sentiment_equal_weighted": 0.14800121,
+      "sentiment_coverage_market_cap": 0.98417266,
+      "sentiment_observed_tickers": 462,
+      "sentiment_coverage_tickers": 0.9258517,
+      "sentiment_unique_news_count": 2200
     },
     {
       "date": "2026-05-27",
       "close": 7520.35986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12799843970689706
+      "close_^GSPC": 7520.35986328125,
+      "sentiment_cap_weighted": 0.15267595,
+      "sentiment_equal_weighted": 0.10740879,
+      "sentiment_coverage_market_cap": 0.95686052,
+      "sentiment_observed_tickers": 403,
+      "sentiment_coverage_tickers": 0.80761523,
+      "sentiment_unique_news_count": 948
     },
     {
       "date": "2026-05-28",
       "close": 7563.6298828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08739739775943642
+      "close_^GSPC": 7563.6298828125,
+      "sentiment_cap_weighted": 0.09735196,
+      "sentiment_equal_weighted": 0.15501911,
+      "sentiment_coverage_market_cap": 0.95695943,
+      "sentiment_observed_tickers": 404,
+      "sentiment_coverage_tickers": 0.80961924,
+      "sentiment_unique_news_count": 836
     },
     {
       "date": "2026-05-29",
       "close": 7580.06005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10731838320100826
+      "close_^GSPC": 7580.06005859375,
+      "sentiment_cap_weighted": 0.12018224,
+      "sentiment_equal_weighted": 0.16288084,
+      "sentiment_coverage_market_cap": 0.94406015,
+      "sentiment_observed_tickers": 385,
+      "sentiment_coverage_tickers": 0.77154309,
+      "sentiment_unique_news_count": 810
     },
     {
       "date": "2026-06-01",
       "close": 7599.9599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11744942843809593
+      "close_^GSPC": 7599.9599609375,
+      "sentiment_cap_weighted": 0.07160367,
+      "sentiment_equal_weighted": 0.13621008,
+      "sentiment_coverage_market_cap": 0.97618488,
+      "sentiment_observed_tickers": 438,
+      "sentiment_coverage_tickers": 0.87775551,
+      "sentiment_unique_news_count": 1729
     },
     {
       "date": "2026-06-02",
       "close": 7609.77978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12011538337869407
+      "close_^GSPC": 7609.77978515625,
+      "sentiment_cap_weighted": 0.10638427,
+      "sentiment_equal_weighted": 0.14204413,
+      "sentiment_coverage_market_cap": 0.95430007,
+      "sentiment_observed_tickers": 394,
+      "sentiment_coverage_tickers": 0.78957916,
+      "sentiment_unique_news_count": 1116
     },
     {
       "date": "2026-06-03",
       "close": 7553.68017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07201800511941628
+      "close_^GSPC": 7553.68017578125,
+      "sentiment_cap_weighted": 0.04054799,
+      "sentiment_equal_weighted": 0.06351093,
+      "sentiment_coverage_market_cap": 0.94145848,
+      "sentiment_observed_tickers": 363,
+      "sentiment_coverage_tickers": 0.72745491,
+      "sentiment_unique_news_count": 2418
     },
     {
       "date": "2026-06-04",
       "close": 7584.31005859375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.058046212265606634
+      "close_^GSPC": 7584.31005859375,
+      "sentiment_cap_weighted": 0.07820816,
+      "sentiment_equal_weighted": 0.10623077,
+      "sentiment_coverage_market_cap": 0.97101414,
+      "sentiment_observed_tickers": 419,
+      "sentiment_coverage_tickers": 0.83967936,
+      "sentiment_unique_news_count": 964
     },
     {
       "date": "2026-06-05",
       "close": 7383.740234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.03001721339167867
+      "close_^GSPC": 7383.740234375,
+      "sentiment_cap_weighted": -0.12265034,
+      "sentiment_equal_weighted": -0.00732089,
+      "sentiment_coverage_market_cap": 0.95393193,
+      "sentiment_observed_tickers": 411,
+      "sentiment_coverage_tickers": 0.82364729,
+      "sentiment_unique_news_count": 928
     },
     {
       "date": "2026-06-08",
       "close": 7405.72998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09159976766633612
+      "close_^GSPC": 7405.72998046875,
+      "sentiment_cap_weighted": 0.1107522,
+      "sentiment_equal_weighted": 0.15153126,
+      "sentiment_coverage_market_cap": 0.96999989,
+      "sentiment_observed_tickers": 434,
+      "sentiment_coverage_tickers": 0.86973948,
+      "sentiment_unique_news_count": 1664
     },
     {
       "date": "2026-06-09",
       "close": 7386.64990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.05463542904443522
+      "close_^GSPC": 7386.64990234375,
+      "sentiment_cap_weighted": 0.12598886,
+      "sentiment_equal_weighted": 0.15626101,
+      "sentiment_coverage_market_cap": 0.95023844,
+      "sentiment_observed_tickers": 399,
+      "sentiment_coverage_tickers": 0.7995992,
+      "sentiment_unique_news_count": 948
     },
     {
       "date": "2026-06-10",
       "close": 7266.990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.053827489799282056
+      "close_^GSPC": 7266.990234375,
+      "sentiment_cap_weighted": -0.02074673,
+      "sentiment_equal_weighted": 0.0482451,
+      "sentiment_coverage_market_cap": 0.95540243,
+      "sentiment_observed_tickers": 400,
+      "sentiment_coverage_tickers": 0.80160321,
+      "sentiment_unique_news_count": 909
     },
     {
       "date": "2026-06-11",
       "close": 7394.2998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08410158196880085
+      "close_^GSPC": 7394.2998046875,
+      "sentiment_cap_weighted": 0.11184277,
+      "sentiment_equal_weighted": 0.13708995,
+      "sentiment_coverage_market_cap": 0.95807329,
+      "sentiment_observed_tickers": 399,
+      "sentiment_coverage_tickers": 0.7995992,
+      "sentiment_unique_news_count": 1030
     },
     {
       "date": "2026-06-12",
       "close": 7431.4599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.0686717421923522
+      "close_^GSPC": 7431.4599609375,
+      "sentiment_cap_weighted": 0.13540101,
+      "sentiment_equal_weighted": 0.08748806,
+      "sentiment_coverage_market_cap": 0.94396781,
+      "sentiment_observed_tickers": 391,
+      "sentiment_coverage_tickers": 0.78356713,
+      "sentiment_unique_news_count": 806
     },
     {
       "date": "2026-06-15",
       "close": 7554.2900390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10158922622385931
+      "close_^GSPC": 7554.2900390625,
+      "sentiment_cap_weighted": 0.15607341,
+      "sentiment_equal_weighted": 0.1478374,
+      "sentiment_coverage_market_cap": 0.98179606,
+      "sentiment_observed_tickers": 450,
+      "sentiment_coverage_tickers": 0.90180361,
+      "sentiment_unique_news_count": 1563
     },
     {
       "date": "2026-06-16",
       "close": 7511.35009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.1140156865379849
+      "close_^GSPC": 7511.35009765625,
+      "sentiment_cap_weighted": 0.06767602,
+      "sentiment_equal_weighted": 0.04871838,
+      "sentiment_coverage_market_cap": 0.94861861,
+      "sentiment_observed_tickers": 383,
+      "sentiment_coverage_tickers": 0.76753507,
+      "sentiment_unique_news_count": 1019
     },
     {
       "date": "2026-06-17",
       "close": 7420.10009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08424813290127912
+      "close_^GSPC": 7420.10009765625,
+      "sentiment_cap_weighted": 0.04525723,
+      "sentiment_equal_weighted": 0.12742493,
+      "sentiment_coverage_market_cap": 0.93313138,
+      "sentiment_observed_tickers": 379,
+      "sentiment_coverage_tickers": 0.75951904,
+      "sentiment_unique_news_count": 903
     },
     {
       "date": "2026-06-18",
       "close": 7500.580078125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.057361213151983885
+      "close_^GSPC": 7500.580078125,
+      "sentiment_cap_weighted": 0.12163073,
+      "sentiment_equal_weighted": 0.11877042,
+      "sentiment_coverage_market_cap": 0.94151759,
+      "sentiment_observed_tickers": 387,
+      "sentiment_coverage_tickers": 0.7755511,
+      "sentiment_unique_news_count": 924
     },
     {
       "date": "2026-06-22",
       "close": 7472.7900390625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.04423323376985461
+      "close_^GSPC": 7472.7900390625,
+      "sentiment_cap_weighted": -0.02007495,
+      "sentiment_equal_weighted": 0.0264128,
+      "sentiment_coverage_market_cap": 0.97826791,
+      "sentiment_observed_tickers": 451,
+      "sentiment_coverage_tickers": 0.90380762,
+      "sentiment_unique_news_count": 2082
     },
     {
       "date": "2026-06-23",
       "close": 7365.4599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.020931523445056038
+      "close_^GSPC": 7365.4599609375,
+      "sentiment_cap_weighted": 0.02646589,
+      "sentiment_equal_weighted": 0.10778416,
+      "sentiment_coverage_market_cap": 0.94212739,
+      "sentiment_observed_tickers": 383,
+      "sentiment_coverage_tickers": 0.76753507,
+      "sentiment_unique_news_count": 1186
     },
     {
       "date": "2026-06-24",
       "close": 7358.22021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09239655862132275
+      "close_^GSPC": 7358.22021484375,
+      "sentiment_cap_weighted": 0.02714463,
+      "sentiment_equal_weighted": 0.13639022,
+      "sentiment_coverage_market_cap": 0.94196694,
+      "sentiment_observed_tickers": 376,
+      "sentiment_coverage_tickers": 0.75350701,
+      "sentiment_unique_news_count": 1148
     },
     {
       "date": "2026-06-25",
       "close": 7357.490234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.08982854166203932
+      "close_^GSPC": 7357.490234375,
+      "sentiment_cap_weighted": 0.10714166,
+      "sentiment_equal_weighted": 0.19311704,
+      "sentiment_coverage_market_cap": 0.94471579,
+      "sentiment_observed_tickers": 382,
+      "sentiment_coverage_tickers": 0.76553106,
+      "sentiment_unique_news_count": 879
     },
     {
       "date": "2026-06-26",
       "close": 7354.02001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.00024970371408492595
+      "close_^GSPC": 7354.02001953125,
+      "sentiment_cap_weighted": 0.07853021,
+      "sentiment_equal_weighted": 0.09205164,
+      "sentiment_coverage_market_cap": 0.92970722,
+      "sentiment_observed_tickers": 359,
+      "sentiment_coverage_tickers": 0.71943888,
+      "sentiment_unique_news_count": 809
     },
     {
       "date": "2026-06-29",
       "close": 7440.43017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10512993888614355
+      "close_^GSPC": 7440.43017578125,
+      "sentiment_cap_weighted": 0.09608995,
+      "sentiment_equal_weighted": 0.14086834,
+      "sentiment_coverage_market_cap": 0.96536646,
+      "sentiment_observed_tickers": 423,
+      "sentiment_coverage_tickers": 0.84769539,
+      "sentiment_unique_news_count": 1410
     },
     {
       "date": "2026-06-30",
       "close": 7499.35986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10171474883289376
+      "close_^GSPC": 7499.35986328125,
+      "sentiment_cap_weighted": 0.16358927,
+      "sentiment_equal_weighted": 0.18447104,
+      "sentiment_coverage_market_cap": 0.94226533,
+      "sentiment_observed_tickers": 373,
+      "sentiment_coverage_tickers": 0.74749499,
+      "sentiment_unique_news_count": 1026
     },
     {
       "date": "2026-07-01",
       "close": 7483.22998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.053761904923144414
+      "close_^GSPC": 7483.22998046875,
+      "sentiment_cap_weighted": 0.01771272,
+      "sentiment_equal_weighted": 0.17110791,
+      "sentiment_coverage_market_cap": 0.95561909,
+      "sentiment_observed_tickers": 410,
+      "sentiment_coverage_tickers": 0.82164329,
+      "sentiment_unique_news_count": 1168
     },
     {
       "date": "2026-07-02",
       "close": 7483.240234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.018527149177280614
+      "close_^GSPC": 7483.240234375,
+      "sentiment_cap_weighted": 0.01650802,
+      "sentiment_equal_weighted": 0.12147102,
+      "sentiment_coverage_market_cap": 0.93740681,
+      "sentiment_observed_tickers": 366,
+      "sentiment_coverage_tickers": 0.73346693,
+      "sentiment_unique_news_count": 949
     },
     {
       "date": "2026-07-06",
       "close": 7537.43017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.10174749409800515
+      "close_^GSPC": 7537.43017578125,
+      "sentiment_cap_weighted": 0.09605499,
+      "sentiment_equal_weighted": 0.141215,
+      "sentiment_coverage_market_cap": 0.97709092,
+      "sentiment_observed_tickers": 442,
+      "sentiment_coverage_tickers": 0.88577154,
+      "sentiment_unique_news_count": 1955
     },
     {
       "date": "2026-07-07",
       "close": 7503.85009765625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.02167182333979977
+      "close_^GSPC": 7503.85009765625,
+      "sentiment_cap_weighted": -0.01372831,
+      "sentiment_equal_weighted": 0.1178914,
+      "sentiment_coverage_market_cap": 0.95219966,
+      "sentiment_observed_tickers": 394,
+      "sentiment_coverage_tickers": 0.78957916,
+      "sentiment_unique_news_count": 1076
     },
     {
       "date": "2026-07-08",
       "close": 7482.7099609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06107165387397364
+      "close_^GSPC": 7482.7099609375,
+      "sentiment_cap_weighted": -0.00443323,
+      "sentiment_equal_weighted": 0.08247091,
+      "sentiment_coverage_market_cap": 0.96543682,
+      "sentiment_observed_tickers": 421,
+      "sentiment_coverage_tickers": 0.84368737,
+      "sentiment_unique_news_count": 1102
     },
     {
       "date": "2026-07-09",
       "close": 7543.64013671875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.05824905524903978
+      "close_^GSPC": 7543.64013671875,
+      "sentiment_cap_weighted": 0.12587318,
+      "sentiment_equal_weighted": 0.11077056,
+      "sentiment_coverage_market_cap": 0.94732756,
+      "sentiment_observed_tickers": 379,
+      "sentiment_coverage_tickers": 0.75951904,
+      "sentiment_unique_news_count": 1824
     },
     {
       "date": "2026-07-10",
       "close": 7575.39013671875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11569175508442658
+      "close_^GSPC": 7575.39013671875,
+      "sentiment_cap_weighted": 0.13707018,
+      "sentiment_equal_weighted": 0.14885696,
+      "sentiment_coverage_market_cap": 0.94486057,
+      "sentiment_observed_tickers": 388,
+      "sentiment_coverage_tickers": 0.77755511,
+      "sentiment_unique_news_count": 981
     },
     {
       "date": "2026-07-13",
       "close": 7515.33984375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06287293879421374
+      "close_^GSPC": 7515.33984375,
+      "sentiment_cap_weighted": 0.05461626,
+      "sentiment_equal_weighted": 0.1440843,
+      "sentiment_coverage_market_cap": 0.97330849,
+      "sentiment_observed_tickers": 416,
+      "sentiment_coverage_tickers": 0.83366733,
+      "sentiment_unique_news_count": 1497
     },
     {
       "date": "2026-07-14",
       "close": 7543.58984375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07965746705123974
+      "close_^GSPC": 7543.58984375,
+      "sentiment_cap_weighted": 0.0563163,
+      "sentiment_equal_weighted": 0.12151762,
+      "sentiment_coverage_market_cap": 0.95897069,
+      "sentiment_observed_tickers": 411,
+      "sentiment_coverage_tickers": 0.82364729,
+      "sentiment_unique_news_count": 1206
     },
     {
       "date": "2026-07-15",
       "close": 7572.39990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09856082307125921
+      "close_^GSPC": 7572.39990234375,
+      "sentiment_cap_weighted": 0.1158293,
+      "sentiment_equal_weighted": 0.12248206,
+      "sentiment_coverage_market_cap": 0.94730542,
+      "sentiment_observed_tickers": 398,
+      "sentiment_coverage_tickers": 0.79759519,
+      "sentiment_unique_news_count": 1086
     },
     {
       "date": "2026-07-16",
       "close": 7533.77001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.06504382958688244
+      "close_^GSPC": 7533.77001953125,
+      "sentiment_cap_weighted": 0.05208314,
+      "sentiment_equal_weighted": 0.16634779,
+      "sentiment_coverage_market_cap": 0.95310777,
+      "sentiment_observed_tickers": 402,
+      "sentiment_coverage_tickers": 0.80561122,
+      "sentiment_unique_news_count": 763
     },
     {
       "date": "2026-07-17",
       "close": 7457.68994140625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": -0.007403821703267481
+      "close_^GSPC": 7457.68994140625,
+      "sentiment_cap_weighted": -0.04386514,
+      "sentiment_equal_weighted": 0.01972888,
+      "sentiment_coverage_market_cap": 0.94501144,
+      "sentiment_observed_tickers": 379,
+      "sentiment_coverage_tickers": 0.75951904,
+      "sentiment_unique_news_count": 787
     },
     {
       "date": "2026-07-20",
       "close": 7443.27978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11053707608245017
+      "close_^GSPC": 7443.27978515625,
+      "sentiment_cap_weighted": 0.00206576,
+      "sentiment_equal_weighted": 0.08135176,
+      "sentiment_coverage_market_cap": 0.96442289,
+      "sentiment_observed_tickers": 419,
+      "sentiment_coverage_tickers": 0.83967936,
+      "sentiment_unique_news_count": 1533
     },
     {
       "date": "2026-07-21",
       "close": 7509.2001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.09884633697262046
+      "close_^GSPC": 7509.2001953125,
+      "sentiment_cap_weighted": 0.14941695,
+      "sentiment_equal_weighted": 0.15581069,
+      "sentiment_coverage_market_cap": 0.95722447,
+      "sentiment_observed_tickers": 415,
+      "sentiment_coverage_tickers": 0.83166333,
+      "sentiment_unique_news_count": 990
     },
     {
       "date": "2026-07-22",
       "close": 7498.9599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.04820426102732074
+      "close_^GSPC": 7498.9599609375,
+      "sentiment_cap_weighted": -0.02230561,
+      "sentiment_equal_weighted": 0.07760527,
+      "sentiment_coverage_market_cap": 0.97393117,
+      "sentiment_observed_tickers": 429,
+      "sentiment_coverage_tickers": 0.85971944,
+      "sentiment_unique_news_count": 1139
     },
     {
       "date": "2026-07-23",
       "close": 7408.2998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.03766723572379897
+      "close_^GSPC": 7408.2998046875,
+      "sentiment_cap_weighted": 0.02562776,
+      "sentiment_equal_weighted": 0.15063648,
+      "sentiment_coverage_market_cap": 0.96617805,
+      "sentiment_observed_tickers": 424,
+      "sentiment_coverage_tickers": 0.8496994,
+      "sentiment_unique_news_count": 1360
     },
     {
       "date": "2026-07-24",
       "close": 7411.97998046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.006904560521829245
+      "close_^GSPC": 7411.97998046875,
+      "sentiment_cap_weighted": -0.0123747,
+      "sentiment_equal_weighted": 0.10261886,
+      "sentiment_coverage_market_cap": 0.95114611,
+      "sentiment_observed_tickers": 389,
+      "sentiment_coverage_tickers": 0.77955912,
+      "sentiment_unique_news_count": 1092
     },
     {
       "date": "2026-07-27",
       "close": 7413.18017578125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07219122340357462
+      "close_^GSPC": 7413.18017578125,
+      "sentiment_cap_weighted": 0.0282073,
+      "sentiment_equal_weighted": 0.12945688,
+      "sentiment_coverage_market_cap": 0.9834289,
+      "sentiment_observed_tickers": 443,
+      "sentiment_coverage_tickers": 0.88777555,
+      "sentiment_unique_news_count": 1824
     },
     {
       "date": "2026-07-28",
       "close": 7428.77978515625,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.029143403634675557
+      "close_^GSPC": 7428.77978515625,
+      "sentiment_cap_weighted": 0.04062501,
+      "sentiment_equal_weighted": 0.16628447,
+      "sentiment_coverage_market_cap": 0.97054521,
+      "sentiment_observed_tickers": 428,
+      "sentiment_coverage_tickers": 0.85771543,
+      "sentiment_unique_news_count": 1093
     },
     {
       "date": "2026-07-29",
       "close": 7316.14990234375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.02423273416107249
+      "close_^GSPC": 7316.14990234375,
+      "sentiment_cap_weighted": 0.03115742,
+      "sentiment_equal_weighted": 0.12158695,
+      "sentiment_coverage_market_cap": 0.96931358,
+      "sentiment_observed_tickers": 435,
+      "sentiment_coverage_tickers": 0.87174349,
+      "sentiment_unique_news_count": 1095
     },
     {
       "date": "2026-07-30",
       "close": 7437.6298828125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.11321438108612798
+      "close_^GSPC": 7437.6298828125,
+      "sentiment_cap_weighted": 0.17764894,
+      "sentiment_equal_weighted": 0.21774567,
+      "sentiment_coverage_market_cap": 0.96803947,
+      "sentiment_observed_tickers": 427,
+      "sentiment_coverage_tickers": 0.85571142,
+      "sentiment_unique_news_count": 1374
     },
     {
       "date": "2026-07-31",
       "close": 7489.72021484375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.011838698422964101
+      "close_^GSPC": 7489.72021484375,
+      "sentiment_cap_weighted": 0.06669866,
+      "sentiment_equal_weighted": 0.12240939,
+      "sentiment_coverage_market_cap": 0.94801641,
+      "sentiment_observed_tickers": 394,
+      "sentiment_coverage_tickers": 0.78957916,
+      "sentiment_unique_news_count": 845
     },
     {
       "date": "2026-08-03",
       "close": 7600.5,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.07884249697106453
+      "close_^GSPC": 7600.5,
+      "sentiment_cap_weighted": 0.04732105,
+      "sentiment_equal_weighted": 0.10223674,
+      "sentiment_coverage_market_cap": 0.97692114,
+      "sentiment_observed_tickers": 439,
+      "sentiment_coverage_tickers": 0.87975952,
+      "sentiment_unique_news_count": 1634
     },
     {
       "date": "2026-08-04",
       "close": 7736.52001953125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.12759846400369124
+      "close_^GSPC": 7736.52001953125,
+      "sentiment_cap_weighted": 0.13509278,
+      "sentiment_equal_weighted": 0.22491608,
+      "sentiment_coverage_market_cap": 0.96027094,
+      "sentiment_observed_tickers": 420,
+      "sentiment_coverage_tickers": 0.84168337,
+      "sentiment_unique_news_count": 1211
     },
     {
       "date": "2026-08-05",
       "close": 7723.5498046875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.05412728346179386
+      "close_^GSPC": 7723.5498046875,
+      "sentiment_cap_weighted": 0.04170771,
+      "sentiment_equal_weighted": 0.14829331,
+      "sentiment_coverage_market_cap": 0.94794959,
+      "sentiment_observed_tickers": 406,
+      "sentiment_coverage_tickers": 0.81362725,
+      "sentiment_unique_news_count": 1012
     },
     {
       "date": "2026-08-06",
       "close": 7709.9599609375,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.042494138718798334
+      "close_^GSPC": 7709.9599609375,
+      "sentiment_cap_weighted": -0.01448484,
+      "sentiment_equal_weighted": 0.17160123,
+      "sentiment_coverage_market_cap": 0.95536443,
+      "sentiment_observed_tickers": 400,
+      "sentiment_coverage_tickers": 0.80160321,
+      "sentiment_unique_news_count": 715
     },
     {
       "date": "2026-08-07",
       "close": 7757.64013671875,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": 0.015987847030631254
+      "close_^GSPC": 7757.64013671875,
+      "sentiment_cap_weighted": 0.09211533,
+      "sentiment_equal_weighted": 0.15059666,
+      "sentiment_coverage_market_cap": 0.90937679,
+      "sentiment_observed_tickers": 325,
+      "sentiment_coverage_tickers": 0.65130261,
+      "sentiment_unique_news_count": 1805
     },
     {
       "date": "2026-08-10",
       "close": 7753.10986328125,
-      "price_source": "^GSPC",
-      "sentiment_cap_weighted": null
+      "close_^GSPC": 7753.10986328125,
+      "sentiment_cap_weighted": 0.10189923,
+      "sentiment_equal_weighted": 0.107607,
+      "sentiment_coverage_market_cap": 0.95216573,
+      "sentiment_observed_tickers": 395,
+      "sentiment_coverage_tickers": 0.79158317,
+      "sentiment_unique_news_count": 2323
+    },
+    {
+      "date": "2026-08-11",
+      "close": 7728.2001953125,
+      "close_^GSPC": 7728.2001953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-12",
+      "close": 7748.5,
+      "close_^GSPC": 7748.5,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-13",
+      "close": 7798.990234375,
+      "close_^GSPC": 7798.990234375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-14",
+      "close": 7785.759765625,
+      "close_^GSPC": 7785.759765625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-17",
+      "close": 7745.06005859375,
+      "close_^GSPC": 7745.06005859375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-18",
+      "close": 7691.759765625,
+      "close_^GSPC": 7691.759765625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-19",
+      "close": 7707.97998046875,
+      "close_^GSPC": 7707.97998046875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-20",
+      "close": 7641.16015625,
+      "close_^GSPC": 7641.16015625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-21",
+      "close": 7674.3701171875,
+      "close_^GSPC": 7674.3701171875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-24",
+      "close": 7652.85986328125,
+      "close_^GSPC": 7652.85986328125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-25",
+      "close": 7677.27978515625,
+      "close_^GSPC": 7677.27978515625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-26",
+      "close": 7675.7001953125,
+      "close_^GSPC": 7675.7001953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-27",
+      "close": 7730.990234375,
+      "close_^GSPC": 7730.990234375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-28",
+      "close": 7711.759765625,
+      "close_^GSPC": 7711.759765625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-08-31",
+      "close": 7686.14013671875,
+      "close_^GSPC": 7686.14013671875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-01",
+      "close": 7631.47021484375,
+      "close_^GSPC": 7631.47021484375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-02",
+      "close": 7666.60009765625,
+      "close_^GSPC": 7666.60009765625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-03",
+      "close": 7747.7099609375,
+      "close_^GSPC": 7747.7099609375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-04",
+      "close": 7718.60009765625,
+      "close_^GSPC": 7718.60009765625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-08",
+      "close": 7673.52001953125,
+      "close_^GSPC": 7673.52001953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-09",
+      "close": 7636.35986328125,
+      "close_^GSPC": 7636.35986328125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-10",
+      "close": 7591.7001953125,
+      "close_^GSPC": 7591.7001953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-11",
+      "close": 7656.97998046875,
+      "close_^GSPC": 7656.97998046875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-14",
+      "close": 7619.97998046875,
+      "close_^GSPC": 7619.97998046875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-15",
+      "close": 7585.72998046875,
+      "close_^GSPC": 7585.72998046875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-16",
+      "close": 7551.81005859375,
+      "close_^GSPC": 7551.81005859375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-17",
+      "close": 7637.759765625,
+      "close_^GSPC": 7637.759765625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-18",
+      "close": 7650.5,
+      "close_^GSPC": 7650.5,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-21",
+      "close": 7764.7001953125,
+      "close_^GSPC": 7764.7001953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-22",
+      "close": 7764.64013671875,
+      "close_^GSPC": 7764.64013671875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-23",
+      "close": 7706.02978515625,
+      "close_^GSPC": 7706.02978515625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-24",
+      "close": 7704.1298828125,
+      "close_^GSPC": 7704.1298828125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-25",
+      "close": 7743.41015625,
+      "close_^GSPC": 7743.41015625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-28",
+      "close": 7683.68994140625,
+      "close_^GSPC": 7683.68994140625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-29",
+      "close": 7670.83984375,
+      "close_^GSPC": 7670.83984375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-09-30",
+      "close": 7651.5400390625,
+      "close_^GSPC": 7651.5400390625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-01",
+      "close": 7666.4501953125,
+      "close_^GSPC": 7666.4501953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-02",
+      "close": 7722.72021484375,
+      "close_^GSPC": 7722.72021484375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-05",
+      "close": 7773.9501953125,
+      "close_^GSPC": 7773.9501953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-06",
+      "close": 7818.93017578125,
+      "close_^GSPC": 7818.93017578125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-07",
+      "close": 7801.77001953125,
+      "close_^GSPC": 7801.77001953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-08",
+      "close": 7765.35986328125,
+      "close_^GSPC": 7765.35986328125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-09",
+      "close": 7811.5400390625,
+      "close_^GSPC": 7811.5400390625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-12",
+      "close": 7807.240234375,
+      "close_^GSPC": 7807.240234375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-13",
+      "close": 7805.4501953125,
+      "close_^GSPC": 7805.4501953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-14",
+      "close": 7718.93994140625,
+      "close_^GSPC": 7718.93994140625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-15",
+      "close": 7744.06005859375,
+      "close_^GSPC": 7744.06005859375,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-16",
+      "close": 7659.43994140625,
+      "close_^GSPC": 7659.43994140625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-19",
+      "close": 7690.72998046875,
+      "close_^GSPC": 7690.72998046875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-20",
+      "close": 7712.56982421875,
+      "close_^GSPC": 7712.56982421875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-21",
+      "close": 7757.169921875,
+      "close_^GSPC": 7757.169921875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-22",
+      "close": 7663.43017578125,
+      "close_^GSPC": 7663.43017578125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-23",
+      "close": 7623.68017578125,
+      "close_^GSPC": 7623.68017578125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-26",
+      "close": 7676.77001953125,
+      "close_^GSPC": 7676.77001953125,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-27",
+      "close": 7722.60009765625,
+      "close_^GSPC": 7722.60009765625,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-28",
+      "close": 7743.97998046875,
+      "close_^GSPC": 7743.97998046875,
+      "sentiment_cap_weighted": null,
+      "sentiment_equal_weighted": null,
+      "sentiment_coverage_market_cap": 0.0,
+      "sentiment_observed_tickers": 0,
+      "sentiment_coverage_tickers": 0.0,
+      "sentiment_unique_news_count": 0
+    },
+    {
+      "date": "2026-10-29",
+      "close": 7720.39013671875,
+      "close_^GSPC": 7720.39013671875,
+      "sentiment_cap_weighted": 0.11523818,
+      "sentiment_equal_weighted": 0.12890017,
+      "sentiment_coverage_market_cap": 0.07467294,
+      "sentiment_observed_tickers": 156,
+      "sentiment_coverage_tickers": 0.31262525,
+      "sentiment_unique_news_count": 440
+    },
+    {
+      "date": "2026-10-30",
+      "close": 7580.06982421875,
+      "close_^GSPC": 7580.06982421875,
+      "sentiment_cap_weighted": 0.13943184,
+      "sentiment_equal_weighted": 0.13037908,
+      "sentiment_coverage_market_cap": 0.080961,
+      "sentiment_observed_tickers": 158,
+      "sentiment_coverage_tickers": 0.31663327,
+      "sentiment_unique_news_count": 359
+    },
+    {
+      "date": "2026-11-02",
+      "close": 7541.39990234375,
+      "close_^GSPC": 7541.39990234375,
+      "sentiment_cap_weighted": 0.16953882,
+      "sentiment_equal_weighted": 0.12208411,
+      "sentiment_coverage_market_cap": 0.08916326,
+      "sentiment_observed_tickers": 177,
+      "sentiment_coverage_tickers": 0.35470942,
+      "sentiment_unique_news_count": 434
+    },
+    {
+      "date": "2026-11-03",
+      "close": 7568.919921875,
+      "close_^GSPC": 7568.919921875,
+      "sentiment_cap_weighted": 0.08198677,
+      "sentiment_equal_weighted": 0.10317668,
+      "sentiment_coverage_market_cap": 0.08970769,
+      "sentiment_observed_tickers": 170,
+      "sentiment_coverage_tickers": 0.34068136,
+      "sentiment_unique_news_count": 437
+    },
+    {
+      "date": "2026-11-04",
+      "close": 7688.6201171875,
+      "close_^GSPC": 7688.6201171875,
+      "sentiment_cap_weighted": 0.20199188,
+      "sentiment_equal_weighted": 0.12955696,
+      "sentiment_coverage_market_cap": 0.10989584,
+      "sentiment_observed_tickers": 191,
+      "sentiment_coverage_tickers": 0.38276553,
+      "sentiment_unique_news_count": 562
+    },
+    {
+      "date": "2026-11-05",
+      "close": 7353.72998046875,
+      "close_^GSPC": 7353.72998046875,
+      "sentiment_cap_weighted": 0.20450197,
+      "sentiment_equal_weighted": 0.18903913,
+      "sentiment_coverage_market_cap": 0.09229651,
+      "sentiment_observed_tickers": 174,
+      "sentiment_coverage_tickers": 0.34869739,
+      "sentiment_unique_news_count": 504
+    },
+    {
+      "date": "2026-11-06",
+      "close": 7376.85986328125,
+      "close_^GSPC": 7376.85986328125,
+      "sentiment_cap_weighted": 0.17858528,
+      "sentiment_equal_weighted": 0.17000029,
+      "sentiment_coverage_market_cap": 0.08589963,
+      "sentiment_observed_tickers": 162,
+      "sentiment_coverage_tickers": 0.3246493,
+      "sentiment_unique_news_count": 346
+    },
+    {
+      "date": "2026-11-09",
+      "close": 7549.93994140625,
+      "close_^GSPC": 7549.93994140625,
+      "sentiment_cap_weighted": 0.14977767,
+      "sentiment_equal_weighted": 0.11515936,
+      "sentiment_coverage_market_cap": 0.11319998,
+      "sentiment_observed_tickers": 207,
+      "sentiment_coverage_tickers": 0.41482966,
+      "sentiment_unique_news_count": 441
+    },
+    {
+      "date": "2026-11-10",
+      "close": 7520.93017578125,
+      "close_^GSPC": 7520.93017578125,
+      "sentiment_cap_weighted": 0.13002858,
+      "sentiment_equal_weighted": 0.15073393,
+      "sentiment_coverage_market_cap": 0.10660976,
+      "sentiment_observed_tickers": 175,
+      "sentiment_coverage_tickers": 0.3507014,
+      "sentiment_unique_news_count": 304
+    },
+    {
+      "date": "2026-11-11",
+      "close": 7619.3798828125,
+      "close_^GSPC": 7619.3798828125,
+      "sentiment_cap_weighted": 0.1017573,
+      "sentiment_equal_weighted": 0.1029196,
+      "sentiment_coverage_market_cap": 0.10096573,
+      "sentiment_observed_tickers": 167,
+      "sentiment_coverage_tickers": 0.33466934,
+      "sentiment_unique_news_count": 304
+    },
+    {
+      "date": "2026-11-12",
+      "close": 7592.39990234375,
+      "close_^GSPC": 7592.39990234375,
+      "sentiment_cap_weighted": 0.10559618,
+      "sentiment_equal_weighted": 0.06852577,
+      "sentiment_coverage_market_cap": 0.10318165,
+      "sentiment_observed_tickers": 180,
+      "sentiment_coverage_tickers": 0.36072144,
+      "sentiment_unique_news_count": 339
+    },
+    {
+      "date": "2026-11-13",
+      "close": 7561.669921875,
+      "close_^GSPC": 7561.669921875,
+      "sentiment_cap_weighted": 0.14440499,
+      "sentiment_equal_weighted": 0.09641074,
+      "sentiment_coverage_market_cap": 0.26717796,
+      "sentiment_observed_tickers": 298,
+      "sentiment_coverage_tickers": 0.59719439,
+      "sentiment_unique_news_count": 322
+    },
+    {
+      "date": "2026-11-16",
+      "close": 7416.58984375,
+      "close_^GSPC": 7416.58984375,
+      "sentiment_cap_weighted": 0.10820315,
+      "sentiment_equal_weighted": 0.12862733,
+      "sentiment_coverage_market_cap": 0.32670555,
+      "sentiment_observed_tickers": 349,
+      "sentiment_coverage_tickers": 0.6993988,
+      "sentiment_unique_news_count": 583
+    },
+    {
+      "date": "2026-11-17",
+      "close": 7340.52978515625,
+      "close_^GSPC": 7340.52978515625,
+      "sentiment_cap_weighted": 0.21797468,
+      "sentiment_equal_weighted": 0.1946404,
+      "sentiment_coverage_market_cap": 0.35679088,
+      "sentiment_observed_tickers": 368,
+      "sentiment_coverage_tickers": 0.73747495,
+      "sentiment_unique_news_count": 395
+    },
+    {
+      "date": "2026-11-18",
+      "close": 7323.6298828125,
+      "close_^GSPC": 7323.6298828125,
+      "sentiment_cap_weighted": 0.16208536,
+      "sentiment_equal_weighted": 0.14068908,
+      "sentiment_coverage_market_cap": 0.36359956,
+      "sentiment_observed_tickers": 372,
+      "sentiment_coverage_tickers": 0.74549098,
+      "sentiment_unique_news_count": 415
+    },
+    {
+      "date": "2026-11-19",
+      "close": 7175.830078125,
+      "close_^GSPC": 7175.830078125,
+      "sentiment_cap_weighted": 0.25700444,
+      "sentiment_equal_weighted": 0.20856523,
+      "sentiment_coverage_market_cap": 0.37116917,
+      "sentiment_observed_tickers": 365,
+      "sentiment_coverage_tickers": 0.73146293,
+      "sentiment_unique_news_count": 411
+    },
+    {
+      "date": "2026-11-20",
+      "close": 6910.39013671875,
+      "close_^GSPC": 6910.39013671875,
+      "sentiment_cap_weighted": 0.16742369,
+      "sentiment_equal_weighted": 0.13539025,
+      "sentiment_coverage_market_cap": 0.3898307,
+      "sentiment_observed_tickers": 357,
+      "sentiment_coverage_tickers": 0.71543086,
+      "sentiment_unique_news_count": 411
+    },
+    {
+      "date": "2026-11-23",
+      "close": 7237.169921875,
+      "close_^GSPC": 7237.169921875,
+      "sentiment_cap_weighted": 0.12030875,
+      "sentiment_equal_weighted": 0.14045269,
+      "sentiment_coverage_market_cap": 0.42575185,
+      "sentiment_observed_tickers": 410,
+      "sentiment_coverage_tickers": 0.82164329,
+      "sentiment_unique_news_count": 777
+    },
+    {
+      "date": "2026-11-24",
+      "close": 7201.08984375,
+      "close_^GSPC": 7201.08984375,
+      "sentiment_cap_weighted": 0.15276414,
+      "sentiment_equal_weighted": 0.14483422,
+      "sentiment_coverage_market_cap": 0.41668761,
+      "sentiment_observed_tickers": 382,
+      "sentiment_coverage_tickers": 0.76553106,
+      "sentiment_unique_news_count": 433
+    },
+    {
+      "date": "2026-11-25",
+      "close": 7182.77978515625,
+      "close_^GSPC": 7182.77978515625,
+      "sentiment_cap_weighted": 0.17242136,
+      "sentiment_equal_weighted": 0.17907668,
+      "sentiment_coverage_market_cap": 0.40317898,
+      "sentiment_observed_tickers": 368,
+      "sentiment_coverage_tickers": 0.73747495,
+      "sentiment_unique_news_count": 421
+    },
+    {
+      "date": "2026-11-27",
+      "close": 7297.490234375,
+      "close_^GSPC": 7297.490234375,
+      "sentiment_cap_weighted": 0.13068193,
+      "sentiment_equal_weighted": 0.11201393,
+      "sentiment_coverage_market_cap": 0.45949283,
+      "sentiment_observed_tickers": 410,
+      "sentiment_coverage_tickers": 0.82164329,
+      "sentiment_unique_news_count": 730
+    },
+    {
+      "date": "2026-11-30",
+      "close": 7344.72998046875,
+      "close_^GSPC": 7344.72998046875,
+      "sentiment_cap_weighted": 0.18782993,
+      "sentiment_equal_weighted": 0.13877421,
+      "sentiment_coverage_market_cap": 0.48959382,
+      "sentiment_observed_tickers": 387,
+      "sentiment_coverage_tickers": 0.7755511,
+      "sentiment_unique_news_count": 720
+    },
+    {
+      "date": "2026-12-01",
+      "close": 7404.2001953125,
+      "close_^GSPC": 7404.2001953125,
+      "sentiment_cap_weighted": 0.21800652,
+      "sentiment_equal_weighted": 0.19494287,
+      "sentiment_coverage_market_cap": 0.49427408,
+      "sentiment_observed_tickers": 378,
+      "sentiment_coverage_tickers": 0.75751503,
+      "sentiment_unique_news_count": 440
+    },
+    {
+      "date": "2026-12-02",
+      "close": 7401.259765625,
+      "close_^GSPC": 7401.259765625,
+      "sentiment_cap_weighted": 0.18648793,
+      "sentiment_equal_weighted": 0.11425723,
+      "sentiment_coverage_market_cap": 0.49647747,
+      "sentiment_observed_tickers": 366,
+      "sentiment_coverage_tickers": 0.73346693,
+      "sentiment_unique_news_count": 418
+    },
+    {
+      "date": "2026-12-03",
+      "close": 7405.97998046875,
+      "close_^GSPC": 7405.97998046875,
+      "sentiment_cap_weighted": 0.2470811,
+      "sentiment_equal_weighted": 0.19844259,
+      "sentiment_coverage_market_cap": 0.52138567,
+      "sentiment_observed_tickers": 391,
+      "sentiment_coverage_tickers": 0.78356713,
+      "sentiment_unique_news_count": 484
+    },
+    {
+      "date": "2026-12-04",
+      "close": 7297.06982421875,
+      "close_^GSPC": 7297.06982421875,
+      "sentiment_cap_weighted": 0.18551297,
+      "sentiment_equal_weighted": 0.1942079,
+      "sentiment_coverage_market_cap": 0.53140469,
+      "sentiment_observed_tickers": 385,
+      "sentiment_coverage_tickers": 0.77154309,
+      "sentiment_unique_news_count": 458
+    },
+    {
+      "date": "2026-12-07",
+      "close": 7222.5400390625,
+      "close_^GSPC": 7222.5400390625,
+      "sentiment_cap_weighted": 0.0103979,
+      "sentiment_equal_weighted": 0.11916405,
+      "sentiment_coverage_market_cap": 0.64136293,
+      "sentiment_observed_tickers": 426,
+      "sentiment_coverage_tickers": 0.85370741,
+      "sentiment_unique_news_count": 899
+    },
+    {
+      "date": "2026-12-08",
+      "close": 7257.080078125,
+      "close_^GSPC": 7257.080078125,
+      "sentiment_cap_weighted": 0.1406431,
+      "sentiment_equal_weighted": 0.16236793,
+      "sentiment_coverage_market_cap": 0.49241362,
+      "sentiment_observed_tickers": 345,
+      "sentiment_coverage_tickers": 0.69138277,
+      "sentiment_unique_news_count": 1254
+    },
+    {
+      "date": "2026-12-09",
+      "close": 7258.06982421875,
+      "close_^GSPC": 7258.06982421875,
+      "sentiment_cap_weighted": 0.10911633,
+      "sentiment_equal_weighted": 0.10560373,
+      "sentiment_coverage_market_cap": 0.690326,
+      "sentiment_observed_tickers": 371,
+      "sentiment_coverage_tickers": 0.74348697,
+      "sentiment_unique_news_count": 1732
+    },
+    {
+      "date": "2026-12-10",
+      "close": 7046.56982421875,
+      "close_^GSPC": 7046.56982421875,
+      "sentiment_cap_weighted": 0.29137406,
+      "sentiment_equal_weighted": 0.15733153,
+      "sentiment_coverage_market_cap": 0.90750871,
+      "sentiment_observed_tickers": 405,
+      "sentiment_coverage_tickers": 0.81162325,
+      "sentiment_unique_news_count": 596
+    },
+    {
+      "date": "2026-12-11",
+      "close": 7066.169921875,
+      "close_^GSPC": 7066.169921875,
+      "sentiment_cap_weighted": 0.08803183,
+      "sentiment_equal_weighted": 0.0862204,
+      "sentiment_coverage_market_cap": 0.96309613,
+      "sentiment_observed_tickers": 406,
+      "sentiment_coverage_tickers": 0.81362725,
+      "sentiment_unique_news_count": 614
     }
   ],
-  "news": [
-    {
-      "date": "2026-07-20",
-      "title": "Equities Mostly Rise Intraday as Chip Stocks Advance",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mostly-rise-intraday-chip-182756372.html"
-    },
-    {
-      "date": "2026-07-20",
-      "title": "US Equity Markets End Lower as Oil Prices Rise Amid US-Iran Escalation, Threats to Saudi Oil Shipments",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-202357296.html"
-    },
-    {
-      "date": "2026-07-20",
-      "title": "Update: US Equity Indexes Fall, Crude Oil Rises After Trump Warns More Strikes on Iran Amid Risk to Saudi Arabian Supplies",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/us-equity-indexes-fall-crude-205331378.html"
-    },
-    {
-      "date": "2026-07-20",
-      "title": "Update: US Equity Indexes Mixed, Crude Oil Climbs After Iran's Ally Threatens Saudi Energy Supplies From Red Sea Chokepoint",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-crude-192546295.html"
-    },
-    {
-      "date": "2026-07-20",
-      "title": "Update: Wall Street Falls as Traders Await Earnings, Track Middle East Developments",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-falls-traders-await-204320723.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Update: Wall Street Snaps 3-Day Losing Streak in Tech-Led Bounce",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-snaps-3-day-203014959.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Update: US Equity Indexes Rise as Chipmakers Lift Technology Amid Worsening Iran Geopolitics",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-chipmakers-195424609.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Update: US Equity Indexes Advance as Big Tech Helps Outweigh Worsening Iran Geopolitics",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-big-211103575.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Update: Technology Leads US Equity Indexes Higher While Traders Weigh Escalation in Middle East",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/technology-leads-us-equity-indexes-174726261.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Update: Potential Middle East Ceasefire Lifts US Equity Futures Pre-Bell",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/potential-middle-east-ceasefire-lifts-125016849.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Update: Equity Markets Rise Intraday in Tech-Led Advance",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-rise-intraday-tech-175259566.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Update: Chipmakers Push US Equity Indexes Higher in Midday Trading",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-push-us-equity-indexes-162615326.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "US Equity Markets Close Higher as Chipmakers Lead Tech Gains",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-close-higher-201035096.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Tech Rebound Boosts Wall Street Pre-Bell; Asia, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tech-rebound-boosts-wall-street-111013630.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Stocks Rise Pre-Bell as Investors Await More Earnings, Monitor Middle East Developments",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-investors-114807306.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Potential Middle East Ceasefire Lifts US Equity Futures Pre-Bell",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/potential-middle-east-ceasefire-lifts-120838415.html"
-    },
-    {
-      "date": "2026-07-21",
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Semiconductor Recovery Supports Markets",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130338886.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Update: US Equity Indexes Mixed as Treasury Yields Jump With Crude Oil Amid Red Sea Chokepoint Disruption",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/us-equity-indexes-mixed-treasury-172933700.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Update: US Equity Indexes Mixed as Crude Oil Jumps While Investors Await Alphabet, Tesla's Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-crude-193840439.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Update: US Equity Indexes Fall as Treasury Yields, Crude Oil Gains Reflect Concern Over Widening Disruption to Energy Supplies",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-treasury-210717450.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Update: US Equity Futures Drop Pre-Bell as Oil Prices Jump Amid Lack of Progress in US-Iran Talks",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-pre-125324960.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Update: Equities Mostly Lower as Oil Prices Extend Rally",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mostly-lower-oil-prices-202908102.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Update: Equities Mixed Intraday as Traders Await Alphabet, Tesla Results",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mixed-intraday-traders-await-173222558.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "US Equity Indexes Mixed Amid Higher Crude Oil Prices, Treasury Yields",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-162700135.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "US Equity Futures Drop Pre-Bell as Oil Prices Jump Amid Lack of Progress in US-Iran Talks",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-pre-115323614.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Stocks Fall Pre-Bell Ahead of Alphabet, Tesla Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-fall-pre-bell-ahead-115156170.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Major Tech Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130102621.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Chip Caution, Oil Prices Dent Wall Street Pre-Bell; Asia Mixed, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/chip-caution-oil-prices-dent-111246658.html"
-    },
-    {
-      "date": "2026-07-22",
-      "title": "US Equity Markets Close Lower as Escalating Middle East Tensions Lift Oil Prices",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-close-lower-202107015.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Update: Equity Markets Fall Intraday as Brent Crosses $100; Alphabet, Tesla Tumble",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-fall-intraday-brent-174444299.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Update: US Equity Indexes Slump, Crude Oil Soars as Trump Warns of Big Iran Attack",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-crude-210304104.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Update: US Equity Indexes Slump, Crude Oil Soars as Iran-Backed Houthis Hit Tankers in Red Sea Chokepoint",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-crude-195401375.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Update: US Equity Indexes Sink as Mag-7 Stalwarts Disappoint, Houthis Attack Saudi Tankers in Red Sea",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-sink-mag-155348072.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Update: US Equity Indexes Sink as Houthis Target Saudi Tankers in Red Sea, Mag-7 Stalwarts Disappoint",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-sink-houthis-171559241.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Update: US Equity Futures Drop Pre-Bell as Mid-East Conflict Expands to Potentially Include Red Sea",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-pre-125149547.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Update: Nasdaq, S&P 500 Log Worst Day in More Than Four Weeks as Brent Tops $100",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-log-worst-202557019.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "US Equity Futures Drop Pre-Bell as Mid-East Conflict Expands to Potentially Include Red Sea",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-pre-120331761.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Stocks Fall Pre-Bell Amid Rising Middle East Tensions; Traders Parse Alphabet, Tesla Results",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-fall-pre-bell-amid-114251954.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Heavy AI Expenses Weigh on Wall Street Pre-Bell; Asia Up, Europe Off",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/heavy-ai-expenses-weigh-wall-110607938.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Major Tech Stocks Sell-Off",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130626891.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-171857494.html"
-    },
-    {
-      "date": "2026-07-23",
-      "title": "US Equity Markets Close Lower as Oil Prices Surge on Widening Middle East Tensions",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-close-lower-201751491.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Update: US Equity Indexes Mixed as Media Speculation of Iran Peace Talks Sends Crude Oil, Treasury Yields Lower",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-media-204757092.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Update: US Equity Indexes Mixed as Technology Declines in Final Leg of Trading",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-technology-190305535.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Update: US Equity Futures Nudge Higher Pre-Bell as Traders Weigh New US Tariffs, Declining Oil Prices",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-futures-nudge-higher-124335689.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Update: US Equity Indexes Trade Mixed Amid Declining Crude Oil, Treasury Yields",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-trade-mixed-172845159.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Update: US Equity Indexes Rise Amid Broad-Based Sector Rally While Crude Oil Declines",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-161743151.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Update: Equity Markets Mostly Rise Intraday; Oil Retreats",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-mostly-rise-intraday-181257739.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Update: Equities Mixed Amid Middle East Uncertainty; Wall Street Extends Weekly Losing Streak",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mixed-amid-middle-east-211025749.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "US Equity Indexes Fall This Week as Mag-7 Disappoint Bulls, Treasury Yields Jump With Crude Oil Amid Houthis' Red Sea Attacks",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-week-202249508.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "US Equity Futures Nudge Higher Pre-Bell as Traders Weigh New US Tariffs, Declining Oil Prices",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-futures-nudge-higher-120145043.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Tech Values, Easing Oil Prices Lift Wall Street Pre-Bell; Asia Off, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/tech-values-easing-oil-prices-110601697.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Stocks Rise Pre-Bell as Traders Assess New US Tariffs, Latest Middle East Developments",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-traders-115957714.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "S&P 500 Posts Weekly Decline Amid Mixed Earnings, US-Iran Turmoil",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-decline-204502613.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Friday Amid New US Tariffs",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132354336.html"
-    },
-    {
-      "date": "2026-07-24",
-      "title": "US Equity Markets Mixed as Oil Prices Decline on Efforts to Mediate Peace Between US, Iran",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-oil-201305772.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "US Equity Markets Mixed as Oil Slides on Lull in US-Iran Strikes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-oil-203403002.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Update: Wall Street Wavers as Oil Slides; Fed Decision, Major Earnings in Focus",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wavers-oil-slides-204759546.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Update: US Equity Indexes Mixed as Tech Heads Lower, Crude Oil Sinks on Pause in Iran Strikes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-tech-174052526.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Update: US Equity Indexes Mixed as Tech Heads Lower While Iran Strikes Remain Halted",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-tech-195118121.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Update: US Equity Indexes Mixed as Chipmakers Drop, Pause in Iran Strikes Sinks Crude Oil",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-chipmakers-211718821.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Update: US Equity Futures Rise Pre-Bell as Oil Prices Drop Amid Pause in Middle East Hostilities",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-125212777.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Update: Equities Mixed Intraday as Markets Await Fed Decision, More Earnings Reports",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mixed-intraday-markets-await-175438247.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "US Equity Futures Rise Pre-Bell as Oil Prices Drop Amid Pause in Middle East Hostilities",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-115715216.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "US Equity Indexes Mixed, Crude Oil Sinks in Midday Trading",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-crude-163934577.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Stocks Rise Pre-Bell as US, Iran Pause Strikes; Fed Policy Decision, Inflation Report on Deck",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-us-120146044.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Sinking Oil Lifts Wall Street Pre-Bell; Asia, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/sinking-oil-lifts-wall-street-112037938.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Oil Prices Fall",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130512818.html"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "US Equity Investors to Focus on Mag-7 Earnings, Fed Policy Statements This Week as Halted Iran Strikes Make Way for Diplomacy",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-investors-focus-mag-095700133.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Update: US Equity Futures Mixed Pre-Bell as Halt in Middle East Hostilities Holds, Semiconductor Stocks Drop",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-124848890.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Update: US Equity Indexes Mixed as Chipmakers Mount Pressure on Nasdaq",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-chipmakers-165322246.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "US Equity Markets Mixed as Oil Drops, Chip Shares Slide",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-oil-201043968.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Update: US Equity Indexes Mixed as Chipmakers Weigh Ahead of Mag-7 Results, Crude Oil Drops Amid Halt in Middle East Strikes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-chipmakers-205435929.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Update: US Equity Indexes Mixed as Semiconductor Heavyweights Restrain Nasdaq",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-semiconductor-193716548.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Update: US Equity Indexes Mixed as Chipmakers Restrain Nasdaq, Crude Oil Slides",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-chipmakers-173518246.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Update: Equities Mostly Rise Intraday as Fed Meeting Begins",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mostly-rise-intraday-fed-180716520.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Stocks Mostly Down Pre-Bell Amid Chip Sell-Off; Traders Await More Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-mostly-down-pre-bell-115357169.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "US Equity Futures Mixed as Halt in Middle East Hostilities Holds, Semiconductor Stocks Drop",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-halt-115417577.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Tuesday Amid Renewed Pressure on Semiconductor Stocks",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130015574.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Exchange-Traded Funds Rise, US Equities Mixed After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-rise-us-171204936.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Chip Sell-Off Cramps Wall Street Pre-Bell; Asia Down, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/chip-sell-off-cramps-wall-111218435.html"
-    },
-    {
-      "date": "2026-07-28",
-      "title": "Update: Dow Extends Advance Following Strong Earnings Reports",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-extends-advance-following-strong-203202788.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Update: US Equity Indexes Slump Ahead of Fed Policy Moves, Big-Tech Results; Crude Oil Soars as Trump Vows to Hit Iran Hard",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/us-equity-indexes-slump-ahead-175807087.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Update: US Equity Indexes Slide as Fed on Pause for Fifth Meeting; Investors Await Big Tech Results Amid Mounting Middle East Tensions",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-fed-195310379.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Update: US Equity Indexes Slide as Divided Fed Reiterates Inflation Focus, Trump Vows to Hit Iran Hard in Retribution Move",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-divided-212756138.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Update: US Equity Indexes Slide Ahead of Warsh's Press Briefing, Big-Tech Results While Trump Vows to Hit Iran Hard",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-ahead-165633062.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Update: US Equity Futures Lower Pre-Bell as Middle East Hostilities Resume, Oil Prices Rise",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-lower-pre-125355415.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Update: Equities Tumble Following Fed's Divided Decision to Stay on Hold",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-tumble-following-fed-apos-202733412.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "US Equity Futures Mixed as Middle East Hostilities Resume, Oil Prices Rise",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-middle-115441205.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Stocks Mostly Up Pre-Bell Ahead of Fed Rate Decision, Big Tech Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-mostly-pre-bell-ahead-115952309.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Fed On Deck, Tech Bottom Steadies Wall Street Pre-Bell; Asia, Europe Off",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fed-deck-tech-bottom-steadies-111248645.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Wednesday Ahead of Fed's Interest Rate Announcement",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-123842313.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "Equities Lower Intraday Ahead of Fed Decision, Major Tech Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-lower-intraday-ahead-fed-180032148.html"
-    },
-    {
-      "date": "2026-07-29",
-      "title": "US Equity Markets End Lower as Oil Rises, Divided Fed Keeps Rates Unchanged",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-200624638.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Update: US Equity Indexes Jump Amid Rebound in Chipmakers",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-amid-163031434.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Update: US Equity Indexes Surge as Microsoft Triggers Rebound in Chipmakers While Inflation Rate Falls in June",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-surge-microsoft-204930306.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Update: US Equity Futures Rise Pre-Bell Amid Latest Big Tech Earnings, Fed Rate Decision",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130029663.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Update: US Equity Indexes Surge as Rebound in Chipmakers Boosts Technology",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-surge-rebound-173515845.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Update: US Equity Indexes Surge as Microsoft's Quarterly Results Spark Rebound in Chipmakers Ahead of Amazon's Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-surge-microsoft-193220991.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Update: Nasdaq Composite Snaps 6-Day Slump as Microsoft Soars",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-snaps-6-day-204416812.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Update: Equities Rise Intraday as Microsoft's Post-Earnings Rally Lifts Tech Sector",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-microsoft-apos-174918433.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "US Equity Markets End Higher on Microsoft's Cloud Gains, Semiconductor Rebound",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-201704981.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "US Equity Futures Rise Pre-Bell Amid Latest Big Tech Earnings, Fed Rate Decision",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-121051854.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Stock Futures Rise as Investors Await Key Inflation Report Following Fed Hold",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-investors-await-114844580.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Microsoft Earnings Lift Wall Street Pre-Bell; Asia Mixed, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-earnings-lift-wall-street-111015695.html"
-    },
-    {
-      "date": "2026-07-30",
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Thursday Amid Tech Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131132369.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Update: Wall Street Gains Amid Amazon Rally as July Ends Mostly Lower",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-gains-amid-amazon-211458307.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Update: US Equity Indexes Search for Direction as Amazon, Apple's Quarterly Results Divide Investors",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-search-direction-163312487.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Update: US Equity Indexes Rise as Amazon's Results Boost Consumer Discretionary, Crude Oil Trades Off Session Highs",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amazon-201942357.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Update: US Equity Indexes Rise Amid Amazon-Fueled Gains in Consumer Discretionary While Crude Oil Trades Off Session Highs",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-193549628.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Update: Equity Markets Rise Intraday Amid Amazon's Post-Earnings Rally",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-rise-intraday-amid-181631385.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Update: Consumer Discretionary Helps Push US Equity Indexes Higher Following Amazon's Blowout Results",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/consumer-discretionary-helps-push-us-172345641.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Update: Amazon Overperformance Lifts US Equity Futures Pre-Bell Amid Potential Expansion of Middle East Conflict to Egypt",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-overperformance-lifts-us-equity-124708009.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Tech Revival Buoys Wall Street Pre-Bell; Asia Rallies, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tech-revival-buoys-wall-street-110557166.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Stocks Rise Pre-Bell as Amazon Results Lift AI Trade Sentiment",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-amazon-114629624.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "S&P 500 Posts Weekly Gain Amid AI Monetization Optimism",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-204514158.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Friday as Amazon Earnings Offset Apple Weakness",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130636476.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Exchange-Traded Funds Mixed, US Equities Higher After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-mixed-us-171904557.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "Amazon Overperformance Lifts US Equity Futures Pre-Bell Amid Potential Expansion of Mid-East Conflict to Egypt",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-overperformance-lifts-us-equity-115411980.html"
-    },
-    {
-      "date": "2026-07-31",
-      "title": "US Equity Indexes Rise This Week as AI Monetization Evidence in Big-Tech Quarterly Results Energizes Bulls",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-202115125.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Update: Dow Hits Record High as Oil Prices Slide on Iran Deal Hopes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-hits-record-high-oil-203727254.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Update: US Equity Indexes Rise Amid Rally in Communication Services; Crude Oil Slides With Treasury Yields",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-174719748.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Update: US Equity Indexes Jump as Communication Services Rally While Crude Oil Slides With Treasury Yields",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-communication-210103672.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Update: Middle East Diplomacy Optimism, Oil Price Decline Lift US Equity Futures Pre-Bell",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/middle-east-diplomacy-optimism-oil-125549606.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Update: Equities Rise Intraday, Oil Slides Amid Middle East Deal Optimism",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-oil-slides-173112682.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Update: Communication Services, Consumer Discretionary Lift US Equity Indexes in Midday Trading",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/communication-services-consumer-discretionary-lift-161220978.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "US Equity Markets End Higher as Crude Oil Falls on US-Iran's New Round of Talks",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-201335222.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "US Equity Investors to Focus on Quarterly Earnings, Nonfarm Payrolls, Iran Geopolitics This Week",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-investors-focus-quarterly-093901802.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Stocks Rise Pre-Bell as Trump Calls Off Planned Iran Strikes; Labor Market Data, Corporate Earnings on Deck",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-trump-115120773.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Middle East Diplomacy Optimism, Oil Price Decline Lift US Equity Futures Pre-Bell",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/middle-east-diplomacy-optimism-oil-115303556.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Falling Oil Boosts Wall Street Pre-Bell; Asia Mixed, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/falling-oil-boosts-wall-street-111121742.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday Amid US-Iran Truce Hopes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130651670.html"
-    },
-    {
-      "date": "2026-08-03",
-      "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-171304196.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Update: US Equity Indexes Surge as Technology Leads Amid Strong Earnings While Iran Deal Optimism Pushes Crude Oil Lower",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-surge-technology-200004255.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Update: US Equity Indexes Jump as Earnings Help Technology Top Sector Charts, Iran Deal Optimism Grows",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-earnings-164014861.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Update: Technology Helps Push US Equity Indexes Higher Amid Earnings, Iran Deal Optimism",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/technology-helps-push-us-equity-173019548.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Update: S&P 500, Dow Scale New Peaks Amid Strong Earnings Flow, Strait of Hormuz Reopening Optimism",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-scale-peaks-211808769.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Update: S&P 500, Dow Notch New Highs on Earnings Boost, Hormuz Deal Optimism",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-notch-highs-203710876.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Update: Palantir Earnings Beat, Tech Stock Rally Lift US Equity Futures Pre-Bell",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-earnings-beat-tech-stock-125626524.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "US Equity Markets End Higher as Tech Stocks Rise, Crude Oil Falls on Hormuz Reopening Talks",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-200358712.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Stocks Rise Pre-Bell Ahead of Latest Round of Earnings; Investors Gauge Uncertainty Over Potential US-Iran Deal",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-ahead-115802769.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Palantir Technologies Earnings Buoy Wall Street Pre-Bell; Asia Mixed, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-earnings-buoy-wall-111803639.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Palantir Earnings Beat, Tech Stock Rally Lift US Equity Futures Pre-Bell",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-earnings-beat-tech-stock-115646233.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Amid Strait of Hormuz Re-Opening Hopes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131439491.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Equities Rally Intraday Amid Upbeat Earnings, Hormuz Reopening Hopes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rally-intraday-amid-upbeat-181005089.html"
-    },
-    {
-      "date": "2026-08-04",
-      "title": "Correction: US Equity Markets End Higher Monday as Crude Oil Falls on US-Iran's New Round of Talks",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/correction-us-equity-markets-end-124427376.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Update: US Equity Indexes Mixed as SpaceX Hits Nasdaq, Deal Reportedly Reached on Proposed Hormuz Route",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-spacex-181248189.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Update: US Equity Indexes Mixed as Mega-Cap Communication Services, Tech Names Weigh, Strait of Hormuz Safe Route Emerges",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-mega-205616262.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Update: US Equity Indexes Mixed as Communication Services Sector Hits Nasdaq, Proposed Hormuz Route Reportedly Agreed",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-communication-195644907.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Update: US Equity Indexes Mixed Amid Reports Iran, Oman Reach Hormuz Route Agreement",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/us-equity-indexes-mixed-amid-165946403.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Update: Potential Strait of Hormuz Deal Buoys US Equity Futures Pre-Bell",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/potential-strait-hormuz-deal-buoys-124948656.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Update: Equity Markets Mixed Intraday as US Seen Nearing Hormuz Deal",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-mixed-intraday-us-175651090.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Stocks Rise Pre-Bell Amid Growing Hopes for Hormuz Deal; Traders Await More Corporate Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-amid-121558765.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "US Equity Markets Mixed as SpaceX, AMD Shares Drop; Iran Announces Hormuz Plan",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-spacex-201632305.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Update: Dow Hits New High, S&P 500 Retreats as Traders Await Hormuz Deal",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-hits-high-p-500-203846437.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Potential Strait of Hormuz Deal Buoys US Equity Futures Pre-Bell",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/potential-strait-hormuz-deal-buoys-115830868.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Persian Gulf Outlook, Tech Strength Hoist Wall Street Pre-Bell; Asia Up, Europe Flat",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/persian-gulf-outlook-tech-strength-110805752.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Exchange-Traded Funds, US Equities Mixed After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-171710006.html"
-    },
-    {
-      "date": "2026-08-05",
-      "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Amid Corporate Earnings, Hormuz Reopening Hopes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-131015495.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Hedge funds forced out of tech stocks may leave the market at the mercy of retail traders",
-      "publisher": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/hedge-funds-forced-out-of-tech-stocks-may-leave-the-market-at-the-mercy-of-retail-traders-bfb0a867"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Update: US Equity Indexes Mixed as Technology, Energy Help Blunt Broad-Based Declines",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-technology-195530717.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Update: US Equity Indexes Mixed as Chipmakers Help Lift Technology While Crude Oil Jumps With Treasury Yields",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-chipmakers-175735868.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Update: US Equity Indexes Fall as Treasury Yields Jump With Crude Oil Ahead of Nonfarm Payrolls, Deal to Reopen Strait of Hormuz",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-treasury-213139298.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Update: US Equity Futures Mixed Pre-Bell as Iran, Oman Near Agreement on Strait of Hormuz Passage",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-125944159.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "US Equity Markets End Lower After Crude Oil Prices, Government Bond Yields Rise Again",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-201203929.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "US Equity Indexes Decline, Crude Oil Rises in Midday Trading",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/us-equity-indexes-decline-crude-164821357.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Tech Caution Undercuts Wall Street Pre-Bell; Asia Mixed, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tech-caution-undercuts-wall-street-111528579.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Stocks Mostly Up Pre-Bell as Investors Weigh Potential Iran-Oman Hormuz Deal, Await More Earnings",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-mostly-pre-bell-investors-115244977.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Thursday Amid Corporate Earnings Deluge",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132120169.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Exchange-Traded Funds Decline as US Equities Fall After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-decline-us-171051088.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Equities Fall Intraday Amid Report on Restrictive Hormuz Draft Plan",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-amid-report-181639411.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "Correction: S&P 500 Posts Weekly Gain Amid AI Monetization Optimism",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/correction-p-500-posts-weekly-135622152.html"
-    },
-    {
-      "date": "2026-08-06",
-      "title": "US Equity Futures Mixed Pre-Bell As Iran, Oman Near Agreement on Strait of Hormuz Passage",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-120026996.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Update: S&P 500 Hits Record High as Jobs Report Eases Rate Hike Bets",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-hits-record-high-204131701.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Update: US Equity Indexes Rise as Bets Favoring Fed Pause Rise After Nonfarm Payrolls Unexpectedly Decline",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-bets-201825048.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Update: US Equity Indexes Rise Amid Growing Expectations Fed to Extend Pause After Weak Nonfarm Payrolls",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-191750344.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Update: US Equity Indexes Advance as Fed Policy-Pause Bets Rise Amid Unexpected Decline in Nonfarm Payrolls",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-advance-fed-171728340.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Update: US Equity Indexes Rise as Fed Pause Odds Jump Amid Surprise Drop in Nonfarm Payrolls",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-rise-fed-162155460.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Update: US Equity Futures Rise Pre-Bell as Traders Assess Jobs Report, Monitor Middle East Developments",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-125656298.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Update: Equities Rise Intraday as Jobs Report Tempers Rate Hike Bets",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-jobs-report-173818888.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "S&P 500 Posts Weekly Gain as Tech Giants Surge",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-205341016.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "US Equity Indexes Rise This Week as Technology Mega-Caps Advance, Hormuz Reopening Deal in Works",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-202151681.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "US Equity Futures Rise Pre-Bell as Traders Await Jobs Report, Monitor Middle East Developments",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-115512326.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Stocks Rise Pre-Bell Ahead of Key Jobs Report; Investors Assess Iran's Hormuz Draft Plan",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-ahead-120634322.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Jobs Report, Persian Gulf Views Lift Wall Street Pre-Bell; Asia Mixed, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/jobs-report-persian-gulf-views-111452033.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Friday Amid Strong Tech Results",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131928036.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "Exchange-Traded Funds Rise as US Equities Advance After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-rise-us-172415907.html"
-    },
-    {
-      "date": "2026-08-07",
-      "title": "US Equity Markets End Higher After Jobs Data Lifts Odd for Rate Pause",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-202006098.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Update: US Equity Indexes Fall Amid Higher Crude Oil Prices, Treasury Yields",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-195107889.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Update: US Equity Futures Mostly Flat Pre-Bell Amid Lack of Progress in Middle East Peace Negotiations",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-flat-125721912.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Update: Equities Fall, Oil Rises Intraday Amid Hormuz Reopening Uncertainty",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-oil-rises-intraday-175056532.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "US Equity Markets End Lower After Crude Oil Prices Rise Following US-Iran Disagreements",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-202021991.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "US Equity Investors to Focus on Inflation, Iran Geopolitics, Quarterly Earnings This Week",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-investors-focus-inflation-104705177.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Exchange-Traded Funds, US Equities Lower After Midday",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-172211482.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Stocks Mostly Up Pre-Bell as Traders Assess Middle East Developments, Await Key Inflation Data",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-mostly-pre-bell-traders-114357539.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Monday Amid Rising Oil Prices",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-equity-131805100.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Earnings Season, Persian Gulf Lull, Lift Wall Street Pre-Bell; Asia, Europe Up",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-season-persian-gulf-lull-111543856.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Update: US Equity Indexes Mixed Amid Higher Crude Prices",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-163846408.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "US Equity Futures Mostly Flat Pre-Bell Amid Lack of Progress in Middle East Peace Negotiations",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-flat-115753205.html"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "Update: US Equity Indexes Mixed as Crude Oil, Treasury Yields Jump Amid Worsening Iran Geopolitics",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-crude-174655262.html"
-    }
-  ],
-  "news_source_symbol": "^SPX",
-  "news_source_tab": "all",
-  "news_raw_count": 200,
-  "news_kept_count": 200
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
