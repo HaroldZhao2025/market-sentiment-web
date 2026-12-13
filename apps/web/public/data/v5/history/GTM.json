@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "GTM",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-09T02:07:55.551390+00:00",
+  "updated_at_utc": "2026-12-13T23:35:44.012635+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1258,7 +1258,11 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "price": [
     62.90999984741211,
@@ -2513,7 +2517,11 @@
     3.174999952316284,
     3.240000009536743,
     3.240000009536743,
-    3.194999933242798
+    3.194999933242798,
+    3.259999990463257,
+    3.240000009536743,
+    2.859999895095825,
+    2.6700000762939453
   ],
   "sentiment": [
     null,
@@ -3762,13 +3770,17 @@
     0.817082,
     -0.283887,
     0.884496,
-    null,
+    0.89848,
     null,
     0.143595,
     0.84858,
     0.893957,
     0.923894,
-    0.907727
+    0.907727,
+    0.912364,
+    0.545805,
+    0.668876,
+    0.924192
   ],
   "sentiment_observed": [
     false,
@@ -5017,12 +5029,18 @@
     true,
     true,
     true,
+    true,
     false,
-    false,
+    true,
+    true,
+    true,
+    true,
     true,
     true,
     true,
     true,
     true
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
