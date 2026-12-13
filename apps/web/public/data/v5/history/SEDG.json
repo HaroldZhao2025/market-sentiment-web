@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "SEDG",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-08T05:33:40.418062+00:00",
+  "updated_at_utc": "2026-12-13T08:55:41.401927+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1259,7 +1259,11 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "price": [
     330.55999755859375,
@@ -2515,7 +2519,11 @@
     21.520000457763672,
     21.299999237060547,
     21.15999984741211,
-    21.3799991607666
+    21.3799991607666,
+    20.15999984741211,
+    20.09000015258789,
+    19.260000228881836,
+    19.06999969482422
   ],
   "sentiment": [
     null,
@@ -3027,7 +3035,7 @@
     null,
     null,
     null,
-    null,
+    0.455922,
     null,
     null,
     null,
@@ -3100,7 +3108,7 @@
     null,
     null,
     0.600912,
-    null,
+    0.243058,
     null,
     null,
     null,
@@ -3638,7 +3646,7 @@
     null,
     -0.531698,
     null,
-    null,
+    -0.365424,
     0.918988,
     null,
     null,
@@ -3764,14 +3772,18 @@
     0.280662,
     0.864956,
     0.36621,
-    null,
+    0.163801,
     0.032713,
     null,
     null,
     0.43763,
     0.45422,
     0.308782,
-    null
+    null,
+    null,
+    0.86988,
+    null,
+    0.736844
   ],
   "sentiment_observed": [
     false,
@@ -4283,7 +4295,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -4356,7 +4368,7 @@
     false,
     false,
     true,
-    false,
+    true,
     false,
     false,
     false,
@@ -4894,7 +4906,7 @@
     false,
     true,
     false,
-    false,
+    true,
     true,
     false,
     false,
@@ -5020,13 +5032,19 @@
     true,
     true,
     true,
-    false,
     true,
+    true,
     false,
     false,
+    true,
     true,
     true,
+    false,
+    false,
     true,
-    false
-  ]
+    false,
+    true
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

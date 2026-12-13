@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "ZYME",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-07T15:44:45.757942+00:00",
+  "updated_at_utc": "2026-12-13T07:58:10.704013+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,11 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "price": [
     18.25,
@@ -2517,7 +2521,11 @@
     29.329999923706055,
     29.200000762939453,
     29.549999237060547,
-    29.045000076293945
+    28.989999771118164,
+    27.719999313354492,
+    27.940000534057617,
+    25.690000534057617,
+    25.829999923706055
   ],
   "sentiment": [
     null,
@@ -3390,7 +3398,7 @@
     null,
     null,
     null,
-    null,
+    0.895257,
     null,
     -0.201966,
     null,
@@ -3774,6 +3782,10 @@
     0.512189,
     null,
     0.914349,
+    null,
+    null,
+    0.922899,
+    null,
     null
   ],
   "sentiment_observed": [
@@ -4647,7 +4659,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     true,
     false,
@@ -5026,11 +5038,17 @@
     true,
     true,
     false,
+    true,
     true,
     true,
+    false,
     true,
     false,
+    false,
     true,
+    false,
     false
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
