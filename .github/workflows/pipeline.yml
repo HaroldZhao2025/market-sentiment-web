@@ -712,6 +712,11 @@ jobs:
                       if record_is_current(current) and current.get("source_fingerprint") == fingerprint:
                           unchanged += 1
                           continue
+                      if record_is_current(current) and int(current.get("n_total", 0) or 0) > len(dedup):
+                          # A partial/missing source refresh cannot erase validated evidence.
+                          print(f"::warning::Retaining prior scored evidence for {ticker} {day}")
+                          unchanged += 1
+                          continue
                       if not dedup:
                           if migration and not record_is_current(current) and int(current.get("n_total", 0) or 0) > 0:
                               raise RuntimeError(
@@ -1145,6 +1150,8 @@ jobs:
               den: dict[str, int] = defaultdict(int)
               source_days: dict[str, list[str]] = defaultdict(list)
               for day, score, n in observations:
+                  if day < trading_days[0]:
+                      continue
                   i = bisect.bisect_left(trading_days, day)
                   if i >= len(trading_days):
                       continue
@@ -1483,6 +1490,14 @@ jobs:
                       }
                   )
 
+              from market_sentiment.history_stability import preserve_spx_rows, HISTORY_POLICY, REVISION_DAYS
+              revised_daily = daily_out
+              baseline_path = data_root / "derived" / "spx_published_history.json"
+              if baseline_path.exists():
+                  prior = json.loads(baseline_path.read_text(encoding="utf-8"))
+                  if not isinstance(prior.get("daily"), list) or not prior["daily"]:
+                      raise RuntimeError("Invalid retained SPX history")
+                  daily_out = preserve_spx_rows(prior["daily"], revised_daily, datetime.now(timezone.utc).date())
               latest = daily_out[-1]
               asof = latest["date"]
               sentiment_asof = next((row["date"] for row in reversed(daily_out)
@@ -1541,7 +1556,8 @@ jobs:
                       "index_day": "current-market-cap snapshot weights, renormalized only across tickers with an observed sentiment that day",
                       "no_news": "missing; never inserted as zero",
                       "weighting_note": (
-                          "Historical rows use the current market-cap snapshot as a cross-sectional weighting convention. "
+                          "Closed published rows preserve their original sentiment and coverage vintage; "
+                          "recent and revised rows use current-market-cap snapshot weights. "
                           "This is not a point-in-time historical constituent-weight series."
                       ),
                   },
@@ -1562,7 +1578,12 @@ jobs:
 
               spx_dir = public_root / "SPX"
               spx_dir.mkdir(parents=True, exist_ok=True)
+              index_out["history_policy"] = HISTORY_POLICY
+              index_out["revision_window_calendar_days"] = REVISION_DAYS
               atomic_json(spx_dir / "sp500_index.json", index_out)
+              atomic_json(spx_dir / "sp500_index_revised.json", {**index_out, "daily": revised_daily,
+                          "history_policy": "current-input-recomputation"})
+              atomic_json(baseline_path, index_out)
               atomic_json(spx_dir / "sp500_heatmap.json", heat_out)
               return {
                   "latest_date": asof,
@@ -1807,6 +1828,8 @@ jobs:
               num: dict[str, float] = defaultdict(float)
               den: dict[str, int] = defaultdict(int)
               for d, s, n in obs:
+                  if not trading_days or d < trading_days[0]:
+                      continue
                   i = bisect.bisect_left(trading_days, d)
                   if i >= len(trading_days):
                       continue
@@ -2075,6 +2098,26 @@ jobs:
           PY
           fi
 
+      - name: Bootstrap published SPX history
+        shell: bash
+        run: |
+          set -euo pipefail
+          target=data/derived/spx_published_history.json
+          if [ ! -s "$target" ]; then
+            mkdir -p data/derived
+            curl --fail --location --retry 3 --max-time 60 \
+              "https://haroldzhao2025.github.io/market-sentiment-web/data/SPX/sp500_index.json" \
+              -o "${RUNNER_TEMP}/spx-published.json"
+            python - "${RUNNER_TEMP}/spx-published.json" "$target" <<'PY'
+          import json, sys
+          from pathlib import Path
+          obj = json.loads(Path(sys.argv[1]).read_text())
+          if obj.get("schema_version") != 3 or obj.get("price_symbol") != "^GSPC" or len(obj.get("daily", [])) < 20:
+              raise SystemExit("Cannot bootstrap a valid published SPX history")
+          Path(sys.argv[2]).write_text(json.dumps(obj, ensure_ascii=False, allow_nan=False))
+          PY
+          fi
+
       - name: Refresh raw Yahoo/Finnhub news and market prices
         env:
           FINNHUB_TOKENS: ${{ secrets.FINNHUB_TOKENS }}
@@ -2258,14 +2301,14 @@ jobs:
 
           if close is None or float(close) <= 1000:
               raise SystemExit(f"Homepage SPX close invalid: {latest}")
-          if sentiment is None:
-              raise SystemExit(f"Homepage cap-weighted sentiment missing: {latest}")
+          if sentiment is None and int(latest.get("sentiment_observed_tickers") or 0) != 0:
+              raise SystemExit(f"Homepage cap-weighted sentiment inconsistent: {latest}")
 
           print(
               "HOMEPAGE SPX CONTRACT OK | "
               f"date={latest.get('date')} "
               f"close={float(close):.2f} "
-              f"cap_weighted={float(sentiment):.6f}"
+              f"cap_weighted={sentiment}"
           )
           PY
 
@@ -2351,12 +2394,13 @@ jobs:
             echo "No validated source/data changes to persist."
           else
             git commit -m "chore: refresh validated market data and stable web dependencies [skip ci]"
-            if git pull --rebase origin main && git push origin HEAD:main; then
-              echo "Persisted validated data/source upgrades to main."
-            else
-              git rebase --abort >/dev/null 2>&1 || true
-              echo "::warning::Validated site will still deploy, but persistence push lost a race with main."
+            # The static build leaves tracked generated files modified. Push first;
+            # rebase with autostash only on a genuine concurrent-update race.
+            if ! git push origin HEAD:main; then
+              git -c rebase.autoStash=true pull --rebase origin main
+              git push origin HEAD:main
             fi
+            echo "Persisted validated data/source upgrades to main."
           fi
 
       - name: Publish run summary
@@ -2400,6 +2444,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -2407,3 +2452,6 @@ jobs:
       - name: Deploy validated site
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 1800000
+          reporting_interval: 10000

@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "src/market_sentiment/v5_universe.py"
+      - "src/market_sentiment/event_archive.py"
+      - "src/market_sentiment/cli/build_v6_market*.py"
       - ".github/workflows/extended-intelligence.yml"
   workflow_dispatch: {}
   schedule:
@@ -90,6 +92,14 @@ jobs:
               raise SystemExit("No earnings artifacts")
           if not (root / "event_instances.json").is_file():
               raise SystemExit("No event instances")
+          from market_sentiment.event_archive import read_object, read_shards
+          manifest = read_object(root / "event_archive/manifest.json")
+          read_shards(root / "event_archive", manifest["article_shards"], manifest["article_count"])
+          read_shards(root / "event_archive", manifest["instance_shards"], manifest["event_instance_count"])
+          oversized = [str(p) for base in (root, Path("data/v5")) for p in base.rglob("*")
+                       if p.is_file() and p.stat().st_size >= 95 * 1024 * 1024]
+          if oversized:
+              raise SystemExit(f"Generated files exceed safe Git size: {oversized}")
 
           print(
               f"FREE PUBLIC DATA OK | companies={len(rows)} sp500={sp500} midcap={midcap} smallcap={smallcap} "
@@ -103,6 +113,8 @@ jobs:
           git add -f data/v5 apps/web/public/data/v5
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh free public company intelligence [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            if ! git push origin HEAD:main; then
+              git -c rebase.autoStash=true pull --rebase origin main
+              git push origin HEAD:main
+            fi
           fi

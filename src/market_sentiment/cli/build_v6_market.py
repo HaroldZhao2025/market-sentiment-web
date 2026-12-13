@@ -10,9 +10,10 @@ import yfinance as yf
 
 from market_sentiment.cli.build_v5_market import atomic_json, close_series, finite, load_json
 from market_sentiment.edgar import fetch_earnings_evidence
+from market_sentiment.event_archive import load_article_archive, persist_event_archive
 from market_sentiment.v5_earnings import build_free_earnings_intelligence
 from market_sentiment.v5_events import article_events, merge_event_store
-from market_sentiment.v5_news import collect_company_news
+from market_sentiment.v5_news import collect_company_news, deduplicate_news
 from market_sentiment.v5_universe import build_extended_universe
 from market_sentiment.v6_events import build_event_store_v3
 from market_sentiment.v6_news import ReusableNewsScorer
@@ -196,11 +197,14 @@ def main() -> None:
             max_items=args.news_max_items,
             company_name=company_name,
         )
+        old = load_json(news_dir / f"{ticker}.json", {})
+        old = old if isinstance(old, dict) else {}
+        old_articles = object_rows(old.get("articles"))
+        # This workflow's short refresh must not replace the deep company archive.
+        news = deduplicate_news([*old_articles, *news])
         if scorer is not None and news:
             news = scorer.score(news)
         elif news:
-            old = load_json(news_dir / f"{ticker}.json", {})
-            old_articles = object_rows(old.get("articles") if isinstance(old, dict) else None)
             old_scores = {str(row.get("title_key")): row.get("s") for row in old_articles if row.get("title_key")}
             for row in news:
                 if row.get("title_key") in old_scores:
@@ -210,7 +214,8 @@ def main() -> None:
         atomic_json(
             news_dir / f"{ticker}.json",
             {
-                "schema_version": 5,
+                **old,
+                "schema_version": max(5, int(old.get("schema_version") or 5)),
                 "symbol": ticker,
                 "source_policy": "free_public_only",
                 "updated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -283,12 +288,10 @@ def main() -> None:
         atomic_json(earnings_path, artifact)
         company_by_ticker[ticker]["earnings_available"] = True
 
-    existing_events = load_json(state_root / "events.json", load_json(v5_public / "events.json", {}))
-    article_store = merge_event_store(existing_events if isinstance(existing_events, dict) else {}, new_events)
+    existing_events = load_article_archive(v5_public, state_root)
+    article_store = merge_event_store(existing_events, new_events)
     event_store_v3 = build_event_store_v3(article_store, window_days=2)
-    atomic_json(state_root / "events.json", article_store)
-    atomic_json(v5_public / "events.json", article_store)
-    atomic_json(v5_public / "event_instances.json", event_store_v3)
+    persist_event_archive(v5_public, state_root, article_store, event_store_v3)
 
     structured_call_companies = 0
     earnings_artifact_count = 0

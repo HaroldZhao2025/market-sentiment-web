@@ -10,12 +10,13 @@ export const metadata = { title: "Events" };
 type EventArticle = { date?: string; title?: string; url?: string; source?: string; sentiment?: number | null };
 type EventInstance = { event_instance_id?: string; symbol?: string; name?: string; sector?: string; theme?: string; start_date?: string; end_date?: string; article_count?: number; source_count?: number; sentiment_mean?: number | null; sentiment_disagreement?: number | null; articles?: EventArticle[] };
 
-function loadPersistentEvents(): EventInstance[] {
+function loadPersistentEvents(): { instances: EventInstance[]; total: number } {
   try {
     const file = path.join(process.cwd(), "public", "data", "v5", "event_instances.json");
     const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
-    return Array.isArray(parsed?.event_instances) ? parsed.event_instances : [];
-  } catch { return []; }
+    const instances = Array.isArray(parsed?.event_instances) ? parsed.event_instances : [];
+    return { instances, total: Number(parsed?.total_event_instance_count ?? instances.length) };
+  } catch { return { instances: [], total: 0 }; }
 }
 function tone(value: number | null | undefined) {
   if (value == null) return "text-neutral-500";
@@ -23,14 +24,15 @@ function tone(value: number | null | undefined) {
 }
 
 export default function EventsPage() {
-  const instances = loadPersistentEvents().slice().sort((a, b) => String(b.end_date || b.start_date || "").localeCompare(String(a.end_date || a.start_date || "")));
+  const stored = loadPersistentEvents();
+  const instances = stored.instances.slice().sort((a, b) => String(b.end_date || b.start_date || "").localeCompare(String(a.end_date || a.start_date || "")));
   const fallback = buildEventMemory();
   const recent = instances.slice(0, 120);
   const companies = new Set(recent.map((item) => item.symbol).filter(Boolean)).size;
   const themes = new Set(recent.map((item) => item.theme).filter(Boolean)).size;
 
   return <main className="space-y-8">
-    <section><div className="eyebrow">Company events</div><h1 className="page-title mt-2">Event Stream</h1><p className="mt-3 max-w-2xl text-sm leading-6 text-neutral-400">Related headlines are grouped into company-level event instances, newest first.</p><div className="mt-4 flex flex-wrap gap-2"><span className="pill">{instances.length.toLocaleString("en-US")} stored events</span><span className="pill">{companies} companies in view</span><span className="pill">{themes} themes</span></div></section>
+    <section><div className="eyebrow">Company events</div><h1 className="page-title mt-2">Event Stream</h1><p className="mt-3 max-w-2xl text-sm leading-6 text-neutral-400">Related headlines are grouped into company-level event instances, newest first.</p><div className="mt-4 flex flex-wrap gap-2"><span className="pill">{stored.total.toLocaleString("en-US")} stored events</span><span className="pill">{companies} companies in view</span><span className="pill">{themes} themes</span></div></section>
 
     {recent.length ? <section className="grid gap-3 lg:grid-cols-2">{recent.map((event, index) => {
       const symbol = String(event.symbol || "");

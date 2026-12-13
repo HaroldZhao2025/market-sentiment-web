@@ -8,6 +8,8 @@ on:
       - ".github/company-data-fulfillment-trigger"
       - "src/market_sentiment/news_*.py"
       - "src/market_sentiment/cli/fulfill_company_data*.py"
+      - "src/market_sentiment/cli/build_multi_index_sentiment.py"
+      - "src/market_sentiment/history_stability.py"
       - "tests/test_news_*.py"
   workflow_dispatch:
     inputs:
@@ -98,8 +100,15 @@ jobs:
             --history-period 5y \
             --workers 16 \
             --score-cache "${RUNNER_TEMP}/company-data-cache/headline_scores.json.gz"
+          # Restore the pre-Dec-12 publication once, then use the retained vintage.
+          baseline_args=()
+          if ! python -c 'import json; from pathlib import Path; p=Path("apps/web/public/data/v5/index_sentiment.json"); assert p.is_file() and json.loads(p.read_text()).get("history_policy") == "published-vintage-v1"'; then
+            git fetch --no-tags --depth=1 origin b0259a99fbbd47d3a5040b4b115ec4c37a1113f1
+            git show b0259a99fbbd47d3a5040b4b115ec4c37a1113f1:apps/web/public/data/v5/index_sentiment.json > "${RUNNER_TEMP}/pre-regression-index.json"
+            baseline_args=(--baseline "${RUNNER_TEMP}/pre-regression-index.json")
+          fi
           python -m market_sentiment.cli.build_multi_index_sentiment \
-            --public-root apps/web/public
+            --public-root apps/web/public "${baseline_args[@]}"
 
       - name: Validate company data coverage artifact
         run: |
@@ -144,11 +153,14 @@ jobs:
             apps/web/public/data/v5/company_data_coverage.json \
             apps/web/public/data/v5/company_data_fulfillment_attempts.json \
             apps/web/public/data/v5/index_sentiment.json \
+            apps/web/public/data/v5/index_sentiment_revised.json \
             apps/web/public/data/v5/universe.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: fulfill company news and history [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            if ! git push origin HEAD:main; then
+              git -c rebase.autoStash=true pull --rebase origin main
+              git push origin HEAD:main
+            fi
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 

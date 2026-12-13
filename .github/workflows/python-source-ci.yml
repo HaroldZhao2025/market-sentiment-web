@@ -22,6 +22,8 @@ jobs:
         with:
           sparse-checkout: |
             src/market_sentiment
+            tests/test_history_stability.py
+            tests/test_event_archive.py
             .github/workflows/extended-intelligence.yml
             .github/workflows/earnings-call-fulfillment.yml
           sparse-checkout-cone-mode: false
@@ -37,6 +39,13 @@ jobs:
 
       - name: Compile market sentiment source
         run: python -m compileall -q src/market_sentiment
+
+      - name: Test history retention and bounded event archives
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m unittest discover -s tests -p 'test_history_stability.py' -v
+          python -m unittest discover -s tests -p 'test_event_archive.py' -v
 
       - name: Validate S&P metadata helpers
         env:

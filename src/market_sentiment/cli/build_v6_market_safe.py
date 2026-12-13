@@ -25,7 +25,7 @@ def _ensure_list_field(path: Path, field: str) -> None:
     payload = _load(path)
     if not isinstance(payload.get(field), list):
         payload[field] = []
-    _write(path, payload)
+        _write(path, payload)
 
 
 def sanitize_artifacts(public_root: Path, state_root: Path) -> None:
