@@ -23,7 +23,7 @@ permissions:
 
 concurrency:
   group: earnings-call-fulfillment
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 env:
   PYTHONPATH: src
@@ -32,6 +32,13 @@ env:
 
 jobs:
   fulfill:
+    # Serialize the entire read/build/persist transaction across data writers.
+    # Outer per-workflow concurrency coalesces duplicate schedules; this shared
+    # job queue prevents a different writer from being displaced while waiting.
+    concurrency:
+      group: market-data-main-writer
+      queue: max
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
