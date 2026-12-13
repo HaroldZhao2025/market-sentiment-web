@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "LADR",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-07T15:45:10.697244+00:00",
+  "updated_at_utc": "2026-12-13T07:14:40.433243+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,11 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "price": [
     11.949999809265137,
@@ -2517,7 +2521,11 @@
     8.59000015258789,
     8.680000305175781,
     8.729999542236328,
-    8.640000343322754
+    8.5600004196167,
+    8.5600004196167,
+    8.670000076293945,
+    8.59000015258789,
+    8.59000015258789
   ],
   "sentiment": [
     null,
@@ -3769,12 +3777,16 @@
     null,
     null,
     0.900367,
-    null,
+    0.870179,
     null,
     null,
     0.885404,
     0.906139,
-    null
+    null,
+    0.911623,
+    0.875175,
+    0.919872,
+    0.877959
   ],
   "sentiment_observed": [
     false,
@@ -5026,11 +5038,17 @@
     false,
     false,
     true,
-    false,
+    true,
     false,
     false,
     true,
     true,
-    false
-  ]
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

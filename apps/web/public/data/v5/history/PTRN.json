@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "PTRN",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-07T15:51:53.564936+00:00",
+  "updated_at_utc": "2026-12-13T07:19:59.200610+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -311,7 +311,11 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "price": [
     15.630000114440918,
@@ -619,7 +623,11 @@
     23.75,
     23.309999465942383,
     22.729999542236328,
-    22.479999542236328
+    22.149999618530273,
+    22.799999237060547,
+    22.229999542236328,
+    21.209999084472656,
+    20.209999084472656
   ],
   "sentiment": [
     null,
@@ -927,7 +935,11 @@
     0.29833,
     -0.323566,
     0.45949,
-    0.013599
+    0.013599,
+    -0.250226,
+    null,
+    null,
+    null
   ],
   "sentiment_observed": [
     false,
@@ -1235,6 +1247,12 @@
     true,
     true,
     true,
-    true
-  ]
+    true,
+    true,
+    false,
+    false,
+    false
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
