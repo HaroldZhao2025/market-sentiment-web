@@ -5,6 +5,7 @@ on:
     paths:
       - "apps/web/**"
       - ".github/workflows/frontend-ci.yml"
+      - "scripts/compact_pages_export.py"
   workflow_dispatch: {}
 
 permissions:
@@ -17,7 +18,7 @@ concurrency:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: apps/web
@@ -27,6 +28,7 @@ jobs:
         with:
           sparse-checkout: |
             apps/web
+            scripts
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
@@ -47,4 +49,14 @@ jobs:
         run: npx tsc --noEmit
 
       - name: Next.js production build
-        run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: "/market-sentiment-web"
+        run: |
+          export NEXT_PUBLIC_DATA_SNAPSHOT="$(git rev-parse HEAD)"
+          npm run build
+      - name: Verify real static export fits Pages capacity
+        run: |
+          set -euo pipefail
+          test -s out/ticker/AAPL/index.html
+          test -s out/earnings/AAPL/index.html
+          python ../../scripts/compact_pages_export.py out --snapshot "$(git rev-parse HEAD)"

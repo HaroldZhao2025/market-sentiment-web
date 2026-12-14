@@ -2368,6 +2368,9 @@ jobs:
           npm install --package-lock-only --no-audit --no-fund
           npm ci --no-audit --no-fund
           rm -rf .next out
+          DATA_SNAPSHOT="$(git rev-parse HEAD)"
+          echo "DATA_SNAPSHOT=$DATA_SNAPSHOT" >> "$GITHUB_ENV"
+          export NEXT_PUBLIC_DATA_SNAPSHOT="$DATA_SNAPSHOT"
           npm run build
           test -s out/index.html
           test -s out/sp500/index.html
@@ -2432,20 +2435,15 @@ jobs:
             cat /tmp/market-final/final-data.log
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Preserve pipeline diagnostics
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: pipeline-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
-          path: /tmp/market-final/*.log
-          retention-days: 7
-          if-no-files-found: warn
-
       - name: Compact static data without changing published values
         shell: bash
         run: |
           set -euo pipefail
-          python scripts/compact_pages_export.py apps/web/out | tee /tmp/pages-export-size.log
+          # v5 data were read from the exact source snapshot; fail rather
+          # than publish a link to a different version of the evidence.
+          git diff --quiet "$DATA_SNAPSHOT" -- apps/web/public/data/v5
+          test -z "$(git ls-files --others --exclude-standard apps/web/public/data/v5)"
+          python scripts/compact_pages_export.py apps/web/out --snapshot "$DATA_SNAPSHOT" | tee /tmp/pages-export-size.log
           {
             echo
             echo "### Pages export size"
@@ -2453,6 +2451,17 @@ jobs:
             cat /tmp/pages-export-size.log
             echo '~~~'
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Preserve pipeline diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            /tmp/market-final/*.log
+            /tmp/pages-export-size.log
+          retention-days: 7
+          if-no-files-found: warn
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
