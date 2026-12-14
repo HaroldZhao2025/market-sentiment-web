@@ -2441,6 +2441,19 @@ jobs:
           retention-days: 7
           if-no-files-found: warn
 
+      - name: Compact static data without changing published values
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/compact_pages_export.py apps/web/out | tee /tmp/pages-export-size.log
+          {
+            echo
+            echo "### Pages export size"
+            echo '~~~'
+            cat /tmp/pages-export-size.log
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
@@ -2461,5 +2474,6 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          timeout: 1800000
+          # Pages enforces a 10-minute backend maximum.
+          timeout: 600000
           reporting_interval: 10000

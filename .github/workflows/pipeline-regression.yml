@@ -9,6 +9,8 @@ on:
       - ".github/workflows/extended-intelligence.yml"
       - ".github/workflows/earnings-call-fulfillment.yml"
       - ".github/workflows/pipeline-regression.yml"
+      - "scripts/compact_pages_export.py"
+      - "tests/test_compact_pages_export.py"
   pull_request:
     paths:
       - ".github/workflows/pipeline.yml"
@@ -16,6 +18,8 @@ on:
       - ".github/workflows/extended-intelligence.yml"
       - ".github/workflows/earnings-call-fulfillment.yml"
       - ".github/workflows/pipeline-regression.yml"
+      - "scripts/compact_pages_export.py"
+      - "tests/test_compact_pages_export.py"
   workflow_dispatch: {}
 
 permissions:
@@ -30,13 +34,18 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
-          sparse-checkout: .github/workflows
+          sparse-checkout: |
+            .github/workflows
+            scripts
+            tests
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - name: Install YAML parser
         run: python -m pip install --disable-pip-version-check "PyYAML==6.0.2"
+      - name: Test lossless Pages export compaction
+        run: python -m unittest discover -s tests -p 'test_compact_pages_export.py' -v
       - name: Production data writer isolation regression
         run: |
           python - <<'PY'
@@ -78,7 +87,8 @@ jobs:
           pipeline = yaml.safe_load((root / "pipeline.yml").read_text())
           assert pipeline["jobs"]["deploy"]["needs"] == "build"
           names = [step.get("name") for step in pipeline["jobs"]["build"]["steps"]]
-          assert names.index("Persist validated data and regular source upgrades") < names.index("Upload validated Pages artifact")
+          assert names.index("Persist validated data and regular source upgrades") < names.index("Compact static data without changing published values") < names.index("Upload validated Pages artifact")
+          assert pipeline["jobs"]["deploy"]["steps"][0]["with"]["timeout"] == 600000
           print("Production data writers share a queued transaction lock, with checkout inside the lock and persistence before publication.")
           PY
       - name: Pipeline regression tests
