@@ -40,6 +40,8 @@ jobs:
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    outputs:
+      data_snapshot: ${{ steps.capacity.outputs.snapshot }}
     steps:
       - name: Checkout latest main
         uses: actions/checkout@v4
@@ -2436,6 +2438,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Compact static data without changing published values
+        id: capacity
         shell: bash
         run: |
           set -euo pipefail
@@ -2444,6 +2447,7 @@ jobs:
           git diff --quiet "$DATA_SNAPSHOT" -- apps/web/public/data/v5
           test -z "$(git ls-files --others --exclude-standard apps/web/public/data/v5)"
           python scripts/compact_pages_export.py apps/web/out --snapshot "$DATA_SNAPSHOT" | tee /tmp/pages-export-size.log
+          echo "snapshot=$DATA_SNAPSHOT" >> "$GITHUB_OUTPUT"
           {
             echo
             echo "### Pages export size"
@@ -2486,3 +2490,21 @@ jobs:
           # Pages enforces a 10-minute backend maximum.
           timeout: 600000
           reporting_interval: 10000
+
+      - name: Checkout exact publication verifier
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.build.outputs.data_snapshot }}
+          fetch-depth: 1
+          sparse-checkout: scripts
+          persist-credentials: false
+
+      - name: Verify actual public site and immutable data
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SNAPSHOT: ${{ needs.build.outputs.data_snapshot }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/verify_pages_publication.py --site "$PAGES_URL" --snapshot "$EXPECTED_SNAPSHOT" | tee /tmp/live-publication.log
+          cat /tmp/live-publication.log >> "$GITHUB_STEP_SUMMARY"

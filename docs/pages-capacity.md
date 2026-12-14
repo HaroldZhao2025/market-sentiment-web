@@ -59,3 +59,11 @@ source evidence is pruned and no incomplete artifact is deployed. This controls
 Pages growth, not Git object history growth or GitHub raw/CDN rate limits.
 Independent database repositories or an object store would require separate
 provisioning and credentials; no such dependencies are introduced here.
+
+## Native post-deployment verification
+
+The deploy job now requires the exact source snapshot in the real public manifest,
+checks seven HTML routes, compares nine representative company artifacts with the
+pinned source, and verifies one actual event archive shard SHA-256. The check
+retries boundedly for CDN propagation; real failures remain visible in Actions.
+No external monitoring service or ChatGPT task is required for these checks.
