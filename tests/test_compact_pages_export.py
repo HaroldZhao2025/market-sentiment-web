@@ -1,4 +1,6 @@
 import hashlib
+import contextlib
+import io
 import json
 from pathlib import Path
 import sys
@@ -38,7 +40,11 @@ class PagesExportTests(unittest.TestCase):
                 path.write_bytes(payload)
             before = {str(p.relative_to(root)) for p in root.rglob("*") if p.is_file()}
             archive_digest = hashlib.sha256(payload).hexdigest()
-            metrics = compact_export(root)
+            report = io.StringIO()
+            with contextlib.redirect_stdout(report):
+                metrics = compact_export(root)
+            self.assertIn("PAGES GROUP | data/v5/event_archive files=2 bytes=", report.getvalue())
+            self.assertIn("PAGES GROUP | data/v5/news files=1 bytes=", report.getvalue())
             after = {str(p.relative_to(root)) for p in root.rglob("*") if p.is_file()}
             self.assertEqual(before, after)
             self.assertEqual(metrics["compacted_files"], 4)

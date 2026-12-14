@@ -1,24 +1,37 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import EarningsIntelligenceClient, { type EarningsArtifact } from "../../earnings/[symbol]/EarningsIntelligenceClient";
+import EarningsIntelligenceClient from "../../earnings/[symbol]/EarningsIntelligenceClient";
 import CompanyNewsArchive from "./CompanyNewsArchive";
-import TickerClientV2, { type NewsItem, type SeriesIn } from "./TickerClientV2";
+import TickerClientV2 from "./TickerClientV2";
+import { loadCompanyDetail, type CompanySources } from "../../../lib/company-detail-data";
 
 type Tab = "news" | "earnings";
 type Props = {
   symbol: string;
-  series: SeriesIn | null;
-  news: NewsItem[];
+  sources: CompanySources;
   newsTotal: number;
-  earnings: EarningsArtifact;
+  calls: number;
+  links: number;
   initialTab?: Tab;
 };
 
-export default function CompanyDetailTabs({ symbol, series, news, newsTotal, earnings, initialTab = "news" }: Props) {
+export default function CompanyDetailTabs({ symbol, sources, newsTotal, calls, links, initialTab = "news" }: Props) {
   const [tab, setTab] = useState<Tab>(initialTab);
-  const calls = Array.isArray(earnings.calls) ? earnings.calls.length : 0;
-  const links = Array.isArray(earnings.call_links) ? earnings.call_links.length : 0;
+  const [detail, setDetail] = useState<Awaited<ReturnType<typeof loadCompanyDetail>> | null>(null);
+  const [error, setError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  const { core, rich, history, earnings } = sources;
+  useEffect(() => {
+    let active = true;
+    setDetail(null);
+    setError(false);
+    loadCompanyDetail(symbol, { core, rich, history, earnings }).then(
+      value => { if (active) setDetail(value); },
+      () => { if (active) setError(true); },
+    );
+    return () => { active = false; };
+  }, [symbol, core, rich, history, earnings, attempt]);
 
   useEffect(() => {
     const sync = () => setTab(window.location.hash === "#earnings" ? "earnings" : "news");
@@ -45,9 +58,11 @@ export default function CompanyDetailTabs({ symbol, series, news, newsTotal, ear
       <div className="text-xs text-neutral-600">News, history and calls in one workspace</div>
     </div>
 
-    {tab === "news" ? <div className="space-y-8">
-      {series ? <TickerClientV2 symbol={symbol} series={series} news={news} newsTotal={newsTotal} /> : <div className="card p-5 text-sm text-neutral-500">Price history is still being fulfilled for this company.</div>}
-      <CompanyNewsArchive news={news} />
-    </div> : <EarningsIntelligenceClient symbol={symbol} data={earnings} />}
+    {error ? <div role="alert" className="card p-5 text-sm text-rose-300">Company data could not be loaded. <button type="button" className="underline" onClick={() => setAttempt(value => value + 1)}>Retry</button></div>
+    : !detail ? <div role="status" className="card p-5 text-sm text-neutral-400">Loading company data…</div>
+    : tab === "news" ? <div className="space-y-8">
+      {detail.series ? <TickerClientV2 symbol={symbol} series={detail.series} news={detail.news} newsTotal={detail.newsTotal} /> : <div className="card p-5 text-sm text-neutral-500">Price history is still being fulfilled for this company.</div>}
+      <CompanyNewsArchive news={detail.news} />
+    </div> : <EarningsIntelligenceClient symbol={symbol} data={detail.earnings} />}
   </div>;
 }

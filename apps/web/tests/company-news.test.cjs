@@ -21,6 +21,9 @@ function loadTs(filename, mocks = {}) {
 }
 const helper = loadTs(path.join(__dirname, '../lib/company-news.ts'));
 const { mergeCompanyNews: merge } = helper;
+const detail = loadTs(path.join(__dirname, '../lib/company-detail-data.ts'), {
+  './company-news': helper, './paths': { loadJson: async () => { throw new Error('Unexpected network call'); } }
+});
 const article = (title, ts = '2026-10-02T12:00:00Z', extra = {}) => ({
   title, ts, url: `https://publisher.example/articles/${encodeURIComponent(title)}`, ...extra,
 });
@@ -156,7 +159,7 @@ async function renderPage(archive, compact) {
     } },
     '../../../components/CompanyVisual': 'CompanyVisual',
     './CompanyDetailTabs': 'CompanyDetailTabs',
-    '../../../lib/company-news': helper,
+    '../../../lib/company-detail-data': detail,
     'react/jsx-runtime': { jsx: element, jsxs: element },
   });
   return page.default({ params: { symbol: 'MSFT' } });
@@ -167,17 +170,49 @@ function flatten(node) {
   return [node, ...flatten(node.props?.children)];
 }
 
-test('production Page passes merged current news and correct total to CompanyDetailTabs', async () => {
+test('production Page passes source references, not duplicate news/history/earnings payloads', async () => {
   const page = await renderPage({ article_count: 360, articles: [article('August archive', '2026-08-17')] },
     { news: [article('October core')] });
   const tabs = flatten(page).find(node => node.type === 'CompanyDetailTabs');
-  assert.deepEqual(tabs.props.news.map(row => row.title), ['October core', 'August archive']);
   assert.equal(tabs.props.newsTotal, 2);
+  assert.deepEqual(tabs.props.sources, { core: true, rich: true, history: false, earnings: 'none' });
+  for (const field of ['news', 'series', 'earnings']) assert.equal(Object.hasOwn(tabs.props, field), false);
+  assert.ok(!JSON.stringify(page).includes('August archive'));
   assert.ok(JSON.stringify(page).includes('Latest article (UTC): '));
   assert.ok(JSON.stringify(page).includes('2026-10-02'));
 });
 
 test('production Page retains available feed when the other is absent', async () => {
   const page = await renderPage(null, { news: [article('Current core')] });
-  assert.equal(flatten(page).find(node => node.type === 'CompanyDetailTabs').props.news[0].title, 'Current core');
+  const tabs = flatten(page).find(node => node.type === 'CompanyDetailTabs');
+  assert.equal(tabs.props.newsTotal, 1);
+  assert.equal(tabs.props.sources.rich, false);
+  assert.equal(tabs.props.sources.core, true);
+});
+
+test('browser loader preserves server merge, historical missingness and earnings data using existing encoded paths', async () => {
+  const core = { news: [article('October core')], dates: ['2026-10-02'], price: [100], S: [0] };
+  const rich = { articles: [article('August archive', '2026-08-17')] };
+  const history = { dates: ['2026-10-01', '2026-10-02'], price: [99,100], S: [0, .3], sentiment_observed: [false, true] };
+  const earnings = { schema_version: 8, symbol: 'GEF B', calls: [{ id: 'example' }] };
+  const fixtures = { 'ticker/GEF%20B.json': core, 'v5/news/GEF%20B.json': rich, 'v5/history/GEF%20B.json': history, 'v5/earnings/GEF%20B.json': earnings };
+  const loaded = await detail.loadCompanyDetail('GEF B', { core: true, rich: true, history: true, earnings: 'current' }, async p => {
+    assert.ok(Object.hasOwn(fixtures, p), p); return fixtures[p];
+  });
+  assert.deepEqual(loaded, detail.resolveCompanyDetail('GEF B', core, rich, history, earnings, null));
+  assert.deepEqual(loaded.news.map(x => x.title), ['October core','August archive']);
+  assert.ok(Number.isNaN(loaded.series.sentiment[0]));
+  assert.equal(loaded.series.sentiment[1], .3);
+  assert.equal(loaded.earnings, earnings);
+});
+test('browser loader distinguishes expected absence and unexpected fetch failures', async () => {
+  const sources = { core: false, rich: false, history: false, earnings: 'none' };
+  const empty = await detail.loadCompanyDetail('AAA', sources, async () => { throw Error('Unexpected request'); });
+  assert.equal(empty.newsTotal, 0);
+  assert.equal(empty.series, null);
+  await assert.rejects(detail.loadCompanyDetail('AAA', {...sources, rich: true}, async () => { throw Error('network error'); }), /network error/);
+  const legacy = await detail.loadCompanyDetail('AAA', {...sources, earnings: 'legacy'}, async p => {
+    assert.equal(p, 'earnings/AAA.json'); return [{title: 'Legacy', url: 'https://example.test'}];
+  });
+  assert.equal(legacy.earnings.filing_fallback[0].title, 'Legacy');
 });

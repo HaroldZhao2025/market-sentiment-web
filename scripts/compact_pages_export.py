@@ -47,6 +47,18 @@ def compact_export(root: Path) -> dict[str, int]:
     print("PAGES EXPORT | " + " ".join(f"{k}={v}" for k, v in metrics.items()))
     for path in sorted(files, key=lambda p: p.stat().st_size, reverse=True)[:10]:
         print(f"PAGES LARGEST | {path.stat().st_size} {path.relative_to(root)}")
+    # Separate immutable API payload from the rendered route overhead so a
+    # capacity failure can be diagnosed without another production attempt.
+    groups: dict[str, dict[str, int]] = {}
+    for path in files:
+        parts = path.relative_to(root).parts
+        depth = 3 if parts[:2] == ("data", "v5") and len(parts) > 3 else 2 if parts[0] == "data" and len(parts) > 2 else 1
+        group = "/".join(parts[:depth]) if len(parts) > 1 else "(root)"
+        record = groups.setdefault(group, {"files": 0, "bytes": 0})
+        record["files"] += 1
+        record["bytes"] += path.stat().st_size
+    for group, stats in sorted(groups.items(), key=lambda item: (-item[1]["bytes"], item[0])):
+        print(f"PAGES GROUP | {group} files={stats['files']} bytes={stats['bytes']}")
     if after > PAGES_LIMIT:
         raise ValueError(f"Pages export exceeds 1 GB: {after} bytes")
     return metrics
