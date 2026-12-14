@@ -89,6 +89,10 @@ jobs:
           names = [step.get("name") for step in pipeline["jobs"]["build"]["steps"]]
           assert names.index("Persist validated data and regular source upgrades") < names.index("Compact static data without changing published values") < names.index("Upload validated Pages artifact")
           assert pipeline["jobs"]["deploy"]["steps"][0]["with"]["timeout"] == 600000
+          build = pipeline["jobs"]["build"]["steps"]
+          pack = next(step for step in build if step.get("name") == "Compact static data without changing published values")
+          assert '--snapshot "$DATA_SNAPSHOT"' in pack["run"]
+          assert names.index("Compact static data without changing published values") < names.index("Preserve pipeline diagnostics")
           print("Production data writers share a queued transaction lock, with checkout inside the lock and persistence before publication.")
           PY
       - name: Pipeline regression tests

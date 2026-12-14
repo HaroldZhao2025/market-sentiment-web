@@ -145,39 +145,85 @@ test('invalid limits are rejected', () => {
   for (const limit of [0, -1, 1.5, NaN]) assert.throws(() => merge(null, null, limit), RangeError);
 });
 
-async function renderPage(archive, compact) {
-  const element = (type, props) => ({ type, props });
-  const page = loadTs(process.env.NEWS_PAGE_SOURCE || path.join(__dirname, '../app/ticker/[symbol]/page.tsx'), {
-    'node:fs/promises': { readFile: async (filename) => {
-      if (filename.endsWith('/v5/universe.json')) return JSON.stringify({ companies: [{ ticker: 'MSFT' }] });
-      if (filename.endsWith('/v5/news/MSFT.json')) return JSON.stringify(archive);
-      if (filename.endsWith('/ticker/MSFT.json')) return JSON.stringify(compact);
-      throw new Error('Fixture file absent');
-    } },
-    '../../../components/CompanyVisual': 'CompanyVisual',
-    './CompanyDetailTabs': 'CompanyDetailTabs',
-    '../../../lib/company-news': helper,
-    'react/jsx-runtime': { jsx: element, jsxs: element },
-  });
-  return page.default({ params: { symbol: 'MSFT' } });
-}
-function flatten(node) {
-  if (Array.isArray(node)) return node.flatMap(flatten);
-  if (!node || typeof node !== 'object') return [];
-  return [node, ...flatten(node.props?.children)];
-}
 
-test('production Page passes merged current news and correct total to CompanyDetailTabs', async () => {
-  const page = await renderPage({ article_count: 360, articles: [article('August archive', '2026-08-17')] },
-    { news: [article('October core')] });
-  const tabs = flatten(page).find(node => node.type === 'CompanyDetailTabs');
-  assert.deepEqual(tabs.props.news.map(row => row.title), ['October core', 'August archive']);
-  assert.equal(tabs.props.newsTotal, 2);
-  assert.ok(JSON.stringify(page).includes('Latest article (UTC): '));
-  assert.ok(JSON.stringify(page).includes('2026-10-02'));
+const workspace = loadTs(path.join(__dirname, '../lib/company-workspace.ts'), {
+  './company-news': helper,
+  './company-data': { fetchCompanyJson: async () => null },
+});
+test('workspace retains merged news, newest date, original score and missing observation semantics', () => {
+  const core = { news: [article('October core')], dates: ['2026-10-01'], close: [10], S: [0.9] };
+  const archive = { article_count: 360, articles: [article('August archive', '2026-08-17', { s: -.3 })] };
+  const history = { dates: ['2026-10-01', '2026-10-02'], close: [10, 11], S: [0.4, 0], sentiment_observed: [false, true] };
+  const earnings = { symbol: 'MSFT', calls: [], earnings_history: [{ reported_eps: 1.2 }] };
+  const result = workspace.assembleCompanyWorkspace(core, archive, history, earnings);
+  assert.deepEqual(result.news.map(row => row.title), ['October core', 'August archive']);
+  assert.equal(result.newsTotal, 2);
+  assert.equal(result.latestArticleAt, '2026-10-02T12:00:00.000Z');
+  assert.equal(result.news[1].s, -.3);
+  assert.ok(Number.isNaN(result.series.sentiment[0]));
+  assert.equal(result.series.sentiment[1], 0);
+  assert.deepEqual(result.earnings, earnings);
+});
+test('missing archive does not suppress available core news', () => {
+  const result = workspace.assembleCompanyWorkspace({ news: [article('Current core')] }, null, null, {});
+  assert.equal(result.news[0].title, 'Current core');
+});
+test('both static routes keep symbol URLs but never read or embed heavyweight payloads', async () => {
+  const element = (type, props) => ({ type, props });
+  for (const [file, mock, component] of [
+    ['../app/ticker/[symbol]/page.tsx', './CompanyWorkspaceClient', 'CompanyWorkspaceClient'],
+    ['../app/earnings/[symbol]/page.tsx', '../../ticker/[symbol]/CompanyWorkspaceClient', 'EarningsWorkspaceClient'],
+  ]) {
+    const reads = [];
+    const page = loadTs(path.join(__dirname, file), {
+      'node:fs/promises': { readFile: async filename => {
+        reads.push(filename);
+        if (filename.endsWith('/v5/universe.json')) return JSON.stringify({ companies: [{ ticker: 'MSFT', name: 'Microsoft' }] });
+        if (filename.endsWith('/_tickers.json')) return '["AAPL"]';
+        throw new Error('Static render must not read full company data');
+      } },
+      [mock]: { [component]: component },
+      'react/jsx-runtime': { jsx: element, jsxs: element },
+    });
+    const rendered = await page.default({ params: { symbol: 'MSFT' } });
+    assert.equal(rendered.type, component);
+    assert.deepEqual(rendered.props, { symbol: 'MSFT', company: { ticker: 'MSFT', name: 'Microsoft' } });
+    assert.ok(reads.every(filename => filename.endsWith('/v5/universe.json')));
+    assert.deepEqual(await page.generateStaticParams(), [{ symbol: 'AAPL' }, { symbol: 'MSFT' }]);
+    assert.ok(reads.every(filename => filename.endsWith('/v5/universe.json') || filename.endsWith('/_tickers.json')));
+  }
 });
 
-test('production Page retains available feed when the other is absent', async () => {
-  const page = await renderPage(null, { news: [article('Current core')] });
-  assert.equal(flatten(page).find(node => node.type === 'CompanyDetailTabs').props.news[0].title, 'Current core');
+const data = loadTs(path.join(__dirname, '../lib/company-data.ts'), { './paths': { dataUrl: p => '/market-sentiment-web/data/' + p } });
+const { gzipSync } = require('node:zlib');
+test('packed browser response decodes exactly and accepts plain transport-decoded JSON', async () => {
+  const raw = JSON.stringify({ score: -0.123456789012345, missing: null, articles: ['Unicode 中', 'escaped "quote"'] });
+  assert.deepEqual(await data.decodePackedJson(new Response(gzipSync(raw))), JSON.parse(raw));
+  assert.deepEqual(await data.decodePackedJson(new Response(raw)), JSON.parse(raw));
+  await assert.rejects(data.decodePackedJson(new Response('<html>error</html>')));
+});
+test('production packed fetch, local plain fallback, and explicit upstream errors', async () => {
+  const originalFetch = global.fetch;
+  const observed = [];
+  try {
+    global.fetch = async url => {
+      observed.push(url);
+      return new Response(gzipSync('{"score":0.25,"missing":null}'));
+    };
+    assert.deepEqual(await data.fetchCompanyJson('v5/news/MSFT.json'), { score: .25, missing: null });
+    assert.deepEqual(observed, ['/market-sentiment-web/data/v5/news/MSFT.json.gz']);
+    observed.length = 0;
+    global.fetch = async url => {
+      observed.push(url);
+      return url.endsWith('.gz') ? new Response(null, { status: 404 }) : new Response('{"articles":[]}');
+    };
+    assert.deepEqual(await data.fetchCompanyJson('v5/news/MSFT.json'), { articles: [] });
+    assert.deepEqual(observed, ['/market-sentiment-web/data/v5/news/MSFT.json.gz', '/market-sentiment-web/data/v5/news/MSFT.json']);
+    global.fetch = async () => new Response(null, { status: 404 });
+    assert.equal(await data.fetchCompanyJson('v5/history/MISSING.json'), null);
+    global.fetch = async () => new Response(null, { status: 503 });
+    await assert.rejects(data.fetchCompanyJson('v5/news/MSFT.json'), /503/);
+  } finally {
+    global.fetch = originalFetch;
+  }
 });
