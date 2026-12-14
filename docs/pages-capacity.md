@@ -33,3 +33,29 @@ The production workflow reports total and per-directory sizes and still fails
 closed above 1 GB. A green CI build is not proof of a successful Pages sync:
 verify production artifact size, deployment and representative live company
 pages, JSON and event shard hashes after merging.
+
+## Automatic storage tiering (schema 5)
+
+Every existing scheduled production build and frontend CI run packs the complete
+company data with deterministic gzip and checks exact decompression. Pages is a
+replaceable delivery cache; the immutable public Git snapshot is the source of truth.
+If the export exceeds the 700 MB operating target, the publisher evicts complete
+duplicate data groups (largest first) only after comparing every exported file
+with its checked-out source byte-for-byte. For the event archive it additionally
+checks every shard's SHA-256 and byte count against the unmodified archive manifest.
+Source files are never deleted by this process.
+
+The agent manifest records remote-only groups and uses immutable JSON URLs when
+a local gzip path has been evicted. The browser fetches local gzip first and
+falls back on 404 to the pinned source URL (cacheable, never moving main);
+HTTP 5xx and corrupt payloads remain explicit errors. The event archive resource
+exposes its canonical immutable manifest URL; resolve shard names relative to
+that URL. A local archive path exists only when all its shards are present.
+Direct clients should discover endpoints from the current agent manifest, not
+assume that a particular legacy Pages data URL will always exist.
+
+The 1 GB hard limit remains a fail-closed guard for essential site assets; no
+source evidence is pruned and no incomplete artifact is deployed. This controls
+Pages growth, not Git object history growth or GitHub raw/CDN rate limits.
+Independent database repositories or an object store would require separate
+provisioning and credentials; no such dependencies are introduced here.
