@@ -26,8 +26,9 @@ jobs:
         uses: actions/checkout@v4
         with:
           sparse-checkout: |
-            apps/web
-          sparse-checkout-cone-mode: true
+            /apps/web/
+            /scripts/compact_pages_export.py
+          sparse-checkout-cone-mode: false
           fetch-depth: 1
 
       - name: Setup Node.js
@@ -48,3 +49,6 @@ jobs:
 
       - name: Next.js production build
         run: npm run build
+
+      - name: Check actual static export against supported Pages budget
+        run: python3 ../../scripts/compact_pages_export.py out

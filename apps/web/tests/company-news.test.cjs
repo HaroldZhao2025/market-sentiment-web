@@ -216,3 +216,19 @@ test('browser loader distinguishes expected absence and unexpected fetch failure
   });
   assert.equal(legacy.earnings.filing_fallback[0].title, 'Legacy');
 });
+
+test('standalone earnings loader preserves legacy score, missingness and current artifact', async () => {
+  const lib = loadTs(path.join(__dirname, '../lib/earnings-data.ts'), {
+    './paths': { loadJson: async () => { throw Error('Unexpected network call'); } },
+  });
+  const current = { schema_version: 8, symbol: 'GEF B', calls: [{ quarter: 'Q3' }] };
+  assert.deepEqual(await lib.loadEarningsData('GEF B', 'current', async p => {
+    assert.equal(p, 'v5/earnings/GEF%20B.json'); return current;
+  }), current);
+  const legacy = await lib.loadEarningsData('AAA', 'legacy', async p => {
+    assert.equal(p, 'earnings/AAA.json'); return [{ title: 'Legacy', S: -.2 }];
+  });
+  assert.equal(legacy.filing_fallback[0].S, -.2);
+  assert.deepEqual((await lib.loadEarningsData('AAA', 'none', async () => { throw Error('unexpected'); })).calls, []);
+  await assert.rejects(lib.loadEarningsData('AAA', 'current', async () => { throw Error('bad JSON'); }), /bad JSON/);
+});

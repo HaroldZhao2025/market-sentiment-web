@@ -71,7 +71,7 @@ export default async function Page({ params }: { params: { symbol: string } }) {
         </div>
       </section>
 
-      <CompanyDetailTabs symbol={symbol} sources={sources} newsTotal={newsTotal} calls={callCount} links={callLinks} />
+      <CompanyDetailTabs key={symbol} symbol={symbol} sources={sources} newsTotal={newsTotal} calls={callCount} links={callLinks} />
     </main>
   );
 }
