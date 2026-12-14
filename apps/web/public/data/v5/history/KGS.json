@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "KGS",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-09T14:04:27.750946+00:00",
+  "updated_at_utc": "2026-12-14T11:30:24.721995+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -870,7 +870,10 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "price": [
     15.699999809265137,
@@ -1737,7 +1740,10 @@
     47.380001068115234,
     47.15999984741211,
     45.13999938964844,
-    45.2400016784668
+    45.2400016784668,
+    46.75,
+    44.29999923706055,
+    43.040000915527344
   ],
   "sentiment": [
     null,
@@ -2350,7 +2356,7 @@
     null,
     null,
     0.71822,
-    null,
+    -0.909421,
     null,
     null,
     null,
@@ -2604,7 +2610,10 @@
     0.677152,
     0.76326,
     0.005902,
-    null
+    0.899989,
+    0.904178,
+    0.55383,
+    0.74744
   ],
   "sentiment_observed": [
     false,
@@ -3217,7 +3226,7 @@
     false,
     false,
     true,
-    false,
+    true,
     false,
     false,
     false,
@@ -3471,6 +3480,11 @@
     true,
     true,
     true,
-    false
-  ]
+    true,
+    true,
+    true,
+    true
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
