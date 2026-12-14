@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "ALMR",
   "earnings_history": [
     {
@@ -21,7 +21,509 @@
       "surprise_pct": 37.43
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-03T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/almr/transcripts/729219-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 36,
+        "scored_turn_count": 36,
+        "overall_sentiment": 0.418911,
+        "prepared_sentiment": 0.324806,
+        "qa_sentiment": 0.43409,
+        "qa_tone_shift": 0.109283,
+        "uncertainty_turn_rate": 0.083333,
+        "forward_looking_turn_rate": 0.416667,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 14,
+            "sentiment": 0.204033
+          },
+          {
+            "topic": "Demand",
+            "mentions": 12,
+            "sentiment": 0.154412
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 5,
+            "sentiment": -0.120151
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": 0.761773
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": -0.466204
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.880067,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Carrie Mendivil",
+          "role": "VP of Investor Relations and Corporate Communications, Alamar Biosciences",
+          "section": "prepared",
+          "sentiment": 0.899781,
+          "word_count": 181,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Yuling Luo",
+          "role": "CEO, Alamar Biosciences",
+          "section": "prepared",
+          "sentiment": 0.776592,
+          "word_count": 1102,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Turning to slide 10.",
+          "role": "Today, we announced a strategic scientific partnership with GSK, another strong validation of our platform by biopharma.",
+          "section": "prepared",
+          "sentiment": -0.004507,
+          "word_count": 1086,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "prepared",
+          "sentiment": -0.927901,
+          "word_count": 899,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 5,
+          "speaker": "Yuling Luo",
+          "role": "CEO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.38752,
+          "word_count": 315,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910951,
+          "word_count": 87,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Dan Brennan",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.548046,
+          "word_count": 124,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.082389,
+          "word_count": 173,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Dan Brennan",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.746954,
+          "word_count": 88,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Yuling Luo",
+          "role": "CEO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.38244,
+          "word_count": 124,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.852127,
+          "word_count": 85,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 12,
+          "speaker": "Yuling Luo",
+          "role": "CEO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": -0.172399,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Thank you.",
+          "role": "Our next question comes from the line of Puneet Souda of Leerink Partners.",
+          "section": "qa",
+          "sentiment": 0.8675,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Puneet Souda",
+          "role": "Analyst, Leerink Partners",
+          "section": "qa",
+          "sentiment": 0.726653,
+          "word_count": 110,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": -0.779983,
+          "word_count": 104,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 16,
+          "speaker": "Puneet Souda",
+          "role": "Analyst, Leerink Partners",
+          "section": "qa",
+          "sentiment": 0.677335,
+          "word_count": 120,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": -0.776112,
+          "word_count": 134,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Yuling Luo",
+          "role": "CEO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": -0.926652,
+          "word_count": 34,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.85763,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Dan Arias",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.778858,
+          "word_count": 87,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Yuling Luo",
+          "role": "CEO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.344092,
+          "word_count": 290,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Dan Arias",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.772322,
+          "word_count": 78,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Yuling Luo",
+          "role": "CEO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.152308,
+          "word_count": 109,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": -0.439939,
+          "word_count": 73,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.88015,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Casey Woodring",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.874521,
+          "word_count": 35,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Yuling Luo",
+          "role": "CEO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.905853,
+          "word_count": 74,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Casey Woodring",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.875092,
+          "word_count": 93,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.886942,
+          "word_count": 66,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.859554,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Avantika Dhabaria",
+          "role": "Analyst, BofA",
+          "section": "qa",
+          "sentiment": 0.779086,
+          "word_count": 34,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": -0.45242,
+          "word_count": 191,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Avantika Dhabaria",
+          "role": "Analyst, BofA",
+          "section": "qa",
+          "sentiment": 0.829179,
+          "word_count": 27,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Justin McAnear",
+          "role": "CFO, Alamar Biosciences",
+          "section": "qa",
+          "sentiment": 0.11813,
+          "word_count": 69,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908655,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 6265,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Alamar Biosciences (ALMR) Q3 2026 Earnings Call Transcript",
@@ -50,13 +552,28 @@
       "ts": "2026-11-04T00:14:02+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "ALMR Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/almr/transcripts/729219-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "ALMR Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/almr/transcripts/663978-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-10T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 1
+  },
+  "updated_at_utc": "2026-12-14T23:01:03.342508+00:00"
 }

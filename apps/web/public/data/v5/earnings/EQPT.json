@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "EQPT",
   "earnings_history": [
     {
@@ -33,13 +33,961 @@
       "surprise_pct": 73.53
     }
   ],
-  "calls": [],
-  "call_links": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-10T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/eqpt/transcripts/732480-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 67,
+        "scored_turn_count": 67,
+        "overall_sentiment": 0.444433,
+        "prepared_sentiment": -0.074255,
+        "qa_sentiment": 0.495452,
+        "qa_tone_shift": 0.569707,
+        "uncertainty_turn_rate": 0.164179,
+        "forward_looking_turn_rate": 0.298507,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 24,
+            "sentiment": 0.16341
+          },
+          {
+            "topic": "Demand",
+            "mentions": 22,
+            "sentiment": 0.229664
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 16,
+            "sentiment": 0.231737
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 12,
+            "sentiment": 0.218704
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 9,
+            "sentiment": 0.498143
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 9,
+            "sentiment": 0.167562
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.889034,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Rhett Butler",
+          "role": "VP of Investor Relations, EquipmentShare",
+          "section": "prepared",
+          "sentiment": 0.90383,
+          "word_count": 228,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "prepared",
+          "sentiment": -0.933884,
+          "word_count": 1246,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Willy Schlacks",
+          "role": "Founder and President, EquipmentShare",
+          "section": "prepared",
+          "sentiment": 0.405116,
+          "word_count": 470,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "David Marquardt",
+          "role": "CFO and CAO, EquipmentShare",
+          "section": "prepared",
+          "sentiment": -0.922262,
+          "word_count": 1079,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 5,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "prepared",
+          "sentiment": -0.787366,
+          "word_count": 121,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911336,
+          "word_count": 99,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Rob Wertheimer",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": 0.513187,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.776252,
+          "word_count": 285,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Rob Wertheimer",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": 0.862752,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.463945,
+          "word_count": 130,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896732,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Jamie Cook",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": -0.06613,
+          "word_count": 101,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.543231,
+          "word_count": 214,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Jamie Cook",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.744823,
+          "word_count": 55,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.758691,
+          "word_count": 141,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89507,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Aaron Kimson",
+          "role": "Analyst, Citizens JMP",
+          "section": "qa",
+          "sentiment": -0.490056,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.60107,
+          "word_count": 95,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Aaron Kimson",
+          "role": "Analyst, Citizens JMP",
+          "section": "qa",
+          "sentiment": 0.839236,
+          "word_count": 108,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.843788,
+          "word_count": 299,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890643,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Sean Wondrack",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.101238,
+          "word_count": 48,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.070914,
+          "word_count": 217,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "David Marquardt",
+          "role": "CFO and CAO, EquipmentShare",
+          "section": "qa",
+          "sentiment": -0.866478,
+          "word_count": 115,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Sean Wondrack",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.859674,
+          "word_count": 44,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": -0.12112,
+          "word_count": 156,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Sean Wondrack",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.736198,
+          "word_count": 43,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.674463,
+          "word_count": 143,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.885396,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Scott Schneeberger",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.437,
+          "word_count": 97,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.761753,
+          "word_count": 142,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Scott Schneeberger",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.874615,
+          "word_count": 77,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.760943,
+          "word_count": 120,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894078,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Kevin Uherek",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.705458,
+          "word_count": 39,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Yes.",
+          "role": "We are able to get the fleet we need, and a lot of that is the strength of the partnerships with OEMs built over the last decade.",
+          "section": "qa",
+          "sentiment": 0.551162,
+          "word_count": 34,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Kevin Uherek",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.744829,
+          "word_count": 46,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 38,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.118306,
+          "word_count": 57,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Kevin Uherek",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.842766,
+          "word_count": 39,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 40,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.508563,
+          "word_count": 125,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888437,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Ken Newman",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": -0.039204,
+          "word_count": 111,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.127632,
+          "word_count": 177,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Ken Newman",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.370306,
+          "word_count": 144,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.883629,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "David Marquardt",
+          "role": "CFO and CAO, EquipmentShare",
+          "section": "qa",
+          "sentiment": -0.863841,
+          "word_count": 75,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 47,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.158013,
+          "word_count": 151,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886289,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Joe Ritchie",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.665059,
+          "word_count": 89,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.803702,
+          "word_count": 295,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Joe Ritchie",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.311672,
+          "word_count": 81,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.087238,
+          "word_count": 70,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.889325,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Seth Weber",
+          "role": "Analyst, BNP",
+          "section": "qa",
+          "sentiment": 0.424804,
+          "word_count": 65,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.721511,
+          "word_count": 227,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Seth Weber",
+          "role": "Analyst, BNP",
+          "section": "qa",
+          "sentiment": 0.83463,
+          "word_count": 57,
+          "topic_hits": [
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "David Marquardt",
+          "role": "CFO and CAO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.230543,
+          "word_count": 77,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 58,
+          "speaker": "Seth Weber",
+          "role": "Analyst, BNP",
+          "section": "qa",
+          "sentiment": -0.069957,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 59,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891474,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 60,
+          "speaker": "Steven Fisher",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.134087,
+          "word_count": 58,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 61,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.536158,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 62,
+          "speaker": "Steven Fisher",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.042809,
+          "word_count": 102,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 63,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": 0.4816,
+          "word_count": 228,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 64,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.918903,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 65,
+          "speaker": "Jabbok Schlacks",
+          "role": "Founder and CEO, EquipmentShare",
+          "section": "qa",
+          "sentiment": -0.528038,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 66,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911454,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8858,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "EQPT Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/eqpt/transcripts/732480-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-10T00:00:00+00:00"
+    },
+    {
+      "title": "EQPT Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/eqpt/transcripts/669122-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-13T00:00:00+00:00"
+    },
+    {
+      "title": "EQPT Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/eqpt/transcripts/563628-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-14T00:00:00+00:00"
+    }
+  ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 1
+  },
+  "updated_at_utc": "2026-12-14T23:01:26.302885+00:00"
 }

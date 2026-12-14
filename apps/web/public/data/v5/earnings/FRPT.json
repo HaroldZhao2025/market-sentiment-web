@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FRPT",
   "earnings_history": [
     {
@@ -153,7 +153,873 @@
       "surprise_pct": 41.38
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-04T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/frpt/transcripts/724991-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 64,
+        "scored_turn_count": 64,
+        "overall_sentiment": 0.418607,
+        "prepared_sentiment": 0.07053,
+        "qa_sentiment": 0.441812,
+        "qa_tone_shift": 0.371281,
+        "uncertainty_turn_rate": 0.09375,
+        "forward_looking_turn_rate": 0.3125,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 22,
+            "sentiment": 0.283204
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 14,
+            "sentiment": 0.236952
+          },
+          {
+            "topic": "Demand",
+            "mentions": 12,
+            "sentiment": 0.182429
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 9,
+            "sentiment": 0.194077
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 6,
+            "sentiment": 0.153549
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 4,
+            "sentiment": -0.321841
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.908964
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.910368,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Rachel Ulsh",
+          "role": "VP of Investor Relations, Freshpet",
+          "section": "prepared",
+          "sentiment": 0.908964,
+          "word_count": 356,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "prepared",
+          "sentiment": -0.616444,
+          "word_count": 1984,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "prepared",
+          "sentiment": -0.920767,
+          "word_count": 1305,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910504,
+          "word_count": 83,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Jon Andersen",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": -0.345139,
+          "word_count": 126,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.384098,
+          "word_count": 342,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891633,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Tom Palmer",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.378092,
+          "word_count": 71,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 9,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.076739,
+          "word_count": 128,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Tom Palmer",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.767621,
+          "word_count": 42,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.354845,
+          "word_count": 183,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.283816,
+          "word_count": 56,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": -0.107631,
+          "word_count": 120,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Tom Palmer",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.394669,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.873648,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Rupesh Parikh",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": -0.76412,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": -0.62581,
+          "word_count": 151,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.550641,
+          "word_count": 173,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Rupesh Parikh",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.061577,
+          "word_count": 32,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.188271,
+          "word_count": 170,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.859288,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Peter Benedict",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.603441,
+          "word_count": 84,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": -0.855391,
+          "word_count": 203,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Peter Benedict",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.709022,
+          "word_count": 91,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.269351,
+          "word_count": 308,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.88847,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Jacob Henry",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.796626,
+          "word_count": 113,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.226816,
+          "word_count": 190,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Jacob Henry",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.814281,
+          "word_count": 46,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.775926,
+          "word_count": 126,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.879108,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Yasmine Deswandhy",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.426469,
+          "word_count": 75,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.464556,
+          "word_count": 255,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": -0.499044,
+          "word_count": 122,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Yasmine Deswandhy",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.472353,
+          "word_count": 72,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 36,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.840172,
+          "word_count": 149,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": -0.677614,
+          "word_count": 183,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.889992,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Edward Lewis",
+          "role": "Analyst, Rothschild & Co Redburn",
+          "section": "qa",
+          "sentiment": 0.571178,
+          "word_count": 60,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.807758,
+          "word_count": 313,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 41,
+          "speaker": "Edward Lewis",
+          "role": "Analyst, Rothschild & Co Redburn",
+          "section": "qa",
+          "sentiment": 0.856844,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.643349,
+          "word_count": 181,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.159775,
+          "word_count": 142,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.879405,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Michael Lavery",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.34613,
+          "word_count": 152,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 46,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": -0.26661,
+          "word_count": 248,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 47,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.34186,
+          "word_count": 402,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 48,
+          "speaker": "Michael Lavery",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.699619,
+          "word_count": 94,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": -0.028879,
+          "word_count": 213,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.885749,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Eric Serotta",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.868801,
+          "word_count": 128,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 52,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.852898,
+          "word_count": 353,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 53,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.542045,
+          "word_count": 106,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Great.",
+          "role": "Just lastly, MVP count sequentially, or MVP percentage of mix sequentially.",
+          "section": "qa",
+          "sentiment": 0.720257,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": -0.770764,
+          "word_count": 47,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Eric Serotta",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.691567,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893427,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 58,
+          "speaker": "Todd Brooks",
+          "role": "Analyst, StoneX",
+          "section": "qa",
+          "sentiment": 0.813335,
+          "word_count": 135,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 59,
+          "speaker": "Nicki Baty",
+          "role": "President and COO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.71903,
+          "word_count": 144,
+          "topic_hits": [
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 60,
+          "speaker": "John O'Connor",
+          "role": "CFO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.443189,
+          "word_count": 106,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 61,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.916147,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 62,
+          "speaker": "Billy Cyr",
+          "role": "CEO, Freshpet",
+          "section": "qa",
+          "sentiment": 0.861349,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 63,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903962,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 10690,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Freshpet Earnings Call Highlights Growth and Margin Gains - TipRanks",
@@ -196,13 +1062,34 @@
       "ts": "2026-11-04T22:17:18+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "FRPT Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/frpt/transcripts/724991-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "title": "FRPT Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/frpt/transcripts/661317-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-05T00:00:00+00:00"
+    },
+    {
+      "title": "FRPT Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/frpt/transcripts/564682-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-14T23:02:52.057534+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FROG",
   "earnings_history": [
     {
@@ -153,13 +153,860 @@
       "surprise_pct": 17.65
     }
   ],
-  "calls": [],
-  "call_links": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/frog/transcripts/726790-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 60,
+        "scored_turn_count": 60,
+        "overall_sentiment": 0.441994,
+        "prepared_sentiment": -0.06983,
+        "qa_sentiment": 0.498863,
+        "qa_tone_shift": 0.568694,
+        "uncertainty_turn_rate": 0.133333,
+        "forward_looking_turn_rate": 0.216667,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 28,
+            "sentiment": 0.148537
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 26,
+            "sentiment": 0.270401
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 12,
+            "sentiment": 0.003358
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 3,
+            "sentiment": -0.270016
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": 0.899909
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.854322
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.877753,
+          "word_count": 16,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Shanti Ariker",
+          "role": "Chief Legal Officer, JFrog",
+          "section": "prepared",
+          "sentiment": 0.922065,
+          "word_count": 388,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 2,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "prepared",
+          "sentiment": -0.830604,
+          "word_count": 279,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "First, addressing our cloud growth.",
+          "role": "We will discuss the ongoing partnership with our customers that are converting over-usage into larger commitments with JFrog SaaS.",
+          "section": "prepared",
+          "sentiment": -0.78062,
+          "word_count": 1304,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Ed Grabscheid",
+          "role": "CFO, JFrog",
+          "section": "prepared",
+          "sentiment": -0.928025,
+          "word_count": 878,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 5,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "prepared",
+          "sentiment": 0.320448,
+          "word_count": 185,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912457,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Sanjit Singh",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.655513,
+          "word_count": 96,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": -0.858236,
+          "word_count": 97,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892131,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Radi Sultan",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.456052,
+          "word_count": 103,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": -0.363435,
+          "word_count": 124,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894421,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Miller Jump",
+          "role": "Analyst, Truist",
+          "section": "qa",
+          "sentiment": 0.343195,
+          "word_count": 104,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Ed Grabscheid",
+          "role": "CFO, JFrog",
+          "section": "qa",
+          "sentiment": -0.214095,
+          "word_count": 145,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893788,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Mike Cikos",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": 0.551458,
+          "word_count": 195,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.041635,
+          "word_count": 216,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894745,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Jason Celino",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.834053,
+          "word_count": 115,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.853653,
+          "word_count": 192,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892435,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Mark Cash",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.453824,
+          "word_count": 92,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.8865,
+          "word_count": 147,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.887448,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Shrenik Kothari",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.616528,
+          "word_count": 132,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.801883,
+          "word_count": 149,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.898224,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Howard Ma",
+          "role": "Analyst, Guggenheim Securities",
+          "section": "qa",
+          "sentiment": -0.095557,
+          "word_count": 115,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Ed Grabscheid",
+          "role": "CFO, JFrog",
+          "section": "qa",
+          "sentiment": 0.141967,
+          "word_count": 148,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 30,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.325548,
+          "word_count": 207,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902408,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "George McGreehan",
+          "role": "Analyst, Bank of America Securities",
+          "section": "qa",
+          "sentiment": 0.329039,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.82783,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "They become more product managers than developers.",
+          "role": "They are managing tens or hundreds of agents and produce more and more.",
+          "section": "qa",
+          "sentiment": 0.721584,
+          "word_count": 120,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890383,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Brian Essex",
+          "role": "Analyst, J.P. Morgan",
+          "section": "qa",
+          "sentiment": -0.338075,
+          "word_count": 136,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": -0.326748,
+          "word_count": 208,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.88751,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Matt Hedberg",
+          "role": "Analyst, RBC",
+          "section": "qa",
+          "sentiment": 0.709926,
+          "word_count": 111,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Ed Grabscheid",
+          "role": "CFO, JFrog",
+          "section": "qa",
+          "sentiment": -0.822577,
+          "word_count": 106,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895155,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Jonathan Ruykhaver",
+          "role": "Analyst, Cantor",
+          "section": "qa",
+          "sentiment": 0.662134,
+          "word_count": 80,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.766892,
+          "word_count": 169,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894421,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Yi Fu Lee",
+          "role": "Analyst, StoneX",
+          "section": "qa",
+          "sentiment": 0.766803,
+          "word_count": 130,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Ed Grabscheid",
+          "role": "CFO, JFrog",
+          "section": "qa",
+          "sentiment": -0.586599,
+          "word_count": 221,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": -0.286027,
+          "word_count": 80,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895356,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Jason Ader",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": 0.668801,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.715164,
+          "word_count": 186,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.669898,
+          "word_count": 107,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 52,
+          "speaker": "Ed Grabscheid",
+          "role": "CFO, JFrog",
+          "section": "qa",
+          "sentiment": 0.078311,
+          "word_count": 135,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895985,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Nick Altmann",
+          "role": "Analyst, BTIG",
+          "section": "qa",
+          "sentiment": 0.787979,
+          "word_count": 148,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 55,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": 0.598848,
+          "word_count": 222,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 56,
+          "speaker": "Ed Grabscheid",
+          "role": "CFO, JFrog",
+          "section": "qa",
+          "sentiment": 0.847741,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905945,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 58,
+          "speaker": "Shlomi Ben Haim",
+          "role": "CEO and Co-Founder, JFrog",
+          "section": "qa",
+          "sentiment": -0.526984,
+          "word_count": 35,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 59,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911375,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8315,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "FROG Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/frog/transcripts/726790-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "FROG Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/frog/transcripts/662641-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "FROG Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/frog/transcripts/556164-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
+    }
+  ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-14T23:03:20.293556+00:00"
 }
