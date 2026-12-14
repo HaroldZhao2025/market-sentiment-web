@@ -102,7 +102,7 @@ jobs:
           assert pack["id"] == "capacity"
           assert 'snapshot=$DATA_SNAPSHOT' in pack["run"]
           deploy = pipeline["jobs"]["deploy"]["steps"]
-          assert deploy[1]["with"]["ref"] == "${{ needs.build.outputs.data_snapshot }}"
+          assert deploy[1]["with"]["ref"] == "$" + "{{ needs.build.outputs.data_snapshot }}"
           assert "verify_pages_publication.py" in deploy[2]["run"]
           print("Production data writers share a queued transaction lock, with checkout inside the lock and persistence before publication.")
           PY
