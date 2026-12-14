@@ -1,6 +1,7 @@
 import gzip
 import hashlib
 import json
+import shutil
 from pathlib import Path
 import sys
 import tempfile
@@ -61,7 +62,7 @@ class PagesExportTests(unittest.TestCase):
             for name in UNCHANGED:
                 self.assertEqual(hashlib.sha256((root / name).read_bytes()).digest(), hashlib.sha256(payload).digest())
             manifest = json.loads((root / "agent-manifest.json").read_bytes())
-            self.assertEqual(manifest["schema_version"], 4)
+            self.assertEqual(manifest["schema_version"], 5)
             self.assertEqual(manifest["company_data_snapshot"], SNAPSHOT)
             for resource in manifest["resources"][:3]:
                 self.assertTrue(resource["path_template"].endswith(".json.gz"))
@@ -78,6 +79,57 @@ class PagesExportTests(unittest.TestCase):
             with patch("compact_pages_export.PAGES_LIMIT", 1024):
                 with self.assertRaisesRegex(ValueError, "Pages export exceeds"):
                     compact_export(root, SNAPSHOT)
+
+    def test_budget_offloads_verified_groups_and_keeps_source(self):
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            root, source = base / "out", base / "public"
+            root.mkdir()
+            payload = self.fixture(root)
+            # Build a real content-addressed event fixture.
+            event = root / "data/v5/event_archive"
+            (event / "articles-hash.json").unlink()
+            digest = hashlib.sha256(payload).hexdigest()
+            name = "articles-" + digest + ".json"
+            (event / name).write_bytes(payload)
+            (event / "manifest.json").write_text(json.dumps({
+                "article_shards": [{"file": name, "sha256": digest, "bytes": len(payload)}],
+                "instance_shards": [],
+            }))
+            shutil.copytree(root, source)
+            # Force all eligible duplicate caches to move, while core data stays.
+            with patch("compact_pages_export.PAGES_TARGET", 1):
+                metrics = compact_export(root, SNAPSHOT, source)
+                again = compact_export(root, SNAPSHOT, source)
+            self.assertEqual(metrics["remote_groups"], 4)
+            self.assertEqual(metrics["offloaded_files"], 5)
+            self.assertEqual(again["offloaded_files"], 0)
+            for name in PACKED:
+                self.assertEqual((source / name).read_bytes(), payload)
+                self.assertFalse((root / (name + ".gz")).exists())
+            manifest = json.loads((root / "agent-manifest.json").read_bytes())
+            for resource in manifest["resources"][:3]:
+                self.assertEqual(resource["storage"], "immutable_source")
+                self.assertNotIn("path_template", resource)
+                self.assertIn(SNAPSHOT, resource["url_template"])
+            event_resource = next(r for r in manifest["resources"] if r["id"] == "event_archive")
+            self.assertEqual(event_resource["storage"], "immutable_source")
+            self.assertNotIn("path", event_resource)
+            self.assertTrue((source / "data/v5/event_archive/manifest.json").is_file())
+            self.assertTrue((root / "data/v5/index_sentiment.json").is_file())
+
+    def test_offload_refuses_missing_or_mismatched_source(self):
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            root, source = base / "out", base / "public"
+            root.mkdir()
+            self.fixture(root)
+            shutil.copytree(root, source)
+            (source / "data/v5/event_archive/articles-hash.json").write_bytes(b"not the source")
+            with patch("compact_pages_export.PAGES_TARGET", 1):
+                with self.assertRaisesRegex(ValueError, "mismatched immutable source"):
+                    compact_export(root, SNAPSHOT, source)
+            self.assertTrue((root / "data/v5/event_archive/articles-hash.json").is_file())
 
     def test_requires_immutable_commit(self):
         with tempfile.TemporaryDirectory() as directory:

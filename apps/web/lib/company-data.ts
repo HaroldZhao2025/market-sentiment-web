@@ -37,11 +37,13 @@ export async function fetchCompanyJson<T = any>(relative: string, signal?: Abort
     if (packed.ok) return decodePackedJson<T>(packed);
     if (packed.status !== 404) throw new Error("Company data request failed: " + packed.status);
   }
-  // Unpacked data is available in dev/CI; older browsers can use the pinned
-  // plain JSON source in production. No moving-main or silent stale fallback.
-  const plainUrl = PACKED.test(relative) && typeof DecompressionStream === "undefined" && RAW_ROOT
-    ? RAW_ROOT + "/data/" + relative : url;
-  const plain = await fetch(plainUrl, options);
+  // A missing local gzip can mean the capacity manager moved its group
+  // to the exact published source snapshot. A pinned URL is immutable and
+  // can use the browser cache; never fall back to a moving branch or mask 5xx.
+  // Without a production snapshot, dev/CI still uses its local plain JSON.
+  const remote = PACKED.test(relative) && !!RAW_ROOT;
+  const plainUrl = remote ? RAW_ROOT + "/data/" + relative : url;
+  const plain = await fetch(plainUrl, remote ? { signal, cache: "force-cache" } : options);
   if (plain.status === 404) return null;
   if (!plain.ok) throw new Error("Company data request failed: " + plain.status);
   return await plain.json() as T;

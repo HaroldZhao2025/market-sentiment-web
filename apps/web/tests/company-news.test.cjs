@@ -227,3 +227,33 @@ test('production packed fetch, local plain fallback, and explicit upstream error
     global.fetch = originalFetch;
   }
 });
+
+test('production capacity offload falls back only to pinned immutable source and caches it', async () => {
+  const oldFetch = global.fetch;
+  const oldSnapshot = process.env.NEXT_PUBLIC_DATA_SNAPSHOT;
+  const snapshot = 'b'.repeat(40);
+  const calls = [];
+  try {
+    process.env.NEXT_PUBLIC_DATA_SNAPSHOT = snapshot;
+    const pinned = loadTs(path.join(__dirname, '../lib/company-data.ts'), { './paths': { dataUrl: p => '/market-sentiment-web/data/' + p } });
+    global.fetch = async (url, options) => {
+      calls.push([url, options.cache]);
+      return url.endsWith('.gz') ? new Response(null, { status: 404 }) : new Response('{"score":-0.4,"missing":null}');
+    };
+    assert.deepEqual(await pinned.fetchCompanyJson('v5/news/MSFT.json'), { score: -.4, missing: null });
+    assert.deepEqual(calls, [
+      ['/market-sentiment-web/data/v5/news/MSFT.json.gz', 'no-cache'],
+      ['https://raw.githubusercontent.com/HaroldZhao2025/market-sentiment-web/' + snapshot + '/apps/web/public/data/v5/news/MSFT.json', 'force-cache']
+    ]);
+    calls.length = 0;
+    global.fetch = async (url) => { calls.push(url); return new Response(null, { status: 503 }); };
+    await assert.rejects(pinned.fetchCompanyJson('v5/news/MSFT.json'), /503/);
+    assert.equal(calls.length, 1);
+    global.fetch = async () => new Response(null, { status: 404 });
+    assert.equal(await pinned.fetchCompanyJson('v5/news/MISSING.json'), null);
+  } finally {
+    global.fetch = oldFetch;
+    if (oldSnapshot === undefined) delete process.env.NEXT_PUBLIC_DATA_SNAPSHOT;
+    else process.env.NEXT_PUBLIC_DATA_SNAPSHOT = oldSnapshot;
+  }
+});
