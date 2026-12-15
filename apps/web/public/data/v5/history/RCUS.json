@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "RCUS",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-10T05:10:11.895405+00:00",
+  "updated_at_utc": "2026-12-15T08:40:39.049792+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1259,7 +1259,10 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
   ],
   "price": [
     40.689998626708984,
@@ -2515,7 +2518,10 @@
     19.989999771118164,
     19.25,
     18.309999465942383,
-    18.649999618530273
+    18.649999618530273,
+    18.18000030517578,
+    17.520000457763672,
+    16.959999084472656
   ],
   "sentiment": [
     null,
@@ -3441,7 +3447,7 @@
     null,
     null,
     null,
-    null,
+    0.776677,
     null,
     null,
     null,
@@ -3771,7 +3777,10 @@
     0.82911,
     null,
     null,
-    0.497408
+    0.497408,
+    0.927611,
+    0.885397,
+    null
   ],
   "sentiment_observed": [
     false,
@@ -4697,7 +4706,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5027,6 +5036,11 @@
     true,
     false,
     false,
-    true
-  ]
+    true,
+    true,
+    true,
+    false
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

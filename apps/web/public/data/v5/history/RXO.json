@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "RXO",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-10T05:15:10.174683+00:00",
+  "updated_at_utc": "2026-12-15T08:45:33.340282+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1038,7 +1038,10 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
   ],
   "price": [
     21.0,
@@ -2073,7 +2076,10 @@
     29.540000915527344,
     29.549999237060547,
     29.479999542236328,
-    29.520000457763672
+    29.520000457763672,
+    28.989999771118164,
+    29.299999237060547,
+    29.25
   ],
   "sentiment": [
     null,
@@ -2668,7 +2674,7 @@
     null,
     null,
     null,
-    null,
+    0.082699,
     null,
     null,
     null,
@@ -3108,7 +3114,10 @@
     0.894353,
     0.547732,
     0.892295,
-    0.098328
+    0.098328,
+    null,
+    null,
+    null
   ],
   "sentiment_observed": [
     false,
@@ -3703,7 +3712,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -4143,6 +4152,11 @@
     true,
     true,
     true,
-    true
-  ]
+    true,
+    false,
+    false,
+    false
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
