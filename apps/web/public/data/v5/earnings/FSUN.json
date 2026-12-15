@@ -1,997 +1,118 @@
 {
-  "schema_version": 8,
+  "schema_version": 6,
   "symbol": "FSUN",
-  "earnings_history": [],
-  "calls": [
+  "earnings_history": [
     {
-      "quarter": null,
-      "date": "2026-07-27T00:00:00+00:00",
-      "source": "MarketBeat",
-      "source_url": "https://www.marketbeat.com/earnings/reports/2026-7-27-firstsun-capital-bancorp-stock/#transcript",
-      "source_type": "free_public_transcript",
-      "summary": {
-        "turn_count": 68,
-        "scored_turn_count": 68,
-        "overall_sentiment": 0.209236,
-        "prepared_sentiment": -0.113737,
-        "qa_sentiment": 0.572581,
-        "qa_tone_shift": 0.686318,
-        "uncertainty_turn_rate": 0.117647,
-        "forward_looking_turn_rate": 0.470588,
-        "topics": [
-          {
-            "topic": "Margins & costs",
-            "mentions": 26,
-            "sentiment": -0.08046
-          },
-          {
-            "topic": "Guidance",
-            "mentions": 19,
-            "sentiment": 0.298343
-          },
-          {
-            "topic": "Demand",
-            "mentions": 6,
-            "sentiment": 0.427085
-          },
-          {
-            "topic": "AI & technology",
-            "mentions": 5,
-            "sentiment": -0.434736
-          },
-          {
-            "topic": "Capital allocation",
-            "mentions": 5,
-            "sentiment": 0.123362
-          },
-          {
-            "topic": "Macro & FX",
-            "mentions": 4,
-            "sentiment": -0.246086
-          },
-          {
-            "topic": "Regulation & legal",
-            "mentions": 3,
-            "sentiment": 0.617813
-          }
-        ]
-      },
-      "turns": [
-        {
-          "turn": 0,
-          "speaker": "Operator",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.913995,
-          "word_count": 100,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 1,
-          "speaker": "Ed Jacks",
-          "role": "Director of Investor Relations and Business Development at FirstSun Capital Bancorp",
-          "section": "prepared",
-          "sentiment": 0.893433,
-          "word_count": 91,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 2,
-          "speaker": "Ed Jacks",
-          "role": "Director of Investor Relations and Business Development at FirstSun Capital Bancorp",
-          "section": "prepared",
-          "sentiment": 0.89221,
-          "word_count": 150,
-          "topic_hits": [
-            "Guidance",
-            "Regulation & legal"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 3,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.886494,
-          "word_count": 136,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 4,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.180568,
-          "word_count": 149,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 5,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.896689,
-          "word_count": 150,
-          "topic_hits": [
-            "Margins & costs",
-            "AI & technology",
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 6,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.41868,
-          "word_count": 141,
-          "topic_hits": [
-            "Margins & costs",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 7,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.01999,
-          "word_count": 139,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 8,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.121843,
-          "word_count": 151,
-          "topic_hits": [
-            "Regulation & legal"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 9,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.89326,
-          "word_count": 147,
-          "topic_hits": [
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 10,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.746413,
-          "word_count": 30,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 11,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.553214,
-          "word_count": 131,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 12,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.624613,
-          "word_count": 137,
-          "topic_hits": [
-            "Margins & costs",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 13,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.916279,
-          "word_count": 126,
-          "topic_hits": [
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 14,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.005679,
-          "word_count": 130,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 15,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.004892,
-          "word_count": 133,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 16,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.523866,
-          "word_count": 131,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 17,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.046778,
-          "word_count": 127,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 18,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.354438,
-          "word_count": 135,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 19,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.702468,
-          "word_count": 151,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 20,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.930587,
-          "word_count": 145,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 21,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.088486,
-          "word_count": 135,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 22,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.180797,
-          "word_count": 122,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 23,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.46088,
-          "word_count": 143,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 24,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.420337,
-          "word_count": 135,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 25,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.425625,
-          "word_count": 135,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 26,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.012751,
-          "word_count": 140,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 27,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.928144,
-          "word_count": 143,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 28,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.011882,
-          "word_count": 147,
-          "topic_hits": [
-            "Margins & costs",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 29,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.800343,
-          "word_count": 132,
-          "topic_hits": [
-            "Guidance",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 30,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.316397,
-          "word_count": 128,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 31,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.712138,
-          "word_count": 148,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 32,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.92067,
-          "word_count": 133,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 33,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.650912,
-          "word_count": 114,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 34,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.481841,
-          "word_count": 125,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 3
-        },
-        {
-          "turn": 35,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.09435,
-          "word_count": 93,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 36,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.908895,
-          "word_count": 91,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 37,
-          "speaker": "Analyst at Stephens",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.792951,
-          "word_count": 59,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 38,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.840069,
-          "word_count": 79,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 39,
-          "speaker": "Analyst at Stephens",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.823477,
-          "word_count": 86,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 40,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.225057,
-          "word_count": 119,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 41,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.365801,
-          "word_count": 69,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 42,
-          "speaker": "Analyst at Stephens",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.715964,
-          "word_count": 8,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 43,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.898327,
-          "word_count": 23,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 44,
-          "speaker": "Analyst at Raymond James",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.806078,
-          "word_count": 147,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 45,
-          "speaker": "Analyst at Raymond James",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.753471,
-          "word_count": 56,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 46,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.839385,
-          "word_count": 140,
-          "topic_hits": [
-            "Regulation & legal"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 47,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.610317,
-          "word_count": 151,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 48,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.841589,
-          "word_count": 82,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 49,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.804329,
-          "word_count": 136,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 50,
-          "speaker": "Chief Credit Officer at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.90082,
-          "word_count": 51,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 51,
-          "speaker": "Chief Credit Officer at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.876073,
-          "word_count": 7,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 52,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.729623,
-          "word_count": 29,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 53,
-          "speaker": "Analyst at Raymond James",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.155721,
-          "word_count": 73,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 54,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.816445,
-          "word_count": 105,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 55,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.889352,
-          "word_count": 5,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 56,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.750596,
-          "word_count": 123,
-          "topic_hits": [
-            "Guidance",
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 57,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.826539,
-          "word_count": 22,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 58,
-          "speaker": "Analyst at Raymond James",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.500849,
-          "word_count": 53,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 59,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.387229,
-          "word_count": 84,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 60,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.863912,
-          "word_count": 10,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 61,
-          "speaker": "CFO at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.605911,
-          "word_count": 69,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 62,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.588295,
-          "word_count": 143,
-          "topic_hits": [
-            "Guidance",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 63,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.000552,
-          "word_count": 74,
-          "topic_hits": [
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 64,
-          "speaker": "Analyst at Raymond James",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.818064,
-          "word_count": 12,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 65,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.902824,
-          "word_count": 24,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 66,
-          "speaker": "CEO and President at FirstSun Capital Bancorp",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.505464,
-          "word_count": 22,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 67,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.829175,
-          "word_count": 763,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs",
-            "AI & technology",
-            "Capital allocation",
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 2
-        }
-      ],
-      "transcript_word_count": 7618,
-      "transcript_text_redistributed": false
+      "date": "2027-01-25T16:00:00-05:00",
+      "eps_estimate": 1.08,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-26T16:00:00-04:00",
+      "eps_estimate": 0.97,
+      "reported_eps": 1.03,
+      "surprise_pct": 6.19
+    },
+    {
+      "date": "2026-07-27T17:00:00-04:00",
+      "eps_estimate": 0.36,
+      "reported_eps": 0.45,
+      "surprise_pct": 24.14
+    },
+    {
+      "date": "2026-04-27T16:00:00-04:00",
+      "eps_estimate": 0.87,
+      "reported_eps": 0.84,
+      "surprise_pct": -3.17
+    },
+    {
+      "date": "2026-01-26T16:00:00-05:00",
+      "eps_estimate": 0.85,
+      "reported_eps": 0.95,
+      "surprise_pct": 12.09
+    },
+    {
+      "date": "2025-10-27T16:00:00-04:00",
+      "eps_estimate": 0.89,
+      "reported_eps": 0.82,
+      "surprise_pct": -7.61
+    },
+    {
+      "date": "2025-07-28T16:00:00-04:00",
+      "eps_estimate": 0.89,
+      "reported_eps": 0.93,
+      "surprise_pct": 5.08
+    },
+    {
+      "date": "2025-04-28T16:00:00-04:00",
+      "eps_estimate": 0.8,
+      "reported_eps": 0.83,
+      "surprise_pct": 4.18
+    },
+    {
+      "date": "2025-01-27T16:00:00-05:00",
+      "eps_estimate": 0.83,
+      "reported_eps": 0.86,
+      "surprise_pct": 4.24
+    },
+    {
+      "date": "2024-10-28T17:00:00-04:00",
+      "eps_estimate": 0.85,
+      "reported_eps": 0.84,
+      "surprise_pct": -1.18
     }
   ],
+  "calls": [],
   "call_links": [
     {
-      "title": "FSUN Earnings Call: Q2 2026",
-      "url": "https://stockanalysis.com/stocks/fsun/transcripts/656218-q2-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-07-28T00:00:00+00:00"
-    },
-    {
-      "title": "FSUN Earnings Call: Q1 2026",
-      "url": "https://stockanalysis.com/stocks/fsun/transcripts/547222-q1-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-04-28T00:00:00+00:00"
-    },
-    {
-      "title": "FSUN Earnings Call: Q4 2025",
-      "url": "https://stockanalysis.com/stocks/fsun/transcripts/403478-q4-2025/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-01-27T00:00:00+00:00"
-    },
-    {
-      "title": "FSUN Earnings Call Transcript",
-      "url": "https://www.marketbeat.com/earnings/reports/2026-7-27-firstsun-capital-bancorp-stock/#transcript",
-      "source": "MarketBeat",
-      "ts": "2026-07-27T00:00:00+00:00"
-    },
-    {
-      "title": "5 Must-Read Analyst Questions From FirstSun Capital Bancorp’s Q2 Earnings Call",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-must-read-analyst-questions-164522848.html",
-      "ts": "2026-08-03T16:45:22+00:00",
+      "title": "5 insightful analyst questions from FirstSun Capital Bancorp’s Q3 earnings call",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-insightful-analyst-questions-firstsun-001129937.html",
+      "ts": "2026-10-31T00:11:29+00:00",
       "source": "StockStory",
       "provider": "yahoo_public"
     },
     {
-      "title": "5 Must-Read Analyst Questions From FirstSun Capital Bancorp’s Q2 Earnings Call - StockStory",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT1diblZmZ2gzazlyT1RlVEdEZ1BIVWlFTUIxVy03RENzM3c4c3I0clRwRFJlZHNLZXYyNmRtU05qdmExM1pyV3c2bGRhb21vLVZYX2V2dDJUN3ZJODcxc0VydUZZV0hmLUFFYmtmNFFENHJSSkhkcTUwd1ltWEdRSVMxRGlDOHBWT2VnR3oxS2pIZWw5VkMycVNER3doT3NWeEtENXJwb3lMODZNbG9NSGVfZmI3RWY0djl5RC1aT2I2ODdDX2NOSWR3bXdQVXNpelVUTVB5VTU?oc=5",
-      "ts": "2026-08-03T06:43:08+00:00",
-      "source": "StockStory",
+      "title": "5 insightful analyst questions from FirstSun Capital Bancorp’s Q3 earnings call - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaEUzMmxzd2syX1NhZGwwMnRTS0tXbDFPaTRTcWRVWUNDVUNzRUdRZFBZbS1XWi1VZS1wdk41cFhhTnp2dWtjWjJYYzVual9FbHJrTjNFdF84TDZaaElIWm9QbVZ5S2EteHB3a3A3eXd2NUlmZEoxN2xybUhGNXFSeTRUR2ZjNDB0STV4RnowWGlwUVVKaDVDN2RjUWplMGZvNlROaXctRQ?oc=5",
+      "ts": "2026-10-30T07:00:00+00:00",
+      "source": "Yahoo Finance",
       "provider": "google_news_rss"
     },
     {
-      "title": "Firstsun Capital Bancorp (FSUN) Q2 2026 Earnings Call Highlights: Navigating Challenges with ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/firstsun-capital-bancorp-fsun-q2-230025636.html",
-      "ts": "2026-07-28T23:00:25+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
+      "title": "5 insightful analyst questions from FirstSun Capital Bancorp’s Q3 earnings call - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObEVBQ0VJZmdjbzByRVJMYXMwSGt0Q3o1SVVWN3c3anZtZG9STUZnRXNpdll2UnVWeGc1aEV1Q3ptLXB5a000Q09yOHRiVXlXQklZM2k1M1ltOWxUR25BUS1fZHcwcEw5TmNScE9Bd1pSS1ZaQzgwMVpjZm95S2xDZEFLWkZ4cGQ0V1gwRDRWVVBaaVJMc2ltRUtQSDRIVHpnOWd2WUMwR1ctTFBWSzhaNGpIcEg1bXdHc3Z2RjdnY1BPZXYzQlVwQzc3MkVkclc5Z3R5WWFHYw?oc=5",
+      "ts": "2026-10-29T12:05:39+00:00",
+      "source": "TradingView",
+      "provider": "google_news_rss"
     },
     {
-      "title": "FirstSun Capital Bancorp Q2 Earnings Call Highlights",
-      "url": "https://www.marketbeat.com/instant-alerts/firstsun-capital-bancorp-q2-earnings-call-highlights-2026-07-28/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-07-28T17:04:12+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
+      "title": "5 insightful analyst questions from FirstSun Capital Bancorp’s Q3 earnings call - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR1J2Z3VfRDNfRVJpTWVXSE9vRmg2M3RHT1c5MmtSbmVRN05nRF9xTnh1X0tIVEwzS2R3YWhxaTFKNWdsaFlRc2xUcHZHdXhDS1U5SlVRa2p2cVBhNEExems5aXFfRDc3bWFfWnlCQTVIVmxhb2NkQW94bWV4R29lbWVURTl1T2FlUW9EdXlKTlVXVWZtMFk0MFg2ZFUzVldsYm5OdGxSNG9zN01WdG1IMzBhb1p1M2ZmOTF3MnlSSU1BdnQ2RHktTVhoTk9HeV9rT3B1UE02NGN2Ti1KS2l3Zl9MWTlQdUtsVnJJcElxenRQUDJkMnBrZg?oc=5",
+      "ts": "2026-10-29T07:00:00+00:00",
+      "source": "The Globe and Mail",
+      "provider": "google_news_rss"
     },
     {
-      "title": "FirstSun Capital Bancorp Q2 2026 Earnings Call Summary",
-      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-firstsun-capital-bancorp-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-      "ts": "2026-07-28T12:30:00+00:00",
-      "source": "Moby",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "FirstSun Capital Bancorp Q2 2026 Earnings Call Summary - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXEyT0RSajQwWXh2eGRLbHFvRkJaeF9KNTVqWkxRUkhNUmN4V0JMb19rRWpUWjhOdzI2eVpzaC1MQ0JsWVAwM2paNktJRmZadWJsRk9lWkRPeUQzX3lHOGVMd2pXWU1iSGJ1ellRUmxsNng2SGdEWkN2YzE5YnEtc0hmYnFlZFB2SnRIMk92RlVTa1ZfV1BnSVQyX0pHQQ?oc=5",
-      "ts": "2026-07-28T07:00:00+00:00",
+      "title": "Firstsun Capital Bancorp (FSUN) (Q3 2026) Earnings Call Highlights: Margin Expansion and Strong ... - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMVoweGVTSHpUMUZLN3ZUQnl2MEpqdllmZU1oWk1iNlNVNFJ1OEpsbjlINVdrUjdFajh6LUFKdTUtWjhtb1hmNWI5RThqMjhIU1AwTkxnRi0wZG1tY0xEam41U3BRZlJSNnN6R0tnZzlteEhNWWxZV2JvTVZocHJLNUF2anNfOEMxLWJNLTBmVFFTMXM2MERDa0NHb1E5QQ?oc=5",
+      "ts": "2026-10-28T07:00:00+00:00",
       "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "FirstSun Capital Bancorp 2026 Q3 - Results - Earnings Call Presentation (NASDAQ:FSUN) 2026-10-27 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSFM5b3RITVpTQnJ0QXZ6emxoTVlCR0RRb3JURXdiNEh1dFRxNXliWlZBUUZIVThGYk51b2Y1S2c1bGlrQ1AwZkRGcV9DaXlQRHFGUEZBUHJ4R2RXdFRkSVZRWGFIUW9tWVE2RWpNdUtiMDAtT2VoWnhtT3VFNkNCVGpYMjVSZkhWX05fV0hVdkF5RDBPdXFJTXlvR1JqV00wNUVMaURjOV9kUmF2?oc=5",
+      "ts": "2026-10-27T18:53:02+00:00",
+      "source": "Seeking Alpha",
       "provider": "google_news_rss"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
-  },
-  "updated_at_utc": "2026-08-17T20:50:11.481747+00:00"
+    "source_policy": "Free public sources only",
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
+  }
 }
