@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "FRT",
   "earnings_history": [
     {
@@ -153,7 +153,784 @@
       "surprise_pct": 30.3
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-30T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/frt/transcripts/721386-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 59,
+        "scored_turn_count": 59,
+        "overall_sentiment": 0.588764,
+        "prepared_sentiment": -0.18552,
+        "qa_sentiment": 0.660456,
+        "qa_tone_shift": 0.845977,
+        "uncertainty_turn_rate": 0.050847,
+        "forward_looking_turn_rate": 0.288136,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 15,
+            "sentiment": 0.341849
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 10,
+            "sentiment": -0.041391
+          },
+          {
+            "topic": "Demand",
+            "mentions": 9,
+            "sentiment": 0.190991
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 8,
+            "sentiment": 0.042361
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 5,
+            "sentiment": -0.00552
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": -0.229101
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.910413,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Jill Sawyer",
+          "role": "SVP of Investor Relations, Federal Realty Investment Trust",
+          "section": "prepared",
+          "sentiment": 0.890009,
+          "word_count": 239,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 2,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "prepared",
+          "sentiment": -0.885763,
+          "word_count": 747,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Wendy Seher",
+          "role": "Eastern Region President and COO, Federal Realty Investment Trust",
+          "section": "prepared",
+          "sentiment": -0.910458,
+          "word_count": 617,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "prepared",
+          "sentiment": -0.931803,
+          "word_count": 929,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911939,
+          "word_count": 112,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Michael Griffin",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.359723,
+          "word_count": 92,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.830124,
+          "word_count": 215,
+          "topic_hits": [
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.884316,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Michael Goldsmith",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.715346,
+          "word_count": 83,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.257637,
+          "word_count": 218,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.876152,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Alexander Goldfarb",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": -0.767747,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Just curious on the ancillary income.",
+          "role": "You guys have made an effort with expanding partnership income, using technology on parking, paid parking.",
+          "section": "qa",
+          "sentiment": 0.300125,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.734243,
+          "word_count": 227,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.875686,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Ravi Vaidya",
+          "role": "Analyst, Mizuho",
+          "section": "qa",
+          "sentiment": 0.770219,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.727711,
+          "word_count": 209,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.804483,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.876625,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Floris van Dijkum",
+          "role": "Analyst, Ladenburg Thalmann",
+          "section": "qa",
+          "sentiment": 0.42928,
+          "word_count": 116,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.784294,
+          "word_count": 131,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Jeff Kreshek",
+          "role": "EVP, COO, and Western Region President, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.460867,
+          "word_count": 331,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.855244,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Samir Khanal",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": -0.05703,
+          "word_count": 56,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.509188,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.864608,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Juan Sanabria",
+          "role": "Analyst, BMO Capital Markets",
+          "section": "qa",
+          "sentiment": 0.790206,
+          "word_count": 90,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.757756,
+          "word_count": 192,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.473601,
+          "word_count": 144,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.87361,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Jan Sweetnam",
+          "role": "Chief Investment Officer, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.752595,
+          "word_count": 462,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886769,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Greg McGinniss",
+          "role": "Analyst, Scotiabank",
+          "section": "qa",
+          "sentiment": 0.646346,
+          "word_count": 98,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.313494,
+          "word_count": 316,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.883093,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Jamie Feldman",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.733877,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": -0.243248,
+          "word_count": 151,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890418,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Craig Mailman",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.842668,
+          "word_count": 131,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.817978,
+          "word_count": 329,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 41,
+          "speaker": "Wendy Seher",
+          "role": "Eastern Region President and COO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.848188,
+          "word_count": 184,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Don Wood",
+          "role": "CEO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.89575,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Wendy Seher",
+          "role": "Eastern Region President and COO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.844166,
+          "word_count": 143,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.87562,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Sydney Rome",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.830537,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.545219,
+          "word_count": 141,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 47,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888644,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Mike Mueller",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.794913,
+          "word_count": 29,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 49,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.762423,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Mike Mueller",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.847996,
+          "word_count": 12,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 51,
+          "speaker": "Mike Mueller",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.846482,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.578483,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.853428,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Good morning.",
+          "role": "At a prior conference, I think in September, CEOs were asked about 2027 same-store NOI expectations for the sector in general.",
+          "section": "qa",
+          "sentiment": 0.729991,
+          "word_count": 83,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 55,
+          "speaker": "Dan Guglielmone",
+          "role": "CFO, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.264533,
+          "word_count": 158,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 56,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911891,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Jill Sawyer",
+          "role": "SVP of Investor Relations, Federal Realty Investment Trust",
+          "section": "qa",
+          "sentiment": 0.01122,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 58,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912969,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8041,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Federal Realty (FRT) Q3 2026 Earnings Call Transcript",
@@ -196,13 +973,34 @@
       "ts": "2026-10-31T02:31:27+00:00",
       "source": "GuruFocus",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "FRT Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/frt/transcripts/721386-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-30T00:00:00+00:00"
+    },
+    {
+      "title": "FRT Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/frt/transcripts/659128-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-31T00:00:00+00:00"
+    },
+    {
+      "title": "FRT Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/frt/transcripts/556182-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-01T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-15T16:41:31.760642+00:00"
 }
