@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "CLPT",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-12T04:05:49.284814+00:00",
+  "updated_at_utc": "2026-12-16T23:16:52.654035+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
   "price": [
     11.420000076293945,
@@ -2517,7 +2520,10 @@
     7.159999847412109,
     7.179999828338623,
     7.010000228881836,
-    7.110000133514404
+    7.110000133514404,
+    7.019999980926514,
+    7.190000057220459,
+    6.900000095367432
   ],
   "sentiment": [
     null,
@@ -3299,7 +3305,7 @@
     null,
     null,
     0.899666,
-    null,
+    -0.860938,
     null,
     null,
     null,
@@ -3774,6 +3780,9 @@
     0.914819,
     null,
     0.53536,
+    null,
+    null,
+    0.912256,
     null
   ],
   "sentiment_observed": [
@@ -4556,7 +4565,7 @@
     false,
     false,
     true,
-    false,
+    true,
     false,
     false,
     false,
@@ -5029,8 +5038,13 @@
     true,
     true,
     true,
+    false,
+    true,
+    false,
     false,
     true,
     false
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

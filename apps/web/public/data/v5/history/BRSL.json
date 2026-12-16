@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "BRSL",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-12T04:01:14.336461+00:00",
+  "updated_at_utc": "2026-12-16T23:12:49.757147+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
   "price": [
     24.049999237060547,
@@ -2517,7 +2520,10 @@
     8.710000038146973,
     8.850000381469727,
     8.460000038146973,
-    8.609999656677246
+    8.609999656677246,
+    8.529999732971191,
+    8.479999542236328,
+    8.720000267028809
   ],
   "sentiment": [
     null,
@@ -3158,7 +3164,7 @@
     null,
     null,
     null,
-    null,
+    0.913993,
     null,
     null,
     null,
@@ -3774,7 +3780,10 @@
     0.91486,
     null,
     -0.218069,
-    -0.151282
+    -0.151282,
+    null,
+    null,
+    0.909837
   ],
   "sentiment_observed": [
     false,
@@ -4415,7 +4424,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5031,6 +5040,11 @@
     true,
     false,
     true,
+    true,
+    false,
+    false,
     true
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

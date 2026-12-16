@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "ASIX",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-12T03:55:23.460313+00:00",
+  "updated_at_utc": "2026-12-16T23:07:34.879031+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
   "price": [
     42.459999084472656,
@@ -2517,7 +2520,10 @@
     12.970000267028809,
     13.479999542236328,
     12.720000267028809,
-    12.430000305175781
+    12.430000305175781,
+    12.789999961853027,
+    12.84000015258789,
+    12.289999961853027
   ],
   "sentiment": [
     null,
@@ -3382,7 +3388,7 @@
     null,
     null,
     null,
-    null,
+    0.880993,
     null,
     null,
     null,
@@ -3774,7 +3780,10 @@
     0.756738,
     0.92744,
     0.457438,
-    null
+    0.455238,
+    0.904949,
+    null,
+    0.91325
   ],
   "sentiment_observed": [
     false,
@@ -4639,7 +4648,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5031,6 +5040,11 @@
     true,
     true,
     true,
-    false
-  ]
+    true,
+    true,
+    false,
+    true
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
