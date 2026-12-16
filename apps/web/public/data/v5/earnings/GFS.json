@@ -1,1448 +1,162 @@
 {
-  "schema_version": 8,
+  "schema_version": 6,
   "symbol": "GFS",
-  "earnings_history": [],
-  "calls": [
+  "earnings_history": [
     {
-      "quarter": null,
-      "date": "2026-08-05T00:00:00+00:00",
-      "source": "MarketBeat",
-      "source_url": "https://www.marketbeat.com/earnings/reports/2026-8-5-globalfoundries-inc-stock/#transcript",
-      "source_type": "free_public_transcript",
-      "summary": {
-        "turn_count": 100,
-        "scored_turn_count": 100,
-        "overall_sentiment": 0.089622,
-        "prepared_sentiment": -0.386025,
-        "qa_sentiment": 0.345739,
-        "qa_tone_shift": 0.731763,
-        "uncertainty_turn_rate": 0.04,
-        "forward_looking_turn_rate": 0.47,
-        "topics": [
-          {
-            "topic": "Demand",
-            "mentions": 42,
-            "sentiment": -0.154549
-          },
-          {
-            "topic": "Guidance",
-            "mentions": 39,
-            "sentiment": -0.199322
-          },
-          {
-            "topic": "AI & technology",
-            "mentions": 23,
-            "sentiment": -0.346379
-          },
-          {
-            "topic": "Margins & costs",
-            "mentions": 23,
-            "sentiment": -0.22182
-          },
-          {
-            "topic": "Capital allocation",
-            "mentions": 8,
-            "sentiment": -0.142969
-          },
-          {
-            "topic": "Macro & FX",
-            "mentions": 4,
-            "sentiment": 0.671086
-          }
-        ]
-      },
-      "turns": [
-        {
-          "turn": 0,
-          "speaker": "Operator",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.914139,
-          "word_count": 106,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 1,
-          "speaker": "Head of Investor Relations at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.917061,
-          "word_count": 130,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 2,
-          "speaker": "Head of Investor Relations at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.897074,
-          "word_count": 147,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 2,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 3,
-          "speaker": "Head of Investor Relations at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.916643,
-          "word_count": 67,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 4,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.916906,
-          "word_count": 140,
-          "topic_hits": [
-            "Guidance",
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 5,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.123896,
-          "word_count": 141,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 6,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.013252,
-          "word_count": 149,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 7,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.718811,
-          "word_count": 137,
-          "topic_hits": [
-            "Guidance",
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 8,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.517345,
-          "word_count": 139,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 9,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.857786,
-          "word_count": 134,
-          "topic_hits": [
-            "Guidance",
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 10,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.599507,
-          "word_count": 143,
-          "topic_hits": [
-            "Guidance",
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 11,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.806703,
-          "word_count": 131,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 12,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.814492,
-          "word_count": 150,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 13,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.630028,
-          "word_count": 131,
-          "topic_hits": [
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 14,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.676075,
-          "word_count": 133,
-          "topic_hits": [
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 15,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.65024,
-          "word_count": 126,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 16,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.799246,
-          "word_count": 126,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 17,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.867407,
-          "word_count": 149,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 18,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.86129,
-          "word_count": 19,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 19,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.926535,
-          "word_count": 141,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 20,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.93192,
-          "word_count": 125,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 21,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.911465,
-          "word_count": 135,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 22,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.921166,
-          "word_count": 133,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 3
-        },
-        {
-          "turn": 23,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.599083,
-          "word_count": 146,
-          "topic_hits": [
-            "Guidance",
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 24,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.027919,
-          "word_count": 147,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 25,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.92539,
-          "word_count": 130,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 26,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.931101,
-          "word_count": 149,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 27,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.77051,
-          "word_count": 146,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 28,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.638835,
-          "word_count": 138,
-          "topic_hits": [
-            "Guidance",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 29,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.224027,
-          "word_count": 130,
-          "topic_hits": [
-            "Guidance",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 30,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.855225,
-          "word_count": 134,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 31,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.112349,
-          "word_count": 138,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 32,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.918232,
-          "word_count": 103,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 33,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.875499,
-          "word_count": 135,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs",
-            "AI & technology",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 34,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "prepared",
-          "sentiment": -0.888917,
-          "word_count": 127,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 35,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.915024,
-          "word_count": 19,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 36,
-          "speaker": "Analyst at Wolfe Research",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.550179,
-          "word_count": 99,
-          "topic_hits": [
-            "AI & technology",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 37,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.853516,
-          "word_count": 105,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 38,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.002111,
-          "word_count": 139,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 39,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.611507,
-          "word_count": 131,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 40,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.7282,
-          "word_count": 70,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 41,
-          "speaker": "Analyst at Wolfe Research",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.810373,
-          "word_count": 66,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 42,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.21786,
-          "word_count": 137,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 43,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.763443,
-          "word_count": 116,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 44,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.875374,
-          "word_count": 147,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 45,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.642036,
-          "word_count": 121,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 46,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.905883,
-          "word_count": 20,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 47,
-          "speaker": "Analyst at TD Cowen",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.662342,
-          "word_count": 78,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 48,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.492102,
-          "word_count": 144,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 49,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.334625,
-          "word_count": 82,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 50,
-          "speaker": "Analyst at TD Cowen",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.093687,
-          "word_count": 57,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 51,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.863324,
-          "word_count": 74,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 52,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.605064,
-          "word_count": 142,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 53,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.089547,
-          "word_count": 119,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 54,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.772441,
-          "word_count": 40,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 55,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.906927,
-          "word_count": 20,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 56,
-          "speaker": "Analyst at BNP Paribas",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.853247,
-          "word_count": 82,
-          "topic_hits": [
-            "Guidance",
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 57,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.707517,
-          "word_count": 145,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 58,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.14684,
-          "word_count": 140,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 59,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.658202,
-          "word_count": 124,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 60,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.081174,
-          "word_count": 140,
-          "topic_hits": [
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 61,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.794992,
-          "word_count": 118,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 62,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.757793,
-          "word_count": 136,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 63,
-          "speaker": "Analyst at BNP Paribas",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.839833,
-          "word_count": 46,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 64,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.751557,
-          "word_count": 146,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 65,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.775122,
-          "word_count": 140,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 66,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.780706,
-          "word_count": 34,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 67,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.888062,
-          "word_count": 20,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 68,
-          "speaker": "Analyst at Susquehanna International Group",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.739504,
-          "word_count": 66,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 69,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.826954,
-          "word_count": 116,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 70,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.730381,
-          "word_count": 136,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 71,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.40406,
-          "word_count": 131,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 72,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.505061,
-          "word_count": 28,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 73,
-          "speaker": "Analyst at Susquehanna International Group",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.631025,
-          "word_count": 94,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 74,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.793577,
-          "word_count": 151,
-          "topic_hits": [
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 75,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.55061,
-          "word_count": 123,
-          "topic_hits": [
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 76,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.476252,
-          "word_count": 29,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 77,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.901622,
-          "word_count": 18,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 78,
-          "speaker": "Analyst at UBS",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.665287,
-          "word_count": 57,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 79,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.141703,
-          "word_count": 144,
-          "topic_hits": [
-            "Guidance",
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 80,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.778667,
-          "word_count": 132,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 81,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.861405,
-          "word_count": 9,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 82,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.660545,
-          "word_count": 144,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 83,
-          "speaker": "Analyst at UBS",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.708807,
-          "word_count": 52,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 84,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.143359,
-          "word_count": 117,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 85,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.523775,
-          "word_count": 147,
-          "topic_hits": [
-            "Demand",
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 86,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.489398,
-          "word_count": 11,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 87,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.907127,
-          "word_count": 20,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 88,
-          "speaker": "Analyst at Cantor Fitzgerald",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.816679,
-          "word_count": 86,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 89,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.679555,
-          "word_count": 129,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 90,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.719171,
-          "word_count": 32,
-          "topic_hits": [
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 91,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.751022,
-          "word_count": 8,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 92,
-          "speaker": "CEO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.51507,
-          "word_count": 146,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 93,
-          "speaker": "Analyst at Cantor Fitzgerald",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.869972,
-          "word_count": 75,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 94,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.477041,
-          "word_count": 140,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 95,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.078502,
-          "word_count": 137,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 96,
-          "speaker": "CFO at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": -0.467681,
-          "word_count": 95,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 97,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.916095,
-          "word_count": 27,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 98,
-          "speaker": "Head of Investor Relations at GlobalFoundries Inc",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.492161,
-          "word_count": 30,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 99,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.81638,
-          "word_count": 893,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs",
-            "AI & technology",
-            "Capital allocation",
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 2
-        }
-      ],
-      "transcript_word_count": 11275,
-      "transcript_text_redistributed": false
+      "date": "2027-02-10T08:00:00-05:00",
+      "eps_estimate": 0.59,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T07:00:00-05:00",
+      "eps_estimate": 0.51,
+      "reported_eps": 0.53,
+      "surprise_pct": 3.51
+    },
+    {
+      "date": "2026-08-05T07:00:00-04:00",
+      "eps_estimate": 0.43,
+      "reported_eps": 0.46,
+      "surprise_pct": 6.53
+    },
+    {
+      "date": "2026-05-05T07:00:00-04:00",
+      "eps_estimate": 0.35,
+      "reported_eps": 0.4,
+      "surprise_pct": 13.96
+    },
+    {
+      "date": "2026-02-11T07:00:00-05:00",
+      "eps_estimate": 0.47,
+      "reported_eps": 0.55,
+      "surprise_pct": 16.21
+    },
+    {
+      "date": "2025-11-12T07:00:00-05:00",
+      "eps_estimate": 0.39,
+      "reported_eps": 0.41,
+      "surprise_pct": 5.43
+    },
+    {
+      "date": "2025-08-05T07:00:00-04:00",
+      "eps_estimate": 0.36,
+      "reported_eps": 0.42,
+      "surprise_pct": 16.95
+    },
+    {
+      "date": "2025-05-06T07:00:00-04:00",
+      "eps_estimate": 0.29,
+      "reported_eps": 0.34,
+      "surprise_pct": 17.81
+    },
+    {
+      "date": "2025-02-11T07:00:00-05:00",
+      "eps_estimate": 0.45,
+      "reported_eps": 0.46,
+      "surprise_pct": 1.75
+    },
+    {
+      "date": "2024-11-05T07:00:00-05:00",
+      "eps_estimate": 0.33,
+      "reported_eps": 0.41,
+      "surprise_pct": 23.68
+    },
+    {
+      "date": "2024-08-06T07:00:00-04:00",
+      "eps_estimate": 0.29,
+      "reported_eps": 0.38,
+      "surprise_pct": 31.54
+    },
+    {
+      "date": "2024-05-07T07:00:00-04:00",
+      "eps_estimate": 0.23,
+      "reported_eps": 0.31,
+      "surprise_pct": 34.09
+    },
+    {
+      "date": "2024-02-13T06:00:00-05:00",
+      "eps_estimate": 0.59,
+      "reported_eps": 0.64,
+      "surprise_pct": 8.67
+    },
+    {
+      "date": "2023-11-07T07:00:00-05:00",
+      "eps_estimate": 0.5,
+      "reported_eps": 0.55,
+      "surprise_pct": 9.77
+    },
+    {
+      "date": "2023-08-08T07:00:00-04:00",
+      "eps_estimate": 0.5,
+      "reported_eps": 0.53,
+      "surprise_pct": 5.44
+    },
+    {
+      "date": "2023-05-09T07:00:00-04:00",
+      "eps_estimate": 0.49,
+      "reported_eps": 0.52,
+      "surprise_pct": 5.14
+    },
+    {
+      "date": "2023-02-14T07:00:00-05:00",
+      "eps_estimate": 1.32,
+      "reported_eps": 1.44,
+      "surprise_pct": 8.79
+    },
+    {
+      "date": "2022-11-08T06:00:00-05:00",
+      "eps_estimate": 0.62,
+      "reported_eps": 0.67,
+      "surprise_pct": 8.88
+    },
+    {
+      "date": "2022-08-09T05:00:00-04:00",
+      "eps_estimate": 0.45,
+      "reported_eps": 0.58,
+      "surprise_pct": 28.27
+    },
+    {
+      "date": "2022-05-10T16:00:00-04:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.42,
+      "surprise_pct": 73.5
+    },
+    {
+      "date": "2022-02-08T16:00:00-05:00",
+      "eps_estimate": 0.11,
+      "reported_eps": 0.18,
+      "surprise_pct": 61.19
+    },
+    {
+      "date": "2021-11-30T16:00:00-05:00",
+      "eps_estimate": null,
+      "reported_eps": 0.07,
+      "surprise_pct": 4535.76
     }
   ],
+  "calls": [],
   "call_links": [
     {
-      "title": "GFS Earnings Call: Q2 2026",
-      "url": "https://stockanalysis.com/stocks/gfs/transcripts/635688-q2-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-08-05T00:00:00+00:00"
-    },
-    {
-      "title": "GFS Earnings Call: Q1 2026",
-      "url": "https://stockanalysis.com/stocks/gfs/transcripts/555069-q1-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-05-05T00:00:00+00:00"
-    },
-    {
-      "title": "GFS Earnings Call: Q4 2025",
-      "url": "https://stockanalysis.com/stocks/gfs/transcripts/396449-q4-2025/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-02-11T00:00:00+00:00"
-    },
-    {
-      "title": "GFS Earnings Call Transcript",
-      "url": "https://www.marketbeat.com/earnings/reports/2026-8-5-globalfoundries-inc-stock/#transcript",
-      "source": "MarketBeat",
-      "ts": "2026-08-05T00:00:00+00:00"
-    },
-    {
-      "title": "GlobalFoundries (GFS) Q2 2026 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/globalfoundries-gfs-q2-2026-earnings-call-transcript/",
-      "ts": "2026-08-12T14:32:39+00:00",
-      "source": "Motley Fool",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Lightwave Logic, Inc. Q2 2026 Earnings Call Summary",
-      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-lightwave-logic-inc-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-      "ts": "2026-08-11T12:30:00+00:00",
-      "source": "Moby",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "GlobalFoundries Q2 Earnings Call Highlights AI Data Center Momentum",
-      "url": "https://finance.yahoo.com/technology/ai/articles/globalfoundries-q2-earnings-call-highlights-133700701.html",
-      "ts": "2026-08-06T13:37:00+00:00",
-      "source": "Zacks",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "GlobalFoundries Q2 Earnings Call Highlights AI Data Center Momentum - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUo1bWJfR1BnTnYyUzM3bUktTmNscjM3UHBMcG1FZWpPMGx4Slo0blRGUXJEbHRTZG9GTk9hZ05CLWhScmNFSGVmZ3gteVRmVjVEbm5STU9DRU1Ua1hZcW10WnV5S2JNb21BeTQ4TURBNjhKSHRMOFZMRkJVcHBLQ1NBVTJVaG85VmdvdWw2Nll6a28xOXowSG9ITVZLT1E1LXV0RlI1aFBpcGc?oc=5",
-      "ts": "2026-08-06T07:00:00+00:00",
-      "source": "Yahoo Finance",
+      "title": "GlobalFoundries Announces Conference Call to Review Third Quarter 2026 Financial Results - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaVRzTmZCWXctVGE5ajNUVUNSaXZyTDE5c1RHLWdJMWplX3pqVnV6N0kxQXhLTVFpNmt1elAxdEJyREw3Y2VvWEptcjZhOFpOSHFuYzY4X0I3WERocXlacy12V0J6NHJwV2dMYkdzU1dhVUNFOUoxTXJmeDgwZ3c4T1NtVUNDb1pnMWgzbjVPRnkxUlFkdGhrQ1RFbVJtRkNhMVNwMUZiSUh1dENIVHFMZjdlV0xoLUtDck1UQjVncFB2eGhRdlB1R3diZzBDLW0zSmI3amI3QVY?oc=5",
+      "ts": "2026-09-30T07:00:00+00:00",
+      "source": "www.marketscreener.com",
       "provider": "google_news_rss"
     },
     {
-      "title": "Cirrus Logic Q1 Earnings Call Highlights",
-      "url": "https://www.marketbeat.com/instant-alerts/cirrus-logic-q1-earnings-call-highlights-2026-08-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-08-06T00:04:08+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "GlobalFoundries Q2 Earnings Call Highlights",
-      "url": "https://www.marketbeat.com/instant-alerts/globalfoundries-q2-earnings-call-highlights-2026-08-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-08-05T15:04:26+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
+      "title": "GlobalFoundries Announces Conference Call and Investor Day for First Quarter Financial Results - Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa0lVUjg2SWtDSEM5YnhOOGJpNVJHaUdRMVNHSy0tVFlaTTgtUVlFSTNEa1dYOFlZbENtV3ltd0E1Z0lkUzBXa1NEUUx1bmtsZzFyUVhnSjNuQTI2Snd0cm5pck92eU1LN29TTWdLS0ZLbGxwMzd6Sk9KVmwtSGxKcDQtMGUwYmFIWm1iYnVjSzY5NVBxYURDZzdZclBpZzRSVzNRS0RuNzhvTk52UWgzUVMtcUhHNGt3V2dIMVd1WDJJdWkyRWc?oc=5",
+      "ts": "2026-03-31T07:00:00+00:00",
+      "source": "Quiver Quantitative",
+      "provider": "google_news_rss"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
-  },
-  "updated_at_utc": "2026-08-17T21:04:39.910509+00:00"
+    "source_policy": "Free public sources only",
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
+  }
 }
