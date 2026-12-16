@@ -6,7 +6,7 @@
   "symbol": "SPX",
   "name": "S&P 500 Index",
   "asof": "2026-12-15",
-  "updated_at_utc": "2026-12-15T15:50:15.557549+00:00",
+  "updated_at_utc": "2026-12-16T05:09:09.766367+00:00",
   "aggregation": {
     "article_level": "deduplicate ticker/day news across Finnhub, Yahoo Finance and public RSS, then FinBERT P(pos)-P(neg)",
     "ticker_day": "equal-weight mean of unique headline scores",
@@ -20,14 +20,14 @@
     "missing_name": 0,
     "missing_classification": 0,
     "missing_price": 0,
-    "missing_sentiment": 167,
+    "missing_sentiment": 99,
     "yfinance_name_fallbacks": 5,
     "metadata_cache_ttl_days": 7,
-    "observed_sentiment": 332,
-    "nonzero_observed_sentiment": 332,
-    "unique_news_count": 988,
-    "coverage_market_cap": 0.9053087,
-    "coverage_tickers": 0.66533066
+    "observed_sentiment": 400,
+    "nonzero_observed_sentiment": 400,
+    "unique_news_count": 2248,
+    "coverage_market_cap": 0.95155904,
+    "coverage_tickers": 0.80160321
   },
   "tiles": [
     {
@@ -41,8 +41,8 @@
       "date": "2026-12-15",
       "price": 175.3699951171875,
       "return_1d": 0.00383513555036763,
-      "sentiment": 0.905313,
-      "n_total": 1
+      "sentiment": 0.915965,
+      "n_total": 2
     },
     {
       "symbol": "AAPL",
@@ -55,8 +55,8 @@
       "date": "2026-12-15",
       "price": 328.75,
       "return_1d": -0.011783488951540022,
-      "sentiment": -0.360224,
-      "n_total": 9
+      "sentiment": -0.047928,
+      "n_total": 37
     },
     {
       "symbol": "ABBV",
@@ -69,8 +69,8 @@
       "date": "2026-12-15",
       "price": 283.6300048828125,
       "return_1d": -0.010293746345435228,
-      "sentiment": 0.39498,
-      "n_total": 2
+      "sentiment": 0.134028,
+      "n_total": 6
     },
     {
       "symbol": "ABNB",
@@ -83,8 +83,8 @@
       "date": "2026-12-15",
       "price": 183.3800048828125,
       "return_1d": -0.012918472990924745,
-      "sentiment": -0.289689,
-      "n_total": 2
+      "sentiment": -0.178032,
+      "n_total": 3
     },
     {
       "symbol": "ABT",
@@ -97,8 +97,8 @@
       "date": "2026-12-15",
       "price": 102.80999755859375,
       "return_1d": -0.008295559231611738,
-      "sentiment": 0.323343,
-      "n_total": 3
+      "sentiment": 0.012503,
+      "n_total": 4
     },
     {
       "symbol": "ACGL",
@@ -111,8 +111,8 @@
       "date": "2026-12-15",
       "price": 99.81999969482422,
       "return_1d": -0.0053806388226710355,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.859584,
+      "n_total": 1
     },
     {
       "symbol": "ACN",
@@ -125,8 +125,8 @@
       "date": "2026-12-15",
       "price": 227.89869689941406,
       "return_1d": -0.025824166362934498,
-      "sentiment": 0.726289,
-      "n_total": 2
+      "sentiment": 0.830328,
+      "n_total": 6
     },
     {
       "symbol": "ADBE",
@@ -167,8 +167,8 @@
       "date": "2026-12-15",
       "price": 61.474998474121094,
       "return_1d": 8.129580801585767e-05,
-      "sentiment": 0.011006,
-      "n_total": 1
+      "sentiment": 0.470687,
+      "n_total": 2
     },
     {
       "symbol": "ADP",
@@ -223,8 +223,8 @@
       "date": "2026-12-15",
       "price": 122.42500305175781,
       "return_1d": -0.0031348791994907366,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.020707,
+      "n_total": 3
     },
     {
       "symbol": "AES",
@@ -279,8 +279,8 @@
       "date": "2026-12-15",
       "price": 299.1300048828125,
       "return_1d": -0.005320407159458251,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.284039,
+      "n_total": 3
     },
     {
       "symbol": "AJG",
@@ -307,8 +307,8 @@
       "date": "2026-12-15",
       "price": 108.76000213623047,
       "return_1d": 0.0003679260032949383,
-      "sentiment": -0.097261,
-      "n_total": 4
+      "sentiment": 0.025292,
+      "n_total": 6
     },
     {
       "symbol": "ALB",
@@ -349,8 +349,8 @@
       "date": "2026-12-15",
       "price": 247.80499267578125,
       "return_1d": -0.00798643055085635,
-      "sentiment": 0.585254,
-      "n_total": 1
+      "sentiment": -0.437097,
+      "n_total": 3
     },
     {
       "symbol": "ALLE",
@@ -377,8 +377,8 @@
       "date": "2026-12-15",
       "price": 292.4599914550781,
       "return_1d": -0.016180568965448172,
-      "sentiment": 0.450385,
-      "n_total": 4
+      "sentiment": 0.449604,
+      "n_total": 6
     },
     {
       "symbol": "AMCR",
@@ -405,8 +405,8 @@
       "date": "2026-12-15",
       "price": 408.8949890136719,
       "return_1d": 0.0009669253700657077,
-      "sentiment": 0.450465,
-      "n_total": 17
+      "sentiment": 0.313667,
+      "n_total": 26
     },
     {
       "symbol": "AME",
@@ -433,8 +433,8 @@
       "date": "2026-12-15",
       "price": 468.3800048828125,
       "return_1d": -0.013583770763962666,
-      "sentiment": 0.153672,
-      "n_total": 3
+      "sentiment": 0.136133,
+      "n_total": 4
     },
     {
       "symbol": "AMP",
@@ -447,8 +447,8 @@
       "date": "2026-12-15",
       "price": 458.1600036621094,
       "return_1d": -0.01230946496902785,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.100723,
+      "n_total": 1
     },
     {
       "symbol": "AMT",
@@ -475,8 +475,8 @@
       "date": "2026-12-15",
       "price": 254.66990661621094,
       "return_1d": 0.005487633621339416,
-      "sentiment": 0.055393,
-      "n_total": 30
+      "sentiment": 0.015611,
+      "n_total": 71
     },
     {
       "symbol": "ANET",
@@ -489,8 +489,8 @@
       "date": "2026-12-15",
       "price": 190.92999267578125,
       "return_1d": 0.008983760432410115,
-      "sentiment": 0.08814,
-      "n_total": 4
+      "sentiment": 0.213535,
+      "n_total": 7
     },
     {
       "symbol": "AON",
@@ -559,8 +559,8 @@
       "date": "2026-12-15",
       "price": 71.62000274658203,
       "return_1d": -0.01553260829440506,
-      "sentiment": 0.049304,
-      "n_total": 1
+      "sentiment": -0.172223,
+      "n_total": 3
     },
     {
       "symbol": "APO",
@@ -573,8 +573,8 @@
       "date": "2026-12-15",
       "price": 107.33499908447266,
       "return_1d": 0.007935028994780602,
-      "sentiment": 0.701044,
-      "n_total": 1
+      "sentiment": 0.357417,
+      "n_total": 5
     },
     {
       "symbol": "APP",
@@ -587,8 +587,8 @@
       "date": "2026-12-15",
       "price": 433.8399963378906,
       "return_1d": 0.004422021379615337,
-      "sentiment": -0.241819,
-      "n_total": 3
+      "sentiment": -0.165847,
+      "n_total": 4
     },
     {
       "symbol": "APTV",
@@ -601,8 +601,8 @@
       "date": "2026-12-15",
       "price": 34.72999954223633,
       "return_1d": -0.027170901960038463,
-      "sentiment": 0.002789,
-      "n_total": 1
+      "sentiment": -0.228424,
+      "n_total": 3
     },
     {
       "symbol": "ARE",
@@ -629,8 +629,8 @@
       "date": "2026-12-15",
       "price": 165.3300018310547,
       "return_1d": -0.003075220200782214,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.460963,
+      "n_total": 2
     },
     {
       "symbol": "AVB",
@@ -657,8 +657,8 @@
       "date": "2026-12-15",
       "price": 352.1099853515625,
       "return_1d": 0.011461537085888596,
-      "sentiment": -0.177779,
-      "n_total": 9
+      "sentiment": -0.045925,
+      "n_total": 32
     },
     {
       "symbol": "AVY",
@@ -685,8 +685,8 @@
       "date": "2026-12-15",
       "price": 156.1199951171875,
       "return_1d": -0.013210362859408797,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.137991,
+      "n_total": 3
     },
     {
       "symbol": "AXON",
@@ -699,8 +699,8 @@
       "date": "2026-12-15",
       "price": 388.82501220703125,
       "return_1d": -0.008327129387013743,
-      "sentiment": -0.317793,
-      "n_total": 3
+      "sentiment": -0.221445,
+      "n_total": 4
     },
     {
       "symbol": "AXP",
@@ -713,8 +713,8 @@
       "date": "2026-12-15",
       "price": 295.2149963378906,
       "return_1d": -0.016310650270225602,
-      "sentiment": 0.116604,
-      "n_total": 2
+      "sentiment": -0.379151,
+      "n_total": 6
     },
     {
       "symbol": "AZO",
@@ -727,8 +727,8 @@
       "date": "2026-12-15",
       "price": 3010.919921875,
       "return_1d": -0.03890760513373215,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.059611,
+      "n_total": 1
     },
     {
       "symbol": "BA",
@@ -741,8 +741,8 @@
       "date": "2026-12-15",
       "price": 151.94500732421875,
       "return_1d": 0.005126739198655583,
-      "sentiment": -0.018243,
-      "n_total": 4
+      "sentiment": -0.172555,
+      "n_total": 16
     },
     {
       "symbol": "BAC",
@@ -755,8 +755,8 @@
       "date": "2026-12-15",
       "price": 43.9010009765625,
       "return_1d": -0.008111101639966534,
-      "sentiment": -0.254221,
-      "n_total": 6
+      "sentiment": -0.131296,
+      "n_total": 16
     },
     {
       "symbol": "BALL",
@@ -797,8 +797,8 @@
       "date": "2026-12-15",
       "price": 92.4800033569336,
       "return_1d": -0.018571579514554237,
-      "sentiment": 0.692294,
-      "n_total": 1
+      "sentiment": 0.474541,
+      "n_total": 2
     },
     {
       "symbol": "BDX",
@@ -811,8 +811,8 @@
       "date": "2026-12-15",
       "price": 205.50999450683594,
       "return_1d": -0.013772964337872007,
-      "sentiment": 0.021166,
-      "n_total": 1
+      "sentiment": 0.028135,
+      "n_total": 2
     },
     {
       "symbol": "BEN",
@@ -825,8 +825,8 @@
       "date": "2026-12-15",
       "price": 30.25,
       "return_1d": -0.0065681693900931926,
-      "sentiment": 0.013789,
-      "n_total": 1
+      "sentiment": 0.42437,
+      "n_total": 2
     },
     {
       "symbol": "BF-B",
@@ -881,8 +881,8 @@
       "date": "2026-12-15",
       "price": 147.6649932861328,
       "return_1d": -0.024669754035163804,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.039798,
+      "n_total": 1
     },
     {
       "symbol": "BKR",
@@ -895,8 +895,8 @@
       "date": "2026-12-15",
       "price": 44.66999816894531,
       "return_1d": 0.001120556661977412,
-      "sentiment": -0.946234,
-      "n_total": 1
+      "sentiment": -0.59389,
+      "n_total": 2
     },
     {
       "symbol": "BLDR",
@@ -923,8 +923,8 @@
       "date": "2026-12-15",
       "price": 1066.91015625,
       "return_1d": -0.004989324853021726,
-      "sentiment": -0.88914,
-      "n_total": 1
+      "sentiment": 0.223985,
+      "n_total": 6
     },
     {
       "symbol": "BMY",
@@ -937,8 +937,8 @@
       "date": "2026-12-15",
       "price": 53.755001068115234,
       "return_1d": -0.020320719618633132,
-      "sentiment": -0.197062,
-      "n_total": 7
+      "sentiment": -0.494896,
+      "n_total": 13
     },
     {
       "symbol": "BR",
@@ -951,8 +951,8 @@
       "date": "2026-12-15",
       "price": 192.6199951171875,
       "return_1d": -0.006242618286315893,
-      "sentiment": 0.167401,
-      "n_total": 1
+      "sentiment": 0.054735,
+      "n_total": 2
     },
     {
       "symbol": "BRK-B",
@@ -965,8 +965,8 @@
       "date": "2026-12-15",
       "price": 555.5,
       "return_1d": -0.01047419721341869,
-      "sentiment": 0.140648,
-      "n_total": 10
+      "sentiment": -0.013453,
+      "n_total": 19
     },
     {
       "symbol": "BRO",
@@ -1007,8 +1007,8 @@
       "date": "2026-12-15",
       "price": 109.7699966430664,
       "return_1d": -0.009117188548112054,
-      "sentiment": -0.593783,
-      "n_total": 1
+      "sentiment": 0.230603,
+      "n_total": 5
     },
     {
       "symbol": "BXP",
@@ -1035,8 +1035,8 @@
       "date": "2026-12-15",
       "price": 104.83589935302734,
       "return_1d": -0.013958806866598561,
-      "sentiment": 0.62236,
-      "n_total": 3
+      "sentiment": 0.389488,
+      "n_total": 7
     },
     {
       "symbol": "CAG",
@@ -1049,8 +1049,8 @@
       "date": "2026-12-15",
       "price": 13.265000343322754,
       "return_1d": -0.011549905520864656,
-      "sentiment": -0.961429,
-      "n_total": 1
+      "sentiment": -0.031312,
+      "n_total": 3
     },
     {
       "symbol": "CAH",
@@ -1063,8 +1063,8 @@
       "date": "2026-12-15",
       "price": 264.93499755859375,
       "return_1d": -0.00032069828164449365,
-      "sentiment": 0.012499,
-      "n_total": 3
+      "sentiment": 0.030254,
+      "n_total": 4
     },
     {
       "symbol": "CARR",
@@ -1077,8 +1077,8 @@
       "date": "2026-12-15",
       "price": 49.88999938964844,
       "return_1d": -0.01110012616099687,
-      "sentiment": 0.243466,
-      "n_total": 1
+      "sentiment": 0.322543,
+      "n_total": 2
     },
     {
       "symbol": "CAT",
@@ -1091,8 +1091,8 @@
       "date": "2026-12-15",
       "price": 534.719970703125,
       "return_1d": 0.004734983912614954,
-      "sentiment": -0.36361,
-      "n_total": 2
+      "sentiment": -0.32891,
+      "n_total": 5
     },
     {
       "symbol": "CB",
@@ -1105,8 +1105,8 @@
       "date": "2026-12-15",
       "price": 350.3900146484375,
       "return_1d": -0.012735592029057385,
-      "sentiment": 0.01023,
-      "n_total": 1
+      "sentiment": -0.037478,
+      "n_total": 2
     },
     {
       "symbol": "CBOE",
@@ -1133,8 +1133,8 @@
       "date": "2026-12-15",
       "price": 131.73500061035156,
       "return_1d": -0.0007963875186249858,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.044353,
+      "n_total": 1
     },
     {
       "symbol": "CCI",
@@ -1175,8 +1175,8 @@
       "date": "2026-12-15",
       "price": 305.260009765625,
       "return_1d": -0.0015698975733663412,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.855901,
+      "n_total": 1
     },
     {
       "symbol": "CDW",
@@ -1203,8 +1203,8 @@
       "date": "2026-12-15",
       "price": 243.4499969482422,
       "return_1d": 0.03288078107910142,
-      "sentiment": -0.453079,
-      "n_total": 2
+      "sentiment": -0.374207,
+      "n_total": 5
     },
     {
       "symbol": "CF",
@@ -1245,8 +1245,8 @@
       "date": "2026-12-15",
       "price": 110.20999908447266,
       "return_1d": 0.0012719123288507106,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.535336,
+      "n_total": 1
     },
     {
       "symbol": "CHRW",
@@ -1273,8 +1273,8 @@
       "date": "2026-12-15",
       "price": 174.19000244140625,
       "return_1d": -0.0020624497511169126,
-      "sentiment": -0.893007,
-      "n_total": 1
+      "sentiment": -0.363661,
+      "n_total": 3
     },
     {
       "symbol": "CI",
@@ -1315,7 +1315,7 @@
       "date": "2026-12-15",
       "price": 95.76499938964844,
       "return_1d": -0.001303577023627489,
-      "sentiment": 0.156617,
+      "sentiment": 0.137347,
       "n_total": 3
     },
     {
@@ -1343,8 +1343,8 @@
       "date": "2026-12-15",
       "price": 26.100099563598633,
       "return_1d": -0.000379205152105766,
-      "sentiment": -0.015324,
-      "n_total": 4
+      "sentiment": -0.028763,
+      "n_total": 6
     },
     {
       "symbol": "CME",
@@ -1357,8 +1357,8 @@
       "date": "2026-12-15",
       "price": 312.2699890136719,
       "return_1d": -0.008698202174565073,
-      "sentiment": 0.453865,
-      "n_total": 2
+      "sentiment": 0.250231,
+      "n_total": 4
     },
     {
       "symbol": "CMG",
@@ -1371,8 +1371,8 @@
       "date": "2026-12-15",
       "price": 37.26499938964844,
       "return_1d": -0.011276180752083476,
-      "sentiment": 0.247959,
-      "n_total": 6
+      "sentiment": 0.01056,
+      "n_total": 12
     },
     {
       "symbol": "CMI",
@@ -1441,8 +1441,8 @@
       "date": "2026-12-15",
       "price": 164.83999633789062,
       "return_1d": -0.019626519946097876,
-      "sentiment": -0.960586,
-      "n_total": 1
+      "sentiment": -0.571585,
+      "n_total": 3
     },
     {
       "symbol": "COIN",
@@ -1455,8 +1455,8 @@
       "date": "2026-12-15",
       "price": 90.69999694824219,
       "return_1d": -0.0421375582457405,
-      "sentiment": -0.482186,
-      "n_total": 2
+      "sentiment": -0.518973,
+      "n_total": 10
     },
     {
       "symbol": "COO",
@@ -1497,8 +1497,8 @@
       "date": "2026-12-15",
       "price": 354.67999267578125,
       "return_1d": -0.008553691625554527,
-      "sentiment": -0.004425,
-      "n_total": 2
+      "sentiment": 0.064552,
+      "n_total": 4
     },
     {
       "symbol": "COST",
@@ -1511,8 +1511,8 @@
       "date": "2026-12-15",
       "price": 1025.85498046875,
       "return_1d": -0.010327503974562835,
-      "sentiment": -0.308377,
-      "n_total": 4
+      "sentiment": 0.075219,
+      "n_total": 10
     },
     {
       "symbol": "CPAY",
@@ -1525,8 +1525,8 @@
       "date": "2026-12-15",
       "price": 431.7300109863281,
       "return_1d": -0.007015014033607825,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.233641,
+      "n_total": 1
     },
     {
       "symbol": "CPB",
@@ -1539,8 +1539,8 @@
       "date": "2026-12-15",
       "price": 20.610000610351562,
       "return_1d": -0.025531868459496287,
-      "sentiment": -0.247669,
-      "n_total": 3
+      "sentiment": -0.425435,
+      "n_total": 4
     },
     {
       "symbol": "CPRT",
@@ -1581,8 +1581,8 @@
       "date": "2026-12-15",
       "price": 323.3599853515625,
       "return_1d": 0.00591051436256218,
-      "sentiment": 0.715534,
-      "n_total": 1
+      "sentiment": 0.380285,
+      "n_total": 2
     },
     {
       "symbol": "CRM",
@@ -1595,8 +1595,8 @@
       "date": "2026-12-15",
       "price": 161.66000366210938,
       "return_1d": -0.017264415427906576,
-      "sentiment": -0.355313,
-      "n_total": 5
+      "sentiment": -0.070484,
+      "n_total": 10
     },
     {
       "symbol": "CRWD",
@@ -1609,8 +1609,8 @@
       "date": "2026-12-15",
       "price": 229.05999755859375,
       "return_1d": 0.007565766026259357,
-      "sentiment": 0.249641,
-      "n_total": 6
+      "sentiment": 0.276369,
+      "n_total": 7
     },
     {
       "symbol": "CSCO",
@@ -1623,8 +1623,8 @@
       "date": "2026-12-15",
       "price": 117.58999633789062,
       "return_1d": -0.011931818946733341,
-      "sentiment": 0.221986,
-      "n_total": 8
+      "sentiment": 0.236548,
+      "n_total": 14
     },
     {
       "symbol": "CSGP",
@@ -1637,8 +1637,8 @@
       "date": "2026-12-15",
       "price": 30.790000915527344,
       "return_1d": -0.011239514482374702,
-      "sentiment": -0.471891,
-      "n_total": 2
+      "sentiment": -0.240456,
+      "n_total": 4
     },
     {
       "symbol": "CSX",
@@ -1651,8 +1651,8 @@
       "date": "2026-12-15",
       "price": 47.54999923706055,
       "return_1d": -0.006684765029544959,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.041259,
+      "n_total": 1
     },
     {
       "symbol": "CTAS",
@@ -1665,8 +1665,8 @@
       "date": "2026-12-15",
       "price": 219.11000061035156,
       "return_1d": -0.006574161064075046,
-      "sentiment": 0.064861,
-      "n_total": 1
+      "sentiment": 0.000161,
+      "n_total": 4
     },
     {
       "symbol": "CTSH",
@@ -1679,8 +1679,8 @@
       "date": "2026-12-15",
       "price": 59.185001373291016,
       "return_1d": -0.023349787730347016,
-      "sentiment": 0.861587,
-      "n_total": 1
+      "sentiment": 0.836656,
+      "n_total": 2
     },
     {
       "symbol": "CTVA",
@@ -1693,8 +1693,8 @@
       "date": "2026-12-15",
       "price": 7.744999885559082,
       "return_1d": -0.003217515499202128,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.034011,
+      "n_total": 1
     },
     {
       "symbol": "CVS",
@@ -1707,8 +1707,8 @@
       "date": "2026-12-15",
       "price": 79.40049743652344,
       "return_1d": -0.003757835924551478,
-      "sentiment": 0.36511,
-      "n_total": 5
+      "sentiment": 0.312927,
+      "n_total": 6
     },
     {
       "symbol": "CVX",
@@ -1721,8 +1721,8 @@
       "date": "2026-12-15",
       "price": 194.15499877929688,
       "return_1d": -0.01384094898381183,
-      "sentiment": -0.01624,
-      "n_total": 8
+      "sentiment": -0.00919,
+      "n_total": 10
     },
     {
       "symbol": "CZR",
@@ -1749,8 +1749,8 @@
       "date": "2026-12-15",
       "price": 63.5,
       "return_1d": -0.0023566617797788902,
-      "sentiment": 0.005501,
-      "n_total": 1
+      "sentiment": 0.389222,
+      "n_total": 2
     },
     {
       "symbol": "DAL",
@@ -1777,8 +1777,8 @@
       "date": "2026-12-15",
       "price": 167.60000610351562,
       "return_1d": -0.027842157557446567,
-      "sentiment": 0.37983,
-      "n_total": 5
+      "sentiment": -0.067241,
+      "n_total": 8
     },
     {
       "symbol": "DD",
@@ -1791,8 +1791,8 @@
       "date": "2026-12-15",
       "price": 150.50999450683594,
       "return_1d": -0.004826837872345391,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.343831,
+      "n_total": 4
     },
     {
       "symbol": "DDOG",
@@ -1805,8 +1805,8 @@
       "date": "2026-12-15",
       "price": 178.1649932861328,
       "return_1d": 0.012301098216663808,
-      "sentiment": 0.318482,
-      "n_total": 3
+      "sentiment": 0.146897,
+      "n_total": 6
     },
     {
       "symbol": "DE",
@@ -1833,8 +1833,8 @@
       "date": "2026-12-15",
       "price": 73.8499984741211,
       "return_1d": -0.02905599731015185,
-      "sentiment": 0.131747,
-      "n_total": 1
+      "sentiment": 0.218071,
+      "n_total": 3
     },
     {
       "symbol": "DELL",
@@ -1847,8 +1847,8 @@
       "date": "2026-12-15",
       "price": 302.864990234375,
       "return_1d": 0.014249372397252325,
-      "sentiment": -0.056558,
-      "n_total": 7
+      "sentiment": 0.231283,
+      "n_total": 15
     },
     {
       "symbol": "DG",
@@ -1861,8 +1861,8 @@
       "date": "2026-12-15",
       "price": 138.3800048828125,
       "return_1d": -0.005676462574741192,
-      "sentiment": 0.553284,
-      "n_total": 2
+      "sentiment": 0.391422,
+      "n_total": 3
     },
     {
       "symbol": "DGX",
@@ -1889,8 +1889,8 @@
       "date": "2026-12-15",
       "price": 136.3300018310547,
       "return_1d": -0.020406670800146243,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.170073,
+      "n_total": 3
     },
     {
       "symbol": "DHR",
@@ -1903,8 +1903,8 @@
       "date": "2026-12-15",
       "price": 221.82000732421875,
       "return_1d": -0.007916226318985475,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.926616,
+      "n_total": 1
     },
     {
       "symbol": "DIS",
@@ -1917,8 +1917,8 @@
       "date": "2026-12-15",
       "price": 131.55999755859375,
       "return_1d": -0.0049164898439209015,
-      "sentiment": 0.120136,
-      "n_total": 3
+      "sentiment": 0.041574,
+      "n_total": 12
     },
     {
       "symbol": "DLR",
@@ -1973,8 +1973,8 @@
       "date": "2026-12-15",
       "price": 189.5800018310547,
       "return_1d": -0.008628321567476505,
-      "sentiment": -0.459979,
-      "n_total": 1
+      "sentiment": 0.045872,
+      "n_total": 4
     },
     {
       "symbol": "DOW",
@@ -1987,8 +1987,8 @@
       "date": "2026-12-15",
       "price": 25.27440071105957,
       "return_1d": -0.008069028056140737,
-      "sentiment": -0.772519,
-      "n_total": 1
+      "sentiment": 0.032899,
+      "n_total": 2
     },
     {
       "symbol": "DPZ",
@@ -2015,8 +2015,8 @@
       "date": "2026-12-15",
       "price": 230.88999938964844,
       "return_1d": -0.007223665484209496,
-      "sentiment": -0.949246,
-      "n_total": 1
+      "sentiment": -0.951843,
+      "n_total": 2
     },
     {
       "symbol": "DTE",
@@ -2043,8 +2043,8 @@
       "date": "2026-12-15",
       "price": 126.45999908447266,
       "return_1d": -0.0015790665707722251,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.389796,
+      "n_total": 2
     },
     {
       "symbol": "DVA",
@@ -2057,8 +2057,8 @@
       "date": "2026-12-15",
       "price": 161.13009643554688,
       "return_1d": 5.681917185640373e-07,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.002721,
+      "n_total": 2
     },
     {
       "symbol": "DVN",
@@ -2071,8 +2071,8 @@
       "date": "2026-12-15",
       "price": 39.95000076293945,
       "return_1d": -0.013580228075569023,
-      "sentiment": 0.052479,
-      "n_total": 2
+      "sentiment": 0.141087,
+      "n_total": 4
     },
     {
       "symbol": "DXCM",
@@ -2085,8 +2085,8 @@
       "date": "2026-12-15",
       "price": 76.80500030517578,
       "return_1d": -0.009478986351216023,
-      "sentiment": 0.158566,
-      "n_total": 2
+      "sentiment": 0.404882,
+      "n_total": 3
     },
     {
       "symbol": "EA",
@@ -2113,8 +2113,8 @@
       "date": "2026-12-15",
       "price": 102.32059478759766,
       "return_1d": -0.011777150059372077,
-      "sentiment": 0.082705,
-      "n_total": 1
+      "sentiment": -0.367186,
+      "n_total": 2
     },
     {
       "symbol": "ECL",
@@ -2155,8 +2155,8 @@
       "date": "2026-12-15",
       "price": 167.7050018310547,
       "return_1d": -0.021957189962356294,
-      "sentiment": 0.177458,
-      "n_total": 1
+      "sentiment": 0.069906,
+      "n_total": 2
     },
     {
       "symbol": "EG",
@@ -2169,8 +2169,8 @@
       "date": "2026-12-15",
       "price": 385.8699951171875,
       "return_1d": -0.006411551983454111,
-      "sentiment": -0.741244,
-      "n_total": 1
+      "sentiment": 0.00315,
+      "n_total": 2
     },
     {
       "symbol": "EIX",
@@ -2197,8 +2197,8 @@
       "date": "2026-12-15",
       "price": 107.86000061035156,
       "return_1d": -0.006173391472230616,
-      "sentiment": 0.03347,
-      "n_total": 1
+      "sentiment": 0.377185,
+      "n_total": 2
     },
     {
       "symbol": "ELV",
@@ -2225,8 +2225,8 @@
       "date": "2026-12-15",
       "price": 643.3400268554688,
       "return_1d": 0.007753899800198472,
-      "sentiment": 0.738036,
-      "n_total": 1
+      "sentiment": 0.622207,
+      "n_total": 5
     },
     {
       "symbol": "EMN",
@@ -2253,8 +2253,8 @@
       "date": "2026-12-15",
       "price": 153.44749450683594,
       "return_1d": -0.00623346371637723,
-      "sentiment": -0.037313,
-      "n_total": 2
+      "sentiment": 0.205246,
+      "n_total": 4
     },
     {
       "symbol": "ENPH",
@@ -2267,8 +2267,8 @@
       "date": "2026-12-15",
       "price": 19.989999771118164,
       "return_1d": 0.0,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.443517,
+      "n_total": 2
     },
     {
       "symbol": "EOG",
@@ -2281,8 +2281,8 @@
       "date": "2026-12-15",
       "price": 137.80999755859375,
       "return_1d": -0.00491015891109825,
-      "sentiment": 0.011006,
-      "n_total": 1
+      "sentiment": 0.007034,
+      "n_total": 2
     },
     {
       "symbol": "EPAM",
@@ -2309,8 +2309,8 @@
       "date": "2026-12-15",
       "price": 1013.594970703125,
       "return_1d": 0.03594020858986102,
-      "sentiment": 0.748315,
-      "n_total": 1
+      "sentiment": 0.267426,
+      "n_total": 2
     },
     {
       "symbol": "EQR",
@@ -2323,8 +2323,8 @@
       "date": "2026-08-17",
       "price": 63.65999984741211,
       "return_1d": -0.050842401415356786,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.812702,
+      "n_total": 1
     },
     {
       "symbol": "EQT",
@@ -2337,8 +2337,8 @@
       "date": "2026-12-15",
       "price": 47.75,
       "return_1d": -0.01809584718870627,
-      "sentiment": 0.81718,
-      "n_total": 1
+      "sentiment": -0.369766,
+      "n_total": 3
     },
     {
       "symbol": "ERIE",
@@ -2393,8 +2393,8 @@
       "date": "2026-12-15",
       "price": 311.1400146484375,
       "return_1d": -0.01987713755222209,
-      "sentiment": -0.02086,
-      "n_total": 1
+      "sentiment": 0.093086,
+      "n_total": 5
     },
     {
       "symbol": "ETR",
@@ -2449,8 +2449,8 @@
       "date": "2026-12-15",
       "price": 43.16999816894531,
       "return_1d": -0.002080447435965138,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.772943,
+      "n_total": 1
     },
     {
       "symbol": "EXE",
@@ -2477,8 +2477,8 @@
       "date": "2026-12-15",
       "price": 195.9182586669922,
       "return_1d": -0.01726395431792882,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.754637,
+      "n_total": 2
     },
     {
       "symbol": "EXPE",
@@ -2491,8 +2491,8 @@
       "date": "2026-12-15",
       "price": 233.5399932861328,
       "return_1d": -0.029907834355498042,
-      "sentiment": -0.482319,
-      "n_total": 1
+      "sentiment": -0.716733,
+      "n_total": 2
     },
     {
       "symbol": "EXR",
@@ -2505,8 +2505,8 @@
       "date": "2026-12-15",
       "price": 153.33999633789062,
       "return_1d": -0.014271028899103255,
-      "sentiment": -0.601738,
-      "n_total": 1
+      "sentiment": -0.293553,
+      "n_total": 2
     },
     {
       "symbol": "F",
@@ -2519,8 +2519,8 @@
       "date": "2026-12-15",
       "price": 11.475000381469727,
       "return_1d": -0.009067318042151107,
-      "sentiment": 0.002551,
-      "n_total": 4
+      "sentiment": -0.092123,
+      "n_total": 6
     },
     {
       "symbol": "FANG",
@@ -2533,8 +2533,8 @@
       "date": "2026-12-15",
       "price": 165.74000549316406,
       "return_1d": -0.0005427023873659786,
-      "sentiment": 0.066008,
-      "n_total": 1
+      "sentiment": 0.027828,
+      "n_total": 3
     },
     {
       "symbol": "FAST",
@@ -2547,8 +2547,8 @@
       "date": "2026-12-15",
       "price": 51.459999084472656,
       "return_1d": -0.007138775487372961,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.421533,
+      "n_total": 1
     },
     {
       "symbol": "FCX",
@@ -2561,8 +2561,8 @@
       "date": "2026-12-15",
       "price": 48.310001373291016,
       "return_1d": -0.00963504341466559,
-      "sentiment": 0.266621,
-      "n_total": 1
+      "sentiment": 0.138584,
+      "n_total": 4
     },
     {
       "symbol": "FDS",
@@ -2575,8 +2575,8 @@
       "date": "2026-12-15",
       "price": 293.7799987792969,
       "return_1d": -0.020635404927881296,
-      "sentiment": 0.141244,
-      "n_total": 2
+      "sentiment": 0.009686,
+      "n_total": 9
     },
     {
       "symbol": "FDX",
@@ -2589,8 +2589,8 @@
       "date": "2026-12-15",
       "price": 291.9100036621094,
       "return_1d": -0.007615129290681866,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.349643,
+      "n_total": 3
     },
     {
       "symbol": "FE",
@@ -2659,8 +2659,8 @@
       "date": "2026-12-15",
       "price": 45.18000030517578,
       "return_1d": -0.010729097512920838,
-      "sentiment": -0.21305,
-      "n_total": 1
+      "sentiment": -0.133736,
+      "n_total": 5
     },
     {
       "symbol": "FOX",
@@ -2673,8 +2673,8 @@
       "date": "2026-12-15",
       "price": 62.83000183105469,
       "return_1d": 0.007860148817251167,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.102892,
+      "n_total": 1
     },
     {
       "symbol": "FOXA",
@@ -2687,8 +2687,8 @@
       "date": "2026-12-15",
       "price": 70.16500091552734,
       "return_1d": 0.008262747634657286,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.102892,
+      "n_total": 1
     },
     {
       "symbol": "FRT",
@@ -2701,8 +2701,8 @@
       "date": "2026-12-15",
       "price": 109.5,
       "return_1d": -0.004997755897372724,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.007968,
+      "n_total": 1
     },
     {
       "symbol": "FSLR",
@@ -2715,8 +2715,8 @@
       "date": "2026-12-15",
       "price": 142.72000122070312,
       "return_1d": -0.004464281437804529,
-      "sentiment": -0.124102,
-      "n_total": 2
+      "sentiment": -0.305297,
+      "n_total": 5
     },
     {
       "symbol": "FTNT",
@@ -2729,8 +2729,8 @@
       "date": "2026-12-15",
       "price": 171.14999389648438,
       "return_1d": 0.01651124820287575,
-      "sentiment": -0.124385,
-      "n_total": 3
+      "sentiment": -0.075532,
+      "n_total": 5
     },
     {
       "symbol": "FTV",
@@ -2743,8 +2743,8 @@
       "date": "2026-12-15",
       "price": 62.52000045776367,
       "return_1d": -0.005092293030668271,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.703332,
+      "n_total": 1
     },
     {
       "symbol": "GD",
@@ -2757,8 +2757,8 @@
       "date": "2026-12-15",
       "price": 369.7099914550781,
       "return_1d": -0.008501430450073677,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.040223,
+      "n_total": 2
     },
     {
       "symbol": "GDDY",
@@ -2785,8 +2785,8 @@
       "date": "2026-12-15",
       "price": 334.0400085449219,
       "return_1d": -0.0128841177015393,
-      "sentiment": -0.336319,
-      "n_total": 3
+      "sentiment": -0.045011,
+      "n_total": 7
     },
     {
       "symbol": "GEHC",
@@ -2827,8 +2827,8 @@
       "date": "2026-12-15",
       "price": 723.89501953125,
       "return_1d": 0.028873762682222637,
-      "sentiment": -0.943728,
-      "n_total": 1
+      "sentiment": -0.210467,
+      "n_total": 8
     },
     {
       "symbol": "GILD",
@@ -2841,8 +2841,8 @@
       "date": "2026-12-15",
       "price": 156.22000122070312,
       "return_1d": -0.02130055131243558,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.230959,
+      "n_total": 1
     },
     {
       "symbol": "GIS",
@@ -2855,8 +2855,8 @@
       "date": "2026-12-15",
       "price": 31.184999465942383,
       "return_1d": -0.0074793319471971875,
-      "sentiment": -0.053261,
-      "n_total": 4
+      "sentiment": -0.053424,
+      "n_total": 8
     },
     {
       "symbol": "GL",
@@ -2883,8 +2883,8 @@
       "date": "2026-12-15",
       "price": 100.21552276611328,
       "return_1d": -0.00034391255747345806,
-      "sentiment": 0.893657,
-      "n_total": 1
+      "sentiment": -0.260554,
+      "n_total": 3
     },
     {
       "symbol": "GM",
@@ -2897,8 +2897,8 @@
       "date": "2026-12-15",
       "price": 81.7300033569336,
       "return_1d": -0.01766819285129373,
-      "sentiment": 0.208682,
-      "n_total": 4
+      "sentiment": 0.095856,
+      "n_total": 11
     },
     {
       "symbol": "GNRC",
@@ -2911,8 +2911,8 @@
       "date": "2026-12-15",
       "price": 208.1699981689453,
       "return_1d": 0.019641430421761807,
-      "sentiment": -0.02076,
-      "n_total": 2
+      "sentiment": 0.282402,
+      "n_total": 3
     },
     {
       "symbol": "GOOG",
@@ -2925,8 +2925,8 @@
       "date": "2026-12-15",
       "price": 262.57000732421875,
       "return_1d": -0.00178680506932416,
-      "sentiment": 0.161761,
-      "n_total": 24
+      "sentiment": 0.130487,
+      "n_total": 69
     },
     {
       "symbol": "GOOGL",
@@ -2939,8 +2939,8 @@
       "date": "2026-12-15",
       "price": 266.1899108886719,
       "return_1d": -0.0015007519213573461,
-      "sentiment": 0.17776,
-      "n_total": 25
+      "sentiment": 0.138253,
+      "n_total": 72
     },
     {
       "symbol": "GPC",
@@ -2995,8 +2995,8 @@
       "date": "2026-12-15",
       "price": 773.3150024414062,
       "return_1d": -0.006430523224013163,
-      "sentiment": -0.854957,
-      "n_total": 1
+      "sentiment": 0.02798,
+      "n_total": 11
     },
     {
       "symbol": "GWW",
@@ -3023,8 +3023,8 @@
       "date": "2026-12-15",
       "price": 26.80500030517578,
       "return_1d": 0.0005598876123869001,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.241546,
+      "n_total": 1
     },
     {
       "symbol": "HAS",
@@ -3051,8 +3051,8 @@
       "date": "2026-12-15",
       "price": 12.675000190734863,
       "return_1d": -0.01208103927458315,
-      "sentiment": 0.02073,
-      "n_total": 1
+      "sentiment": -0.018284,
+      "n_total": 3
     },
     {
       "symbol": "HCA",
@@ -3065,8 +3065,8 @@
       "date": "2026-12-15",
       "price": 473.06500244140625,
       "return_1d": -0.013502535738702748,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.915676,
+      "n_total": 1
     },
     {
       "symbol": "HD",
@@ -3079,8 +3079,8 @@
       "date": "2026-12-15",
       "price": 335.1300048828125,
       "return_1d": -0.01324971273239739,
-      "sentiment": 0.106266,
-      "n_total": 2
+      "sentiment": 0.007702,
+      "n_total": 6
     },
     {
       "symbol": "HIG",
@@ -3107,8 +3107,8 @@
       "date": "2026-12-15",
       "price": 305.32501220703125,
       "return_1d": -0.0020753669296009747,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.047231,
+      "n_total": 1
     },
     {
       "symbol": "HLT",
@@ -3135,8 +3135,8 @@
       "date": "2026-12-15",
       "price": 221.49000549316406,
       "return_1d": -0.011955179986937736,
-      "sentiment": 0.675561,
-      "n_total": 2
+      "sentiment": 0.755176,
+      "n_total": 3
     },
     {
       "symbol": "HOOD",
@@ -3149,8 +3149,8 @@
       "date": "2026-12-15",
       "price": 64.81999969482422,
       "return_1d": -0.03181474758041636,
-      "sentiment": -0.289477,
-      "n_total": 2
+      "sentiment": -0.500066,
+      "n_total": 7
     },
     {
       "symbol": "HPE",
@@ -3163,8 +3163,8 @@
       "date": "2026-12-15",
       "price": 42.630001068115234,
       "return_1d": 0.028468040614146872,
-      "sentiment": 0.27981,
-      "n_total": 6
+      "sentiment": 0.246942,
+      "n_total": 7
     },
     {
       "symbol": "HPQ",
@@ -3233,8 +3233,8 @@
       "date": "2026-12-15",
       "price": 176.9199981689453,
       "return_1d": -0.0076840830600561905,
-      "sentiment": 0.004865,
-      "n_total": 1
+      "sentiment": 0.019455,
+      "n_total": 3
     },
     {
       "symbol": "HUBB",
@@ -3261,8 +3261,8 @@
       "date": "2026-12-15",
       "price": 410.0015869140625,
       "return_1d": 0.0028902195799500596,
-      "sentiment": 0.344737,
-      "n_total": 3
+      "sentiment": 0.122246,
+      "n_total": 5
     },
     {
       "symbol": "HWM",
@@ -3275,8 +3275,8 @@
       "date": "2026-12-15",
       "price": 240.50999450683594,
       "return_1d": 0.012204847813791941,
-      "sentiment": 0.093731,
-      "n_total": 2
+      "sentiment": 0.32275,
+      "n_total": 3
     },
     {
       "symbol": "IBKR",
@@ -3289,8 +3289,8 @@
       "date": "2026-12-15",
       "price": 77.11000061035156,
       "return_1d": -0.011029890943790477,
-      "sentiment": 0.527807,
-      "n_total": 2
+      "sentiment": 0.245734,
+      "n_total": 3
     },
     {
       "symbol": "IBM",
@@ -3303,8 +3303,8 @@
       "date": "2026-12-15",
       "price": 262.7950134277344,
       "return_1d": -0.029381298512523135,
-      "sentiment": 0.284253,
-      "n_total": 7
+      "sentiment": -0.045328,
+      "n_total": 13
     },
     {
       "symbol": "ICE",
@@ -3331,8 +3331,8 @@
       "date": "2026-12-15",
       "price": 693.639892578125,
       "return_1d": 0.0016026211634128096,
-      "sentiment": 0.141978,
-      "n_total": 1
+      "sentiment": 0.094615,
+      "n_total": 2
     },
     {
       "symbol": "IEX",
@@ -3373,8 +3373,8 @@
       "date": "2026-12-15",
       "price": 119.62999725341797,
       "return_1d": -0.031022208484176028,
-      "sentiment": -0.06714,
-      "n_total": 1
+      "sentiment": -0.015017,
+      "n_total": 2
     },
     {
       "symbol": "INTC",
@@ -3387,8 +3387,8 @@
       "date": "2026-12-15",
       "price": 51.85499954223633,
       "return_1d": -9.643401574188637e-05,
-      "sentiment": 0.520736,
-      "n_total": 10
+      "sentiment": 0.1932,
+      "n_total": 20
     },
     {
       "symbol": "INTU",
@@ -3401,8 +3401,8 @@
       "date": "2026-12-15",
       "price": 269.32000732421875,
       "return_1d": -0.02441494709114611,
-      "sentiment": 0.502019,
-      "n_total": 2
+      "sentiment": 0.252597,
+      "n_total": 5
     },
     {
       "symbol": "INVH",
@@ -3429,8 +3429,8 @@
       "date": "2026-12-15",
       "price": 29.799999237060547,
       "return_1d": -0.02486911787183832,
-      "sentiment": 0.01639,
-      "n_total": 1
+      "sentiment": 0.227838,
+      "n_total": 4
     },
     {
       "symbol": "IQV",
@@ -3485,8 +3485,8 @@
       "date": "2026-12-15",
       "price": 408.1099853515625,
       "return_1d": -0.005458805211734474,
-      "sentiment": 0.146107,
-      "n_total": 3
+      "sentiment": 0.156507,
+      "n_total": 6
     },
     {
       "symbol": "IT",
@@ -3499,8 +3499,8 @@
       "date": "2026-12-15",
       "price": 170.0500030517578,
       "return_1d": -0.03391660649810102,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.711184,
+      "n_total": 1
     },
     {
       "symbol": "ITW",
@@ -3513,8 +3513,8 @@
       "date": "2026-12-15",
       "price": 267.7900085449219,
       "return_1d": -0.012136558175853018,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.74393,
+      "n_total": 1
     },
     {
       "symbol": "IVZ",
@@ -3569,8 +3569,8 @@
       "date": "2026-12-15",
       "price": 238.2050018310547,
       "return_1d": 0.020280980792369396,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.021116,
+      "n_total": 1
     },
     {
       "symbol": "JCI",
@@ -3597,8 +3597,8 @@
       "date": "2026-12-15",
       "price": 146.8699951171875,
       "return_1d": -0.04156884721764598,
-      "sentiment": -0.908294,
-      "n_total": 1
+      "sentiment": -0.928985,
+      "n_total": 2
     },
     {
       "symbol": "JNJ",
@@ -3611,8 +3611,8 @@
       "date": "2026-12-15",
       "price": 255.3699951171875,
       "return_1d": -0.0160669387780058,
-      "sentiment": -0.116554,
-      "n_total": 12
+      "sentiment": -0.069626,
+      "n_total": 16
     },
     {
       "symbol": "JPM",
@@ -3625,8 +3625,8 @@
       "date": "2026-12-15",
       "price": 290.6400146484375,
       "return_1d": -0.011731040608022991,
-      "sentiment": -0.045237,
-      "n_total": 25
+      "sentiment": -0.123053,
+      "n_total": 39
     },
     {
       "symbol": "KDP",
@@ -3667,8 +3667,8 @@
       "date": "2026-12-15",
       "price": 305.2349853515625,
       "return_1d": 0.006114379454461805,
-      "sentiment": 0.361213,
-      "n_total": 1
+      "sentiment": 0.536198,
+      "n_total": 2
     },
     {
       "symbol": "KHC",
@@ -3681,8 +3681,8 @@
       "date": "2026-12-15",
       "price": 23.959999084472656,
       "return_1d": -0.01803280905477822,
-      "sentiment": -0.00856,
-      "n_total": 1
+      "sentiment": -0.483647,
+      "n_total": 2
     },
     {
       "symbol": "KIM",
@@ -3709,8 +3709,8 @@
       "date": "2026-12-15",
       "price": 86.55999755859375,
       "return_1d": -0.007225655065623782,
-      "sentiment": 0.023601,
-      "n_total": 1
+      "sentiment": 0.041831,
+      "n_total": 3
     },
     {
       "symbol": "KLAC",
@@ -3723,8 +3723,8 @@
       "date": "2026-12-15",
       "price": 134.77499389648438,
       "return_1d": -0.0038803336543354883,
-      "sentiment": -0.432666,
-      "n_total": 2
+      "sentiment": -0.174271,
+      "n_total": 3
     },
     {
       "symbol": "KMB",
@@ -3737,8 +3737,8 @@
       "date": "2026-12-15",
       "price": 104.75,
       "return_1d": 0.002680183555328508,
-      "sentiment": 0.247883,
-      "n_total": 2
+      "sentiment": -0.094593,
+      "n_total": 5
     },
     {
       "symbol": "KMI",
@@ -3765,8 +3765,8 @@
       "date": "2026-12-15",
       "price": 49.650001525878906,
       "return_1d": -0.018774643812055736,
-      "sentiment": -0.003243,
-      "n_total": 2
+      "sentiment": 0.308846,
+      "n_total": 3
     },
     {
       "symbol": "KO",
@@ -3779,8 +3779,8 @@
       "date": "2026-12-15",
       "price": 93.5198974609375,
       "return_1d": 0.0009621872574985257,
-      "sentiment": 0.137243,
-      "n_total": 6
+      "sentiment": 0.116108,
+      "n_total": 15
     },
     {
       "symbol": "KR",
@@ -3793,8 +3793,8 @@
       "date": "2026-12-15",
       "price": 66.26000213623047,
       "return_1d": -0.030435971804507078,
-      "sentiment": -0.493559,
-      "n_total": 2
+      "sentiment": -0.632961,
+      "n_total": 3
     },
     {
       "symbol": "KVUE",
@@ -3835,8 +3835,8 @@
       "date": "2026-12-15",
       "price": 139.22999572753906,
       "return_1d": -0.005997083977694939,
-      "sentiment": 0.917565,
-      "n_total": 1
+      "sentiment": 0.574177,
+      "n_total": 2
     },
     {
       "symbol": "LEN",
@@ -3849,8 +3849,8 @@
       "date": "2026-12-15",
       "price": 71.33999633789062,
       "return_1d": -0.02113063904451673,
-      "sentiment": 0.022286,
-      "n_total": 1
+      "sentiment": 0.016294,
+      "n_total": 2
     },
     {
       "symbol": "LH",
@@ -3877,8 +3877,8 @@
       "date": "2026-12-15",
       "price": 266.3900146484375,
       "return_1d": 0.001202718515465051,
-      "sentiment": 0.9004,
-      "n_total": 3
+      "sentiment": 0.677138,
+      "n_total": 7
     },
     {
       "symbol": "LII",
@@ -3933,8 +3933,8 @@
       "date": "2026-12-15",
       "price": 1355.06005859375,
       "return_1d": -0.006080549485193432,
-      "sentiment": -0.072248,
-      "n_total": 4
+      "sentiment": -0.079103,
+      "n_total": 11
     },
     {
       "symbol": "LMT",
@@ -3947,8 +3947,8 @@
       "date": "2026-12-15",
       "price": 604.8900146484375,
       "return_1d": -0.00888070477599523,
-      "sentiment": 0.290229,
-      "n_total": 7
+      "sentiment": 0.33447,
+      "n_total": 14
     },
     {
       "symbol": "LNT",
@@ -3961,8 +3961,8 @@
       "date": "2026-12-15",
       "price": 69.83999633789062,
       "return_1d": 0.0002864027950990611,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.916925,
+      "n_total": 1
     },
     {
       "symbol": "LOW",
@@ -3975,8 +3975,8 @@
       "date": "2026-12-15",
       "price": 221.55499267578125,
       "return_1d": -0.015617428062611793,
-      "sentiment": 0.115003,
-      "n_total": 1
+      "sentiment": 0.290305,
+      "n_total": 3
     },
     {
       "symbol": "LRCX",
@@ -3989,8 +3989,8 @@
       "date": "2026-12-15",
       "price": 173.73500061035156,
       "return_1d": -0.0043269233712189825,
-      "sentiment": 0.041958,
-      "n_total": 3
+      "sentiment": 0.089943,
+      "n_total": 5
     },
     {
       "symbol": "LULU",
@@ -4003,8 +4003,8 @@
       "date": "2026-12-15",
       "price": 90.93049621582031,
       "return_1d": -0.028312733098869503,
-      "sentiment": -0.449688,
-      "n_total": 2
+      "sentiment": -0.298106,
+      "n_total": 7
     },
     {
       "symbol": "LUV",
@@ -4017,8 +4017,8 @@
       "date": "2026-12-15",
       "price": 41.80500030517578,
       "return_1d": -0.00865539197576537,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.143152,
+      "n_total": 1
     },
     {
       "symbol": "LVS",
@@ -4087,8 +4087,8 @@
       "date": "2026-12-15",
       "price": 649.239990234375,
       "return_1d": -0.011284602001347066,
-      "sentiment": 0.659264,
-      "n_total": 2
+      "sentiment": 0.344653,
+      "n_total": 4
     },
     {
       "symbol": "MAA",
@@ -4101,8 +4101,8 @@
       "date": "2026-12-15",
       "price": 117.75,
       "return_1d": 0.0020423611557023325,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.014631,
+      "n_total": 1
     },
     {
       "symbol": "MAR",
@@ -4115,8 +4115,8 @@
       "date": "2026-12-15",
       "price": 405.3949890136719,
       "return_1d": -0.00985517361769006,
-      "sentiment": 0.307589,
-      "n_total": 1
+      "sentiment": 0.493587,
+      "n_total": 3
     },
     {
       "symbol": "MAS",
@@ -4143,8 +4143,8 @@
       "date": "2026-12-15",
       "price": 284.9800109863281,
       "return_1d": -0.008834091974116554,
-      "sentiment": -0.042292,
-      "n_total": 2
+      "sentiment": -0.0793,
+      "n_total": 6
     },
     {
       "symbol": "MCHP",
@@ -4171,8 +4171,8 @@
       "date": "2026-12-15",
       "price": 1053.675048828125,
       "return_1d": -0.0010760323684608775,
-      "sentiment": -0.934625,
-      "n_total": 1
+      "sentiment": -0.425553,
+      "n_total": 2
     },
     {
       "symbol": "MCO",
@@ -4185,8 +4185,8 @@
       "date": "2026-12-15",
       "price": 461.4200134277344,
       "return_1d": -0.014228280070895605,
-      "sentiment": 0.42596,
-      "n_total": 1
+      "sentiment": 0.240338,
+      "n_total": 2
     },
     {
       "symbol": "MDLZ",
@@ -4227,8 +4227,8 @@
       "date": "2026-12-15",
       "price": 86.55000305175781,
       "return_1d": -0.016812402000022875,
-      "sentiment": -0.900981,
-      "n_total": 3
+      "sentiment": -0.669753,
+      "n_total": 4
     },
     {
       "symbol": "META",
@@ -4241,8 +4241,8 @@
       "date": "2026-12-15",
       "price": 670.22998046875,
       "return_1d": 0.016824901498701417,
-      "sentiment": -0.051851,
-      "n_total": 22
+      "sentiment": -0.072169,
+      "n_total": 57
     },
     {
       "symbol": "MGM",
@@ -4325,8 +4325,8 @@
       "date": "2026-12-15",
       "price": 178.9199981689453,
       "return_1d": -0.01426916652676713,
-      "sentiment": 0.038342,
-      "n_total": 1
+      "sentiment": -0.370991,
+      "n_total": 2
     },
     {
       "symbol": "MNST",
@@ -4339,8 +4339,8 @@
       "date": "2026-12-15",
       "price": 43.415000915527344,
       "return_1d": 0.011297475120052303,
-      "sentiment": -0.854957,
-      "n_total": 1
+      "sentiment": 0.182983,
+      "n_total": 4
     },
     {
       "symbol": "MO",
@@ -4353,8 +4353,8 @@
       "date": "2026-12-15",
       "price": 75.63999938964844,
       "return_1d": -0.003425588023760695,
-      "sentiment": -0.26922,
-      "n_total": 2
+      "sentiment": 0.03728,
+      "n_total": 7
     },
     {
       "symbol": "MOH",
@@ -4367,8 +4367,8 @@
       "date": "2026-12-15",
       "price": 205.58999633789062,
       "return_1d": 0.0048386618027476125,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.006828,
+      "n_total": 1
     },
     {
       "symbol": "MOS",
@@ -4395,8 +4395,8 @@
       "date": "2026-12-15",
       "price": 337.2250061035156,
       "return_1d": -0.02026439818752901,
-      "sentiment": 0.038534,
-      "n_total": 1
+      "sentiment": 0.051738,
+      "n_total": 6
     },
     {
       "symbol": "MPWR",
@@ -4423,8 +4423,8 @@
       "date": "2026-12-15",
       "price": 135.36500549316406,
       "return_1d": -0.026081011991745617,
-      "sentiment": 0.039562,
-      "n_total": 4
+      "sentiment": -0.156778,
+      "n_total": 10
     },
     {
       "symbol": "MRNA",
@@ -4437,8 +4437,8 @@
       "date": "2026-12-15",
       "price": 222.771484375,
       "return_1d": -0.019383816958745914,
-      "sentiment": -0.706385,
-      "n_total": 1
+      "sentiment": -0.173215,
+      "n_total": 5
     },
     {
       "symbol": "MS",
@@ -4451,8 +4451,8 @@
       "date": "2026-12-15",
       "price": 159.1999969482422,
       "return_1d": -0.007666868937810212,
-      "sentiment": 0.010449,
-      "n_total": 7
+      "sentiment": 0.133149,
+      "n_total": 12
     },
     {
       "symbol": "MSCI",
@@ -4479,8 +4479,8 @@
       "date": "2026-12-15",
       "price": 428.6650085449219,
       "return_1d": 0.0011093348765904842,
-      "sentiment": 0.196328,
-      "n_total": 28
+      "sentiment": 0.085862,
+      "n_total": 78
     },
     {
       "symbol": "MSI",
@@ -4493,8 +4493,8 @@
       "date": "2026-12-15",
       "price": 547.864990234375,
       "return_1d": -0.012126140564093446,
-      "sentiment": -0.06847,
-      "n_total": 1
+      "sentiment": 0.286955,
+      "n_total": 3
     },
     {
       "symbol": "MTB",
@@ -4507,8 +4507,8 @@
       "date": "2026-12-15",
       "price": 186.1199951171875,
       "return_1d": -0.010210584117729349,
-      "sentiment": -0.933034,
-      "n_total": 1
+      "sentiment": -0.881995,
+      "n_total": 2
     },
     {
       "symbol": "MTCH",
@@ -4549,8 +4549,8 @@
       "date": "2026-12-15",
       "price": 762.2899780273438,
       "return_1d": 0.030609008133564597,
-      "sentiment": 0.065916,
-      "n_total": 20
+      "sentiment": 0.054014,
+      "n_total": 47
     },
     {
       "symbol": "NCLH",
@@ -4591,8 +4591,8 @@
       "date": "2026-12-15",
       "price": 321.5201110839844,
       "return_1d": -0.009244046688172136,
-      "sentiment": -0.951861,
-      "n_total": 1
+      "sentiment": -0.055524,
+      "n_total": 7
     },
     {
       "symbol": "NEE",
@@ -4605,8 +4605,8 @@
       "date": "2026-12-15",
       "price": 80.11000061035156,
       "return_1d": -0.0021175656643028784,
-      "sentiment": 0.005501,
-      "n_total": 1
+      "sentiment": -0.132604,
+      "n_total": 3
     },
     {
       "symbol": "NEM",
@@ -4619,8 +4619,8 @@
       "date": "2026-12-15",
       "price": 103.74500274658203,
       "return_1d": 0.0028516752734892847,
-      "sentiment": 0.910262,
-      "n_total": 1
+      "sentiment": 0.772429,
+      "n_total": 3
     },
     {
       "symbol": "NFLX",
@@ -4633,8 +4633,8 @@
       "date": "2026-12-15",
       "price": 58.060001373291016,
       "return_1d": -0.022723421605595262,
-      "sentiment": 0.405452,
-      "n_total": 3
+      "sentiment": -0.07414,
+      "n_total": 9
     },
     {
       "symbol": "NI",
@@ -4661,8 +4661,8 @@
       "date": "2026-12-15",
       "price": 33.904998779296875,
       "return_1d": -0.017815807367073222,
-      "sentiment": -0.534899,
-      "n_total": 5
+      "sentiment": -0.027366,
+      "n_total": 15
     },
     {
       "symbol": "NOC",
@@ -4675,8 +4675,8 @@
       "date": "2026-12-15",
       "price": 572.5399780273438,
       "return_1d": -0.003394336263780162,
-      "sentiment": 0.327897,
-      "n_total": 6
+      "sentiment": 0.166529,
+      "n_total": 7
     },
     {
       "symbol": "NOW",
@@ -4689,8 +4689,8 @@
       "date": "2026-12-15",
       "price": 76.97000122070312,
       "return_1d": -0.013078557135597135,
-      "sentiment": -0.064935,
-      "n_total": 4
+      "sentiment": 0.126758,
+      "n_total": 6
     },
     {
       "symbol": "NRG",
@@ -4717,8 +4717,8 @@
       "date": "2026-12-15",
       "price": 316.7099914550781,
       "return_1d": -0.0005680936130445513,
-      "sentiment": 0.349404,
-      "n_total": 1
+      "sentiment": 0.194968,
+      "n_total": 2
     },
     {
       "symbol": "NTAP",
@@ -4731,8 +4731,8 @@
       "date": "2026-12-15",
       "price": 167.22500610351562,
       "return_1d": 0.014037974592187474,
-      "sentiment": 0.919537,
-      "n_total": 1
+      "sentiment": 0.468069,
+      "n_total": 2
     },
     {
       "symbol": "NTRS",
@@ -4759,8 +4759,8 @@
       "date": "2026-12-15",
       "price": 244.41000366210938,
       "return_1d": -0.0018377723887956776,
-      "sentiment": -0.049322,
-      "n_total": 1
+      "sentiment": 0.221115,
+      "n_total": 3
     },
     {
       "symbol": "NVDA",
@@ -4773,8 +4773,8 @@
       "date": "2026-12-15",
       "price": 120.93000030517578,
       "return_1d": -0.021760252237825073,
-      "sentiment": -0.036324,
-      "n_total": 73
+      "sentiment": -0.113981,
+      "n_total": 150
     },
     {
       "symbol": "NVR",
@@ -4829,8 +4829,8 @@
       "date": "2026-12-15",
       "price": 243.6199951171875,
       "return_1d": 0.012762386308384777,
-      "sentiment": -0.691302,
-      "n_total": 1
+      "sentiment": -0.558695,
+      "n_total": 2
     },
     {
       "symbol": "O",
@@ -4843,8 +4843,8 @@
       "date": "2026-12-15",
       "price": 59.29499816894531,
       "return_1d": 0.0026208789465087534,
-      "sentiment": 0.923698,
-      "n_total": 1
+      "sentiment": 0.246859,
+      "n_total": 4
     },
     {
       "symbol": "ODFL",
@@ -4885,8 +4885,8 @@
       "date": "2026-12-15",
       "price": 88.40750122070312,
       "return_1d": -0.014848414027034074,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.299923,
+      "n_total": 3
     },
     {
       "symbol": "ON",
@@ -4899,8 +4899,8 @@
       "date": "2026-12-15",
       "price": 61.3849983215332,
       "return_1d": 0.006311447893986966,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.426087,
+      "n_total": 1
     },
     {
       "symbol": "ORCL",
@@ -4913,8 +4913,8 @@
       "date": "2026-12-15",
       "price": 107.94999694824219,
       "return_1d": 0.09482757219895022,
-      "sentiment": 0.2183,
-      "n_total": 44
+      "sentiment": 0.144886,
+      "n_total": 107
     },
     {
       "symbol": "ORLY",
@@ -4927,8 +4927,8 @@
       "date": "2026-12-15",
       "price": 87.15499877929688,
       "return_1d": -0.0312882338914372,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.059611,
+      "n_total": 1
     },
     {
       "symbol": "OTIS",
@@ -4969,8 +4969,8 @@
       "date": "2026-12-15",
       "price": 437.635009765625,
       "return_1d": 0.017448224484728048,
-      "sentiment": 0.000825,
-      "n_total": 7
+      "sentiment": 0.045356,
+      "n_total": 10
     },
     {
       "symbol": "PAYC",
@@ -5011,8 +5011,8 @@
       "date": "2026-12-15",
       "price": 104.95999908447266,
       "return_1d": -0.01325565127105055,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.269625,
+      "n_total": 3
     },
     {
       "symbol": "PCG",
@@ -5025,8 +5025,8 @@
       "date": "2026-12-15",
       "price": 14.779999732971191,
       "return_1d": 0.024254984088245113,
-      "sentiment": 0.253318,
-      "n_total": 1
+      "sentiment": 0.264578,
+      "n_total": 4
     },
     {
       "symbol": "PEG",
@@ -5053,8 +5053,8 @@
       "date": "2026-12-15",
       "price": 137.97509765625,
       "return_1d": -0.006014695749787968,
-      "sentiment": -0.42302,
-      "n_total": 3
+      "sentiment": 0.134391,
+      "n_total": 9
     },
     {
       "symbol": "PFE",
@@ -5067,8 +5067,8 @@
       "date": "2026-12-15",
       "price": 26.844999313354492,
       "return_1d": -0.039878390830755395,
-      "sentiment": 0.143011,
-      "n_total": 11
+      "sentiment": -0.212741,
+      "n_total": 32
     },
     {
       "symbol": "PFG",
@@ -5081,8 +5081,8 @@
       "date": "2026-12-15",
       "price": 94.58999633789062,
       "return_1d": 0.004993556923006626,
-      "sentiment": 0.144799,
-      "n_total": 4
+      "sentiment": -0.004396,
+      "n_total": 8
     },
     {
       "symbol": "PG",
@@ -5095,8 +5095,8 @@
       "date": "2026-12-15",
       "price": 172.4700927734375,
       "return_1d": -0.0014468992907560319,
-      "sentiment": 0.266177,
-      "n_total": 5
+      "sentiment": -0.032734,
+      "n_total": 10
     },
     {
       "symbol": "PGR",
@@ -5123,8 +5123,8 @@
       "date": "2026-12-15",
       "price": 917.9099731445312,
       "return_1d": -0.016668985663109592,
-      "sentiment": 0.619729,
-      "n_total": 1
+      "sentiment": 0.739704,
+      "n_total": 2
     },
     {
       "symbol": "PHM",
@@ -5137,8 +5137,8 @@
       "date": "2026-12-15",
       "price": 117.98500061035156,
       "return_1d": -0.015725386610823455,
-      "sentiment": 0.030758,
-      "n_total": 1
+      "sentiment": -0.032007,
+      "n_total": 4
     },
     {
       "symbol": "PKG",
@@ -5151,8 +5151,8 @@
       "date": "2026-12-15",
       "price": 235.83999633789062,
       "return_1d": -0.012478062536370738,
-      "sentiment": -0.025784,
-      "n_total": 1
+      "sentiment": 0.416485,
+      "n_total": 2
     },
     {
       "symbol": "PLD",
@@ -5179,8 +5179,8 @@
       "date": "2026-12-15",
       "price": 178.72999572753906,
       "return_1d": 0.016146434406422383,
-      "sentiment": -0.198297,
-      "n_total": 3
+      "sentiment": 0.07337,
+      "n_total": 9
     },
     {
       "symbol": "PM",
@@ -5193,8 +5193,8 @@
       "date": "2026-12-15",
       "price": 183.88999938964844,
       "return_1d": 0.010495679233716748,
-      "sentiment": 0.918007,
-      "n_total": 1
+      "sentiment": 0.533475,
+      "n_total": 3
     },
     {
       "symbol": "PNC",
@@ -5207,8 +5207,8 @@
       "date": "2026-12-15",
       "price": 191.08999633789062,
       "return_1d": -0.012454799287386908,
-      "sentiment": 0.752368,
-      "n_total": 1
+      "sentiment": -0.095675,
+      "n_total": 2
     },
     {
       "symbol": "PNR",
@@ -5221,8 +5221,8 @@
       "date": "2026-12-15",
       "price": 66.61009979248047,
       "return_1d": -0.013768153841305253,
-      "sentiment": 0.070136,
-      "n_total": 1
+      "sentiment": 0.497799,
+      "n_total": 2
     },
     {
       "symbol": "PNW",
@@ -5263,8 +5263,8 @@
       "date": "2026-12-15",
       "price": 206.52499389648438,
       "return_1d": -0.003834716378777081,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.442827,
+      "n_total": 1
     },
     {
       "symbol": "PPG",
@@ -5347,8 +5347,8 @@
       "date": "2026-12-15",
       "price": 229.73330688476562,
       "return_1d": -0.01961633128652107,
-      "sentiment": 0.655055,
-      "n_total": 1
+      "sentiment": 0.420305,
+      "n_total": 4
     },
     {
       "symbol": "PTC",
@@ -5375,8 +5375,8 @@
       "date": "2026-12-15",
       "price": 593.47998046875,
       "return_1d": 0.007332486117754167,
-      "sentiment": -0.956746,
-      "n_total": 1
+      "sentiment": 0.109399,
+      "n_total": 7
     },
     {
       "symbol": "PYPL",
@@ -5389,8 +5389,8 @@
       "date": "2026-12-15",
       "price": 53.76499938964844,
       "return_1d": -0.011491083048604578,
-      "sentiment": -0.191113,
-      "n_total": 3
+      "sentiment": -0.014235,
+      "n_total": 4
     },
     {
       "symbol": "QCOM",
@@ -5403,8 +5403,8 @@
       "date": "2026-12-15",
       "price": 147.6999969482422,
       "return_1d": -0.004381591698889964,
-      "sentiment": -0.032622,
-      "n_total": 3
+      "sentiment": -0.034424,
+      "n_total": 5
     },
     {
       "symbol": "RCL",
@@ -5417,8 +5417,8 @@
       "date": "2026-12-15",
       "price": 312.4341125488281,
       "return_1d": -0.011284453959404694,
-      "sentiment": 0.4562,
-      "n_total": 2
+      "sentiment": 0.213396,
+      "n_total": 4
     },
     {
       "symbol": "REG",
@@ -5473,8 +5473,8 @@
       "date": "2026-12-15",
       "price": 147.57000732421875,
       "return_1d": -0.02005438001934534,
-      "sentiment": 0.517726,
-      "n_total": 1
+      "sentiment": -0.195615,
+      "n_total": 2
     },
     {
       "symbol": "RL",
@@ -5529,8 +5529,8 @@
       "date": "2026-12-15",
       "price": 37.029998779296875,
       "return_1d": -0.0201111965551235,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.880871,
+      "n_total": 1
     },
     {
       "symbol": "ROP",
@@ -5543,8 +5543,8 @@
       "date": "2026-12-15",
       "price": 452.6099853515625,
       "return_1d": -0.009346041598702115,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.173166,
+      "n_total": 1
     },
     {
       "symbol": "ROST",
@@ -5571,8 +5571,8 @@
       "date": "2026-12-15",
       "price": 243.28500366210938,
       "return_1d": -0.0047250808695836755,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.925462,
+      "n_total": 1
     },
     {
       "symbol": "RTX",
@@ -5585,8 +5585,8 @@
       "date": "2026-12-15",
       "price": 204.9149932861328,
       "return_1d": -0.0010481723373551022,
-      "sentiment": 0.683963,
-      "n_total": 2
+      "sentiment": 0.292009,
+      "n_total": 6
     },
     {
       "symbol": "RVTY",
@@ -5627,8 +5627,8 @@
       "date": "2026-12-15",
       "price": 103.34500122070312,
       "return_1d": -0.010389725953288909,
-      "sentiment": -0.021951,
-      "n_total": 2
+      "sentiment": 0.121869,
+      "n_total": 5
     },
     {
       "symbol": "SCHW",
@@ -5641,8 +5641,8 @@
       "date": "2026-12-15",
       "price": 89.87000274658203,
       "return_1d": -0.012851473606979802,
-      "sentiment": 0.118296,
-      "n_total": 1
+      "sentiment": 0.072583,
+      "n_total": 2
     },
     {
       "symbol": "SHW",
@@ -5655,8 +5655,8 @@
       "date": "2026-12-15",
       "price": 341.57000732421875,
       "return_1d": -0.0055027781339317405,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.780324,
+      "n_total": 1
     },
     {
       "symbol": "SJM",
@@ -5669,8 +5669,8 @@
       "date": "2026-12-15",
       "price": 127.79000091552734,
       "return_1d": 0.0024317347853042293,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.289177,
+      "n_total": 7
     },
     {
       "symbol": "SLB",
@@ -5683,8 +5683,8 @@
       "date": "2026-12-15",
       "price": 42.18000030517578,
       "return_1d": -0.011715088950910002,
-      "sentiment": 0.854769,
-      "n_total": 1
+      "sentiment": -0.091062,
+      "n_total": 5
     },
     {
       "symbol": "SMCI",
@@ -5725,8 +5725,8 @@
       "date": "2026-12-15",
       "price": 443.7799987792969,
       "return_1d": -0.02154115153042746,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.534346,
+      "n_total": 2
     },
     {
       "symbol": "SO",
@@ -5739,8 +5739,8 @@
       "date": "2026-12-15",
       "price": 92.08999633789062,
       "return_1d": -0.0033550344466332094,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.150621,
+      "n_total": 2
     },
     {
       "symbol": "SOLS",
@@ -5753,8 +5753,8 @@
       "date": "2026-12-15",
       "price": 70.38500213623047,
       "return_1d": 0.03583525088077688,
-      "sentiment": -0.279298,
-      "n_total": 1
+      "sentiment": -0.042964,
+      "n_total": 6
     },
     {
       "symbol": "SOLV",
@@ -5767,8 +5767,8 @@
       "date": "2026-12-15",
       "price": 86.5,
       "return_1d": 0.014424808318948212,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.035105,
+      "n_total": 1
     },
     {
       "symbol": "SPG",
@@ -5781,8 +5781,8 @@
       "date": "2026-12-15",
       "price": 223.69009399414062,
       "return_1d": -0.010045639282534435,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.014631,
+      "n_total": 1
     },
     {
       "symbol": "SPGI",
@@ -5795,8 +5795,8 @@
       "date": "2026-12-15",
       "price": 442.8299865722656,
       "return_1d": -0.008574793038198858,
-      "sentiment": 0.504105,
-      "n_total": 1
+      "sentiment": -0.019702,
+      "n_total": 4
     },
     {
       "symbol": "SRE",
@@ -5865,8 +5865,8 @@
       "date": "2026-12-15",
       "price": 531.869873046875,
       "return_1d": 0.011717203052558745,
-      "sentiment": 0.206762,
-      "n_total": 3
+      "sentiment": -0.044985,
+      "n_total": 6
     },
     {
       "symbol": "STZ",
@@ -5879,8 +5879,8 @@
       "date": "2026-12-15",
       "price": 141.66000366210938,
       "return_1d": 0.01185716901506706,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.288025,
+      "n_total": 2
     },
     {
       "symbol": "SW",
@@ -5893,8 +5893,8 @@
       "date": "2026-12-15",
       "price": 38.34000015258789,
       "return_1d": -0.0023419243266508127,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.008568,
+      "n_total": 8
     },
     {
       "symbol": "SWK",
@@ -5907,8 +5907,8 @@
       "date": "2026-12-15",
       "price": 96.31990051269531,
       "return_1d": -0.018545943430534617,
-      "sentiment": -0.049287,
-      "n_total": 2
+      "sentiment": 0.198966,
+      "n_total": 4
     },
     {
       "symbol": "SWKS",
@@ -5977,8 +5977,8 @@
       "date": "2026-12-15",
       "price": 22.3799991607666,
       "return_1d": -0.007538806299139611,
-      "sentiment": 0.343503,
-      "n_total": 4
+      "sentiment": 0.206203,
+      "n_total": 9
     },
     {
       "symbol": "TAP",
@@ -6033,8 +6033,8 @@
       "date": "2026-12-01",
       "price": 72.98999786376953,
       "return_1d": 0.009683178024304517,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.22622,
+      "n_total": 11
     },
     {
       "symbol": "TEL",
@@ -6047,8 +6047,8 @@
       "date": "2026-12-15",
       "price": 201.67999267578125,
       "return_1d": -0.0050320882477437046,
-      "sentiment": 0.619729,
-      "n_total": 1
+      "sentiment": 0.009039,
+      "n_total": 4
     },
     {
       "symbol": "TER",
@@ -6075,8 +6075,8 @@
       "date": "2026-12-15",
       "price": 40.58000183105469,
       "return_1d": -0.014091302684829499,
-      "sentiment": 0.932442,
-      "n_total": 1
+      "sentiment": 0.932733,
+      "n_total": 2
     },
     {
       "symbol": "TGT",
@@ -6089,8 +6089,8 @@
       "date": "2026-12-15",
       "price": 162.06500244140625,
       "return_1d": -0.004942547429942823,
-      "sentiment": 0.263338,
-      "n_total": 2
+      "sentiment": 0.212791,
+      "n_total": 4
     },
     {
       "symbol": "TJX",
@@ -6117,8 +6117,8 @@
       "date": "2026-12-15",
       "price": 220.14999389648438,
       "return_1d": 0.00534294543690228,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.07015,
+      "n_total": 1
     },
     {
       "symbol": "TMO",
@@ -6131,8 +6131,8 @@
       "date": "2026-12-15",
       "price": 664.969970703125,
       "return_1d": -0.011035327389851468,
-      "sentiment": 0.76377,
-      "n_total": 6
+      "sentiment": 0.800559,
+      "n_total": 8
     },
     {
       "symbol": "TMUS",
@@ -6145,8 +6145,8 @@
       "date": "2026-12-15",
       "price": 157.33999633789062,
       "return_1d": -0.002219583347686682,
-      "sentiment": 0.42615,
-      "n_total": 3
+      "sentiment": 0.335797,
+      "n_total": 7
     },
     {
       "symbol": "TPL",
@@ -6187,8 +6187,8 @@
       "date": "2026-12-15",
       "price": 295.2300109863281,
       "return_1d": 0.0008475150542033294,
-      "sentiment": 0.673302,
-      "n_total": 1
+      "sentiment": 0.181482,
+      "n_total": 3
     },
     {
       "symbol": "TRMB",
@@ -6201,8 +6201,8 @@
       "date": "2026-12-15",
       "price": 52.61000061035156,
       "return_1d": -0.012945565414365201,
-      "sentiment": -0.93089,
-      "n_total": 1
+      "sentiment": -0.140514,
+      "n_total": 3
     },
     {
       "symbol": "TROW",
@@ -6215,8 +6215,8 @@
       "date": "2026-12-15",
       "price": 93.41000366210938,
       "return_1d": -0.015804445707748305,
-      "sentiment": 0.898479,
-      "n_total": 1
+      "sentiment": 0.036681,
+      "n_total": 2
     },
     {
       "symbol": "TRV",
@@ -6229,8 +6229,8 @@
       "date": "2026-12-15",
       "price": 373.81500244140625,
       "return_1d": -0.0030004800572748236,
-      "sentiment": 0.585254,
-      "n_total": 1
+      "sentiment": -0.097535,
+      "n_total": 2
     },
     {
       "symbol": "TSCO",
@@ -6257,8 +6257,8 @@
       "date": "2026-12-15",
       "price": 369.9849853515625,
       "return_1d": 0.020451162196417183,
-      "sentiment": 0.527894,
-      "n_total": 9
+      "sentiment": 0.215164,
+      "n_total": 39
     },
     {
       "symbol": "TSN",
@@ -6271,8 +6271,8 @@
       "date": "2026-12-15",
       "price": 63.23500061035156,
       "return_1d": 0.009982430824264643,
-      "sentiment": -0.287748,
-      "n_total": 2
+      "sentiment": 0.123097,
+      "n_total": 5
     },
     {
       "symbol": "TT",
@@ -6285,8 +6285,8 @@
       "date": "2026-12-15",
       "price": 393.375,
       "return_1d": -0.007230441916476815,
-      "sentiment": 0.051928,
-      "n_total": 1
+      "sentiment": 0.479839,
+      "n_total": 2
     },
     {
       "symbol": "TTD",
@@ -6299,8 +6299,8 @@
       "date": "2026-12-15",
       "price": 14.555000305175781,
       "return_1d": -0.003764500533463666,
-      "sentiment": -0.510901,
-      "n_total": 3
+      "sentiment": -0.385386,
+      "n_total": 5
     },
     {
       "symbol": "TTWO",
@@ -6313,8 +6313,8 @@
       "date": "2026-12-15",
       "price": 206.5,
       "return_1d": -0.017368517737299083,
-      "sentiment": -0.61126,
-      "n_total": 3
+      "sentiment": -0.464335,
+      "n_total": 8
     },
     {
       "symbol": "TXN",
@@ -6327,8 +6327,8 @@
       "date": "2026-12-15",
       "price": 262.8800048828125,
       "return_1d": 0.003933544988689697,
-      "sentiment": 0.812333,
-      "n_total": 1
+      "sentiment": -0.079044,
+      "n_total": 6
     },
     {
       "symbol": "TXT",
@@ -6383,8 +6383,8 @@
       "date": "2026-12-15",
       "price": 58.52000045776367,
       "return_1d": -0.02839115220768873,
-      "sentiment": 0.552962,
-      "n_total": 3
+      "sentiment": 0.346441,
+      "n_total": 5
     },
     {
       "symbol": "UDR",
@@ -6439,8 +6439,8 @@
       "date": "2026-12-15",
       "price": 338.32000732421875,
       "return_1d": -0.0044141014880529905,
-      "sentiment": 0.038111,
-      "n_total": 3
+      "sentiment": 0.129035,
+      "n_total": 10
     },
     {
       "symbol": "UNP",
@@ -6453,8 +6453,8 @@
       "date": "2026-12-15",
       "price": 282.5799865722656,
       "return_1d": -0.005700301073827796,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.898807,
+      "n_total": 1
     },
     {
       "symbol": "UPS",
@@ -6467,8 +6467,8 @@
       "date": "2026-12-15",
       "price": 107.8499984741211,
       "return_1d": -0.0068146043717226545,
-      "sentiment": 0.838114,
-      "n_total": 1
+      "sentiment": 0.184031,
+      "n_total": 5
     },
     {
       "symbol": "URI",
@@ -6509,8 +6509,8 @@
       "date": "2026-12-15",
       "price": 423.2799987792969,
       "return_1d": -0.012619850314444458,
-      "sentiment": 0.4796,
-      "n_total": 2
+      "sentiment": 0.064579,
+      "n_total": 7
     },
     {
       "symbol": "VICI",
@@ -6523,8 +6523,8 @@
       "date": "2026-12-15",
       "price": 24.02090072631836,
       "return_1d": -0.002868386294389791,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.014631,
+      "n_total": 1
     },
     {
       "symbol": "VLO",
@@ -6537,8 +6537,8 @@
       "date": "2026-12-15",
       "price": 326.7900085449219,
       "return_1d": -0.012987368511673258,
-      "sentiment": 0.884365,
-      "n_total": 1
+      "sentiment": 0.577091,
+      "n_total": 3
     },
     {
       "symbol": "VLTO",
@@ -6551,8 +6551,8 @@
       "date": "2026-12-15",
       "price": 115.11000061035156,
       "return_1d": -0.01210089318002694,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.670759,
+      "n_total": 1
     },
     {
       "symbol": "VMC",
@@ -6593,8 +6593,8 @@
       "date": "2026-12-15",
       "price": 327.80499267578125,
       "return_1d": -0.0011731306949051001,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.018707,
+      "n_total": 2
     },
     {
       "symbol": "VRTX",
@@ -6607,8 +6607,8 @@
       "date": "2026-12-15",
       "price": 526.8599853515625,
       "return_1d": -0.004985863358711096,
-      "sentiment": 0.52717,
-      "n_total": 2
+      "sentiment": 0.363847,
+      "n_total": 3
     },
     {
       "symbol": "VST",
@@ -6621,8 +6621,8 @@
       "date": "2026-12-15",
       "price": 130.8350067138672,
       "return_1d": 0.025352729454790612,
-      "sentiment": 0.429388,
-      "n_total": 2
+      "sentiment": -0.261226,
+      "n_total": 4
     },
     {
       "symbol": "VTR",
@@ -6635,8 +6635,8 @@
       "date": "2026-12-15",
       "price": 89.36499786376953,
       "return_1d": -0.002734100490048741,
-      "sentiment": -0.819367,
-      "n_total": 1
+      "sentiment": -0.579465,
+      "n_total": 2
     },
     {
       "symbol": "VTRS",
@@ -6663,8 +6663,8 @@
       "date": "2026-12-15",
       "price": 48.150001525878906,
       "return_1d": -0.008034597904667096,
-      "sentiment": -0.140625,
-      "n_total": 3
+      "sentiment": 0.006101,
+      "n_total": 11
     },
     {
       "symbol": "WAB",
@@ -6691,8 +6691,8 @@
       "date": "2026-12-15",
       "price": 459.6700134277344,
       "return_1d": -0.0007391063904540474,
-      "sentiment": 0.021166,
-      "n_total": 1
+      "sentiment": 0.03041,
+      "n_total": 2
     },
     {
       "symbol": "WBD",
@@ -6733,8 +6733,8 @@
       "date": "2026-12-15",
       "price": 326.57000732421875,
       "return_1d": 0.035579518007112565,
-      "sentiment": 0.217079,
-      "n_total": 3
+      "sentiment": -0.080872,
+      "n_total": 8
     },
     {
       "symbol": "WEC",
@@ -6747,8 +6747,8 @@
       "date": "2026-12-15",
       "price": 115.07499694824219,
       "return_1d": -0.0008248781993012155,
-      "sentiment": -0.513954,
-      "n_total": 1
+      "sentiment": 0.201486,
+      "n_total": 2
     },
     {
       "symbol": "WELL",
@@ -6775,8 +6775,8 @@
       "date": "2026-12-15",
       "price": 72.83499908447266,
       "return_1d": -0.014944594542166123,
-      "sentiment": 0.14229,
-      "n_total": 2
+      "sentiment": -0.088212,
+      "n_total": 6
     },
     {
       "symbol": "WM",
@@ -6789,8 +6789,8 @@
       "date": "2026-12-15",
       "price": 239.6750030517578,
       "return_1d": 0.002446805482569925,
-      "sentiment": 0.026755,
-      "n_total": 1
+      "sentiment": 0.013771,
+      "n_total": 2
     },
     {
       "symbol": "WMB",
@@ -6817,8 +6817,8 @@
       "date": "2026-12-15",
       "price": 122.05000305175781,
       "return_1d": -0.004486096486203239,
-      "sentiment": -0.00155,
-      "n_total": 8
+      "sentiment": -0.086489,
+      "n_total": 17
     },
     {
       "symbol": "WRB",
@@ -6845,8 +6845,8 @@
       "date": "2026-12-15",
       "price": 179.2449951171875,
       "return_1d": -0.001976675803248673,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.696302,
+      "n_total": 1
     },
     {
       "symbol": "WST",
@@ -6859,8 +6859,8 @@
       "date": "2026-12-15",
       "price": 368.9200134277344,
       "return_1d": 0.009522797074975609,
-      "sentiment": 0.299376,
-      "n_total": 1
+      "sentiment": 0.463479,
+      "n_total": 3
     },
     {
       "symbol": "WTW",
@@ -6873,8 +6873,8 @@
       "date": "2026-12-15",
       "price": 336.6600036621094,
       "return_1d": -0.008569672230595238,
-      "sentiment": 0.505181,
-      "n_total": 1
+      "sentiment": 0.310247,
+      "n_total": 2
     },
     {
       "symbol": "WY",
@@ -6887,8 +6887,8 @@
       "date": "2026-12-15",
       "price": 19.986299514770508,
       "return_1d": -0.007631572966031341,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.05726,
+      "n_total": 4
     },
     {
       "symbol": "WYNN",
@@ -6901,8 +6901,8 @@
       "date": "2026-12-15",
       "price": 82.06990051269531,
       "return_1d": -0.016891504402666735,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.036947,
+      "n_total": 2
     },
     {
       "symbol": "XEL",
@@ -6915,8 +6915,8 @@
       "date": "2026-12-15",
       "price": 77.82009887695312,
       "return_1d": 0.010913165541501124,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.006649,
+      "n_total": 1
     },
     {
       "symbol": "XOM",
@@ -6929,8 +6929,8 @@
       "date": "2026-12-15",
       "price": 148.58999633789062,
       "return_1d": -0.01745685025611421,
-      "sentiment": 0.038615,
-      "n_total": 1
+      "sentiment": 0.054845,
+      "n_total": 2
     },
     {
       "symbol": "XYL",
@@ -6943,8 +6943,8 @@
       "date": "2026-12-15",
       "price": 92.98999786376953,
       "return_1d": -0.018885850797439985,
-      "sentiment": 0.105904,
-      "n_total": 1
+      "sentiment": 0.091524,
+      "n_total": 3
     },
     {
       "symbol": "XYZ",
@@ -6957,8 +6957,8 @@
       "date": "2026-12-15",
       "price": 73.06500244140625,
       "return_1d": -0.004292652273124031,
-      "sentiment": 0.928394,
-      "n_total": 1
+      "sentiment": 0.706137,
+      "n_total": 3
     },
     {
       "symbol": "YUM",
@@ -6971,8 +6971,8 @@
       "date": "2026-12-15",
       "price": 170.4149932861328,
       "return_1d": -0.0004985731018603001,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.205515,
+      "n_total": 1
     },
     {
       "symbol": "ZBH",
@@ -6985,8 +6985,8 @@
       "date": "2026-12-15",
       "price": 106.0824966430664,
       "return_1d": -0.002327707925572464,
-      "sentiment": 0.523821,
-      "n_total": 4
+      "sentiment": 0.426483,
+      "n_total": 5
     },
     {
       "symbol": "ZBRA",
@@ -7013,8 +7013,8 @@
       "date": "2026-12-15",
       "price": 79.11000061035156,
       "return_1d": -0.015555002370656767,
-      "sentiment": 0.047253,
-      "n_total": 1
+      "sentiment": -0.027963,
+      "n_total": 5
     }
   ]
 }
