@@ -2456,8 +2456,19 @@ jobs:
             echo '~~~'
           } >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload validated Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/web/out
+
       - name: Preserve pipeline diagnostics
+        # Diagnostics are best-effort: an artifact service outage must not block Pages.
         if: always()
+        continue-on-error: true
+        timeout-minutes: 3
         uses: actions/upload-artifact@v4
         with:
           name: pipeline-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
@@ -2466,14 +2477,6 @@ jobs:
             /tmp/pages-export-size.log
           retention-days: 7
           if-no-files-found: warn
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload validated Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: apps/web/out
 
   deploy:
     needs: build
