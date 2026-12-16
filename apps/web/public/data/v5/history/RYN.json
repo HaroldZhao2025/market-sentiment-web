@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "RYN",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-10T20:39:13.305908+00:00",
+  "updated_at_utc": "2026-12-16T04:43:28.914579+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,9 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
   ],
   "price": [
     39.040000915527344,
@@ -2517,7 +2519,9 @@
     20.959999084472656,
     20.600000381469727,
     20.739999771118164,
-    19.915000915527344
+    19.950000762939453,
+    19.829999923706055,
+    19.5
   ],
   "sentiment": [
     null,
@@ -3491,7 +3495,7 @@
     null,
     0.901068,
     null,
-    null,
+    0.714477,
     null,
     null,
     null,
@@ -3774,6 +3778,8 @@
     0.449485,
     0.654764,
     0.821722,
+    null,
+    0.818416,
     null
   ],
   "sentiment_observed": [
@@ -4748,7 +4754,7 @@
     false,
     true,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5030,7 +5036,11 @@
     true,
     true,
     true,
+    true,
+    false,
     true,
     false
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

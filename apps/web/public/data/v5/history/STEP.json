@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "STEP",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-10T04:34:32.432660+00:00",
+  "updated_at_utc": "2026-12-16T03:42:46.717016+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1259,7 +1259,10 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
   ],
   "price": [
     43.279998779296875,
@@ -2515,7 +2518,10 @@
     47.83000183105469,
     45.70000076293945,
     44.79999923706055,
-    44.959999084472656
+    44.959999084472656,
+    42.34000015258789,
+    42.70000076293945,
+    40.650001525878906
   ],
   "sentiment": [
     null,
@@ -3162,7 +3168,7 @@
     null,
     null,
     null,
-    null,
+    0.92569,
     null,
     null,
     null,
@@ -3771,7 +3777,10 @@
     0.561032,
     0.020231,
     -0.032868,
-    0.778969
+    0.778969,
+    null,
+    null,
+    0.470032
   ],
   "sentiment_observed": [
     false,
@@ -4418,7 +4427,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5027,6 +5036,11 @@
     true,
     true,
     true,
+    true,
+    false,
+    false,
     true
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

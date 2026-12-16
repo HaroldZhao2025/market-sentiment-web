@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "AVAH",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-10T20:15:28.786729+00:00",
+  "updated_at_utc": "2026-12-16T03:55:59.404776+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,9 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
   ],
   "price": [
     6.659999847412109,
@@ -2517,7 +2519,9 @@
     12.479999542236328,
     12.420000076293945,
     12.350000381469727,
-    12.244999885559082
+    12.329999923706055,
+    12.270000457763672,
+    12.640000343322754
   ],
   "sentiment": [
     null,
@@ -3238,7 +3242,7 @@
     0.866711,
     null,
     null,
-    null,
+    0.920455,
     null,
     null,
     null,
@@ -3774,7 +3778,9 @@
     0.863965,
     0.527226,
     0.363367,
-    null
+    null,
+    0.900694,
+    0.480469
   ],
   "sentiment_observed": [
     false,
@@ -4495,7 +4501,7 @@
     true,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5030,7 +5036,11 @@
     true,
     true,
     true,
+    true,
+    false,
     true,
-    false
-  ]
+    true
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

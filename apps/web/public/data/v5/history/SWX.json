@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "SWX",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-10T20:07:25.093497+00:00",
+  "updated_at_utc": "2026-12-16T04:47:13.059870+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,9 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
   ],
   "price": [
     68.7300033569336,
@@ -2517,7 +2519,9 @@
     88.16999816894531,
     88.19999694824219,
     88.62999725341797,
-    85.5199966430664
+    85.62000274658203,
+    83.02999877929688,
+    82.0999984741211
   ],
   "sentiment": [
     null,
@@ -3772,9 +3776,11 @@
     0.004326,
     0.103528,
     null,
-    null,
+    0.632471,
     0.917453,
-    null
+    null,
+    null,
+    0.900384
   ],
   "sentiment_observed": [
     false,
@@ -5029,8 +5035,12 @@
     true,
     true,
     false,
-    false,
     true,
-    false
-  ]
+    true,
+    false,
+    false,
+    true
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
