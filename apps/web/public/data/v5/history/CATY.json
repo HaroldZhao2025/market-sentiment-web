@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "CATY",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-11T10:51:55.465119+00:00",
+  "updated_at_utc": "2026-12-16T15:48:25.718769+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1259,7 +1259,11 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
   "price": [
     42.459999084472656,
@@ -2515,7 +2519,11 @@
     58.25,
     58.25,
     58.0,
-    56.68000030517578
+    56.68000030517578,
+    55.66999816894531,
+    54.43000030517578,
+    52.84000015258789,
+    52.46500015258789
   ],
   "sentiment": [
     null,
@@ -3206,7 +3214,7 @@
     -0.935104,
     null,
     null,
-    null,
+    0.91516,
     null,
     null,
     null,
@@ -3770,6 +3778,10 @@
     0.754395,
     null,
     0.885864,
+    0.896517,
+    null,
+    0.922086,
+    null,
     null,
     null
   ],
@@ -4462,7 +4474,7 @@
     true,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5019,14 +5031,20 @@
     false,
     true,
     true,
+    false,
     false,
+    true,
     false,
     true,
     false,
     true,
+    true,
     false,
     true,
+    false,
     false,
     false
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

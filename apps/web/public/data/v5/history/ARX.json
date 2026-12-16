@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "ARX",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-11T10:39:13.931731+00:00",
+  "updated_at_utc": "2026-12-16T15:33:40.798742+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -354,7 +354,11 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
   "price": [
     26.5,
@@ -705,7 +709,11 @@
     20.040000915527344,
     20.059999465942383,
     20.059999465942383,
-    20.020000457763672
+    20.020000457763672,
+    20.040000915527344,
+    20.040000915527344,
+    20.040000915527344,
+    20.049999237060547
   ],
   "sentiment": [
     null,
@@ -1053,9 +1061,13 @@
     0.895208,
     0.927594,
     0.908024,
-    null,
+    0.83294,
     null,
     0.321422,
+    null,
+    0.499921,
+    -0.611193,
+    0.912,
     null
   ],
   "sentiment_observed": [
@@ -1404,9 +1416,15 @@
     true,
     true,
     true,
-    false,
+    true,
     false,
     true,
+    false,
+    true,
+    true,
+    true,
     false
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
