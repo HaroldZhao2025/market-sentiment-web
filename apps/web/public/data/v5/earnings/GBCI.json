@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GBCI",
   "earnings_history": [
     {
@@ -153,7 +153,709 @@
       "surprise_pct": 18.01
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-23T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gbci/transcripts/715222-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 53,
+        "scored_turn_count": 53,
+        "overall_sentiment": 0.360477,
+        "prepared_sentiment": -0.001152,
+        "qa_sentiment": 0.374658,
+        "qa_tone_shift": 0.37581,
+        "uncertainty_turn_rate": 0.056604,
+        "forward_looking_turn_rate": 0.207547,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 20,
+            "sentiment": 0.12384
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": 0.194203
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 8,
+            "sentiment": 0.145142
+          },
+          {
+            "topic": "Demand",
+            "mentions": 3,
+            "sentiment": 0.061434
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": -0.385096
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.907988,
+          "word_count": 109,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Randy Chesler",
+          "role": "President and CEO, Glacier Bancorp",
+          "section": "prepared",
+          "sentiment": -0.910292,
+          "word_count": 749,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906628,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 3,
+          "speaker": "Jeff Rulis",
+          "role": "Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.874401,
+          "word_count": 44,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Tom Dolan",
+          "role": "Chief Credit Officer, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.80512,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Jeff Rulis",
+          "role": "Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": -0.231037,
+          "word_count": 79,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Tom Dolan",
+          "role": "Chief Credit Officer, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.660471,
+          "word_count": 92,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Jeff Rulis",
+          "role": "Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.622623,
+          "word_count": 65,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.898728,
+          "word_count": 195,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Jeff Rulis",
+          "role": "Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.44788,
+          "word_count": 31,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.877642,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Matthew Clark",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.483918,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Matthew Clark",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.58019,
+          "word_count": 58,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.422232,
+          "word_count": 137,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Matthew Clark",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.883345,
+          "word_count": 40,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.53521,
+          "word_count": 92,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Matthew Clark",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.824808,
+          "word_count": 46,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Randy Chesler",
+          "role": "President and CEO, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.681661,
+          "word_count": 75,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.879985,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "David Feaster",
+          "role": "Managing Director, Raymond James",
+          "section": "qa",
+          "sentiment": 0.307033,
+          "word_count": 82,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.629506,
+          "word_count": 134,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "David Feaster",
+          "role": "Managing Director, Raymond James",
+          "section": "qa",
+          "sentiment": 0.678508,
+          "word_count": 89,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Tom Dolan",
+          "role": "Chief Credit Officer, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.166264,
+          "word_count": 109,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "David Feaster",
+          "role": "Managing Director, Raymond James",
+          "section": "qa",
+          "sentiment": 0.823679,
+          "word_count": 76,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.853785,
+          "word_count": 133,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "David Feaster",
+          "role": "Managing Director, Raymond James",
+          "section": "qa",
+          "sentiment": 0.874606,
+          "word_count": 35,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.141105,
+          "word_count": 188,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912586,
+          "word_count": 38,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Andrew Terrell",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.559034,
+          "word_count": 126,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.783245,
+          "word_count": 76,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Andrew Terrell",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.822211,
+          "word_count": 54,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Ron Copher",
+          "role": "CFO, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.678689,
+          "word_count": 307,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Andrew Terrell",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.818082,
+          "word_count": 39,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Ron Copher",
+          "role": "CFO, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.827715,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Andrew Terrell",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": -0.272217,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.849907,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Kelly Motta",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.488863,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Kelly Motta",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.870188,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.900889,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Kelly Motta",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": -0.708774,
+          "word_count": 49,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Tom Dolan",
+          "role": "Chief Credit Officer, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.841603,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Kelly Motta",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.860249,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.840026,
+          "word_count": 20,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Kelly Motta",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.495207,
+          "word_count": 61,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Byron Pollan",
+          "role": "Treasurer and SVP, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.55055,
+          "word_count": 73,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Kelly Motta",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.661582,
+          "word_count": 51,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Ron Copher",
+          "role": "CFO, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.125555,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Kelly Motta",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": -0.459315,
+          "word_count": 39,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Ron Copher",
+          "role": "CFO, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": 0.1401,
+          "word_count": 102,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 49,
+          "speaker": "Kelly Motta",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.335238,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.884011,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Randy Chesler",
+          "role": "President and CEO, Glacier Bancorp",
+          "section": "qa",
+          "sentiment": -0.441867,
+          "word_count": 32,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910946,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4163,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Glacier Bancorp Earnings Call Highlights Margin Momentum - The Globe and Mail",
@@ -196,13 +898,34 @@
       "ts": "2026-10-23T17:20:29+00:00",
       "source": "MarketBeat",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GBCI Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gbci/transcripts/715222-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-23T00:00:00+00:00"
+    },
+    {
+      "title": "GBCI Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gbci/transcripts/654454-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-24T00:00:00+00:00"
+    },
+    {
+      "title": "GBCI Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gbci/transcripts/545664-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-24T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-16T18:52:14.200291+00:00"
 }

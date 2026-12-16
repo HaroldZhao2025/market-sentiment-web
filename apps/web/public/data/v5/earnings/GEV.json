@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GEV",
   "earnings_history": [
     {
@@ -75,13 +75,741 @@
       "surprise_pct": -254.72
     }
   ],
-  "calls": [],
-  "call_links": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-28T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gev/transcripts/712428-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 50,
+        "scored_turn_count": 50,
+        "overall_sentiment": 0.214793,
+        "prepared_sentiment": -0.193093,
+        "qa_sentiment": 0.292486,
+        "qa_tone_shift": 0.485579,
+        "uncertainty_turn_rate": 0.14,
+        "forward_looking_turn_rate": 0.24,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 22,
+            "sentiment": -0.054113
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 21,
+            "sentiment": -0.240186
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 12,
+            "sentiment": -0.353744
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 4,
+            "sentiment": -0.89282
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": -0.302836
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": -0.216768
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.912177
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.908727,
+          "word_count": 97,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Michael Lapides",
+          "role": "VP of Investor Relations, GE Vernova",
+          "section": "prepared",
+          "sentiment": 0.918328,
+          "word_count": 304,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "prepared",
+          "sentiment": -0.912177,
+          "word_count": 2069,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Ken Parks",
+          "role": "CFO, GE Vernova",
+          "section": "prepared",
+          "sentiment": -0.832264,
+          "word_count": 521,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "prepared",
+          "sentiment": -0.895379,
+          "word_count": 1265,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 5,
+          "speaker": "Ken Parks",
+          "role": "CFO, GE Vernova",
+          "section": "prepared",
+          "sentiment": -0.931458,
+          "word_count": 1471,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 6,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "prepared",
+          "sentiment": -0.705937,
+          "word_count": 207,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Michael Lapides",
+          "role": "VP of Investor Relations, GE Vernova",
+          "section": "prepared",
+          "sentiment": 0.905416,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902848,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Joe Ritchie",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.094828,
+          "word_count": 137,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.085404,
+          "word_count": 142,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Ken Parks",
+          "role": "CFO, GE Vernova",
+          "section": "qa",
+          "sentiment": -0.582009,
+          "word_count": 96,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.881428,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Nigel Coe",
+          "role": "Analyst, Wolfe",
+          "section": "qa",
+          "sentiment": 0.494018,
+          "word_count": 65,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.855584,
+          "word_count": 422,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900639,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Julian Mitchell",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.371388,
+          "word_count": 83,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": -0.61528,
+          "word_count": 149,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886571,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Andrew Obin",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": -0.868074,
+          "word_count": 20,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Andrew Obin",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.196964,
+          "word_count": 98,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": -0.883362,
+          "word_count": 268,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Ken Parks",
+          "role": "CFO, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.250172,
+          "word_count": 204,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903793,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Alexander Virgo",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.617099,
+          "word_count": 90,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": -0.650292,
+          "word_count": 226,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.885289,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Nicole DeBlase",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": -0.53611,
+          "word_count": 73,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": -0.903825,
+          "word_count": 206,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Ken Parks",
+          "role": "CFO, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.32342,
+          "word_count": 141,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.88998,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Amit Mehrotra",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.639483,
+          "word_count": 110,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": -0.856225,
+          "word_count": 109,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.859827,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Andy Kaplowitz",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.580145,
+          "word_count": 88,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.025494,
+          "word_count": 206,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896963,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Ameet Thakkar",
+          "role": "Analyst, BMO Capital Markets",
+          "section": "qa",
+          "sentiment": 0.758423,
+          "word_count": 63,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": -0.019461,
+          "word_count": 156,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900977,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "David Arcaro",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": -0.566325,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "David Arcaro",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.137626,
+          "word_count": 46,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.589602,
+          "word_count": 74,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Michael Lapides",
+          "role": "VP of Investor Relations, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.893587,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897115,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Rob Wertheimer",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": 0.478642,
+          "word_count": 63,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": -0.356206,
+          "word_count": 183,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 47,
+          "speaker": "Michael Lapides",
+          "role": "VP of Investor Relations, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.918179,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Scott Strazik",
+          "role": "CEO, GE Vernova",
+          "section": "qa",
+          "sentiment": 0.088574,
+          "word_count": 155,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.917507,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 9889,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "GEV Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gev/transcripts/712428-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-28T00:00:00+00:00"
+    },
+    {
+      "title": "GEV Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gev/transcripts/652843-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-22T00:00:00+00:00"
+    },
+    {
+      "title": "GEV Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gev/transcripts/547713-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-22T00:00:00+00:00"
+    }
+  ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-16T18:53:14.682721+00:00"
 }

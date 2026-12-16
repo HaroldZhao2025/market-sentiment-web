@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GEN",
   "earnings_history": [
     {
@@ -153,7 +153,595 @@
       "surprise_pct": 2.21
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-28T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gen/transcripts/726855-q2-2027/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 41,
+        "scored_turn_count": 41,
+        "overall_sentiment": 0.445246,
+        "prepared_sentiment": -0.004284,
+        "qa_sentiment": 0.493844,
+        "qa_tone_shift": 0.498128,
+        "uncertainty_turn_rate": 0.097561,
+        "forward_looking_turn_rate": 0.219512,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 14,
+            "sentiment": 0.246512
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 12,
+            "sentiment": 0.390014
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 9,
+            "sentiment": 0.31507
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 8,
+            "sentiment": 0.139079
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": 0.317856
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.348111
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.900532
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.894624,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Ben Lu",
+          "role": "Head of Investor Relations, Gen Digital",
+          "section": "prepared",
+          "sentiment": 0.91687,
+          "word_count": 244,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "prepared",
+          "sentiment": -0.900532,
+          "word_count": 2044,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Natalie Derse",
+          "role": "CFO, Gen Digital",
+          "section": "prepared",
+          "sentiment": -0.928098,
+          "word_count": 1839,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902076,
+          "word_count": 92,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Roger Boyd",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.694215,
+          "word_count": 74,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.83803,
+          "word_count": 380,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "That was great color.",
+          "role": "Natalie, really strong partner growth in the quarter.",
+          "section": "qa",
+          "sentiment": 0.651302,
+          "word_count": 72,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Natalie Derse",
+          "role": "CFO, Gen Digital",
+          "section": "qa",
+          "sentiment": -0.648376,
+          "word_count": 116,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897291,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Rob Coolbrith",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": -0.840407,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Rob Coolbrith",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.648815,
+          "word_count": 135,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.679883,
+          "word_count": 491,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Rob Coolbrith",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.664687,
+          "word_count": 60,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.836927,
+          "word_count": 241,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Rob Coolbrith",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": -0.584694,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.901033,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Joseph Gallo",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.864677,
+          "word_count": 47,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.662774,
+          "word_count": 212,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Joseph Gallo",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.545483,
+          "word_count": 46,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Natalie Derse",
+          "role": "CFO, Gen Digital",
+          "section": "qa",
+          "sentiment": -0.3544,
+          "word_count": 186,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.88539,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Saket Kalia",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": -0.134201,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Saket Kalia",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.768147,
+          "word_count": 110,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.660507,
+          "word_count": 341,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Saket Kalia",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.688494,
+          "word_count": 115,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Natalie Derse",
+          "role": "CFO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.487703,
+          "word_count": 232,
+          "topic_hits": [
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899553,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Meta Marshall",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": -0.100802,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Natalie Derse",
+          "role": "CFO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.487802,
+          "word_count": 176,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.431781,
+          "word_count": 48,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Meta Marshall",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.636215,
+          "word_count": 73,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.75416,
+          "word_count": 211,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893306,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Richard Poland",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.750429,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.699296,
+          "word_count": 192,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Richard Poland",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.741102,
+          "word_count": 72,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Vincent Pilette",
+          "role": "Chairman and CEO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.784297,
+          "word_count": 135,
+          "topic_hits": [
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Natalie Derse",
+          "role": "CFO, Gen Digital",
+          "section": "qa",
+          "sentiment": 0.399752,
+          "word_count": 193,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Richard Poland",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": -0.723739,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90373,
+          "word_count": 65,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8551,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Earnings call: Gen reports solid growth and raised full-year guidance - Investing.com UK",
@@ -161,13 +749,34 @@
       "ts": "2024-10-31T07:00:00+00:00",
       "source": "Investing.com UK",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GEN Earnings Call: Q2 2027",
+      "url": "https://stockanalysis.com/stocks/gen/transcripts/726855-q2-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-28T00:00:00+00:00"
+    },
+    {
+      "title": "GEN Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/gen/transcripts/662803-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "GEN Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/gen/transcripts/539058-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-16T18:53:03.145905+00:00"
 }

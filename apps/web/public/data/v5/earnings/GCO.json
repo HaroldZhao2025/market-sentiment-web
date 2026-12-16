@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GCO",
   "earnings_history": [
     {
@@ -153,7 +153,428 @@
       "surprise_pct": 41.0
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-09-03T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gco/transcripts/682403-q2-2027/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 29,
+        "scored_turn_count": 29,
+        "overall_sentiment": 0.42531,
+        "prepared_sentiment": 0.415582,
+        "qa_sentiment": 0.426867,
+        "qa_tone_shift": 0.011285,
+        "uncertainty_turn_rate": 0.137931,
+        "forward_looking_turn_rate": 0.310345,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 9,
+            "sentiment": 0.330528
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 6,
+            "sentiment": 0.197932
+          },
+          {
+            "topic": "Demand",
+            "mentions": 6,
+            "sentiment": -0.031399
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": 0.227454
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 3,
+            "sentiment": -0.103397
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": -0.037456
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.339919
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.868107,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Darryl MacQuarrie",
+          "role": "Senior Director of FP&A and Investor Relations, Genesco",
+          "section": "prepared",
+          "sentiment": 0.869131,
+          "word_count": 175,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "prepared",
+          "sentiment": 0.265008,
+          "word_count": 2675,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Jonathan Collins",
+          "role": "Senior VP of Finance and CFO, Genesco",
+          "section": "prepared",
+          "sentiment": -0.339919,
+          "word_count": 1638,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911422,
+          "word_count": 78,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Joseph Civello",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.802496,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": -0.451921,
+          "word_count": 257,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Joseph Civello",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.097885,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902243,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Mitch Kummetz",
+          "role": "Analyst, Seaport Research Partners",
+          "section": "qa",
+          "sentiment": 0.768574,
+          "word_count": 82,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": 0.480211,
+          "word_count": 224,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Mitch Kummetz",
+          "role": "Analyst, Seaport Research Partners",
+          "section": "qa",
+          "sentiment": 0.826735,
+          "word_count": 72,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": 0.757272,
+          "word_count": 126,
+          "topic_hits": [
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Mitch Kummetz",
+          "role": "Analyst, Seaport Research Partners",
+          "section": "qa",
+          "sentiment": 0.847011,
+          "word_count": 84,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": 0.509176,
+          "word_count": 181,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90665,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Sam Poser",
+          "role": "Analyst, Williams Trading",
+          "section": "qa",
+          "sentiment": 0.911747,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": -0.235279,
+          "word_count": 277,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Sam Poser",
+          "role": "Analyst, Williams Trading",
+          "section": "qa",
+          "sentiment": 0.297626,
+          "word_count": 80,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": -0.443016,
+          "word_count": 164,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Sam Poser",
+          "role": "Analyst, Williams Trading",
+          "section": "qa",
+          "sentiment": 0.839881,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": -0.157305,
+          "word_count": 136,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899946,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Kylie Cohu",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": -0.806395,
+          "word_count": 72,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": 0.447979,
+          "word_count": 332,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Kylie Cohu",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": -0.584694,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895815,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Mimi Vaughn",
+          "role": "Board Chair, President, and CEO, Genesco",
+          "section": "qa",
+          "sentiment": 0.339174,
+          "word_count": 28,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908436,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7019,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Genesco Inc. 2027 Q3 - Results - Earnings Call Presentation (NYSE:GCO) 2026-12-04 - Seeking Alpha",
@@ -196,13 +617,34 @@
       "ts": "2026-12-03T18:53:33+00:00",
       "source": "The Motley Fool",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GCO Earnings Call: Q3 2027",
+      "url": "https://stockanalysis.com/stocks/gco/transcripts/743786-q3-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "GCO Earnings Call: Q2 2027",
+      "url": "https://stockanalysis.com/stocks/gco/transcripts/682403-q2-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-09-03T00:00:00+00:00"
+    },
+    {
+      "title": "GCO Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/gco/transcripts/586360-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-29T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-16T18:53:29.838111+00:00"
 }

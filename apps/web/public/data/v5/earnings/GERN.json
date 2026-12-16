@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GERN",
   "earnings_history": [
     {
@@ -153,7 +153,402 @@
       "surprise_pct": 24.24
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-04T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gern/transcripts/725031-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 28,
+        "scored_turn_count": 28,
+        "overall_sentiment": 0.266087,
+        "prepared_sentiment": -0.179893,
+        "qa_sentiment": 0.414746,
+        "qa_tone_shift": 0.594639,
+        "uncertainty_turn_rate": 0.142857,
+        "forward_looking_turn_rate": 0.357143,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": 0.058636
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 5,
+            "sentiment": 0.017948
+          },
+          {
+            "topic": "Demand",
+            "mentions": 4,
+            "sentiment": -0.482214
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": -0.899391
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.887226
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": 0.704704
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.870385,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Dawn Schottlandt",
+          "role": "SVP of Investor Relations and Corporate Affairs, Geron Corporation",
+          "section": "prepared",
+          "sentiment": 0.853597,
+          "word_count": 256,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 2,
+          "speaker": "Harout Semerjian",
+          "role": "CEO, Geron Corporation",
+          "section": "prepared",
+          "sentiment": -0.911556,
+          "word_count": 467,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Ahmed ElNawawi",
+          "role": "Chief Commercial Officer, Geron Corporation",
+          "section": "prepared",
+          "sentiment": -0.887226,
+          "word_count": 311,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Joseph Eid",
+          "role": "EVP of Research and Development and CMO, Geron Corporation",
+          "section": "prepared",
+          "sentiment": -0.302999,
+          "word_count": 587,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Michelle Robertson",
+          "role": "CFO, Geron Corporation",
+          "section": "prepared",
+          "sentiment": -0.024584,
+          "word_count": 469,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 6,
+          "speaker": "Harout Semerjian",
+          "role": "CEO, Geron Corporation",
+          "section": "prepared",
+          "sentiment": -0.856865,
+          "word_count": 55,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.816316,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Tara Bancroft",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.592119,
+          "word_count": 81,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 9,
+          "speaker": "Harout Semerjian",
+          "role": "CEO, Geron Corporation",
+          "section": "qa",
+          "sentiment": 0.799285,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Michelle Robertson",
+          "role": "CFO, Geron Corporation",
+          "section": "qa",
+          "sentiment": -0.898667,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.81961,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Gil Blum",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": 0.513038,
+          "word_count": 73,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Harout Semerjian",
+          "role": "CEO, Geron Corporation",
+          "section": "qa",
+          "sentiment": -0.722192,
+          "word_count": 191,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Gil Blum",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": 0.76286,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Harout Semerjian",
+          "role": "CEO, Geron Corporation",
+          "section": "qa",
+          "sentiment": -0.487696,
+          "word_count": 454,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Gil Blum",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": -0.344904,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.832929,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Stephen Willey",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.834192,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Michelle Robertson",
+          "role": "CFO, Geron Corporation",
+          "section": "qa",
+          "sentiment": 0.791036,
+          "word_count": 21,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Stephen Willey",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.808873,
+          "word_count": 83,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Harout Semerjian",
+          "role": "CEO, Geron Corporation",
+          "section": "qa",
+          "sentiment": 0.704704,
+          "word_count": 123,
+          "topic_hits": [
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Ahmed ElNawawi",
+          "role": "Chief Commercial Officer, Geron Corporation",
+          "section": "qa",
+          "sentiment": 0.525211,
+          "word_count": 106,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Harout Semerjian",
+          "role": "CEO, Geron Corporation",
+          "section": "qa",
+          "sentiment": 0.793352,
+          "word_count": 116,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Stephen Willey",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": -0.821349,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913219,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Harout Semerjian",
+          "role": "CEO, Geron Corporation",
+          "section": "qa",
+          "sentiment": 0.561007,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.916733,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 3761,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Cantargia AB (OSTO:CANTA) (Q3 2026) Earnings Call Highlights: 70% Remission Rate in High-Risk ...",
@@ -196,13 +591,34 @@
       "ts": "2026-11-04T18:42:06+00:00",
       "source": "Moby",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "GERN Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gern/transcripts/725031-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "title": "GERN Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gern/transcripts/661337-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-05T00:00:00+00:00"
+    },
+    {
+      "title": "GERN Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gern/transcripts/568435-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-16T18:53:34.231658+00:00"
 }

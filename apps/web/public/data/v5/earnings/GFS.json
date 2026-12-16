@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GFS",
   "earnings_history": [
     {
@@ -135,7 +135,608 @@
       "surprise_pct": 4535.76
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-05-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gfs/transcripts/555069-q1-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 43,
+        "scored_turn_count": 43,
+        "overall_sentiment": 0.298617,
+        "prepared_sentiment": 0.012386,
+        "qa_sentiment": 0.327974,
+        "qa_tone_shift": 0.315589,
+        "uncertainty_turn_rate": 0.116279,
+        "forward_looking_turn_rate": 0.372093,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 15,
+            "sentiment": 0.035946
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 13,
+            "sentiment": -0.038163
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 11,
+            "sentiment": 0.129188
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 10,
+            "sentiment": -0.144141
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 5,
+            "sentiment": -0.290982
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.902324,
+          "word_count": 103,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Eric Chow",
+          "role": "Head of Investor Relations, GlobalFoundries",
+          "section": "prepared",
+          "sentiment": 0.926118,
+          "word_count": 405,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 2,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "prepared",
+          "sentiment": -0.875053,
+          "word_count": 1874,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Sam Franklin",
+          "role": "CFO, GlobalFoundries",
+          "section": "prepared",
+          "sentiment": -0.903846,
+          "word_count": 2197,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 7
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.904001,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Harlan Sur",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": -0.069962,
+          "word_count": 144,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 6,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.46679,
+          "word_count": 194,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Harlan Sur",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": -0.14712,
+          "word_count": 114,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 8,
+          "speaker": "Sam Franklin",
+          "role": "CFO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.628557,
+          "word_count": 858,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 9,
+          "speaker": "Harlan Sur",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.832731,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906317,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Vivek Arya",
+          "role": "Analyst, Bank of America Securities",
+          "section": "qa",
+          "sentiment": 0.657465,
+          "word_count": 92,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Sam Franklin",
+          "role": "CFO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": -0.717882,
+          "word_count": 158,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Vivek Arya",
+          "role": "Analyst, Bank of America Securities",
+          "section": "qa",
+          "sentiment": 0.16903,
+          "word_count": 102,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Sam Franklin",
+          "role": "CFO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.644007,
+          "word_count": 269,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.901547,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "CJ Muse",
+          "role": "Analyst, Cantor Fitzgerald",
+          "section": "qa",
+          "sentiment": 0.752626,
+          "word_count": 75,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.659814,
+          "word_count": 199,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Sam Franklin",
+          "role": "CFO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.403648,
+          "word_count": 169,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "CJ Muse",
+          "role": "Analyst, Cantor Fitzgerald",
+          "section": "qa",
+          "sentiment": -0.057373,
+          "word_count": 89,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 20,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.000486,
+          "word_count": 240,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902136,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Krish Sankar",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.643668,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.51106,
+          "word_count": 212,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Krish Sankar",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.859868,
+          "word_count": 70,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.191811,
+          "word_count": 311,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Sam Franklin",
+          "role": "CFO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": -0.014224,
+          "word_count": 170,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 27,
+          "speaker": "Krish Sankar",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": -0.6854,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.904138,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Matthew Bryson",
+          "role": "Analyst, Wedbush Securities",
+          "section": "qa",
+          "sentiment": 0.682142,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": -0.053738,
+          "word_count": 122,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Matthew Bryson",
+          "role": "Analyst, Wedbush Securities",
+          "section": "qa",
+          "sentiment": -0.596957,
+          "word_count": 64,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Sam Franklin",
+          "role": "CFO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": -0.756852,
+          "word_count": 212,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 33,
+          "speaker": "Matthew Bryson",
+          "role": "Analyst, Wedbush Securities",
+          "section": "qa",
+          "sentiment": -0.629429,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.335957,
+          "word_count": 140,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897226,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Ross Seymore",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": -0.384058,
+          "word_count": 75,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 37,
+          "speaker": "Sam Franklin",
+          "role": "CFO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.001419,
+          "word_count": 283,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 38,
+          "speaker": "Ross Seymore",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.698268,
+          "word_count": 90,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Tim Breen",
+          "role": "CEO, GlobalFoundries",
+          "section": "qa",
+          "sentiment": 0.738913,
+          "word_count": 135,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907276,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Eric Chow",
+          "role": "Head of Investor Relations, GlobalFoundries",
+          "section": "qa",
+          "sentiment": -0.206897,
+          "word_count": 51,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909995,
+          "word_count": 64,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 9581,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "GlobalFoundries Announces Conference Call to Review Third Quarter 2026 Financial Results - www.marketscreener.com",
@@ -150,13 +751,34 @@
       "ts": "2026-03-31T07:00:00+00:00",
       "source": "Quiver Quantitative",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GFS Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gfs/transcripts/724950-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "title": "GFS Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gfs/transcripts/635688-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-05T00:00:00+00:00"
+    },
+    {
+      "title": "GFS Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gfs/transcripts/555069-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-05T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-16T18:53:41.810334+00:00"
 }

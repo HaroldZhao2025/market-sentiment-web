@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GE",
   "earnings_history": [
     {
@@ -153,13 +153,674 @@
       "surprise_pct": -6.33
     }
   ],
-  "calls": [],
-  "call_links": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-20T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/ge/transcripts/709502-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 46,
+        "scored_turn_count": 46,
+        "overall_sentiment": 0.301762,
+        "prepared_sentiment": 0.010204,
+        "qa_sentiment": 0.345496,
+        "qa_tone_shift": 0.335292,
+        "uncertainty_turn_rate": 0.108696,
+        "forward_looking_turn_rate": 0.413043,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 19,
+            "sentiment": -0.124481
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 18,
+            "sentiment": -0.085712
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 7,
+            "sentiment": -0.385531
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.855693
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.591147
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": 0.127893
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.007426
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.908861,
+          "word_count": 101,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Blaire Shoor",
+          "role": "Head of Investor Relations, GE Aerospace",
+          "section": "prepared",
+          "sentiment": 0.826365,
+          "word_count": 90,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "prepared",
+          "sentiment": -0.908336,
+          "word_count": 1024,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "prepared",
+          "sentiment": -0.937097,
+          "word_count": 1085,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "prepared",
+          "sentiment": -0.721645,
+          "word_count": 248,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Blaire Shoor",
+          "role": "Head of Investor Relations, GE Aerospace",
+          "section": "prepared",
+          "sentiment": 0.893077,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892712,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Doug Harned",
+          "role": "Analyst, Bernstein",
+          "section": "qa",
+          "sentiment": 0.021898,
+          "word_count": 99,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.313592,
+          "word_count": 524,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.881621,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Scott Deuschle",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.547329,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.86102,
+          "word_count": 234,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.889041,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Myles Walton",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.127893,
+          "word_count": 82,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.926726,
+          "word_count": 285,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "qa",
+          "sentiment": 0.065342,
+          "word_count": 146,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.889804,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Sheila Kahyaoglu",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.592341,
+          "word_count": 72,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "qa",
+          "sentiment": 0.321525,
+          "word_count": 136,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.914729,
+          "word_count": 181,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.887631,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Seth Seifman",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": -0.027533,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Seth Seifman",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.760636,
+          "word_count": 115,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.020057,
+          "word_count": 424,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.889991,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Kristine Liwag",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.742042,
+          "word_count": 116,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "qa",
+          "sentiment": 0.72241,
+          "word_count": 287,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.019024,
+          "word_count": 193,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894758,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "John Godyn",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.794046,
+          "word_count": 118,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "qa",
+          "sentiment": 0.591147,
+          "word_count": 281,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.203009,
+          "word_count": 148,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893663,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "David Strauss",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.844941,
+          "word_count": 79,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.734332,
+          "word_count": 117,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.02107,
+          "word_count": 493,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890567,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Noah Poponak",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.73469,
+          "word_count": 64,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 38,
+          "speaker": "Rahul Ghai",
+          "role": "CFO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.767684,
+          "word_count": 215,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 39,
+          "speaker": "Blaire Shoor",
+          "role": "Head of Investor Relations, GE Aerospace",
+          "section": "qa",
+          "sentiment": 0.842782,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892548,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Gavin Parsons",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.858092,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "qa",
+          "sentiment": 0.007426,
+          "word_count": 318,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 43,
+          "speaker": "Blaire Shoor",
+          "role": "Head of Investor Relations, GE Aerospace",
+          "section": "qa",
+          "sentiment": 0.887383,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Larry Culp",
+          "role": "Chairman and CEO, GE Aerospace",
+          "section": "qa",
+          "sentiment": -0.641915,
+          "word_count": 81,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906261,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7686,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "GE Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/ge/transcripts/709502-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-20T00:00:00+00:00"
+    },
+    {
+      "title": "GE Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/ge/transcripts/652118-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-16T00:00:00+00:00"
+    },
+    {
+      "title": "GE Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/ge/transcripts/402426-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-21T00:00:00+00:00"
+    }
+  ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-16T18:52:56.396922+00:00"
 }
