@@ -1,538 +1,106 @@
 {
-  "schema_version": 8,
+  "schema_version": 6,
   "symbol": "GRBK",
-  "earnings_history": [],
-  "calls": [
+  "earnings_history": [
     {
-      "quarter": null,
-      "date": "2026-08-08T00:16:05+00:00",
-      "source": "Motley Fool",
-      "source_url": "https://finance.yahoo.com/m/0c5a76bd-cd1c-3bda-8016-f65c3c5714a3/green-brick-partners-%28grbk%29.html",
-      "source_type": "free_public_transcript",
-      "summary": {
-        "turn_count": 36,
-        "scored_turn_count": 36,
-        "overall_sentiment": 0.273397,
-        "prepared_sentiment": -0.114362,
-        "qa_sentiment": 0.335938,
-        "qa_tone_shift": 0.4503,
-        "uncertainty_turn_rate": 0.166667,
-        "forward_looking_turn_rate": 0.25,
-        "topics": [
-          {
-            "topic": "Margins & costs",
-            "mentions": 10,
-            "sentiment": 0.131959
-          },
-          {
-            "topic": "Demand",
-            "mentions": 7,
-            "sentiment": 0.091262
-          },
-          {
-            "topic": "Guidance",
-            "mentions": 6,
-            "sentiment": 0.04699
-          },
-          {
-            "topic": "Capital allocation",
-            "mentions": 3,
-            "sentiment": -0.223867
-          },
-          {
-            "topic": "Macro & FX",
-            "mentions": 3,
-            "sentiment": -0.105737
-          },
-          {
-            "topic": "Regulation & legal",
-            "mentions": 2,
-            "sentiment": 0.033944
-          }
-        ]
-      },
-      "turns": [
-        {
-          "turn": 0,
-          "speaker": "Jeffery Cox",
-          "section": "prepared",
-          "sentiment": 0.917247,
-          "word_count": 202,
-          "topic_hits": [
-            "Guidance",
-            "Regulation & legal"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 1,
-          "speaker": "James Brickman",
-          "section": "prepared",
-          "sentiment": 0.179378,
-          "word_count": 1085,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs",
-            "Capital allocation",
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 6,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 2,
-          "speaker": "Jeffery Cox",
-          "section": "prepared",
-          "sentiment": -0.00162,
-          "word_count": 624,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 3,
-          "speaker": "Jed Dolson",
-          "section": "prepared",
-          "sentiment": -0.84936,
-          "word_count": 722,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs",
-            "Capital allocation",
-            "Macro & FX",
-            "Regulation & legal"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 4
-        },
-        {
-          "turn": 4,
-          "speaker": "James Brickman",
-          "section": "prepared",
-          "sentiment": -0.817455,
-          "word_count": 154,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 5,
-          "speaker": "Operator",
-          "section": "qa",
-          "sentiment": 0.904427,
-          "word_count": 17,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 6,
-          "speaker": "Rohit Seth",
-          "section": "qa",
-          "sentiment": 0.019144,
-          "word_count": 39,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 7,
-          "speaker": "Jeffery Cox",
-          "section": "qa",
-          "sentiment": -0.136,
-          "word_count": 151,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 8,
-          "speaker": "Rohit Seth",
-          "section": "qa",
-          "sentiment": 0.873089,
-          "word_count": 51,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 9,
-          "speaker": "Jeffery Cox",
-          "section": "qa",
-          "sentiment": -0.529843,
-          "word_count": 123,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 10,
-          "speaker": "Rohit Seth",
-          "section": "qa",
-          "sentiment": 0.020834,
-          "word_count": 31,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 11,
-          "speaker": "James Brickman",
-          "section": "qa",
-          "sentiment": -0.001218,
-          "word_count": 116,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 12,
-          "speaker": "Operator",
-          "section": "qa",
-          "sentiment": 0.90131,
-          "word_count": 12,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 13,
-          "speaker": "Ryan Gilbert",
-          "section": "qa",
-          "sentiment": -0.7178,
-          "word_count": 12,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 14,
-          "speaker": "Ryan Gilbert",
-          "section": "qa",
-          "sentiment": 0.260599,
-          "word_count": 62,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 15,
-          "speaker": "Jed Dolson",
-          "section": "qa",
-          "sentiment": 0.495705,
-          "word_count": 51,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 16,
-          "speaker": "Ryan Gilbert",
-          "section": "qa",
-          "sentiment": 0.307707,
-          "word_count": 80,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 17,
-          "speaker": "Jed Dolson",
-          "section": "qa",
-          "sentiment": 0.35277,
-          "word_count": 233,
-          "topic_hits": [
-            "Margins & costs",
-            "Macro & FX"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 18,
-          "speaker": "Operator",
-          "section": "qa",
-          "sentiment": 0.902505,
-          "word_count": 13,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 19,
-          "speaker": "Alexander Rygiel",
-          "section": "qa",
-          "sentiment": 0.853752,
-          "word_count": 27,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 20,
-          "speaker": "James Brickman",
-          "section": "qa",
-          "sentiment": 0.041968,
-          "word_count": 75,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 21,
-          "speaker": "Jeffery Cox",
-          "section": "qa",
-          "sentiment": -0.161954,
-          "word_count": 54,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 22,
-          "speaker": "Alexander Rygiel",
-          "section": "qa",
-          "sentiment": 0.883287,
-          "word_count": 14,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 23,
-          "speaker": "Jeffery Cox",
-          "section": "qa",
-          "sentiment": -0.842199,
-          "word_count": 39,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 24,
-          "speaker": "Operator",
-          "section": "qa",
-          "sentiment": 0.894587,
-          "word_count": 13,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 25,
-          "speaker": "Jay McCanless",
-          "section": "qa",
-          "sentiment": -0.312786,
-          "word_count": 71,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 26,
-          "speaker": "James Brickman",
-          "section": "qa",
-          "sentiment": 0.708944,
-          "word_count": 324,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 27,
-          "speaker": "Jay McCanless",
-          "section": "qa",
-          "sentiment": 0.280788,
-          "word_count": 78,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 28,
-          "speaker": "James Brickman",
-          "section": "qa",
-          "sentiment": 0.321026,
-          "word_count": 99,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 29,
-          "speaker": "Jay McCanless",
-          "section": "qa",
-          "sentiment": 0.797972,
-          "word_count": 58,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 30,
-          "speaker": "Jed Dolson",
-          "section": "qa",
-          "sentiment": 0.256338,
-          "word_count": 71,
-          "topic_hits": [],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 31,
-          "speaker": "Jay McCanless",
-          "section": "qa",
-          "sentiment": 0.321921,
-          "word_count": 69,
-          "topic_hits": [
-            "Demand"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 32,
-          "speaker": "Jed Dolson",
-          "section": "qa",
-          "sentiment": 0.73984,
-          "word_count": 63,
-          "topic_hits": [
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 33,
-          "speaker": "Operator",
-          "section": "qa",
-          "sentiment": 0.914754,
-          "word_count": 22,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 34,
-          "speaker": "James Brickman",
-          "section": "qa",
-          "sentiment": 0.341931,
-          "word_count": 55,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 35,
-          "speaker": "Operator",
-          "section": "qa",
-          "sentiment": 0.720695,
-          "word_count": 188,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        }
-      ],
-      "transcript_word_count": 5098,
-      "transcript_text_redistributed": false
+      "date": "2027-02-24T16:00:00-05:00",
+      "eps_estimate": 1.33,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-28T17:00:00-04:00",
+      "eps_estimate": 1.43,
+      "reported_eps": 1.35,
+      "surprise_pct": -5.59
+    },
+    {
+      "date": "2026-07-29T16:00:00-04:00",
+      "eps_estimate": 1.39,
+      "reported_eps": 1.7,
+      "surprise_pct": 22.3
+    },
+    {
+      "date": "2026-04-29T16:00:00-04:00",
+      "eps_estimate": 1.19,
+      "reported_eps": 1.39,
+      "surprise_pct": 17.3
+    },
+    {
+      "date": "2026-02-25T16:00:00-05:00",
+      "eps_estimate": 1.67,
+      "reported_eps": 1.78,
+      "surprise_pct": 6.59
+    },
+    {
+      "date": "2025-10-29T16:00:00-04:00",
+      "eps_estimate": 1.48,
+      "reported_eps": 1.77,
+      "surprise_pct": 20.0
+    },
+    {
+      "date": "2025-07-30T16:00:00-04:00",
+      "eps_estimate": 1.94,
+      "reported_eps": 1.85,
+      "surprise_pct": -4.39
+    },
+    {
+      "date": "2025-04-30T16:00:00-04:00",
+      "eps_estimate": 1.76,
+      "reported_eps": 1.67,
+      "surprise_pct": -4.84
     }
   ],
+  "calls": [],
   "call_links": [
     {
-      "title": "GRBK Earnings Call: Q2 2026",
-      "url": "https://stockanalysis.com/stocks/grbk/transcripts/658194-q2-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-07-30T00:00:00+00:00"
-    },
-    {
-      "title": "GRBK Earnings Call: Q1 2026",
-      "url": "https://stockanalysis.com/stocks/grbk/transcripts/571944-q1-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-04-30T00:00:00+00:00"
-    },
-    {
-      "title": "GRBK Earnings Call: Q4 2025",
-      "url": "https://stockanalysis.com/stocks/grbk/transcripts/406127-q4-2025/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-02-26T00:00:00+00:00"
-    },
-    {
-      "title": "Green Brick Partners (GRBK) Q2 2026 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/07/green-brick-partners-grbk-q2-2026-earnings-call-transcript/",
-      "source": "Motley Fool",
-      "ts": "2026-08-08T00:16:05+00:00"
-    },
-    {
-      "title": "Green Brick (GRBK) Q1 2026 Earnings Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/green-brick-grbk-q1-2026-earnings-transcript/",
-      "source": "Motley Fool",
-      "ts": "2026-04-30T17:24:37+00:00"
-    },
-    {
-      "title": "Green Brick (GRBK) Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/26/green-brick-grbk-earnings-call-transcript/",
-      "source": "Motley Fool",
-      "ts": "2026-02-26T18:20:31+00:00"
-    },
-    {
-      "title": "Green Brick Partners (GRBK) Q2 2026 Earnings Call Transcript",
-      "url": "https://finance.yahoo.com/m/0c5a76bd-cd1c-3bda-8016-f65c3c5714a3/green-brick-partners-%28grbk%29.html",
-      "source": "Motley Fool",
-      "ts": "2026-08-08T00:16:05+00:00"
-    },
-    {
-      "title": "Green Brick Partners (GRBK) Q2 2026 Earnings Call Transcript - AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53dXMtSWQzUmRfYWNYb1pCR2dNckJzdnhKbHZtaUlOek9UUUlYUE95RDY1dVdPVk9CTkhkTzIyUjNwRzJmeHlWYjBlSEF2WndWNHRwRWlNdThaMVVkMXBwcXdPTDctT1BRLU1Od3BGbTNyWlZQa2RSMzl1bEs?oc=5",
-      "ts": "2026-08-08T00:33:20+00:00",
-      "source": "AOL.com",
+      "title": "Green Brick Partners (GRBK) Q3 2026 Earnings Call: Aufträge steigen, Marge fällt auf 28 % - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ES2k0MFBnS3N6aXZCc2xJY1JGMGFPcTltV3NYakp5ZEVMNTBFUkhqS1hfVGltcUdYSm5KbExuem9pY1ZueXZoU2hzdDhOU2w4TzlvTUU2RjZVTXJtZE9vNWw3dVpqMVFM?oc=5",
+      "ts": "2026-10-30T08:04:46+00:00",
+      "source": "TradingKey",
       "provider": "google_news_rss"
     },
     {
-      "title": "Green Brick Partners, Inc. 2026 Q2 - Results - Earnings Call Presentation",
-      "url": "https://finnhub.io/api/news?id=29c2db357328bc4355a0207c8a8c82afefaa0af0f7199a6ba9f548deb35d87a5",
-      "ts": "2026-07-31T09:03:36+00:00",
-      "source": "SeekingAlpha",
-      "provider": "finnhub"
+      "title": "Green Brick Partners Inc (GRBK) (Q3 2026) Earnings Call Highligh - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZmsxcm80M19nMHdPbnFROXZKVEM4Qi1Pa2N1Ym9YV0VyTUc4Q1RQR3VYSF9yQ0FvLUFhalp4V0dveW5LWm1wSTN6ZFFsMU42eUVQdmFGUExpd3BIVDhKSUF5ZmpkZzhFZENVT294RmJETFoxZTRvenViNkhsbU1zenhGbWFVWWdvcGRfNDR0d2tDaHdZZmJ4S3FOdTJTMTdTNjBWLVRTSGxTc3p3MTA1RW0zTWJLc0FhY0tBM2ZQM0lDQU1sVFBMbG94QWhZQTQyR24zeXFCdEdZWVN4MHUyWHBMSmtOWnhLalFlS3cxT1BweWhBaDZnbUpn?oc=5",
+      "ts": "2026-10-30T01:29:08+00:00",
+      "source": "GuruFocus",
+      "provider": "google_news_rss"
     },
     {
-      "title": "Green Brick Partners, Inc. 2026 Q2 - Results - Earnings Call Presentation (NYSE:GRBK) 2026-07-31 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2hBblhhZXdTdGRrZmJpUVI3dnY3aFB1Q3F0QnRJcXJIUDZ2NWsyZmdQZjFjNDVrS2M5TWJlbWlGcW1rRVB6Q3gwOWdPVlpNVHVBblNUQm5nVVJndjJJTlI0S2FmcU9MbG9kMjZtOVYyOEE0ZEM0ekpBQU12bHdKYzhrRkdSTmZQVUNkRGE3NnZsenVzTUVYRDlOdF9nNXdHS0psbFJrd0x2OEl5?oc=5",
-      "ts": "2026-07-31T07:00:00+00:00",
+      "title": "Green Brick Partners Inc (GRBK) (Q3 2026) Earnings Call Highlights: Margins Hold at 28% as ... - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPREdjZzhyeEJCUDIwS19sQ0dnOE5jMEFxbk1SYTVqR2IyUWp1aUtHeXp1SzQ0T3VVMTM5RVViZFo0bHVkMElUUXVleWtxWmdWLVI4WlNQMXhSVDU2Wl9WMEVKZ2lzSi1KU0pVTzVQTmRZaXFPOGEzWjFOd3VLTXJBQ1gtNS1wQnJJV2l3RG9TbWh3MkdNWWc?oc=5",
+      "ts": "2026-10-30T01:13:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Green Brick Partners (GRBK) Q3 2026 Earnings Call Transcript - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWU1nMGdwRk53WG5FblJLMG5VMGkzdE1zVnVMOVhJUXBfVkg3V1k1b1pnZHpRUzA5NUloVV92aWloTDUzTm5FQUpBV1ZEX2dPRzA5LTdnVVB4MnhlbFVXMm1zVVk3NzFFbzlseUdONGs5ZnktVnBQOXE5LTlrbnpKWmNISFl4X3c5RTAxT1BySUxoYndpMGl1aWcwQ0JZdVVmclQzckwxS2ZscDFhR0docHh5Ri0tZ05CNXBnMEJsajN6MlVGRlVfRkYxOERCanRXRFU4ZktZd0ZFOVZ5?oc=5",
+      "ts": "2026-10-29T21:46:23+00:00",
+      "source": "The Globe and Mail",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Green Brick Partners (GRBK) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/green-brick-partners-grbk-q3-2026-earnings-call-transcript/",
+      "ts": "2026-10-29T21:46:19+00:00",
+      "source": "Motley Fool",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Green Brick Partners, Inc. 2026 Q3 - Results - Earnings Call Presentation (NYSE:GRBK) 2026-10-29 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcE9TMkdnRk9UU2dMZXVCY1o2REJzWEZEbDFVTmxDeFliVlVhTEtSdHNjNDY2Q3h4ejI2UDdMd0hHVGZ3TzloLUhSY1FMUmpjT2RsQVJoalRIR2h0dFlhRDRLWFFCdU1CNjJpRC1BTHVvRF8tSTkzZ1JKQWprd01OaUtBOTYzWmZWQnNzR3plX0g1MTFZelNYTDRLOGRtb1lMYkZ6WmtsTXVLSGY5?oc=5",
+      "ts": "2026-10-29T17:02:38+00:00",
       "source": "Seeking Alpha",
       "provider": "google_news_rss"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 2
-  },
-  "updated_at_utc": "2026-08-15T21:48:09.058053+00:00"
+    "source_policy": "Free public sources only",
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
+  }
 }
