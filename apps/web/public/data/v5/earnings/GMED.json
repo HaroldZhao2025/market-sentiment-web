@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GMED",
   "earnings_history": [
     {
@@ -153,7 +153,658 @@
       "surprise_pct": 14.05
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gmed/transcripts/726672-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 49,
+        "scored_turn_count": 49,
+        "overall_sentiment": 0.494551,
+        "prepared_sentiment": 0.604251,
+        "qa_sentiment": 0.487396,
+        "qa_tone_shift": -0.116855,
+        "uncertainty_turn_rate": 0.061224,
+        "forward_looking_turn_rate": 0.204082,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 8,
+            "sentiment": 0.319413
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": 0.148429
+          },
+          {
+            "topic": "Demand",
+            "mentions": 7,
+            "sentiment": 0.145111
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 5,
+            "sentiment": 0.262563
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 5,
+            "sentiment": 0.257474
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": 0.01286
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.006493
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.898031,
+          "word_count": 52,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Shagun Singh",
+          "role": "SVP of Strategy and Investor Relations, Globus Medical",
+          "section": "prepared",
+          "sentiment": 0.901863,
+          "word_count": 218,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "prepared",
+          "sentiment": 0.01286,
+          "word_count": 2220,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Kyle Kline",
+          "role": "SVP and CFO, Globus Medical",
+          "section": "qa",
+          "sentiment": -0.006493,
+          "word_count": 1921,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912874,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Matt Taylor",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.235943,
+          "word_count": 101,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.57432,
+          "word_count": 565,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Matt Taylor",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": -0.584695,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.885253,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Vik Chopra",
+          "role": "Analyst, BMO Capital Markets",
+          "section": "qa",
+          "sentiment": 0.819711,
+          "word_count": 48,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": -0.713435,
+          "word_count": 90,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Kyle Kline",
+          "role": "SVP and CFO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.805168,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Vik Chopra",
+          "role": "Analyst, BMO Capital Markets",
+          "section": "qa",
+          "sentiment": 0.144878,
+          "word_count": 49,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.518043,
+          "word_count": 155,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.882907,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "David Saxon",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.741734,
+          "word_count": 85,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Kyle Kline",
+          "role": "SVP and CFO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.063797,
+          "word_count": 318,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "David Saxon",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.443103,
+          "word_count": 98,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": -0.320579,
+          "word_count": 150,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896131,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Caitlin Roberts",
+          "role": "Analyst, Canaccord Genuity",
+          "section": "qa",
+          "sentiment": 0.677702,
+          "word_count": 37,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.277136,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "I would call it anticipation.",
+          "role": "SCRIPT, there's a ton of excitement from our surgeon partners.",
+          "section": "qa",
+          "sentiment": -0.371428,
+          "word_count": 79,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Caitlin Roberts",
+          "role": "Analyst, Canaccord Genuity",
+          "section": "qa",
+          "sentiment": 0.540718,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Kyle Kline",
+          "role": "SVP and CFO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.008075,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.862441,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Kyle Kline",
+          "role": "SVP and CFO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.01417,
+          "word_count": 115,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.492045,
+          "word_count": 145,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.750607,
+          "word_count": 126,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899624,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Nakul Desai",
+          "role": "Analyst, Freedom Capital Markets",
+          "section": "qa",
+          "sentiment": 0.35642,
+          "word_count": 47,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.320068,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Nakul Desai",
+          "role": "Analyst, Freedom Capital Markets",
+          "section": "qa",
+          "sentiment": -0.500364,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.898035,
+          "word_count": 35,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Travis Steed",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.811032,
+          "word_count": 60,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.669691,
+          "word_count": 160,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 36,
+          "speaker": "Travis Steed",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.774102,
+          "word_count": 68,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.524907,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.873445,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Ross Osborn",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.870214,
+          "word_count": 34,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.591611,
+          "word_count": 97,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Ross Osborn",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.806724,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.543374,
+          "word_count": 175,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.866561,
+          "word_count": 82,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.722576,
+          "word_count": 175,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.869652,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Tom Stephan",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.480954,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Keith Pfeil",
+          "role": "President and CEO, Globus Medical",
+          "section": "qa",
+          "sentiment": 0.574585,
+          "word_count": 154,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.916902,
+          "word_count": 64,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8418,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Globus Medical Earnings Call Highlights Growth Amid Near-Term Setbacks - TipRanks",
@@ -196,13 +847,34 @@
       "ts": "2026-11-07T11:15:59+00:00",
       "source": "TradingView",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GMED Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gmed/transcripts/726672-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "GMED Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gmed/transcripts/662655-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "GMED Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gmed/transcripts/566773-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-17T07:05:49.576316+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GOLF",
   "earnings_history": [
     {
@@ -153,7 +153,630 @@
       "surprise_pct": 157.63
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-04T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/golf/transcripts/726116-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 47,
+        "scored_turn_count": 47,
+        "overall_sentiment": 0.425044,
+        "prepared_sentiment": 0.246199,
+        "qa_sentiment": 0.446335,
+        "qa_tone_shift": 0.200136,
+        "uncertainty_turn_rate": 0.148936,
+        "forward_looking_turn_rate": 0.170213,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 8,
+            "sentiment": 0.212139
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": 0.123269
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 6,
+            "sentiment": 0.076305
+          },
+          {
+            "topic": "Demand",
+            "mentions": 6,
+            "sentiment": -0.031977
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 5,
+            "sentiment": -0.08178
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.548373
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.889659,
+          "word_count": 68,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Cameron Vollmuth",
+          "role": "Director of Investor Relations, Acushnet",
+          "section": "prepared",
+          "sentiment": 0.878736,
+          "word_count": 269,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "prepared",
+          "sentiment": -0.860949,
+          "word_count": 801,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 3,
+          "speaker": "Sean Sullivan",
+          "role": "CFO, Acushnet",
+          "section": "prepared",
+          "sentiment": -0.548373,
+          "word_count": 873,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Cameron Vollmuth",
+          "role": "Director of Investor Relations, Acushnet",
+          "section": "prepared",
+          "sentiment": 0.871924,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910042,
+          "word_count": 97,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Mitchell Ingles",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.772192,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Sean Sullivan",
+          "role": "CFO, Acushnet",
+          "section": "qa",
+          "sentiment": 0.529391,
+          "word_count": 248,
+          "topic_hits": [
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Mitchell Ingles",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.82287,
+          "word_count": 32,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": -0.548964,
+          "word_count": 127,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Cameron Vollmuth",
+          "role": "Director of Investor Relations, Acushnet",
+          "section": "qa",
+          "sentiment": 0.879697,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894573,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Simeon Gutman",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.749134,
+          "word_count": 45,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": 0.042009,
+          "word_count": 289,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Simeon Gutman",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.771944,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": -0.179758,
+          "word_count": 168,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Simeon Gutman",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": -0.382374,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Cameron Vollmuth",
+          "role": "Director of Investor Relations, Acushnet",
+          "section": "qa",
+          "sentiment": 0.860802,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899978,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Gregory Miller",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.617096,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": 0.61672,
+          "word_count": 187,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Gregory Miller",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.870207,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": 0.634579,
+          "word_count": 91,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Cameron Vollmuth",
+          "role": "Director of Investor Relations, Acushnet",
+          "section": "qa",
+          "sentiment": 0.868218,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892954,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Matthew Boss",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.791721,
+          "word_count": 64,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": 0.650916,
+          "word_count": 281,
+          "topic_hits": [
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Sean Sullivan",
+          "role": "CFO, Acushnet",
+          "section": "qa",
+          "sentiment": -0.013853,
+          "word_count": 186,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 28,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": -0.439143,
+          "word_count": 231,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Matthew Boss",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.856009,
+          "word_count": 46,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Sean Sullivan",
+          "role": "CFO, Acushnet",
+          "section": "qa",
+          "sentiment": -0.18118,
+          "word_count": 196,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Matthew Boss",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": -0.422774,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Cameron Vollmuth",
+          "role": "Director of Investor Relations, Acushnet",
+          "section": "qa",
+          "sentiment": 0.872467,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900026,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Connor McClanahan",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.73118,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": 0.612367,
+          "word_count": 169,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Connor McClanahan",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.863502,
+          "word_count": 49,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": 0.646857,
+          "word_count": 169,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 38,
+          "speaker": "Connor McClanahan",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": -0.869517,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Cameron Vollmuth",
+          "role": "Director of Investor Relations, Acushnet",
+          "section": "qa",
+          "sentiment": 0.889448,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894425,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Noah Zatzkin",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.618694,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "David Maher",
+          "role": "President and CEO, Acushnet",
+          "section": "qa",
+          "sentiment": -0.895623,
+          "word_count": 283,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Noah Zatzkin",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.652209,
+          "word_count": 55,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Sean Sullivan",
+          "role": "CFO, Acushnet",
+          "section": "qa",
+          "sentiment": -0.289087,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Cameron Vollmuth",
+          "role": "Director of Investor Relations, Acushnet",
+          "section": "qa",
+          "sentiment": -0.557165,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913284,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5577,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Acushnet Q4 Earnings Call Highlights",
@@ -175,13 +798,34 @@
       "ts": "2025-05-07T07:00:00+00:00",
       "source": "Investing.com India",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GOLF Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/golf/transcripts/726116-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "title": "GOLF Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/golf/transcripts/661384-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "GOLF Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/golf/transcripts/571765-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-17T07:06:44.867543+00:00"
 }

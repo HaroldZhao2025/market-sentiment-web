@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GNK",
   "earnings_history": [
     {
@@ -153,7 +153,371 @@
       "surprise_pct": 89.66
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gnk/transcripts/726282-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 25,
+        "scored_turn_count": 25,
+        "overall_sentiment": 0.139686,
+        "prepared_sentiment": -0.276523,
+        "qa_sentiment": 0.271121,
+        "qa_tone_shift": 0.547644,
+        "uncertainty_turn_rate": 0.08,
+        "forward_looking_turn_rate": 0.2,
+        "topics": [
+          {
+            "topic": "Capital allocation",
+            "mentions": 8,
+            "sentiment": -0.274381
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 5,
+            "sentiment": -0.576407
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 4,
+            "sentiment": -0.210785
+          },
+          {
+            "topic": "Demand",
+            "mentions": 3,
+            "sentiment": -0.067038
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.918216
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": 0.05357
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.921707,
+          "word_count": 120,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Peter Allen",
+          "role": "CFO, Genco Shipping & Trading Limited",
+          "section": "prepared",
+          "sentiment": 0.918216,
+          "word_count": 178,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "John Wobensmith",
+          "role": "Chairman and CEO, Genco Shipping & Trading Limited",
+          "section": "prepared",
+          "sentiment": -0.776332,
+          "word_count": 915,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Peter Allen",
+          "role": "CFO, Genco Shipping & Trading Limited",
+          "section": "prepared",
+          "sentiment": -0.865421,
+          "word_count": 587,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Michael Orr",
+          "role": "VP of Finance, Genco Shipping & Trading Limited",
+          "section": "prepared",
+          "sentiment": -0.938029,
+          "word_count": 660,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "John Wobensmith",
+          "role": "Chairman and CEO, Genco Shipping & Trading Limited",
+          "section": "prepared",
+          "sentiment": -0.919282,
+          "word_count": 134,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906896,
+          "word_count": 91,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Omar Nokta",
+          "role": "Analyst, Clarksons",
+          "section": "qa",
+          "sentiment": 0.19911,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Omar Nokta",
+          "role": "Analyst, Clarksons",
+          "section": "qa",
+          "sentiment": 0.566409,
+          "word_count": 152,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "John Wobensmith",
+          "role": "Chairman and CEO, Genco Shipping & Trading Limited",
+          "section": "qa",
+          "sentiment": -0.046994,
+          "word_count": 201,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 10,
+          "speaker": "Omar Nokta",
+          "role": "Analyst, Clarksons",
+          "section": "qa",
+          "sentiment": 0.720234,
+          "word_count": 148,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "John Wobensmith",
+          "role": "Chairman and CEO, Genco Shipping & Trading Limited",
+          "section": "qa",
+          "sentiment": 0.579256,
+          "word_count": 163,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Omar Nokta",
+          "role": "Analyst, Clarksons",
+          "section": "qa",
+          "sentiment": 0.854609,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902319,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Liam Burke",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.60236,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Liam Burke",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.217238,
+          "word_count": 66,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "John Wobensmith",
+          "role": "Chairman and CEO, Genco Shipping & Trading Limited",
+          "section": "qa",
+          "sentiment": 0.05357,
+          "word_count": 87,
+          "topic_hits": [
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Peter Allen",
+          "role": "CFO, Genco Shipping & Trading Limited",
+          "section": "qa",
+          "sentiment": -0.514421,
+          "word_count": 114,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Liam Burke",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.030341,
+          "word_count": 52,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Michael Orr",
+          "role": "VP of Finance, Genco Shipping & Trading Limited",
+          "section": "qa",
+          "sentiment": 0.007815,
+          "word_count": 49,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Liam Burke",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.706575,
+          "word_count": 36,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Michael Orr",
+          "role": "VP of Finance, Genco Shipping & Trading Limited",
+          "section": "qa",
+          "sentiment": -0.517168,
+          "word_count": 33,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "John Wobensmith",
+          "role": "Chairman and CEO, Genco Shipping & Trading Limited",
+          "section": "qa",
+          "sentiment": -0.787619,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Liam Burke",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": -0.247535,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "John Wobensmith",
+          "role": "Chairman and CEO, Genco Shipping & Trading Limited",
+          "section": "qa",
+          "sentiment": 0.918298,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 3959,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Diana Shipping Inc. Q3 2026 Earnings Call Summary",
@@ -196,13 +560,34 @@
       "ts": "2026-11-06T11:15:29+00:00",
       "source": "GuruFocus.com",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "GNK Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gnk/transcripts/726282-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "GNK Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gnk/transcripts/662392-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "GNK Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gnk/transcripts/559169-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-17T07:07:10.758058+00:00"
 }

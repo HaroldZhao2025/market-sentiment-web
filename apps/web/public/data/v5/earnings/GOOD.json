@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GOOD",
   "earnings_history": [
     {
@@ -153,7 +153,613 @@
       "surprise_pct": 306.0
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-04T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/good/transcripts/726280-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 45,
+        "scored_turn_count": 45,
+        "overall_sentiment": 0.478497,
+        "prepared_sentiment": 0.293793,
+        "qa_sentiment": 0.506913,
+        "qa_tone_shift": 0.21312,
+        "uncertainty_turn_rate": 0.066667,
+        "forward_looking_turn_rate": 0.2,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 8,
+            "sentiment": 0.066271
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": 0.33275
+          },
+          {
+            "topic": "Demand",
+            "mentions": 7,
+            "sentiment": 0.301439
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 6,
+            "sentiment": 0.281539
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 5,
+            "sentiment": -0.003734
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.832373
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.890733,
+          "word_count": 68,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "David Gladstone",
+          "role": "Chairman, Gladstone Commercial",
+          "section": "prepared",
+          "sentiment": 0.832373,
+          "word_count": 103,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Catherine Gerkis",
+          "role": "Director of Investor Relations, Gladstone Commercial",
+          "section": "prepared",
+          "sentiment": 0.917241,
+          "word_count": 236,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 3,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "prepared",
+          "sentiment": -0.436749,
+          "word_count": 1032,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Gary Gerson",
+          "role": "CFO, Gladstone Commercial",
+          "section": "prepared",
+          "sentiment": -0.840546,
+          "word_count": 498,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "David Gladstone",
+          "role": "Chairman, Gladstone Commercial",
+          "section": "prepared",
+          "sentiment": 0.399706,
+          "word_count": 164,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90998,
+          "word_count": 79,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Gaurav Mehta",
+          "role": "Analyst, Alliance Global Partners",
+          "section": "qa",
+          "sentiment": 0.810597,
+          "word_count": 31,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.186307,
+          "word_count": 182,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Gaurav Mehta",
+          "role": "Analyst, Alliance Global Partners",
+          "section": "qa",
+          "sentiment": 0.897656,
+          "word_count": 36,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Gary Gerson",
+          "role": "CFO, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.805979,
+          "word_count": 52,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Jay Beckhorn",
+          "role": "Treasurer, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.810667,
+          "word_count": 78,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Gary Gerson",
+          "role": "CFO, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": -0.854683,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897935,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Rob Stevenson",
+          "role": "Analyst, Huntington",
+          "section": "qa",
+          "sentiment": -0.332987,
+          "word_count": 59,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.747617,
+          "word_count": 88,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Rob Stevenson",
+          "role": "Analyst, Huntington",
+          "section": "qa",
+          "sentiment": 0.40497,
+          "word_count": 55,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": -0.014002,
+          "word_count": 344,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Rob Stevenson",
+          "role": "Analyst, Huntington",
+          "section": "qa",
+          "sentiment": 0.712705,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Gary Gerson",
+          "role": "CFO, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.790942,
+          "word_count": 41,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Rob Stevenson",
+          "role": "Analyst, Huntington",
+          "section": "qa",
+          "sentiment": 0.29157,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899035,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Dave Storms",
+          "role": "Analyst, Stonegate",
+          "section": "qa",
+          "sentiment": 0.724716,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Dave Storms",
+          "role": "Analyst, Stonegate",
+          "section": "qa",
+          "sentiment": 0.835281,
+          "word_count": 65,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.693863,
+          "word_count": 109,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Dave Storms",
+          "role": "Analyst, Stonegate",
+          "section": "qa",
+          "sentiment": 0.858375,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Dave Storms",
+          "role": "Analyst, Stonegate",
+          "section": "qa",
+          "sentiment": 0.836524,
+          "word_count": 48,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.394178,
+          "word_count": 130,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Dave Storms",
+          "role": "Analyst, Stonegate",
+          "section": "qa",
+          "sentiment": -0.78277,
+          "word_count": 16,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905483,
+          "word_count": 39,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "John Massocca",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.622401,
+          "word_count": 108,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.012749,
+          "word_count": 81,
+          "topic_hits": [
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "John Massocca",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.423983,
+          "word_count": 38,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": -0.125106,
+          "word_count": 43,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "John Massocca",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.770542,
+          "word_count": 117,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Buzz Cooper",
+          "role": "CEO and President, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": -0.445011,
+          "word_count": 112,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "John Massocca",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.721599,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Gary Gerson",
+          "role": "CFO, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.11648,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "John Massocca",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.888984,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Gary Gerson",
+          "role": "CFO, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.775927,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 40,
+          "speaker": "Gary Gerson",
+          "role": "CFO, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.524828,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "John Massocca",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.478102,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895151,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "David Gladstone",
+          "role": "Chairman, Gladstone Commercial",
+          "section": "qa",
+          "sentiment": 0.761335,
+          "word_count": 41,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.91771,
+          "word_count": 65,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4498,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Nvidia's Q3 numbers were pretty good. Its earnings call optics were another story. - Yahoo Finance",
@@ -161,13 +767,34 @@
       "ts": "2026-11-17T23:44:51+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GOOD Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/good/transcripts/726280-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "title": "GOOD Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/good/transcripts/661503-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "GOOD Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/good/transcripts/560289-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-17T07:07:24.737560+00:00"
 }

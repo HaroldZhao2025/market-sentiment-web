@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GIII",
   "earnings_history": [
     {
@@ -153,7 +153,391 @@
       "surprise_pct": 112.64
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/giii/transcripts/742757-q3-2027/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 26,
+        "scored_turn_count": 26,
+        "overall_sentiment": 0.340759,
+        "prepared_sentiment": 0.314681,
+        "qa_sentiment": 0.346968,
+        "qa_tone_shift": 0.032287,
+        "uncertainty_turn_rate": 0.269231,
+        "forward_looking_turn_rate": 0.384615,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 9,
+            "sentiment": -0.116377
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 6,
+            "sentiment": -0.225421
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 5,
+            "sentiment": 0.140585
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": -0.459634
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.459634
+          },
+          {
+            "topic": "Demand",
+            "mentions": 2,
+            "sentiment": -0.095274
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.009819
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.911194,
+          "word_count": 110,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Neal Nackman",
+          "role": "CFO, G-III Apparel Group",
+          "section": "prepared",
+          "sentiment": 0.869131,
+          "word_count": 173,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "prepared",
+          "sentiment": -0.909449,
+          "word_count": 2765,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 5,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 3,
+          "speaker": "Neal Nackman",
+          "role": "CFO, G-III Apparel Group",
+          "section": "prepared",
+          "sentiment": -0.009819,
+          "word_count": 1059,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "prepared",
+          "sentiment": 0.712349,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906814,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Robert Drbul",
+          "role": "Analyst, Managing Director, BTIG",
+          "section": "qa",
+          "sentiment": 0.878771,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "qa",
+          "sentiment": -0.904227,
+          "word_count": 298,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 8,
+          "speaker": "Robert Drbul",
+          "role": "Analyst, Managing Director, BTIG",
+          "section": "qa",
+          "sentiment": 0.882528,
+          "word_count": 86,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "qa",
+          "sentiment": -0.230494,
+          "word_count": 287,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Robert Drbul",
+          "role": "Analyst, Managing Director, BTIG",
+          "section": "qa",
+          "sentiment": 0.75569,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.901447,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Dana Lauren Telsey",
+          "role": "CEO, Chief Research Officer, Founder, Telsey Advisory Group",
+          "section": "qa",
+          "sentiment": 0.761004,
+          "word_count": 119,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "qa",
+          "sentiment": 0.7189,
+          "word_count": 385,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 14,
+          "speaker": "Neal Nackman",
+          "role": "CFO, G-III Apparel Group",
+          "section": "qa",
+          "sentiment": -0.84552,
+          "word_count": 115,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Dana Lauren Telsey",
+          "role": "CEO, Chief Research Officer, Founder, Telsey Advisory Group",
+          "section": "qa",
+          "sentiment": -0.01744,
+          "word_count": 46,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "qa",
+          "sentiment": -0.133754,
+          "word_count": 175,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899408,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Ashley Owens",
+          "role": "Analyst, VP, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.273809,
+          "word_count": 108,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 19,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "qa",
+          "sentiment": 0.788293,
+          "word_count": 161,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Ashley Owens",
+          "role": "Analyst, VP, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.629483,
+          "word_count": 55,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "qa",
+          "sentiment": 0.306435,
+          "word_count": 67,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Ashley Owens",
+          "role": "Analyst, VP, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": -0.634325,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905298,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Morris Goldfarb",
+          "role": "CEO, Chairman, G-III Apparel Group",
+          "section": "qa",
+          "sentiment": -0.465818,
+          "word_count": 37,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910021,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 6397,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "G-III Apparel Group, Ltd. 2027 Q3 - Results - Earnings Call Presentation (NASDAQ:GIII) 2026-12-10 - Seeking Alpha",
@@ -196,13 +580,34 @@
       "ts": "2026-12-08T17:03:45+00:00",
       "source": "GuruFocus",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GIII Earnings Call: Q3 2027",
+      "url": "https://stockanalysis.com/stocks/giii/transcripts/742757-q3-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "title": "GIII Earnings Call: Q2 2027",
+      "url": "https://stockanalysis.com/stocks/giii/transcripts/686506-q2-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-09-02T00:00:00+00:00"
+    },
+    {
+      "title": "GIII Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/giii/transcripts/595957-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-06-05T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-17T07:04:56.480214+00:00"
 }

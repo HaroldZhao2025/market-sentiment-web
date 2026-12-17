@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GH",
   "earnings_history": [
     {
@@ -153,7 +153,641 @@
       "surprise_pct": -99.09
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gh/transcripts/720252-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 47,
+        "scored_turn_count": 47,
+        "overall_sentiment": 0.519708,
+        "prepared_sentiment": 0.43418,
+        "qa_sentiment": 0.52989,
+        "qa_tone_shift": 0.09571,
+        "uncertainty_turn_rate": 0.085106,
+        "forward_looking_turn_rate": 0.340426,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 13,
+            "sentiment": 0.184548
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 13,
+            "sentiment": 0.031667
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 7,
+            "sentiment": -0.069329
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 5,
+            "sentiment": 0.040696
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.222799
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.674157
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.861984,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Zarak Khurshid",
+          "role": "VP of Investor Relations, Guardant Health",
+          "section": "prepared",
+          "sentiment": 0.910043,
+          "word_count": 195,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "prepared",
+          "sentiment": 0.674157,
+          "word_count": 1650,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "AmirAli Talasaz",
+          "role": "Co-CEO, Guardant Health",
+          "section": "prepared",
+          "sentiment": 0.630074,
+          "word_count": 735,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Mike Bell",
+          "role": "Chief Financial Officer, Guardant Health",
+          "section": "prepared",
+          "sentiment": -0.90536,
+          "word_count": 1237,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90902,
+          "word_count": 99,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Mark Massaro",
+          "role": "Analyst, BTIG",
+          "section": "qa",
+          "sentiment": 0.288427,
+          "word_count": 85,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.701202,
+          "word_count": 256,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888455,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Subbu Nambi",
+          "role": "Analyst, Guggenheim Securities",
+          "section": "qa",
+          "sentiment": 0.311402,
+          "word_count": 56,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "AmirAli Talasaz",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": -0.848705,
+          "word_count": 215,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89156,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Daniel Markowitz",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.766769,
+          "word_count": 93,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 13,
+          "speaker": "AmirAli Talasaz",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.274152,
+          "word_count": 260,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892895,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Doug Schenkel",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": -0.124382,
+          "word_count": 90,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 16,
+          "speaker": "AmirAli Talasaz",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": -0.686478,
+          "word_count": 309,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Mike Bell",
+          "role": "Chief Financial Officer, Guardant Health",
+          "section": "qa",
+          "sentiment": -0.57039,
+          "word_count": 212,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890905,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Kyle Mikson",
+          "role": "Analyst, Canaccord Genuity",
+          "section": "qa",
+          "sentiment": 0.695406,
+          "word_count": 98,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.514308,
+          "word_count": 290,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.881504,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Dan Arias",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.806174,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.636037,
+          "word_count": 211,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886029,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Paul Stewardson",
+          "role": "Analyst, J.P. Morgan",
+          "section": "qa",
+          "sentiment": 0.552915,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.603742,
+          "word_count": 93,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "AmirAli Talasaz",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.554474,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89578,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Dan Brennan",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.863441,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "AmirAli Talasaz",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.474792,
+          "word_count": 197,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886817,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Puneet Souda",
+          "role": "Analyst, Leerink Partners",
+          "section": "qa",
+          "sentiment": 0.811296,
+          "word_count": 133,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "AmirAli Talasaz",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.150975,
+          "word_count": 81,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.470956,
+          "word_count": 91,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895033,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Dan Leonard",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.854647,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": -0.078786,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.757557,
+          "word_count": 143,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.728568,
+          "word_count": 342,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.88375,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Brad Bowers",
+          "role": "Analyst, Mizuho",
+          "section": "qa",
+          "sentiment": 0.640423,
+          "word_count": 86,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 42,
+          "speaker": "Mike Bell",
+          "role": "Chief Financial Officer, Guardant Health",
+          "section": "qa",
+          "sentiment": 0.459762,
+          "word_count": 179,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.901441,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Mason Carrico",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.714431,
+          "word_count": 65,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Helmy Eltoukhy",
+          "role": "Co-CEO, Guardant Health",
+          "section": "qa",
+          "sentiment": -0.670184,
+          "word_count": 116,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899247,
+          "word_count": 65,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8365,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Guardant Health, Inc. Q2 2026 Earnings Call Summary",
@@ -175,13 +809,34 @@
       "ts": "2024-02-23T08:00:00+00:00",
       "source": "Investing.com",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GH Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gh/transcripts/720252-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "GH Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gh/transcripts/662824-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-30T00:00:00+00:00"
+    },
+    {
+      "title": "GH Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gh/transcripts/560664-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-17T07:06:58.339074+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GM",
   "earnings_history": [
     {
@@ -153,7 +153,921 @@
       "surprise_pct": 17.6
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-20T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gm/transcripts/654007-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 66,
+        "scored_turn_count": 66,
+        "overall_sentiment": 0.366275,
+        "prepared_sentiment": -0.01386,
+        "qa_sentiment": 0.3908,
+        "qa_tone_shift": 0.40466,
+        "uncertainty_turn_rate": 0.19697,
+        "forward_looking_turn_rate": 0.348485,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 21,
+            "sentiment": 0.004785
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 19,
+            "sentiment": -0.105318
+          },
+          {
+            "topic": "Demand",
+            "mentions": 18,
+            "sentiment": 0.062442
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 11,
+            "sentiment": 0.101632
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 9,
+            "sentiment": 0.071439
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 6,
+            "sentiment": -0.211806
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": -0.145529
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.914625,
+          "word_count": 106,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Ashish Kohli",
+          "role": "VP of Investor Relations, General Motors",
+          "section": "prepared",
+          "sentiment": 0.874243,
+          "word_count": 162,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "prepared",
+          "sentiment": -0.918471,
+          "word_count": 1088,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "prepared",
+          "sentiment": -0.925837,
+          "word_count": 1992,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909085,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Mark Delaney",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": -0.401936,
+          "word_count": 85,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": -0.751243,
+          "word_count": 191,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 7,
+          "speaker": "Mark Delaney",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.21857,
+          "word_count": 71,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": -0.006198,
+          "word_count": 202,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.804794,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Itay Michaeli",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.75752,
+          "word_count": 65,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 11,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": -0.861936,
+          "word_count": 208,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 12,
+          "speaker": "Itay Michaeli",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.476206,
+          "word_count": 67,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": -0.893652,
+          "word_count": 157,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Itay Michaeli",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": -0.30481,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.853749,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Dan Levy",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.662566,
+          "word_count": 126,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": 0.121877,
+          "word_count": 157,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Dan Levy",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.552415,
+          "word_count": 87,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": -0.433275,
+          "word_count": 217,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.819839,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Joe Spak",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.546628,
+          "word_count": 119,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": 0.634779,
+          "word_count": 152,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Joe Spak",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.799913,
+          "word_count": 113,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": 0.604006,
+          "word_count": 150,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.811406,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "James Picariello",
+          "role": "Analyst, BNP Paribas",
+          "section": "qa",
+          "sentiment": 0.316978,
+          "word_count": 60,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": 0.54642,
+          "word_count": 172,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "James Picariello",
+          "role": "Analyst, BNP Paribas",
+          "section": "qa",
+          "sentiment": 0.752542,
+          "word_count": 56,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 29,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": -0.437153,
+          "word_count": 195,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": 0.7553,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.849146,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.857911,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Andrew Percoco",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.451627,
+          "word_count": 117,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": 0.516032,
+          "word_count": 135,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Andrew Percoco",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.726497,
+          "word_count": 68,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": -0.606615,
+          "word_count": 181,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 37,
+          "speaker": "Andrew Percoco",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.781951,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Emmanuel Rosner",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.763688,
+          "word_count": 151,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": -0.136719,
+          "word_count": 199,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 40,
+          "speaker": "Emmanuel Rosner",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.320217,
+          "word_count": 47,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 41,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": 0.416759,
+          "word_count": 68,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 42,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.841952,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Michael Ward",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.841161,
+          "word_count": 65,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": 0.556294,
+          "word_count": 135,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 45,
+          "speaker": "Michael Ward",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.81412,
+          "word_count": 84,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": 0.24317,
+          "word_count": 153,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Susan Sheffield",
+          "role": "President and CEO, GM Financial",
+          "section": "qa",
+          "sentiment": 0.619275,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Michael Ward",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.773035,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": 0.430678,
+          "word_count": 95,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Michael Ward",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.262238,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.86348,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Alex Perry",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.68798,
+          "word_count": 75,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": 0.357057,
+          "word_count": 132,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Alex Perry",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.721174,
+          "word_count": 53,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": 0.138123,
+          "word_count": 152,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Paul Jacobson",
+          "role": "EVP and CFO, General Motors",
+          "section": "qa",
+          "sentiment": 0.236775,
+          "word_count": 43,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Alex Perry",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": -0.619065,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 58,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.863092,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 59,
+          "speaker": "Tom Narayan",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.563787,
+          "word_count": 113,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 60,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": 0.275942,
+          "word_count": 271,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 61,
+          "speaker": "Tom Narayan",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.648123,
+          "word_count": 101,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 62,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": 0.377841,
+          "word_count": 176,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 63,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897601,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 64,
+          "speaker": "Mary Barra",
+          "role": "Chair and CEO, General Motors",
+          "section": "qa",
+          "sentiment": -0.874662,
+          "word_count": 239,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 65,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.915536,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 9241,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "General Motors Co (GM) Q4 2024 Earnings Call Highlights: Record Revenue and Strategic Shifts ... - Yahoo Finance",
@@ -161,13 +1075,34 @@
       "ts": "2025-01-31T08:00:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GM Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gm/transcripts/654007-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-20T00:00:00+00:00"
+    },
+    {
+      "title": "GM Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gm/transcripts/544947-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-21T00:00:00+00:00"
+    },
+    {
+      "title": "GM Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gm/transcripts/537581-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-28T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-17T07:05:38.138824+00:00"
 }
