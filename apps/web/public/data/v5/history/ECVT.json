@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "ECVT",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-12T18:57:56.553130+00:00",
+  "updated_at_utc": "2026-12-17T03:10:49.853517+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1260,7 +1260,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
   "price": [
     9.800000190734863,
@@ -2517,6 +2520,9 @@
     9.760000228881836,
     9.979999542236328,
     9.34000015258789,
+    9.289999961853027,
+    9.40999984741211,
+    9.539999961853027,
     9.289999961853027
   ],
   "sentiment": [
@@ -3497,7 +3503,7 @@
     null,
     null,
     null,
-    null,
+    0.792203,
     null,
     null,
     null,
@@ -3772,9 +3778,12 @@
     0.909158,
     null,
     null,
-    null,
+    0.925313,
     0.462184,
-    null
+    null,
+    0.926487,
+    null,
+    0.924126
   ],
   "sentiment_observed": [
     false,
@@ -4754,7 +4763,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5029,8 +5038,13 @@
     true,
     false,
     false,
+    true,
+    true,
     false,
     true,
-    false
-  ]
+    false,
+    true
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }

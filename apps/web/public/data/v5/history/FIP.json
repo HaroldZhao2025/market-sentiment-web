@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "FIP",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-12T19:03:44.660418+00:00",
+  "updated_at_utc": "2026-12-17T03:16:41.426292+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1110,7 +1110,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
   "price": [
     3.0,
@@ -2217,7 +2220,10 @@
     3.0999999046325684,
     3.3299999237060547,
     3.2149999141693115,
-    3.0999999046325684
+    3.0999999046325684,
+    3.259999990463257,
+    3.0299999713897705,
+    3.0799999237060547
   ],
   "sentiment": [
     null,
@@ -2929,7 +2935,7 @@
     null,
     null,
     null,
-    null,
+    0.905389,
     null,
     null,
     null,
@@ -3324,7 +3330,10 @@
     null,
     0.254441,
     0.121436,
-    -0.668495
+    -0.668495,
+    0.254066,
+    null,
+    0.240431
   ],
   "sentiment_observed": [
     false,
@@ -4036,7 +4045,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -4431,6 +4440,11 @@
     false,
     true,
     true,
+    true,
+    true,
+    false,
     true
-  ]
+  ],
+  "history_policy": "published-vintage-v1",
+  "revision_window_calendar_days": 3
 }
