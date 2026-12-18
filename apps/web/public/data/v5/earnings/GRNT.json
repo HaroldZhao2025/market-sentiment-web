@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GRNT",
   "earnings_history": [
     {
@@ -51,13 +51,614 @@
       "surprise_pct": 11.39
     }
   ],
-  "calls": [],
-  "call_links": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-08-07T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/grnt/transcripts/664026-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 42,
+        "scored_turn_count": 42,
+        "overall_sentiment": 0.463255,
+        "prepared_sentiment": -0.009946,
+        "qa_sentiment": 0.542122,
+        "qa_tone_shift": 0.552068,
+        "uncertainty_turn_rate": 0.047619,
+        "forward_looking_turn_rate": 0.380952,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 15,
+            "sentiment": 0.248173
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 10,
+            "sentiment": 0.252003
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 10,
+            "sentiment": 0.011034
+          },
+          {
+            "topic": "Demand",
+            "mentions": 3,
+            "sentiment": -0.091843
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.778288
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.510204
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.920372,
+          "word_count": 51,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "James Masters",
+          "role": "VP of Investor Relations, Granite Ridge Resources",
+          "section": "prepared",
+          "sentiment": 0.911079,
+          "word_count": 236,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Tyler Farquharson",
+          "role": "President and CEO, Granite Ridge Resources",
+          "section": "prepared",
+          "sentiment": -0.053648,
+          "word_count": 710,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 3,
+          "speaker": "Two items worth addressing directly.",
+          "role": "Both are ones we understand and are actively managing.",
+          "section": "prepared",
+          "sentiment": -0.778288,
+          "word_count": 615,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 4,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Kyle Kettler",
+          "role": "CFO, Granite Ridge Resources",
+          "section": "prepared",
+          "sentiment": -0.175703,
+          "word_count": 697,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Let me close with three points.",
+          "role": "First, our operated partnership platform is delivering.",
+          "section": "prepared",
+          "sentiment": -0.883486,
+          "word_count": 221,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900552,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "John Annis",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.823224,
+          "word_count": 63,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Tyler Farquharson",
+          "role": "President and CEO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": 0.368041,
+          "word_count": 80,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Kyle Kettler",
+          "role": "CFO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": -0.120235,
+          "word_count": 72,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "John Annis",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.31589,
+          "word_count": 65,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Tyler Farquharson",
+          "role": "President and CEO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": 0.407776,
+          "word_count": 114,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "John Annis",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.277179,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.858305,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": -0.51069,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.788414,
+          "word_count": 83,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 16,
+          "speaker": "Tyler Farquharson",
+          "role": "President and CEO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": 0.241347,
+          "word_count": 141,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.510204,
+          "word_count": 71,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Tyler Farquharson",
+          "role": "President and CEO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": 0.063722,
+          "word_count": 194,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.59218,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.852762,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Phillips Johnston",
+          "role": "Analyst, Capital One",
+          "section": "qa",
+          "sentiment": 0.045465,
+          "word_count": 138,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 22,
+          "speaker": "Kyle Kettler",
+          "role": "CFO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": -0.138518,
+          "word_count": 183,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Phillips Johnston",
+          "role": "Analyst, Capital One",
+          "section": "qa",
+          "sentiment": 0.698508,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Kyle Kettler",
+          "role": "CFO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": 0.121329,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Phillips Johnston",
+          "role": "Analyst, Capital One",
+          "section": "qa",
+          "sentiment": 0.753185,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Phillips Johnston",
+          "role": "Analyst, Capital One",
+          "section": "qa",
+          "sentiment": -0.225976,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.873253,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Michael Scialla",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.766908,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "I think probably later this year.",
+          "role": "We'll be in a position to share a lot more information on those partners.",
+          "section": "qa",
+          "sentiment": 0.813524,
+          "word_count": 269,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Michael Scialla",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.834598,
+          "word_count": 36,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Tyler Farquharson",
+          "role": "President and CEO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": 0.709218,
+          "word_count": 87,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.823404,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Chris Baker",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.887662,
+          "word_count": 47,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Tyler Farquharson",
+          "role": "President and CEO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": 0.862683,
+          "word_count": 12,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Chris Baker",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.871476,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "It'll probably be north of 75%.",
+          "role": "Right now, it's been, I think this most recent quarter, we were something like 93% of our development capital went into operative partners.",
+          "section": "qa",
+          "sentiment": 0.835641,
+          "word_count": 31,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 37,
+          "speaker": "Chris Baker",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.602971,
+          "word_count": 79,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "I can share what I can.",
+          "role": "This is obviously a Grey Rock decision, Grey Rock partnership decision.",
+          "section": "qa",
+          "sentiment": 0.678462,
+          "word_count": 152,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Chris Baker",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.897265,
+          "word_count": 15,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Tyler Farquharson",
+          "role": "President and CEO, Granite Ridge Resources",
+          "section": "qa",
+          "sentiment": 0.530559,
+          "word_count": 42,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906108,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4851,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "GRNT Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/grnt/transcripts/727887-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-06T00:00:00+00:00"
+    },
+    {
+      "title": "GRNT Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/grnt/transcripts/664026-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-07T00:00:00+00:00"
+    },
+    {
+      "title": "GRNT Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/grnt/transcripts/586419-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-08T00:00:00+00:00"
+    }
+  ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-18T02:05:23.505049+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GRND",
   "earnings_history": [
     {
@@ -51,7 +51,343 @@
       "surprise_pct": 36.14
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/grnd/transcripts/726873-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 22,
+        "scored_turn_count": 22,
+        "overall_sentiment": 0.470316,
+        "prepared_sentiment": 0.32633,
+        "qa_sentiment": 0.49305,
+        "qa_tone_shift": 0.166721,
+        "uncertainty_turn_rate": 0.181818,
+        "forward_looking_turn_rate": 0.363636,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": -0.081322
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 7,
+            "sentiment": 0.061813
+          },
+          {
+            "topic": "Demand",
+            "mentions": 5,
+            "sentiment": 0.043958
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 4,
+            "sentiment": -0.240955
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": 0.190329
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.935192
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.910182,
+          "word_count": 108,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Tolu Adeofe",
+          "role": "Head of Investor Relations, Grindr",
+          "section": "prepared",
+          "sentiment": 0.909155,
+          "word_count": 254,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "George Arison",
+          "role": "CEO, Grindr",
+          "section": "prepared",
+          "sentiment": -0.840348,
+          "word_count": 847,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 3,
+          "speaker": "John North",
+          "role": "CFO, Grindr",
+          "section": "qa",
+          "sentiment": -0.935192,
+          "word_count": 650,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.920501,
+          "word_count": 103,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Nathan Feather",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.808054,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "George Arison",
+          "role": "CEO, Grindr",
+          "section": "qa",
+          "sentiment": -0.360596,
+          "word_count": 879,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 7,
+          "speaker": "Nathan Feather",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.583418,
+          "word_count": 77,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "George Arison",
+          "role": "CEO, Grindr",
+          "section": "qa",
+          "sentiment": 0.644851,
+          "word_count": 1260,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.919418,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Eric Sheridan",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.742259,
+          "word_count": 100,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "George Arison",
+          "role": "CEO, Grindr",
+          "section": "qa",
+          "sentiment": 0.009398,
+          "word_count": 1059,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.914531,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Andrew Marok",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.803333,
+          "word_count": 83,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "George Arison",
+          "role": "CEO, Grindr",
+          "section": "qa",
+          "sentiment": 0.667089,
+          "word_count": 578,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Andrew Marok",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.033235,
+          "word_count": 101,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "George Arison",
+          "role": "CEO, Grindr",
+          "section": "qa",
+          "sentiment": 0.778486,
+          "word_count": 677,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886428,
+          "word_count": 91,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "George Arison",
+          "role": "CEO, Grindr",
+          "section": "qa",
+          "sentiment": 0.861327,
+          "word_count": 219,
+          "topic_hits": [
+            "Demand",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.921562,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "George Arison",
+          "role": "CEO, Grindr",
+          "section": "qa",
+          "sentiment": -0.744937,
+          "word_count": 37,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.914789,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7289,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Grindr Q3 Earnings Call Highlights",
@@ -94,13 +430,34 @@
       "ts": "2026-11-06T09:15:59+00:00",
       "source": "Motley Fool",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "GRND Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/grnd/transcripts/726873-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "GRND Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/grnd/transcripts/662829-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "GRND Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/grnd/transcripts/572355-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-18T02:05:17.211056+00:00"
 }

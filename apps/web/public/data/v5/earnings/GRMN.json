@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GRMN",
   "earnings_history": [
     {
@@ -51,7 +51,848 @@
       "surprise_pct": -3.99
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-28T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/grmn/transcripts/718488-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 63,
+        "scored_turn_count": 63,
+        "overall_sentiment": 0.359517,
+        "prepared_sentiment": -0.130613,
+        "qa_sentiment": 0.40177,
+        "qa_tone_shift": 0.532383,
+        "uncertainty_turn_rate": 0.079365,
+        "forward_looking_turn_rate": 0.206349,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 16,
+            "sentiment": -0.090095
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 13,
+            "sentiment": 0.016557
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 11,
+            "sentiment": -0.064899
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 9,
+            "sentiment": 0.017211
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 5,
+            "sentiment": 0.312501
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 3,
+            "sentiment": 0.312629
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.199042
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.88231,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Teri Seck",
+          "role": "Director of Investor Relations, Garmin",
+          "section": "prepared",
+          "sentiment": 0.922699,
+          "word_count": 192,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "prepared",
+          "sentiment": -0.938251,
+          "word_count": 1453,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 7
+        },
+        {
+          "turn": 3,
+          "speaker": "Doug Boessen",
+          "role": "CFO and Treasurer, Garmin",
+          "section": "prepared",
+          "sentiment": -0.934685,
+          "word_count": 225,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Looking next at operating expenses.",
+          "role": "Research and development expenses increased $26 million, approximately 9%, primarily driven by personnel-related expenses.",
+          "section": "prepared",
+          "sentiment": -0.585139,
+          "word_count": 477,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.91043,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Tim Long",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.772017,
+          "word_count": 124,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.207518,
+          "word_count": 61,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Doug Boessen",
+          "role": "CFO and Treasurer, Garmin",
+          "section": "qa",
+          "sentiment": -0.480445,
+          "word_count": 240,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894259,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Erik Woodring",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.72554,
+          "word_count": 92,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.094866,
+          "word_count": 167,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Erik Woodring",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.22738,
+          "word_count": 152,
+          "topic_hits": [
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.698633,
+          "word_count": 134,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Erik Woodring",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.576583,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902446,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Joseph Cardoso",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.616553,
+          "word_count": 111,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.821526,
+          "word_count": 174,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Joseph Cardoso",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.589166,
+          "word_count": 99,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.161158,
+          "word_count": 174,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Joseph Cardoso",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": -0.397395,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.904481,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.372321,
+          "word_count": 85,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.81738,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.587665,
+          "word_count": 25,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.902872,
+          "word_count": 39,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.756128,
+          "word_count": 60,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Doug Boessen",
+          "role": "CFO and Treasurer, Garmin",
+          "section": "qa",
+          "sentiment": 0.871009,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": -0.356861,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893545,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Ivan Feinseth",
+          "role": "Analyst, Tigress Financial Partners",
+          "section": "qa",
+          "sentiment": -0.505734,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Ivan Feinseth",
+          "role": "Analyst, Tigress Financial Partners",
+          "section": "qa",
+          "sentiment": 0.681274,
+          "word_count": 43,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.690394,
+          "word_count": 68,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Ivan Feinseth",
+          "role": "Analyst, Tigress Financial Partners",
+          "section": "qa",
+          "sentiment": 0.668538,
+          "word_count": 42,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.465798,
+          "word_count": 130,
+          "topic_hits": [
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Ivan Feinseth",
+          "role": "Analyst, Tigress Financial Partners",
+          "section": "qa",
+          "sentiment": 0.586604,
+          "word_count": 75,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.389431,
+          "word_count": 121,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 37,
+          "speaker": "Ivan Feinseth",
+          "role": "Analyst, Tigress Financial Partners",
+          "section": "qa",
+          "sentiment": 0.872227,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.837515,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Ivan Feinseth",
+          "role": "Analyst, Tigress Financial Partners",
+          "section": "qa",
+          "sentiment": 0.837,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.599722,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Ivan Feinseth",
+          "role": "Analyst, Tigress Financial Partners",
+          "section": "qa",
+          "sentiment": 0.890259,
+          "word_count": 42,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.828618,
+          "word_count": 68,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 43,
+          "speaker": "Ivan Feinseth",
+          "role": "Analyst, Tigress Financial Partners",
+          "section": "qa",
+          "sentiment": -0.911146,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891996,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Noah Zatzkin",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.598854,
+          "word_count": 64,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 46,
+          "speaker": "Doug Boessen",
+          "role": "CFO and Treasurer, Garmin",
+          "section": "qa",
+          "sentiment": 0.878692,
+          "word_count": 76,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 47,
+          "speaker": "Noah Zatzkin",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.698639,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.209357,
+          "word_count": 135,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.898508,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Ben Bollin",
+          "role": "Analyst, Cleveland Research",
+          "section": "qa",
+          "sentiment": 0.871191,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": -0.583507,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Ben Bollin",
+          "role": "Analyst, Cleveland Research",
+          "section": "qa",
+          "sentiment": 0.773112,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Doug Boessen",
+          "role": "CFO and Treasurer, Garmin",
+          "section": "qa",
+          "sentiment": 0.81324,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899105,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Ronald Epstein",
+          "role": "Analyst, Bank of America Merrill Lynch",
+          "section": "qa",
+          "sentiment": 0.65555,
+          "word_count": 66,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.100606,
+          "word_count": 135,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Ronald Epstein",
+          "role": "Analyst, Bank of America Merrill Lynch",
+          "section": "qa",
+          "sentiment": 0.642391,
+          "word_count": 52,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 58,
+          "speaker": "Cliff Pemble",
+          "role": "President and CEO, Garmin",
+          "section": "qa",
+          "sentiment": 0.762782,
+          "word_count": 85,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 59,
+          "speaker": "Ronald Epstein",
+          "role": "Analyst, Bank of America Merrill Lynch",
+          "section": "qa",
+          "sentiment": 0.424394,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 60,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.91529,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 61,
+          "speaker": "Teri Seck",
+          "role": "Director of Investor Relations, Garmin",
+          "section": "qa",
+          "sentiment": 0.662095,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 62,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912367,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 6232,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Garmin Q1 Earnings Call Highlights",
@@ -80,13 +921,34 @@
       "ts": "2024-03-27T07:00:00+00:00",
       "source": "Quantisnow",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GRMN Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/grmn/transcripts/718488-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-28T00:00:00+00:00"
+    },
+    {
+      "title": "GRMN Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/grmn/transcripts/657018-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-29T00:00:00+00:00"
+    },
+    {
+      "title": "GRMN Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/grmn/transcripts/559255-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-29T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-18T02:04:40.512040+00:00"
 }

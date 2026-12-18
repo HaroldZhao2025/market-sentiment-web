@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GRDN",
   "earnings_history": [
     {
@@ -51,7 +51,486 @@
       "surprise_pct": -5.86
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/grdn/transcripts/726696-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 35,
+        "scored_turn_count": 35,
+        "overall_sentiment": 0.397107,
+        "prepared_sentiment": 0.079473,
+        "qa_sentiment": 0.438092,
+        "qa_tone_shift": 0.358619,
+        "uncertainty_turn_rate": 0.114286,
+        "forward_looking_turn_rate": 0.142857,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 9,
+            "sentiment": 0.272544
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 8,
+            "sentiment": -0.12112
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 4,
+            "sentiment": 0.053452
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.742915
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": -0.55023
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.55023
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.893858,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Ashley Stockton",
+          "role": "VP of Investor Relations, Guardian Pharmacy Services",
+          "section": "prepared",
+          "sentiment": 0.909862,
+          "word_count": 251,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "prepared",
+          "sentiment": -0.55023,
+          "word_count": 1151,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Will Mudd",
+          "role": "CFO, Guardian Pharmacy Services",
+          "section": "prepared",
+          "sentiment": -0.9356,
+          "word_count": 558,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913761,
+          "word_count": 79,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Brian Tanquilut",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.545152,
+          "word_count": 111,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": 0.499776,
+          "word_count": 163,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Brian Tanquilut",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.807323,
+          "word_count": 92,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": 0.667009,
+          "word_count": 239,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Brian Tanquilut",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": -0.584188,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897914,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Zach Haggerty",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.434791,
+          "word_count": 185,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Zach Haggerty",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": -0.135167,
+          "word_count": 151,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900855,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Raj Kumar",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.870032,
+          "word_count": 107,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": 0.667222,
+          "word_count": 90,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Raj Kumar",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.744518,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": 0.216836,
+          "word_count": 86,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897351,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Congratulations.",
+          "role": "Would love to ask a kind of a payer partner question.",
+          "section": "qa",
+          "sentiment": 0.6637,
+          "word_count": 106,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": -0.533501,
+          "word_count": 67,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "David MacDonald",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.608477,
+          "word_count": 70,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": -0.115214,
+          "word_count": 52,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Will Mudd",
+          "role": "CFO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": -0.618487,
+          "word_count": 98,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896619,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Parker Snure",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.749247,
+          "word_count": 93,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": 0.787031,
+          "word_count": 52,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": -0.547981,
+          "word_count": 97,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Parker Snure",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.760836,
+          "word_count": 247,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Parker Snure",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": -0.470595,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908079,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Allen Lutz",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.789775,
+          "word_count": 163,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Fred Burke",
+          "role": "President and CEO, Guardian Pharmacy Services",
+          "section": "qa",
+          "sentiment": 0.695775,
+          "word_count": 191,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Allen Lutz",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": -0.247537,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911442,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4838,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Guardian Pharmacy Services Inc (GRDN) (Q3 2026) Earnings Call Hi - GuruFocus",
@@ -94,13 +573,34 @@
       "ts": "2026-11-07T13:19:36+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GRDN Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/grdn/transcripts/726696-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "GRDN Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/grdn/transcripts/661683-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "GRDN Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/grdn/transcripts/594461-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-18T02:05:14.083229+00:00"
 }
