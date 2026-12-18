@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "FRT",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-13T23:26:11.472850+00:00",
+  "updated_at_utc": "2026-12-17T23:43:13.773728+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1262,7 +1262,11 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
   ],
   "price": [
     129.8000030517578,
@@ -2521,7 +2525,11 @@
     112.08999633789062,
     111.9000015258789,
     110.2699966430664,
-    109.66999816894531
+    109.66999816894531,
+    110.05000305175781,
+    108.36000061035156,
+    107.76000213623047,
+    108.91999816894531
   ],
   "sentiment": [
     null,
@@ -3093,7 +3101,7 @@
     null,
     null,
     null,
-    null,
+    0.37546,
     null,
     null,
     null,
@@ -3665,7 +3673,7 @@
     null,
     null,
     null,
-    null,
+    0.836125,
     null,
     null,
     null,
@@ -3780,7 +3788,11 @@
     0.625406,
     -0.137432,
     0.883694,
-    0.653877
+    0.653877,
+    0.90466,
+    0.896393,
+    0.517223,
+    null
   ],
   "sentiment_observed": [
     false,
@@ -4352,7 +4364,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -4924,7 +4936,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5022,6 +5034,10 @@
     true,
     true,
     false,
+    true,
+    true,
+    true,
+    true,
     true,
     true,
     true,
@@ -5039,7 +5055,7 @@
     true,
     true,
     true,
-    true
+    false
   ],
   "history_policy": "published-vintage-v1",
   "revision_window_calendar_days": 3
