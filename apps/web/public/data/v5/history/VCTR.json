@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "VCTR",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-16T03:48:40.221719+00:00",
+  "updated_at_utc": "2026-12-18T21:36:33.536027+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1262,7 +1262,11 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
   ],
   "price": [
     34.540000915527344,
@@ -2521,7 +2525,11 @@
     125.41000366210938,
     119.93000030517578,
     119.93000030517578,
-    112.45999908447266
+    112.45999908447266,
+    107.44999694824219,
+    111.3499984741211,
+    113.54000091552734,
+    111.30999755859375
   ],
   "sentiment": [
     null,
@@ -3176,7 +3184,7 @@
     null,
     null,
     null,
-    null,
+    -0.007369,
     null,
     null,
     null,
@@ -3780,7 +3788,11 @@
     -0.915577,
     0.571115,
     null,
-    null
+    null,
+    0.777043,
+    0.889772,
+    0.713223,
+    0.885749
   ],
   "sentiment_observed": [
     false,
@@ -4435,7 +4447,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5038,8 +5050,12 @@
     true,
     true,
     true,
+    false,
     false,
-    false
+    true,
+    true,
+    true,
+    true
   ],
   "history_policy": "published-vintage-v1",
   "revision_window_calendar_days": 3
