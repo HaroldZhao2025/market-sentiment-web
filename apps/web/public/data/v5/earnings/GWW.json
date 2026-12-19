@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "GWW",
   "earnings_history": [
     {
@@ -51,7 +51,816 @@
       "surprise_pct": 3.69
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-04T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gww/transcripts/665326-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 60,
+        "scored_turn_count": 60,
+        "overall_sentiment": 0.336126,
+        "prepared_sentiment": -0.143456,
+        "qa_sentiment": 0.389412,
+        "qa_tone_shift": 0.532869,
+        "uncertainty_turn_rate": 0.083333,
+        "forward_looking_turn_rate": 0.216667,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 21,
+            "sentiment": 0.170996
+          },
+          {
+            "topic": "Demand",
+            "mentions": 15,
+            "sentiment": -0.169368
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 13,
+            "sentiment": 0.143624
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 4,
+            "sentiment": 0.206807
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": -0.138761
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.741834
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.865427,
+          "word_count": 72,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Kyle Bland",
+          "role": "VP of Investor Relations, W W Grainger",
+          "section": "prepared",
+          "sentiment": -0.318321,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "With me are D.G.",
+          "role": "Macpherson, Chairman and CEO, and Laurie Thomson, Vice President and Interim CFO.",
+          "section": "prepared",
+          "sentiment": 0.897037,
+          "word_count": 216,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 3,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "prepared",
+          "sentiment": -0.547306,
+          "word_count": 438,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Laurie Thomson",
+          "role": "VP and Interim CFO, W W Grainger",
+          "section": "prepared",
+          "sentiment": -0.936361,
+          "word_count": 1036,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 5,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "prepared",
+          "sentiment": -0.821213,
+          "word_count": 96,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912471,
+          "word_count": 93,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "David Manthey",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.787474,
+          "word_count": 64,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Laurie Thomson",
+          "role": "VP and Interim CFO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.872506,
+          "word_count": 14,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "David Manthey",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.892799,
+          "word_count": 43,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Laurie Thomson",
+          "role": "VP and Interim CFO, W W Grainger",
+          "section": "qa",
+          "sentiment": -0.715937,
+          "word_count": 94,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "David Manthey",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.673483,
+          "word_count": 105,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": -0.442332,
+          "word_count": 83,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "David Manthey",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": -0.466047,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.916324,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Jacob Levinson",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": 0.6175,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Jacob Levinson",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": -0.133001,
+          "word_count": 68,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": -0.668709,
+          "word_count": 118,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Jacob Levinson",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": 0.836001,
+          "word_count": 44,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.675127,
+          "word_count": 177,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Jacob Levinson",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": 0.790923,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.915687,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Christine Yao",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": -0.344304,
+          "word_count": 84,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.102793,
+          "word_count": 211,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Laurie Thomson",
+          "role": "VP and Interim CFO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.19267,
+          "word_count": 26,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Christine Yao",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.449964,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Christine Yao",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": -0.72149,
+          "word_count": 43,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.578549,
+          "word_count": 86,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.915033,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Ken Newman",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.000776,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Ken Newman",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.770344,
+          "word_count": 58,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Laurie Thomson",
+          "role": "VP and Interim CFO, W W Grainger",
+          "section": "qa",
+          "sentiment": -0.928669,
+          "word_count": 94,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Ken Newman",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.753958,
+          "word_count": 67,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Laurie Thomson",
+          "role": "VP and Interim CFO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.035148,
+          "word_count": 37,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.807016,
+          "word_count": 17,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Ken Newman",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.354171,
+          "word_count": 73,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 36,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.626814,
+          "word_count": 97,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.916841,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Robert Davies",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.762198,
+          "word_count": 103,
+          "topic_hits": [
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Laurie Thomson",
+          "role": "VP and Interim CFO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.636125,
+          "word_count": 14,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.452515,
+          "word_count": 127,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 41,
+          "speaker": "Robert Davies",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.751997,
+          "word_count": 43,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": -0.308418,
+          "word_count": 90,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911642,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Connor Cerniglia",
+          "role": "Analyst, Bernstein",
+          "section": "qa",
+          "sentiment": -0.085961,
+          "word_count": 51,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": -0.179095,
+          "word_count": 120,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Connor Cerniglia",
+          "role": "Analyst, Bernstein",
+          "section": "qa",
+          "sentiment": 0.051872,
+          "word_count": 71,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": -0.658695,
+          "word_count": 82,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Connor Cerniglia",
+          "role": "Analyst, Bernstein",
+          "section": "qa",
+          "sentiment": 0.728632,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.914641,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Tommy Moll",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.463412,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Tommy Moll",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.719253,
+          "word_count": 72,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 52,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.365264,
+          "word_count": 77,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Tommy Moll",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.646725,
+          "word_count": 66,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 54,
+          "speaker": "Tommy Moll",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.858273,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": 0.903635,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Tommy Moll",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.866024,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888641,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 58,
+          "speaker": "D.G. Macpherson",
+          "role": "Chairman and CEO, W W Grainger",
+          "section": "qa",
+          "sentiment": -0.544104,
+          "word_count": 96,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 59,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909813,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4960,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "W.W. Grainger (GWW) Q1 2026 Earnings Call Transcript - Fortune",
@@ -94,13 +903,34 @@
       "ts": "2026-11-07T13:23:26+00:00",
       "source": "TradingView",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "GWW Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/gww/transcripts/665326-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "title": "GWW Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/gww/transcripts/553035-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-04T00:00:00+00:00"
+    },
+    {
+      "title": "GWW Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/gww/transcripts/421453-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-19T02:02:08.968375+00:00"
 }

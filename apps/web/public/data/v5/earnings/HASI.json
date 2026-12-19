@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HASI",
   "earnings_history": [
     {
@@ -51,7 +51,507 @@
       "surprise_pct": 1.24
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hasi/transcripts/726847-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 38,
+        "scored_turn_count": 38,
+        "overall_sentiment": 0.591466,
+        "prepared_sentiment": -0.224738,
+        "qa_sentiment": 0.715133,
+        "qa_tone_shift": 0.939871,
+        "uncertainty_turn_rate": 0.105263,
+        "forward_looking_turn_rate": 0.210526,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 8,
+            "sentiment": 0.096681
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": -0.002052
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 4,
+            "sentiment": -0.559644
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 2,
+            "sentiment": -0.924539
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.927328
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.716655,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Aaron Chew",
+          "role": "SVP of Investor Relations, HASI",
+          "section": "prepared",
+          "sentiment": 0.918504,
+          "word_count": 198,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "prepared",
+          "sentiment": -0.927328,
+          "word_count": 1166,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Chuck Melko",
+          "role": "CFO, HASI",
+          "section": "prepared",
+          "sentiment": -0.921749,
+          "word_count": 1061,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "prepared",
+          "sentiment": -0.909774,
+          "word_count": 225,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911459,
+          "word_count": 102,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Noah Kaye",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.827984,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.593674,
+          "word_count": 98,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Noah Kaye",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.78627,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.660775,
+          "word_count": 129,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 10,
+          "speaker": "Noah Kaye",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.597818,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.652501,
+          "word_count": 76,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Chuck Melko",
+          "role": "CFO, HASI",
+          "section": "qa",
+          "sentiment": 0.520275,
+          "word_count": 34,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Noah Kaye",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.853428,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896169,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Ben Kallo",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.750147,
+          "word_count": 46,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.680996,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Ben Kallo",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.794532,
+          "word_count": 43,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.739893,
+          "word_count": 79,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896042,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Thank you, and good evening.",
+          "role": "Maybe to start, I will follow up on Ben Kallo's question there in regards to CCH2, and you mentioned additional partners.",
+          "section": "qa",
+          "sentiment": 0.718419,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.66252,
+          "word_count": 123,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Chris Dendrinos",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.772267,
+          "word_count": 109,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.742268,
+          "word_count": 118,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900919,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Anuhea Elliott",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.395992,
+          "word_count": 78,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Chuck Melko",
+          "role": "CFO, HASI",
+          "section": "qa",
+          "sentiment": 0.701149,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Anuhea Elliott",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.723481,
+          "word_count": 67,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.613619,
+          "word_count": 161,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893088,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "David Rule",
+          "role": "Analyst, Bank of England",
+          "section": "qa",
+          "sentiment": 0.668001,
+          "word_count": 96,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.606197,
+          "word_count": 128,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Chuck Melko",
+          "role": "CFO, HASI",
+          "section": "qa",
+          "sentiment": 0.308195,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "David Rule",
+          "role": "Analyst, Bank of England",
+          "section": "qa",
+          "sentiment": 0.550814,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902584,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Ryan Pfingst",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.702145,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Jeff Lipson",
+          "role": "President and CEO, HASI",
+          "section": "qa",
+          "sentiment": 0.666062,
+          "word_count": 122,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909702,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5001,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "HA Sustainable Infrastructure Capital Q3 Earnings Call Highlights - MarketBeat",
@@ -94,13 +594,34 @@
       "ts": "2026-11-06T08:00:00+00:00",
       "source": "The Motley Fool",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HASI Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hasi/transcripts/726847-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "HASI Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hasi/transcripts/662780-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "HASI Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hasi/transcripts/556188-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-19T02:03:28.195485+00:00"
 }

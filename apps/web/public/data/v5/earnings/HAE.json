@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HAE",
   "earnings_history": [
     {
@@ -51,7 +51,632 @@
       "surprise_pct": 1.62
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hae/transcripts/726222-q2-2027/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 44,
+        "scored_turn_count": 44,
+        "overall_sentiment": 0.327628,
+        "prepared_sentiment": 0.30328,
+        "qa_sentiment": 0.329409,
+        "qa_tone_shift": 0.026129,
+        "uncertainty_turn_rate": 0.204545,
+        "forward_looking_turn_rate": 0.386364,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 16,
+            "sentiment": 0.132809
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 15,
+            "sentiment": -0.009645
+          },
+          {
+            "topic": "Demand",
+            "mentions": 11,
+            "sentiment": -0.132709
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 4,
+            "sentiment": -0.644441
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 4,
+            "sentiment": -0.148098
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 4,
+            "sentiment": -0.00605
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": -0.364948
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.911981,
+          "word_count": 87,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Olga Guyette",
+          "role": "VP of Investor Relations and Treasury, Haemonetics",
+          "section": "prepared",
+          "sentiment": 0.862481,
+          "word_count": 234,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "prepared",
+          "sentiment": -0.864621,
+          "word_count": 902,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "James D'Arecca",
+          "role": "CFO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.925206,
+          "word_count": 902,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906062,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "David Rescott",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.823346,
+          "word_count": 128,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.649653,
+          "word_count": 276,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 7,
+          "speaker": "David Rescott",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.544518,
+          "word_count": 144,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "James D'Arecca",
+          "role": "CFO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.011391,
+          "word_count": 365,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.88818,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Marie Thibault",
+          "role": "Analyst, US Bancorp BTIG",
+          "section": "qa",
+          "sentiment": 0.777519,
+          "word_count": 73,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": 0.694984,
+          "word_count": 22,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Marie Thibault",
+          "role": "Analyst, US Bancorp BTIG",
+          "section": "qa",
+          "sentiment": 0.680257,
+          "word_count": 87,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.545679,
+          "word_count": 289,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.860325,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Anthony Occhiogrosso",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.504406,
+          "word_count": 67,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.169788,
+          "word_count": 184,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.857304,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Anthony Petrone",
+          "role": "Analyst, Mizuho Financial Group",
+          "section": "qa",
+          "sentiment": 0.767021,
+          "word_count": 109,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "James D'Arecca",
+          "role": "CFO, Haemonetics",
+          "section": "qa",
+          "sentiment": 0.652259,
+          "word_count": 170,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": 0.656631,
+          "word_count": 129,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.870892,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Allen Gong",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.845813,
+          "word_count": 75,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": 0.401379,
+          "word_count": 227,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 24,
+          "speaker": "James D'Arecca",
+          "role": "CFO, Haemonetics",
+          "section": "qa",
+          "sentiment": 0.546236,
+          "word_count": 202,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Michael Petusky",
+          "role": "Analyst, Barrington Research",
+          "section": "qa",
+          "sentiment": 0.704238,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": 0.010888,
+          "word_count": 68,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "They're important contributors over time.",
+          "role": "Here and now, VASCADE MVP and VASCADE MVP XL carry all the water.",
+          "section": "qa",
+          "sentiment": -0.776546,
+          "word_count": 191,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Michael Petusky",
+          "role": "Analyst, Barrington Research",
+          "section": "qa",
+          "sentiment": 0.552109,
+          "word_count": 139,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.518275,
+          "word_count": 242,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908438,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Andrew Cooper",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.745546,
+          "word_count": 85,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "James D'Arecca",
+          "role": "CFO, Haemonetics",
+          "section": "qa",
+          "sentiment": 0.227153,
+          "word_count": 118,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Andrew Cooper",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.828585,
+          "word_count": 140,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.749322,
+          "word_count": 448,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 35,
+          "speaker": "Andrew Cooper",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.054555,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.858447,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Joseph Conway",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": 0.721692,
+          "word_count": 63,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.400409,
+          "word_count": 232,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "James D'Arecca",
+          "role": "CFO, Haemonetics",
+          "section": "qa",
+          "sentiment": 0.092336,
+          "word_count": 73,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 40,
+          "speaker": "Joseph Conway",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": 0.848796,
+          "word_count": 79,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Chris Simon",
+          "role": "CEO, Haemonetics",
+          "section": "qa",
+          "sentiment": -0.602041,
+          "word_count": 104,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 42,
+          "speaker": "Joseph Conway",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": -0.88086,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905027,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7019,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "GVS SpA (STU:4YQ) Q4 2025 Earnings Call Highlights: Strong Safety Division Growth Amidst Challenges",
@@ -66,13 +691,34 @@
       "ts": "2025-11-13T08:00:00+00:00",
       "source": "Finviz",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HAE Earnings Call: Q2 2027",
+      "url": "https://stockanalysis.com/stocks/hae/transcripts/726222-q2-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "HAE Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/hae/transcripts/662099-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "HAE Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/hae/transcripts/538518-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-19T02:02:50.168461+00:00"
 }

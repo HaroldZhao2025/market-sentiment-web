@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HCA",
   "earnings_history": [
     {
@@ -51,7 +51,920 @@
       "surprise_pct": 12.09
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-27T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hca/transcripts/709493-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 69,
+        "scored_turn_count": 69,
+        "overall_sentiment": 0.511883,
+        "prepared_sentiment": 0.330634,
+        "qa_sentiment": 0.526043,
+        "qa_tone_shift": 0.195409,
+        "uncertainty_turn_rate": 0.231884,
+        "forward_looking_turn_rate": 0.318841,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 21,
+            "sentiment": 0.084477
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 19,
+            "sentiment": 0.263706
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 13,
+            "sentiment": 0.154531
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": -0.339112
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 2,
+            "sentiment": 0.560175
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.768261
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.098757
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.905869,
+          "word_count": 93,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Frank Morgan",
+          "role": "VP of Investor Relations, HCA Healthcare",
+          "section": "prepared",
+          "sentiment": 0.898977,
+          "word_count": 170,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "prepared",
+          "sentiment": -0.941021,
+          "word_count": 683,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 3,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "prepared",
+          "sentiment": -0.098757,
+          "word_count": 543,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Frank Morgan",
+          "role": "VP of Investor Relations, HCA Healthcare",
+          "section": "prepared",
+          "sentiment": 0.888103,
+          "word_count": 44,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910818,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "A.J. Rice",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.496039,
+          "word_count": 111,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.322997,
+          "word_count": 266,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.51894,
+          "word_count": 180,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892652,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Ann Hynes",
+          "role": "Analyst, Mizuho",
+          "section": "qa",
+          "sentiment": 0.768261,
+          "word_count": 76,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.554744,
+          "word_count": 124,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89251,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Ben Hendrix",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.457492,
+          "word_count": 108,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.27715,
+          "word_count": 262,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894411,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Brian Tanquilut",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": -0.014085,
+          "word_count": 68,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": -0.437794,
+          "word_count": 260,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.889318,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Pito Chickering",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.493574,
+          "word_count": 90,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.277083,
+          "word_count": 183,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89646,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Matthew Gillmor",
+          "role": "Analyst, KeyBanc",
+          "section": "qa",
+          "sentiment": 0.518428,
+          "word_count": 39,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": -0.938054,
+          "word_count": 176,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890637,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Sean Dodge",
+          "role": "Analyst, BMO Capital Markets",
+          "section": "qa",
+          "sentiment": -0.884554,
+          "word_count": 100,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 26,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": -0.752681,
+          "word_count": 181,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888717,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Whit Mayo",
+          "role": "Analyst, Leerink",
+          "section": "qa",
+          "sentiment": 0.823421,
+          "word_count": 35,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.019718,
+          "word_count": 213,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 30,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899626,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Ryan Langston",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.659521,
+          "word_count": 32,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.007027,
+          "word_count": 68,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.8432,
+          "word_count": 80,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.885805,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Sarah James",
+          "role": "Analyst, Cantor Fitzgerald",
+          "section": "qa",
+          "sentiment": 0.272192,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.834209,
+          "word_count": 182,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895981,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Justin Lake",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.782467,
+          "word_count": 101,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.843636,
+          "word_count": 265,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897283,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Kevin Fischbeck",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.75079,
+          "word_count": 124,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 42,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.070939,
+          "word_count": 153,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892024,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Scott Fidel",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.831511,
+          "word_count": 143,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 45,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.386615,
+          "word_count": 258,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89498,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Stephen Baxter",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.610562,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": -0.311033,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891837,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Jason Cassorla",
+          "role": "Analyst, Guggenheim Securities",
+          "section": "qa",
+          "sentiment": 0.352327,
+          "word_count": 123,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": -0.664901,
+          "word_count": 559,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 52,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896486,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Raj Kumar",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.81896,
+          "word_count": 74,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.164294,
+          "word_count": 287,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903912,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Benjamin Rossi",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.656225,
+          "word_count": 88,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.588586,
+          "word_count": 336,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 58,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.898518,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 59,
+          "speaker": "Andrew Mok",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.706388,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 60,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.668913,
+          "word_count": 218,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 61,
+          "speaker": "Sam Hazen",
+          "role": "CEO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.169934,
+          "word_count": 249,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 62,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893518,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 63,
+          "speaker": "Craig Hettenbach",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.43253,
+          "word_count": 44,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 64,
+          "speaker": "Mike Marks",
+          "role": "CFO, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.625285,
+          "word_count": 381,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 65,
+          "speaker": "Frank Morgan",
+          "role": "VP of Investor Relations, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.565382,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 66,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89413,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 67,
+          "speaker": "Frank Morgan",
+          "role": "VP of Investor Relations, HCA Healthcare",
+          "section": "qa",
+          "sentiment": 0.687165,
+          "word_count": 32,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 68,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913739,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8563,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "5 Insightful Analyst Questions From HCA Healthcare’s Q2 Earnings Call",
@@ -66,13 +979,34 @@
       "ts": "2024-04-26T07:00:00+00:00",
       "source": "GuruFocus",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HCA Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hca/transcripts/709493-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-27T00:00:00+00:00"
+    },
+    {
+      "title": "HCA Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hca/transcripts/654467-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-24T00:00:00+00:00"
+    },
+    {
+      "title": "HCA Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hca/transcripts/547057-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-24T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-19T02:04:07.542490+00:00"
 }
