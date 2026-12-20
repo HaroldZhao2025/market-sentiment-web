@@ -6,7 +6,7 @@
   "symbol": "SPX",
   "name": "S&P 500 Index",
   "asof": "2026-12-18",
-  "updated_at_utc": "2026-12-20T16:57:52.090759+00:00",
+  "updated_at_utc": "2026-12-20T19:23:36.686795+00:00",
   "aggregation": {
     "article_level": "deduplicate ticker/day news across Finnhub, Yahoo Finance and public RSS, then FinBERT P(pos)-P(neg)",
     "ticker_day": "equal-weight mean of unique headline scores",
@@ -20,14 +20,14 @@
     "missing_name": 0,
     "missing_classification": 0,
     "missing_price": 0,
-    "missing_sentiment": 95,
+    "missing_sentiment": 93,
     "yfinance_name_fallbacks": 5,
     "metadata_cache_ttl_days": 7,
-    "observed_sentiment": 404,
-    "nonzero_observed_sentiment": 404,
-    "unique_news_count": 1535,
-    "coverage_market_cap": 0.95314726,
-    "coverage_tickers": 0.80961924
+    "observed_sentiment": 406,
+    "nonzero_observed_sentiment": 406,
+    "unique_news_count": 1541,
+    "coverage_market_cap": 0.95373489,
+    "coverage_tickers": 0.81362725
   },
   "tiles": [
     {
@@ -1581,8 +1581,8 @@
       "date": "2026-12-18",
       "price": 345.6600036621094,
       "return_1d": 0.013398244959642813,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.034123,
+      "n_total": 2
     },
     {
       "symbol": "CRM",
@@ -2323,8 +2323,8 @@
       "date": "2026-08-17",
       "price": 63.65999984741211,
       "return_1d": -0.050842401415356786,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.448148,
+      "n_total": 2
     },
     {
       "symbol": "EQT",
@@ -2421,8 +2421,8 @@
       "date": "2026-12-18",
       "price": 81.5199966430664,
       "return_1d": -0.005489869109859935,
-      "sentiment": 0.449041,
-      "n_total": 1
+      "sentiment": 0.14022,
+      "n_total": 3
     },
     {
       "symbol": "EW",
