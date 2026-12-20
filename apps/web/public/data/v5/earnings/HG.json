@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HG",
   "earnings_history": [
     {
@@ -51,7 +51,738 @@
       "surprise_pct": 126.47
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-30T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hg/transcripts/727793-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 57,
+        "scored_turn_count": 57,
+        "overall_sentiment": 0.451056,
+        "prepared_sentiment": 0.007857,
+        "qa_sentiment": 0.484505,
+        "qa_tone_shift": 0.476648,
+        "uncertainty_turn_rate": 0.245614,
+        "forward_looking_turn_rate": 0.157895,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 10,
+            "sentiment": 0.147079
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": 0.195981
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.190073
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 2,
+            "sentiment": -0.039114
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.897897
+          },
+          {
+            "topic": "Demand",
+            "mentions": 1,
+            "sentiment": -0.850298
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.807845
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.876899,
+          "word_count": 52,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Darian Niforatos",
+          "role": "Head of Investor Relations, Hamilton Insurance Group",
+          "section": "prepared",
+          "sentiment": 0.897897,
+          "word_count": 143,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "prepared",
+          "sentiment": -0.850298,
+          "word_count": 1222,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "prepared",
+          "sentiment": -0.89307,
+          "word_count": 1377,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910382,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Elyse Greenspan",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.768926,
+          "word_count": 94,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": -0.446075,
+          "word_count": 193,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Elyse Greenspan",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.756344,
+          "word_count": 110,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.268767,
+          "word_count": 111,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": -0.49434,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Elyse Greenspan",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.788449,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894703,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Michael Zaremski",
+          "role": "Analyst, BMO",
+          "section": "qa",
+          "sentiment": 0.840195,
+          "word_count": 54,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.397496,
+          "word_count": 108,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 14,
+          "speaker": "Michael Zaremski",
+          "role": "Analyst, BMO",
+          "section": "qa",
+          "sentiment": 0.197684,
+          "word_count": 79,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": -0.770785,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Michael Zaremski",
+          "role": "Analyst, BMO",
+          "section": "qa",
+          "sentiment": -0.062917,
+          "word_count": 70,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.650462,
+          "word_count": 299,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89742,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Tommy McJoynt",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.476072,
+          "word_count": 85,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.70241,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Tommy McJoynt",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.535902,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": -0.794998,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899805,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Matthew Heimermann",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.807845,
+          "word_count": 57,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.345898,
+          "word_count": 177,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Matthew Heimermann",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.795685,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": -0.050979,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Matthew Heimermann",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.814843,
+          "word_count": 54,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.726238,
+          "word_count": 95,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Matthew Heimermann",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.835072,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.738895,
+          "word_count": 82,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Matthew Heimermann",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.862914,
+          "word_count": 85,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.80648,
+          "word_count": 169,
+          "topic_hits": [],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Matthew Heimermann",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.039153,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893792,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Bob Huang",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.766889,
+          "word_count": 100,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 37,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.829418,
+          "word_count": 108,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Bob Huang",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.456577,
+          "word_count": 84,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.632036,
+          "word_count": 77,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Bob Huang",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.813387,
+          "word_count": 44,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.876128,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Bob Huang",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.185257,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894709,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Alex Scott",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.575977,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": -0.051725,
+          "word_count": 314,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 46,
+          "speaker": "Alex Scott",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.60178,
+          "word_count": 30,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 47,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.880773,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.60023,
+          "word_count": 101,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 49,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": -0.480083,
+          "word_count": 193,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905617,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Matt Carletti",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": 0.734767,
+          "word_count": 106,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Craig Howie",
+          "role": "Group CFO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": 0.680917,
+          "word_count": 166,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Matt Carletti",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": -0.333366,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891966,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Pina Albo",
+          "role": "Group CEO, Hamilton Insurance Group",
+          "section": "qa",
+          "sentiment": -0.726175,
+          "word_count": 41,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 56,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.911934,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7065,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "HG Infra releases Q2FY27 earnings call transcript after 54% profit jump - scanx.trade",
@@ -94,13 +825,34 @@
       "ts": "2026-10-30T23:10:03+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HG Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hg/transcripts/727793-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-30T00:00:00+00:00"
+    },
+    {
+      "title": "HG Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hg/transcripts/659114-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-07T00:00:00+00:00"
+    },
+    {
+      "title": "HG Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hg/transcripts/562139-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-01T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-20T00:16:11.471541+00:00"
 }
