@@ -158,10 +158,8 @@ jobs:
                           if key in cols:
                               s=df[key]
                               return pd.to_numeric(s, errors='coerce')
-                      # If one ticker came back with a MultiIndex, accept the unique Close column.
-                      matches=[c for c in cols if any(str(x)=='Close' for x in (c if isinstance(c,tuple) else (c,)))]
-                      if len(matches)==1:
-                          return pd.to_numeric(df[matches[0]], errors='coerce')
+                      # A different symbol's sole Close column cannot identify this ticker.
+                      return None
                   elif 'Close' in cols:
                       return pd.to_numeric(df['Close'], errors='coerce')
               except Exception:
@@ -215,23 +213,50 @@ jobs:
               end=(today+timedelta(days=1)).isoformat()  # yfinance end is exclusive
               changed=0; with_data=0
               batch_size=60
+              def fetch_batch(chunk, seconds):
+                  options=dict(start=start, end=end, interval='1d', auto_adjust=False,
+                               group_by='ticker', threads=len(chunk)>1, progress=False)
+                  def download():
+                      try:
+                          return yf.download(chunk, timeout=min(30,seconds), **options)
+                      except TypeError as exc:
+                          if 'timeout' not in str(exc): raise
+                          return yf.download(chunk, **options)
+                  try:
+                      df=bounded_call(seconds, download)
+                  except Exception as exc:
+                      print(f'[PRICE] download failed for {len(chunk)} symbols: {type(exc).__name__}')
+                      return {}
+                  if df is None or (len(chunk)>1 and not isinstance(df.columns,pd.MultiIndex)):
+                      return {}
+                  found={}
+                  for t in chunk:
+                      series=close_series(df,t)
+                      if series is not None and not series.dropna().empty:
+                          found[t]=series
+                  return found
+
+              missing=[]
               for i in range(0,len(tickers),batch_size):
                   chunk=tickers[i:i+batch_size]
-                  try:
-                      df=bounded_call(90, yf.download, chunk, start=start, end=end, interval='1d', auto_adjust=False,
-                                     group_by='ticker', threads=True, progress=False, timeout=30)
-                  except TypeError:
-                      df=bounded_call(90, yf.download, chunk, start=start, end=end, interval='1d', auto_adjust=False,
-                                     group_by='ticker', threads=True, progress=False)
-                  except Exception as e:
-                      print(f'[PRICE] batch {i//batch_size+1} failed: {e}')
-                      df=pd.DataFrame()
-                  for t in chunk:
-                      s=close_series(df,t)
-                      if s is None or s.dropna().empty:
-                          continue
-                      changed += merge_price_file(data_root/t/'price'/'daily.json', s)
+                  found=fetch_batch(chunk,90)
+                  missing.extend(t for t in chunk if t not in found)
+                  for t,series in found.items():
+                      changed += merge_price_file(data_root/t/'price'/'daily.json', series)
                       with_data += 1
+
+              # Retry only gaps, with one shared budget even during a provider outage.
+              unresolved=set(missing)
+              deadline=time.monotonic()+60
+              for i in range(0,len(missing),10):
+                  seconds=min(20,int(deadline-time.monotonic()))
+                  if seconds<1: break
+                  for t,series in fetch_batch(missing[i:i+10],seconds).items():
+                      changed += merge_price_file(data_root/t/'price'/'daily.json', series)
+                      with_data += 1
+                      unresolved.discard(t)
+              if missing:
+                  print(f'[PRICE] recovered={len(missing)-len(unresolved)}/{len(missing)} unresolved={sorted(unresolved)}')
               print(f'[PRICE] ticker_files_refreshed={with_data}/{len(tickers)} changed_rows={changed}')
 
               # Refresh ^GSPC independently so the homepage never depends on SPY or ticker-batch behavior.
