@@ -190,6 +190,24 @@ jobs:
               return added
 
 
+          def bounded_call(seconds, func, *args, **kwargs):
+              # Ubuntu runner, main thread only. Never interrupt a data-file write.
+              import signal
+              class Expired(BaseException):
+                  pass
+              def expire(*_):
+                  raise Expired()
+              previous=signal.signal(signal.SIGALRM, expire)
+              try:
+                  signal.setitimer(signal.ITIMER_REAL, seconds)
+                  return func(*args, **kwargs)
+              except Expired:
+                  raise TimeoutError(f'provider exceeded {seconds}s') from None
+              finally:
+                  signal.setitimer(signal.ITIMER_REAL, 0)
+                  signal.signal(signal.SIGALRM, previous)
+
+
           def refresh_prices(tickers: list[str], data_root: Path, run_kind: str):
               today=datetime.now(timezone.utc).date()
               lookback=30 if run_kind=='hourly' else 400
@@ -200,10 +218,10 @@ jobs:
               for i in range(0,len(tickers),batch_size):
                   chunk=tickers[i:i+batch_size]
                   try:
-                      df=yf.download(chunk, start=start, end=end, interval='1d', auto_adjust=False,
+                      df=bounded_call(90, yf.download, chunk, start=start, end=end, interval='1d', auto_adjust=False,
                                      group_by='ticker', threads=True, progress=False, timeout=30)
                   except TypeError:
-                      df=yf.download(chunk, start=start, end=end, interval='1d', auto_adjust=False,
+                      df=bounded_call(90, yf.download, chunk, start=start, end=end, interval='1d', auto_adjust=False,
                                      group_by='ticker', threads=True, progress=False)
                   except Exception as e:
                       print(f'[PRICE] batch {i//batch_size+1} failed: {e}')
@@ -220,7 +238,7 @@ jobs:
               existing=load_json(data_root/'SPX'/'sp500_index.json', {})
               old_daily=existing.get('daily') if isinstance(existing,dict) else []
               try:
-                  spx=yf.download('^GSPC', start=start, end=end, interval='1d', auto_adjust=False, progress=False, threads=False)
+                  spx=bounded_call(90, yf.download, '^GSPC', start=start, end=end, interval='1d', auto_adjust=False, progress=False, threads=False)
                   s=close_series(spx,'^GSPC')
               except Exception as e:
                   print(f'[SPX] live download failed; validating cached raw SPX instead: {e}')
@@ -292,12 +310,18 @@ jobs:
               rss_attempts=0
               rss_empty_streak=0
               fallback_started=time.monotonic()
+              budget=600 if run_kind=='hourly' else 1200
               fallback_limit=100 if run_kind=='hourly' else len(tickers)
               blocks=max(1, math.ceil(len(tickers)/max(1, fallback_limit)))
               block=int(today.timestamp()//3600)%blocks if run_kind=='hourly' else 0
               fallback_tickers=set(tickers[block*fallback_limit:(block+1)*fallback_limit])
-              for j,t in enumerate(tickers,1):
-                  try: items=yf.Ticker(t).get_news(count=count, tab='all') or []
+              # Rotate the starting symbol so slow providers do not always skip the tail.
+              offset=(int(today.timestamp()//3600)*97)%max(1,len(tickers))
+              for j,t in enumerate(tickers[offset:]+tickers[:offset],1):
+                  if time.monotonic()-fallback_started >= budget:
+                      print(f'::warning::Yahoo news time budget reached after {j-1}/{len(tickers)} symbols')
+                      break
+                  try: items=bounded_call(12, yf.Ticker(t).get_news, count=count, tab='all') or []
                   except Exception as e:
                       if j%50==0: print(f'[YF NEWS] {t} error: {e}')
                       items=[]
@@ -327,7 +351,10 @@ jobs:
                           and time.monotonic()-fallback_started < 900):
                       from market_sentiment.v5_news import google_news_rss
                       rss_attempts += 1
-                      fallback = google_news_rss(t, days=window_days, count=20)
+                      try: fallback = bounded_call(12, google_news_rss, t, days=window_days, count=20)
+                      except TimeoutError:
+                          print(f'[RSS] timeout for {t}')
+                          fallback=[]
                       rss_by_day=defaultdict(list)
                       for row in fallback:
                           ts=norm_ts(row.get('ts'))
@@ -370,11 +397,18 @@ jobs:
               days=30 if run_kind=='manual' else 10
               end=datetime.now(timezone.utc).date(); start=end-timedelta(days=days)
               token_i=0; client=finnhub.Client(api_key=tokens[token_i]); saved=0
+              deadline=time.monotonic()+900
               for j,t in enumerate(tickers,1):
+                  if time.monotonic() >= deadline:
+                      print(f'::warning::Finnhub time budget reached after {j-1}/{len(tickers)} symbols')
+                      break
                   arr=[]
                   for attempt in range(max(2,len(tokens)+1)):
                       try:
-                          arr=client.company_news(t,_from=start.isoformat(),to=end.isoformat()) or []; break
+                          arr=bounded_call(12, client.company_news, t,_from=start.isoformat(),to=end.isoformat()) or []; break
+                      except TimeoutError:
+                          print(f'[FINNHUB] timeout for {t}')
+                          break
                       except Exception as e:
                           msg=str(e)
                           if ('429' in msg or 'limit' in msg.lower()) and len(tokens)>1:
