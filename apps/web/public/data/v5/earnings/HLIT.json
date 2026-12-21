@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HLIT",
   "earnings_history": [
     {
@@ -51,7 +51,368 @@
       "surprise_pct": 111.54
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-02T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hlit/transcripts/717794-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 24,
+        "scored_turn_count": 24,
+        "overall_sentiment": 0.342903,
+        "prepared_sentiment": 0.111689,
+        "qa_sentiment": 0.403749,
+        "qa_tone_shift": 0.29206,
+        "uncertainty_turn_rate": 0.125,
+        "forward_looking_turn_rate": 0.333333,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 10,
+            "sentiment": 0.123265
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": -0.146455
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 7,
+            "sentiment": -0.082984
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": -0.169698
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.918381
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.918381
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.915291,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Scott Eckstein",
+          "role": "Investor Relations, KCSA Strategic Communications",
+          "section": "prepared",
+          "sentiment": 0.900929,
+          "word_count": 276,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Nimrod Ben-Natan",
+          "role": "President and CEO, Harmonic",
+          "section": "prepared",
+          "sentiment": 0.472182,
+          "word_count": 1311,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Walter Jankovic",
+          "role": "CFO, Harmonic",
+          "section": "prepared",
+          "sentiment": -0.918381,
+          "word_count": 1571,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 4,
+          "speaker": "Nimrod Ben-Natan",
+          "role": "President and CEO, Harmonic",
+          "section": "prepared",
+          "sentiment": -0.811578,
+          "word_count": 135,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907356,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Simon Leopold",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.713178,
+          "word_count": 133,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Walter Jankovic",
+          "role": "CFO, Harmonic",
+          "section": "qa",
+          "sentiment": 0.83549,
+          "word_count": 48,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Nimrod Ben-Natan",
+          "role": "President and CEO, Harmonic",
+          "section": "qa",
+          "sentiment": 0.751224,
+          "word_count": 132,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.861605,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Steven Frankel",
+          "role": "Analyst, Rosenblatt Securities",
+          "section": "qa",
+          "sentiment": -0.140857,
+          "word_count": 66,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Walter Jankovic",
+          "role": "CFO, Harmonic",
+          "section": "qa",
+          "sentiment": -0.633089,
+          "word_count": 244,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Steven Frankel",
+          "role": "Analyst, Rosenblatt Securities",
+          "section": "qa",
+          "sentiment": 0.911426,
+          "word_count": 12,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Nimrod Ben-Natan",
+          "role": "President and CEO, Harmonic",
+          "section": "qa",
+          "sentiment": 0.818921,
+          "word_count": 67,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Steven Frankel",
+          "role": "Analyst, Rosenblatt Securities",
+          "section": "qa",
+          "sentiment": 0.814535,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.891996,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Taran Katta",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.79476,
+          "word_count": 57,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Walter Jankovic",
+          "role": "CFO, Harmonic",
+          "section": "qa",
+          "sentiment": -0.835603,
+          "word_count": 75,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Taran Katta",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.872114,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Walter Jankovic",
+          "role": "CFO, Harmonic",
+          "section": "qa",
+          "sentiment": -0.906727,
+          "word_count": 106,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Taran Katta",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": -0.444325,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909839,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Nimrod Ben-Natan",
+          "role": "President and CEO, Harmonic",
+          "section": "qa",
+          "sentiment": -0.358863,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908244,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4643,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Harmonic Inc. Q3 2026 Earnings Call Summary",
@@ -94,13 +455,34 @@
       "ts": "2026-11-03T02:30:54+00:00",
       "source": "Seeking Alpha",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HLIT Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hlit/transcripts/717794-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-02T00:00:00+00:00"
+    },
+    {
+      "title": "HLIT Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hlit/transcripts/665986-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-12T00:00:00+00:00"
+    },
+    {
+      "title": "HLIT Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hlit/transcripts/560739-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-11T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-20T23:59:35.940522+00:00"
 }

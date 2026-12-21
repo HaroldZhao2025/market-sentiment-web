@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HNRG",
   "earnings_history": [
     {
@@ -51,7 +51,514 @@
       "surprise_pct": 256.19
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-09T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hnrg/transcripts/729257-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 36,
+        "scored_turn_count": 36,
+        "overall_sentiment": 0.555912,
+        "prepared_sentiment": 0.477563,
+        "qa_sentiment": 0.563035,
+        "qa_tone_shift": 0.085472,
+        "uncertainty_turn_rate": 0.222222,
+        "forward_looking_turn_rate": 0.25,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 9,
+            "sentiment": 0.400738
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": 0.340764
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 8,
+            "sentiment": 0.295998
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 6,
+            "sentiment": 0.326647
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": 0.164546
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": 0.085773
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.367013
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.909196,
+          "word_count": 49,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Sean Mansouri",
+          "role": "Investor Relations Advisor, Elevate IR",
+          "section": "prepared",
+          "sentiment": 0.890506,
+          "word_count": 415,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "prepared",
+          "sentiment": -0.367013,
+          "word_count": 2648,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Todd Telesz",
+          "role": "CFO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": -0.029855,
+          "word_count": 1028,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.904857,
+          "word_count": 51,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Matthew Key",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.745943,
+          "word_count": 64,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.674172,
+          "word_count": 106,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Matthew Key",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.700374,
+          "word_count": 65,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.886567,
+          "word_count": 138,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Matthew Key",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.488962,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907692,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.795471,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.837714,
+          "word_count": 659,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.821751,
+          "word_count": 81,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.785933,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": -0.439859,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Jake Sekelsky",
+          "role": "Analyst, Alliance Global Partners",
+          "section": "qa",
+          "sentiment": 0.833327,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.658571,
+          "word_count": 142,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Jake Sekelsky",
+          "role": "Analyst, Alliance Global Partners",
+          "section": "qa",
+          "sentiment": 0.843014,
+          "word_count": 39,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.476273,
+          "word_count": 337,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Jake Sekelsky",
+          "role": "Analyst, Alliance Global Partners",
+          "section": "qa",
+          "sentiment": 0.745635,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900548,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.678059,
+          "word_count": 102,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": -0.004753,
+          "word_count": 207,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.72311,
+          "word_count": 90,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.591216,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.843144,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.675158,
+          "word_count": 121,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.340291,
+          "word_count": 169,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908501,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.322079,
+          "word_count": 68,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Brent Bilsland",
+          "role": "Chairman and CEO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": -0.462093,
+          "word_count": 188,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.654188,
+          "word_count": 61,
+          "topic_hits": [
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Todd Telesz",
+          "role": "CFO, Hallador Energy Company",
+          "section": "qa",
+          "sentiment": 0.335783,
+          "word_count": 51,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": -0.481117,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.919493,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7268,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Hallador Energy (HNRG) Q3 2026 Earnings Call Transcript",
@@ -94,13 +601,34 @@
       "ts": "2026-11-10T13:05:17+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HNRG Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hnrg/transcripts/729257-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-09T00:00:00+00:00"
+    },
+    {
+      "title": "HNRG Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hnrg/transcripts/661678-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-10T00:00:00+00:00"
+    },
+    {
+      "title": "HNRG Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hnrg/transcripts/595972-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-21T00:01:51.721710+00:00"
 }

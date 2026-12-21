@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HOV",
   "earnings_history": [
     {
@@ -51,7 +51,540 @@
       "surprise_pct": 37.03
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-08-20T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hov/transcripts/676527-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 39,
+        "scored_turn_count": 39,
+        "overall_sentiment": 0.256433,
+        "prepared_sentiment": 0.032799,
+        "qa_sentiment": 0.289321,
+        "qa_tone_shift": 0.256522,
+        "uncertainty_turn_rate": 0.076923,
+        "forward_looking_turn_rate": 0.333333,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 11,
+            "sentiment": 0.109355
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 6,
+            "sentiment": -0.424933
+          },
+          {
+            "topic": "Demand",
+            "mentions": 6,
+            "sentiment": 0.02748
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": 0.02362
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.530518
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.54568
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": -0.1354
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.925111,
+          "word_count": 134,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Jeff O'Keefe",
+          "role": "VP of Investor Relations, Hovnanian Enterprises",
+          "section": "prepared",
+          "sentiment": 0.845599,
+          "word_count": 340,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "prepared",
+          "sentiment": -0.54568,
+          "word_count": 1557,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 4,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 3,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "prepared",
+          "sentiment": -0.925636,
+          "word_count": 888,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 7
+        },
+        {
+          "turn": 4,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "prepared",
+          "sentiment": -0.1354,
+          "word_count": 786,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.91697,
+          "word_count": 87,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Natalie Kulasekere",
+          "role": "Analyst, Zelman",
+          "section": "qa",
+          "sentiment": -0.736912,
+          "word_count": 65,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": -0.278329,
+          "word_count": 110,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Natalie Kulasekere",
+          "role": "Analyst, Zelman",
+          "section": "qa",
+          "sentiment": 0.019076,
+          "word_count": 32,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.630058,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.150896,
+          "word_count": 41,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Alex Barron",
+          "role": "Analyst, Housing Research Center",
+          "section": "qa",
+          "sentiment": 0.519007,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Alex Barron",
+          "role": "Analyst, Housing Research Center",
+          "section": "qa",
+          "sentiment": 0.762315,
+          "word_count": 47,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": -0.355764,
+          "word_count": 133,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.892897,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.843804,
+          "word_count": 158,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.730548,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.016975,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Alex Barron",
+          "role": "Analyst, Housing Research Center",
+          "section": "qa",
+          "sentiment": 0.83992,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": -0.071997,
+          "word_count": 41,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.769808,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909436,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Jay McCanless",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": 0.806702,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.931502,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Jay McCanless",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": 0.848693,
+          "word_count": 14,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": -0.574519,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Jay McCanless",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": 0.48208,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": -0.874245,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Jay McCanless",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": 0.030397,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.066743,
+          "word_count": 131,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 30,
+          "speaker": "Jay McCanless",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": 0.072358,
+          "word_count": 76,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": -0.221098,
+          "word_count": 86,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Jay McCanless",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": 0.53266,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Brad O'Connor",
+          "role": "CFO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": 0.773778,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": -0.062298,
+          "word_count": 172,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Jay McCanless",
+          "role": "Analyst, Citizens Bank",
+          "section": "qa",
+          "sentiment": -0.496526,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892484,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Ara Hovnanian",
+          "role": "Chairman and CEO, Hovnanian Enterprises",
+          "section": "qa",
+          "sentiment": -0.844189,
+          "word_count": 41,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913672,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5534,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Hovnanian Enterprises, Inc. 2026 Q4 - Results - Earnings Call Presentation (HOV) 2026-12-07 - Seeking Alpha",
@@ -94,13 +627,34 @@
       "ts": "2026-12-03T19:13:28+00:00",
       "source": "TradingView",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HOV Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/hov/transcripts/727960-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "HOV Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hov/transcripts/676527-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-20T00:00:00+00:00"
+    },
+    {
+      "title": "HOV Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hov/transcripts/568609-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-21T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-21T00:02:11.549944+00:00"
 }

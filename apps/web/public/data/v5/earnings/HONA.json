@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HONA",
   "earnings_history": [
     {
@@ -21,7 +21,764 @@
       "surprise_pct": -11.75
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-28T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hona/transcripts/725371-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 56,
+        "scored_turn_count": 56,
+        "overall_sentiment": 0.1999,
+        "prepared_sentiment": 0.011472,
+        "qa_sentiment": 0.222511,
+        "qa_tone_shift": 0.211038,
+        "uncertainty_turn_rate": 0.232143,
+        "forward_looking_turn_rate": 0.303571,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 19,
+            "sentiment": -0.371703
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 15,
+            "sentiment": -0.300938
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 12,
+            "sentiment": -0.089124
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 7,
+            "sentiment": -0.179715
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": 0.217915
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": -0.865226
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.906819,
+          "word_count": 64,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Sean Meakim",
+          "role": "VP of Investor Relations, Honeywell Aerospace",
+          "section": "prepared",
+          "sentiment": 0.902034,
+          "word_count": 136,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 2,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "prepared",
+          "sentiment": -0.865226,
+          "word_count": 1969,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "prepared",
+          "sentiment": -0.941618,
+          "word_count": 1318,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "prepared",
+          "sentiment": -0.837656,
+          "word_count": 524,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Sean Meakim",
+          "role": "VP of Investor Relations, Honeywell Aerospace",
+          "section": "prepared",
+          "sentiment": 0.904481,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910528,
+          "word_count": 106,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Kristine Liwag",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.437033,
+          "word_count": 178,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.893349,
+          "word_count": 391,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.482361,
+          "word_count": 135,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Kristine Liwag",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": -0.247533,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.898555,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Robert Stallard",
+          "role": "Analyst, Vertical Research Partners",
+          "section": "qa",
+          "sentiment": -0.44418,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": 0.653694,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Robert Stallard",
+          "role": "Analyst, Vertical Research Partners",
+          "section": "qa",
+          "sentiment": 0.329081,
+          "word_count": 81,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.432553,
+          "word_count": 196,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Robert Stallard",
+          "role": "Analyst, Vertical Research Partners",
+          "section": "qa",
+          "sentiment": 0.538305,
+          "word_count": 56,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.455145,
+          "word_count": 128,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.465511,
+          "word_count": 109,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Robert Stallard",
+          "role": "Analyst, Vertical Research Partners",
+          "section": "qa",
+          "sentiment": -0.773795,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894886,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Ken Herbert",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.463456,
+          "word_count": 86,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.773592,
+          "word_count": 184,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 23,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": 0.625647,
+          "word_count": 256,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 24,
+          "speaker": "Ken Herbert",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.499037,
+          "word_count": 39,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.683321,
+          "word_count": 103,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Sean Meakim",
+          "role": "VP of Investor Relations, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.801349,
+          "word_count": 49,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894367,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Scott Mikus",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": 0.717998,
+          "word_count": 83,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.326546,
+          "word_count": 227,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Scott Mikus",
+          "role": "Analyst, Melius Research",
+          "section": "qa",
+          "sentiment": 0.671111,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903314,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Myles Walton",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.282384,
+          "word_count": 64,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.007812,
+          "word_count": 497,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.873862,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Sheila Kahyaoglu",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.827042,
+          "word_count": 109,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": 0.768321,
+          "word_count": 161,
+          "topic_hits": [
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Sheila Kahyaoglu",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.890999,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": 0.478857,
+          "word_count": 195,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.009095,
+          "word_count": 142,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Sheila Kahyaoglu",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.899531,
+          "word_count": 15,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.342212,
+          "word_count": 97,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 42,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.899531,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Seth Seifman",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.40758,
+          "word_count": 169,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 44,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.432824,
+          "word_count": 257,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 45,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.622462,
+          "word_count": 171,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 46,
+          "speaker": "Seth Seifman",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": -0.247533,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890572,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "David Strauss",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.628709,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Josh Jepsen",
+          "role": "CFO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": 0.441783,
+          "word_count": 156,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "David Strauss",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.850134,
+          "word_count": 45,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.687257,
+          "word_count": 158,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 52,
+          "speaker": "David Strauss",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.424472,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.884777,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Jim Currier",
+          "role": "CEO, Honeywell Aerospace",
+          "section": "qa",
+          "sentiment": -0.536297,
+          "word_count": 72,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.9047,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 9082,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Honeywell Aerospace Inc (HONA) Q3 2026 Earnings Call Highlights: - GuruFocus",
@@ -64,13 +821,28 @@
       "ts": "2025-01-27T08:00:00+00:00",
       "source": "Quantisnow",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HONA Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hona/transcripts/725371-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-28T00:00:00+00:00"
+    },
+    {
+      "title": "HONA Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hona/transcripts/701380-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-05T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-21T00:01:05.121248+00:00"
 }

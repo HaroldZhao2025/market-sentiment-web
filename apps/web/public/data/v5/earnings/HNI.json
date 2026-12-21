@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HNI",
   "earnings_history": [
     {
@@ -51,7 +51,714 @@
       "surprise_pct": 29.41
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-07-30T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hni/transcripts/661552-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 52,
+        "scored_turn_count": 52,
+        "overall_sentiment": 0.310209,
+        "prepared_sentiment": -0.181602,
+        "qa_sentiment": 0.362529,
+        "qa_tone_shift": 0.54413,
+        "uncertainty_turn_rate": 0.153846,
+        "forward_looking_turn_rate": 0.230769,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 16,
+            "sentiment": 0.151116
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 12,
+            "sentiment": -0.001742
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 9,
+            "sentiment": -0.090764
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 6,
+            "sentiment": -0.267212
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 4,
+            "sentiment": -0.715096
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.896161
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": -0.86089
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.907963,
+          "word_count": 110,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "My name is Matt McCall.",
+          "role": "I am Vice President, Investor Relations and Corporate Development for HNI Corporation.",
+          "section": "prepared",
+          "sentiment": 0.872512,
+          "word_count": 114,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "prepared",
+          "sentiment": -0.921362,
+          "word_count": 1090,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "prepared",
+          "sentiment": -0.829105,
+          "word_count": 718,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "prepared",
+          "sentiment": -0.938016,
+          "word_count": 591,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908027,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Good morning, everyone.",
+          "role": "VP Berger",
+          "section": "qa",
+          "sentiment": 0.912015,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Reuben Garner",
+          "role": "Analyst, Benchmark",
+          "section": "qa",
+          "sentiment": 0.756125,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.639454,
+          "word_count": 203,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Reuben Garner",
+          "role": "Analyst, Benchmark",
+          "section": "qa",
+          "sentiment": 0.867724,
+          "word_count": 68,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "qa",
+          "sentiment": -0.832203,
+          "word_count": 185,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Reuben Garner",
+          "role": "Analyst, Benchmark",
+          "section": "qa",
+          "sentiment": 0.812561,
+          "word_count": 87,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.59852,
+          "word_count": 136,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Third quarter.",
+          "role": "VP Berger",
+          "section": "qa",
+          "sentiment": 0.934605,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Reuben Garner",
+          "role": "Analyst, Benchmark",
+          "section": "qa",
+          "sentiment": -0.831327,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.853833,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Steven Ramsey",
+          "role": "Analyst, Thompson Research Group",
+          "section": "qa",
+          "sentiment": 0.187496,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.719032,
+          "word_count": 134,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Steven Ramsey",
+          "role": "Analyst, Thompson Research Group",
+          "section": "qa",
+          "sentiment": 0.635959,
+          "word_count": 45,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "qa",
+          "sentiment": -0.313404,
+          "word_count": 58,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "qa",
+          "sentiment": -0.1719,
+          "word_count": 133,
+          "topic_hits": [
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Thank you both.",
+          "role": "VP Berger",
+          "section": "qa",
+          "sentiment": -0.021373,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.8611,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Greg Burns",
+          "role": "Analyst, Sidoti",
+          "section": "qa",
+          "sentiment": 0.835591,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Greg Burns",
+          "role": "Analyst, Sidoti",
+          "section": "qa",
+          "sentiment": 0.667698,
+          "word_count": 77,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.37336,
+          "word_count": 265,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Greg Burns",
+          "role": "Analyst, Sidoti",
+          "section": "qa",
+          "sentiment": -0.435382,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": -0.68228,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.38418,
+          "word_count": 34,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.36482,
+          "word_count": 152,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Yep.",
+          "role": "VP Berger",
+          "section": "qa",
+          "sentiment": -0.237566,
+          "word_count": 44,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.490038,
+          "word_count": 48,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "qa",
+          "sentiment": -0.643906,
+          "word_count": 79,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.149308,
+          "word_count": 33,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.265145,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.694891,
+          "word_count": 46,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "VP Berger",
+          "role": "EVP and CFO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.638075,
+          "word_count": 16,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": -0.348255,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.855708,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.587089,
+          "word_count": 299,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.514008,
+          "word_count": 43,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "qa",
+          "sentiment": -0.05346,
+          "word_count": 88,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.807651,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.7607,
+          "word_count": 180,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": -0.360926,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "qa",
+          "sentiment": 0.354998,
+          "word_count": 112,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Last question from me.",
+          "role": "You mentioned the Steelcase hiring of a president in the second half.",
+          "section": "qa",
+          "sentiment": 0.854125,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "I don't think so, David.",
+          "role": "I think we've got, as VP mentioned and we mentioned, we got the IMO structure.",
+          "section": "qa",
+          "sentiment": 0.784935,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "David MacGregor",
+          "role": "Analyst, Longbow Research",
+          "section": "qa",
+          "sentiment": 0.281312,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906676,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Jeff Lorenger",
+          "role": "Chairman, President, and CEO, HNI Corporation",
+          "section": "qa",
+          "sentiment": -0.202168,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.916245,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5848,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "What HNI (HNI) Said on Its Q3 Earnings Call - MarketBeat",
@@ -94,13 +801,34 @@
       "ts": "2026-11-03T23:09:49+00:00",
       "source": "GuruFocus.com",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "HNI Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hni/transcripts/720110-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "HNI Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hni/transcripts/661552-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-30T00:00:00+00:00"
+    },
+    {
+      "title": "HNI Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hni/transcripts/568612-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-20T23:59:48.457389+00:00"
 }
