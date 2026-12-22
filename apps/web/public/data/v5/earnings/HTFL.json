@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HTFL",
   "earnings_history": [
     {
@@ -45,7 +45,640 @@
       "surprise_pct": -417.44
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-12T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/htfl/transcripts/732863-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 47,
+        "scored_turn_count": 47,
+        "overall_sentiment": 0.216989,
+        "prepared_sentiment": 0.018616,
+        "qa_sentiment": 0.246019,
+        "qa_tone_shift": 0.227404,
+        "uncertainty_turn_rate": 0.106383,
+        "forward_looking_turn_rate": 0.319149,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 15,
+            "sentiment": 0.016921
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 12,
+            "sentiment": -0.211623
+          },
+          {
+            "topic": "Demand",
+            "mentions": 8,
+            "sentiment": -0.334166
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 5,
+            "sentiment": -0.203265
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.268811
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.890644,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Nick Laudico",
+          "role": "VP of Investor Relations, Heartflow",
+          "section": "prepared",
+          "sentiment": 0.705522,
+          "word_count": 55,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "A live Q&A session will follow.",
+          "role": "The earnings release accompanying today's discussion is available on our investor relations website at ir.heartflow.com.",
+          "section": "prepared",
+          "sentiment": 0.907628,
+          "word_count": 98,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 3,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "prepared",
+          "sentiment": -0.906522,
+          "word_count": 1697,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Vikram Verghese",
+          "role": "CFO, Heartflow",
+          "section": "prepared",
+          "sentiment": -0.914471,
+          "word_count": 794,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "prepared",
+          "sentiment": -0.571108,
+          "word_count": 61,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910093,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Robbie Marcus",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.721406,
+          "word_count": 79,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": 0.28256,
+          "word_count": 222,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Robbie Marcus",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": -0.647056,
+          "word_count": 90,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.800441,
+          "word_count": 91,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.679564,
+          "word_count": 105,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Vikram Verghese",
+          "role": "CFO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.791038,
+          "word_count": 266,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 13,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": 0.424627,
+          "word_count": 238,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.834475,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Doug Schenkel",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.38808,
+          "word_count": 112,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.81426,
+          "word_count": 348,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Doug Schenkel",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": -0.072534,
+          "word_count": 121,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Vikram Verghese",
+          "role": "CFO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.411766,
+          "word_count": 172,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.842146,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Brandon Vazquez",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": 0.602172,
+          "word_count": 91,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.789565,
+          "word_count": 218,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Brandon Vazquez",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": 0.812087,
+          "word_count": 92,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.934701,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Vikram Verghese",
+          "role": "CFO, Heartflow",
+          "section": "qa",
+          "sentiment": 0.3578,
+          "word_count": 65,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.580007,
+          "word_count": 87,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.043217,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.829302,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Larry Biegelsen",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.790402,
+          "word_count": 77,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Vikram Verghese",
+          "role": "CFO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.864763,
+          "word_count": 216,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 30,
+          "speaker": "Larry Biegelsen",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.816706,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": 0.237616,
+          "word_count": 194,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.834384,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Bill Plovanic",
+          "role": "Analyst, Canaccord",
+          "section": "qa",
+          "sentiment": 0.553411,
+          "word_count": 83,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": 0.904938,
+          "word_count": 39,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Vikram Verghese",
+          "role": "CFO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.744308,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Bill Plovanic",
+          "role": "Analyst, Canaccord",
+          "section": "qa",
+          "sentiment": 0.681227,
+          "word_count": 52,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Vikram Verghese",
+          "role": "CFO, Heartflow",
+          "section": "qa",
+          "sentiment": 0.519805,
+          "word_count": 61,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 38,
+          "speaker": "But there is some puts and takes.",
+          "role": "We will continue to invest in analyst capacity and also grow our customer success teams, so that is going to be an offset.",
+          "section": "qa",
+          "sentiment": 0.276819,
+          "word_count": 35,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": -0.718641,
+          "word_count": 83,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Bill Plovanic",
+          "role": "Analyst, Canaccord",
+          "section": "qa",
+          "sentiment": 0.257098,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.901795,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "David Rescott",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.740163,
+          "word_count": 152,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": 0.636993,
+          "word_count": 136,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 44,
+          "speaker": "David Rescott",
+          "role": "Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.854004,
+          "word_count": 103,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "John Farquhar",
+          "role": "President and CEO, Heartflow",
+          "section": "qa",
+          "sentiment": 0.694551,
+          "word_count": 245,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.914867,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7050,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Heartflow, Inc. Common Stock Q3 2026 Earnings Call Summary",
@@ -88,13 +721,34 @@
       "ts": "2026-11-13T03:39:48+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HTFL Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/htfl/transcripts/732863-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "title": "HTFL Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/htfl/transcripts/674073-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-13T00:00:00+00:00"
+    },
+    {
+      "title": "HTFL Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/htfl/transcripts/609394-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-14T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-22T08:01:27.902377+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HPE",
   "earnings_history": [
     {
@@ -51,7 +51,712 @@
       "surprise_pct": 16.33
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-23T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hpe/transcripts/742928-q4-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 50,
+        "scored_turn_count": 50,
+        "overall_sentiment": 0.449131,
+        "prepared_sentiment": 0.229761,
+        "qa_sentiment": 0.468207,
+        "qa_tone_shift": 0.238446,
+        "uncertainty_turn_rate": 0.1,
+        "forward_looking_turn_rate": 0.28,
+        "topics": [
+          {
+            "topic": "AI & technology",
+            "mentions": 20,
+            "sentiment": 0.123994
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 18,
+            "sentiment": 0.053187
+          },
+          {
+            "topic": "Demand",
+            "mentions": 17,
+            "sentiment": 0.339494
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 11,
+            "sentiment": -0.201108
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.533264
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 3,
+            "sentiment": 0.419141
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.909647,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "David Rubin",
+          "role": "Head of Investor Relations, Hewlett Packard Enterprise Company",
+          "section": "prepared",
+          "sentiment": 0.917868,
+          "word_count": 339,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "prepared",
+          "sentiment": 0.02119,
+          "word_count": 1722,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Marie Myers",
+          "role": "CFO, Hewlett Packard Enterprise Company",
+          "section": "prepared",
+          "sentiment": -0.929662,
+          "word_count": 2138,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.871668,
+          "word_count": 132,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Marie Myers",
+          "role": "CFO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.438814,
+          "word_count": 72,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.282684,
+          "word_count": 69,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "David Rubin",
+          "role": "Head of Investor Relations, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.891692,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890824,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Amit Daryanani",
+          "role": "Analyst, Evercore",
+          "section": "qa",
+          "sentiment": 0.797461,
+          "word_count": 138,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Marie Myers",
+          "role": "CFO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.825497,
+          "word_count": 212,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.717176,
+          "word_count": 111,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "David Rubin",
+          "role": "Head of Investor Relations, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.875788,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.904209,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Erik Woodring",
+          "role": "Analyst, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.726317,
+          "word_count": 114,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Marie Myers",
+          "role": "CFO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.011846,
+          "word_count": 162,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 16,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.577147,
+          "word_count": 119,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906259,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Katherine Murphy",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.599711,
+          "word_count": 78,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Marie Myers",
+          "role": "CFO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.872876,
+          "word_count": 177,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.598531,
+          "word_count": 95,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "David Rubin",
+          "role": "Head of Investor Relations, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.88285,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.904721,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Joseph Cardoso",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.612886,
+          "word_count": 118,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.489001,
+          "word_count": 239,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Marie Myers",
+          "role": "CFO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.493136,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "David Rubin",
+          "role": "Head of Investor Relations, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.882821,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909794,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Gianmarco Conti",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.397529,
+          "word_count": 99,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Marie Myers",
+          "role": "CFO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.476564,
+          "word_count": 265,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 30,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.049358,
+          "word_count": 286,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "David Rubin",
+          "role": "Head of Investor Relations, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.881247,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897405,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Simon Leopold",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.444038,
+          "word_count": 72,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Marie Myers",
+          "role": "CFO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.303802,
+          "word_count": 359,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.81168,
+          "word_count": 165,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "David Rubin",
+          "role": "Head of Investor Relations, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.875643,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907097,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Matt Niknam",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.747233,
+          "word_count": 79,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.771411,
+          "word_count": 354,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "David Rubin",
+          "role": "Head of Investor Relations, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.88244,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.902532,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Tim Long",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.782215,
+          "word_count": 75,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": 0.633107,
+          "word_count": 322,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905614,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "David Vogt",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.435151,
+          "word_count": 113,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.691319,
+          "word_count": 304,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907375,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Antonio Neri",
+          "role": "President and CEO, Hewlett Packard Enterprise Company",
+          "section": "qa",
+          "sentiment": -0.72632,
+          "word_count": 222,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 49,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894881,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 9144,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Hewlett Packard Enterprise Company 2026 Q4 - Results - Earnings Call Presentation - Seeking Alpha",
@@ -59,13 +764,34 @@
       "ts": "2026-11-26T07:31:01+00:00",
       "source": "Seeking Alpha",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HPE Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/hpe/transcripts/742928-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-23T00:00:00+00:00"
+    },
+    {
+      "title": "HPE Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hpe/transcripts/683499-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-09-02T00:00:00+00:00"
+    },
+    {
+      "title": "HPE Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hpe/transcripts/592596-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-06-01T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-22T07:59:49.191942+00:00"
 }

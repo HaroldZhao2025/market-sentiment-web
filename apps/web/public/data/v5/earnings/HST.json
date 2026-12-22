@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HST",
   "earnings_history": [
     {
@@ -51,7 +51,546 @@
       "surprise_pct": 25.0
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hst/transcripts/726395-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 40,
+        "scored_turn_count": 40,
+        "overall_sentiment": 0.38089,
+        "prepared_sentiment": -0.328479,
+        "qa_sentiment": 0.438407,
+        "qa_tone_shift": 0.766886,
+        "uncertainty_turn_rate": 0.05,
+        "forward_looking_turn_rate": 0.325,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 13,
+            "sentiment": -0.067897
+          },
+          {
+            "topic": "Demand",
+            "mentions": 7,
+            "sentiment": -0.306787
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 6,
+            "sentiment": -0.085755
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 5,
+            "sentiment": -0.466909
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.173651
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Jaime Marcus",
+          "role": "SVP of Investor Relations, Host Hotels & Resorts",
+          "section": "prepared",
+          "sentiment": 0.891953,
+          "word_count": 228,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "prepared",
+          "sentiment": -0.944112,
+          "word_count": 1848,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 2,
+          "speaker": "Sourav Ghosh",
+          "role": "CFO, EVP, Host Hotels & Resorts",
+          "section": "prepared",
+          "sentiment": -0.933277,
+          "word_count": 1328,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910125,
+          "word_count": 92,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Michael Bellisario",
+          "role": "Director, Senior Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.397011,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Michael Bellisario",
+          "role": "Director, Senior Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.742716,
+          "word_count": 76,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Sourav Ghosh",
+          "role": "CFO, EVP, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": 0.073966,
+          "word_count": 373,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.900701,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "David Brian Katz",
+          "role": "Analyst, Managing Director, Senior Analyst, Jefferies LLC",
+          "section": "qa",
+          "sentiment": 0.406389,
+          "word_count": 104,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.751259,
+          "word_count": 421,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 10,
+          "speaker": "David Brian Katz",
+          "role": "Analyst, Managing Director, Senior Analyst, Jefferies LLC",
+          "section": "qa",
+          "sentiment": 0.439517,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896832,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Chris Woronka",
+          "role": "Analyst, Director, Senior Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.763653,
+          "word_count": 112,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": 0.060253,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Sourav Ghosh",
+          "role": "CFO, EVP, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.503633,
+          "word_count": 163,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": 0.629621,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895671,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Smedes Rose",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.79854,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": 0.436842,
+          "word_count": 529,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.844638,
+          "word_count": 97,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Sourav Ghosh",
+          "role": "CFO, EVP, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.039799,
+          "word_count": 231,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897907,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Logan Epstein",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.497398,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Sourav Ghosh",
+          "role": "CFO, EVP, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.085997,
+          "word_count": 183,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.353376,
+          "word_count": 69,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89645,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Christopher Darling",
+          "role": "Analyst, Green Street",
+          "section": "qa",
+          "sentiment": 0.052512,
+          "word_count": 47,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.29187,
+          "word_count": 127,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895214,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Richard Hightower",
+          "role": "Analyst, Managing Director, Senior Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.845522,
+          "word_count": 76,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Sourav Ghosh",
+          "role": "CFO, EVP, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": 0.376528,
+          "word_count": 157,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90083,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Michael Hirsch",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.719023,
+          "word_count": 56,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": 0.585975,
+          "word_count": 180,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Sourav Ghosh",
+          "role": "CFO, EVP, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.004262,
+          "word_count": 13,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.826534,
+          "word_count": 64,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 36,
+          "speaker": "Sourav Ghosh",
+          "role": "CFO, EVP, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.060773,
+          "word_count": 145,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 37,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.885538,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "James Risoleo",
+          "role": "CEO, Director, President, Host Hotels & Resorts",
+          "section": "qa",
+          "sentiment": -0.17392,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910038,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7187,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Host Hotels & Resorts Announces Fourth Quarter 2026 Earnings Call to be Held on February 11, 2027 - The Manila Times",
@@ -94,13 +633,34 @@
       "ts": "2026-12-04T08:00:00+00:00",
       "source": "Moomoo",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HST Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hst/transcripts/726395-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "HST Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hst/transcripts/662252-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "HST Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hst/transcripts/560347-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-22T08:00:42.726364+00:00"
 }
