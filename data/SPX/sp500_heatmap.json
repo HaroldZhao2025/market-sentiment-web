@@ -6,7 +6,7 @@
   "symbol": "SPX",
   "name": "S&P 500 Index",
   "asof": "2026-12-21",
-  "updated_at_utc": "2026-12-22T02:30:36.018185+00:00",
+  "updated_at_utc": "2026-12-22T02:58:25.870293+00:00",
   "aggregation": {
     "article_level": "deduplicate ticker/day news across Finnhub, Yahoo Finance and public RSS, then FinBERT P(pos)-P(neg)",
     "ticker_day": "equal-weight mean of unique headline scores",
@@ -20,14 +20,14 @@
     "missing_name": 0,
     "missing_classification": 0,
     "missing_price": 0,
-    "missing_sentiment": 61,
+    "missing_sentiment": 60,
     "yfinance_name_fallbacks": 5,
     "metadata_cache_ttl_days": 7,
-    "observed_sentiment": 438,
-    "nonzero_observed_sentiment": 438,
-    "unique_news_count": 2294,
-    "coverage_market_cap": 0.97318103,
-    "coverage_tickers": 0.87775551
+    "observed_sentiment": 439,
+    "nonzero_observed_sentiment": 439,
+    "unique_news_count": 2295,
+    "coverage_market_cap": 0.97329589,
+    "coverage_tickers": 0.87975952
   },
   "tiles": [
     {
@@ -2295,8 +2295,8 @@
       "date": "2026-12-21",
       "price": 156.07000732421875,
       "return_1d": 0.01594852418242998,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.475308,
+      "n_total": 1
     },
     {
       "symbol": "EQIX",
