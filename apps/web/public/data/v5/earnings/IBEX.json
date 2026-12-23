@@ -1,250 +1,57 @@
 {
-  "schema_version": 8,
+  "schema_version": 6,
   "symbol": "IBEX",
-  "earnings_history": [],
-  "calls": [
+  "earnings_history": [
     {
-      "quarter": null,
-      "date": "2026-11-05T00:00:00+00:00",
-      "source": "Stock Analysis / Quartr",
-      "source_url": "https://stockanalysis.com/stocks/ibex/transcripts/749569-q1-2027/",
-      "source_type": "free_public_transcript",
-      "summary": {
-        "turn_count": 14,
-        "scored_turn_count": 14,
-        "overall_sentiment": 0.107166,
-        "prepared_sentiment": -0.290656,
-        "qa_sentiment": 0.215663,
-        "qa_tone_shift": 0.506318,
-        "uncertainty_turn_rate": 0.214286,
-        "forward_looking_turn_rate": 0.5,
-        "topics": [
-          {
-            "topic": "Guidance",
-            "mentions": 6,
-            "sentiment": -0.295704
-          },
-          {
-            "topic": "Margins & costs",
-            "mentions": 5,
-            "sentiment": -0.42651
-          },
-          {
-            "topic": "AI & technology",
-            "mentions": 5,
-            "sentiment": -0.205216
-          },
-          {
-            "topic": "Capital allocation",
-            "mentions": 4,
-            "sentiment": -0.156093
-          },
-          {
-            "topic": "Demand",
-            "mentions": 3,
-            "sentiment": -0.182462
-          }
-        ]
-      },
-      "turns": [
-        {
-          "turn": 0,
-          "speaker": "Operator",
-          "role": "",
-          "section": "prepared",
-          "sentiment": 0.917436,
-          "word_count": 260,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 2,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 1,
-          "speaker": "Bob Dechant",
-          "role": "CEO, IBEX",
-          "section": "prepared",
-          "sentiment": -0.924238,
-          "word_count": 1234,
-          "topic_hits": [
-            "Guidance",
-            "Demand",
-            "Margins & costs",
-            "AI & technology",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 2,
-          "speaker": "Taylor Greenwald",
-          "role": "CFO, IBEX",
-          "section": "prepared",
-          "sentiment": -0.865165,
-          "word_count": 1512,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs",
-            "AI & technology",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 3
-        },
-        {
-          "turn": 3,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.898206,
-          "word_count": 51,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 4,
-          "speaker": "David Koning",
-          "role": "Analyst, Baird",
-          "section": "qa",
-          "sentiment": 0.386473,
-          "word_count": 89,
-          "topic_hits": [
-            "AI & technology"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 5,
-          "speaker": "Bob Dechant",
-          "role": "CEO, IBEX",
-          "section": "qa",
-          "sentiment": -0.097494,
-          "word_count": 529,
-          "topic_hits": [
-            "Demand",
-            "Margins & costs",
-            "AI & technology"
-          ],
-          "uncertainty_hits": 1,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 6,
-          "speaker": "David Koning",
-          "role": "Analyst, Baird",
-          "section": "qa",
-          "sentiment": 0.69648,
-          "word_count": 83,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 7,
-          "speaker": "Taylor Greenwald",
-          "role": "CFO, IBEX",
-          "section": "qa",
-          "sentiment": -0.942135,
-          "word_count": 111,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 2
-        },
-        {
-          "turn": 8,
-          "speaker": "David Koning",
-          "role": "Analyst, Baird",
-          "section": "qa",
-          "sentiment": 0.690685,
-          "word_count": 32,
-          "topic_hits": [
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 9,
-          "speaker": "Taylor Greenwald",
-          "role": "CFO, IBEX",
-          "section": "qa",
-          "sentiment": 0.474346,
-          "word_count": 183,
-          "topic_hits": [
-            "Demand",
-            "AI & technology",
-            "Capital allocation"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 10,
-          "speaker": "David Koning",
-          "role": "Analyst, Baird",
-          "section": "qa",
-          "sentiment": -0.883263,
-          "word_count": 6,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 11,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.891915,
-          "word_count": 19,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 12,
-          "speaker": "Bob Dechant",
-          "role": "CEO, IBEX",
-          "section": "qa",
-          "sentiment": -0.656601,
-          "word_count": 92,
-          "topic_hits": [
-            "Guidance"
-          ],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 1
-        },
-        {
-          "turn": 13,
-          "speaker": "Operator",
-          "role": "",
-          "section": "qa",
-          "sentiment": 0.913677,
-          "word_count": 59,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        }
-      ],
-      "transcript_word_count": 4260,
-      "transcript_text_redistributed": false
+      "date": "2027-02-04T16:00:00-05:00",
+      "eps_estimate": 0.99,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T16:00:00-05:00",
+      "eps_estimate": 0.9,
+      "reported_eps": 1.1,
+      "surprise_pct": 22.22
+    },
+    {
+      "date": "2026-09-10T16:00:00-04:00",
+      "eps_estimate": 0.85,
+      "reported_eps": 0.85,
+      "surprise_pct": 0.59
+    },
+    {
+      "date": "2026-05-06T16:00:00-04:00",
+      "eps_estimate": 0.86,
+      "reported_eps": 0.91,
+      "surprise_pct": 6.43
+    },
+    {
+      "date": "2026-02-05T16:00:00-05:00",
+      "eps_estimate": 0.79,
+      "reported_eps": 0.87,
+      "surprise_pct": 10.83
+    },
+    {
+      "date": "2025-11-06T16:00:00-05:00",
+      "eps_estimate": 0.74,
+      "reported_eps": 0.9,
+      "surprise_pct": 22.45
+    },
+    {
+      "date": "2025-09-11T16:00:00-04:00",
+      "eps_estimate": 0.7,
+      "reported_eps": 0.87,
+      "surprise_pct": 24.29
+    },
+    {
+      "date": "2025-05-08T16:00:00-04:00",
+      "eps_estimate": 0.73,
+      "reported_eps": 0.82,
+      "surprise_pct": 13.1
     }
   ],
-  "filing_fallback": [],
-  "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
-  },
+  "calls": [],
   "call_links": [
     {
       "title": "IBEX Limited (IBEX) Q1 2027 Earnings Call Transcript",
@@ -261,29 +68,11 @@
       "provider": "yahoo_public"
     },
     {
-      "title": "IBEX Ltd (IBEX) (Q1 2027) Earnings Call Highlights: Record Revenue, Raised Guidance and AI ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ibex-ltd-ibex-q1-2027-052557268.html",
-      "ts": "2026-11-06T05:25:57+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "IBEX Earnings Call: Q1 2027",
-      "url": "https://stockanalysis.com/stocks/ibex/transcripts/749569-q1-2027/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-11-05T00:00:00+00:00"
-    },
-    {
-      "title": "IBEX Earnings Call: Q4 2026",
-      "url": "https://stockanalysis.com/stocks/ibex/transcripts/664244-q4-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-09-10T00:00:00+00:00"
-    },
-    {
-      "title": "IBEX Earnings Call: Q3 2026",
-      "url": "https://stockanalysis.com/stocks/ibex/transcripts/552703-q3-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-05-06T00:00:00+00:00"
+      "title": "IBEX Limited (IBEX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVi1HdnRqdnRIaGpXcU9zUEppbjlQQnpWX3BmQWxvMlViOUoyZDZrbXlkLUt1c2V3RHREMlNPUXpmTTc2a3VqU0I2UVpjVzluVnRtaVphVDhrbGFGM3ViZjdFUTZvajhqQzREMXZSTXljNUdNbUxJU2twZDhGTHJZblE1d214U2hma3h5MnQ5U2dycHVXOW1mN2NnTXdhV0gtNUJja1hOaEZVNk44VVE?oc=5",
+      "ts": "2026-11-06T08:00:00+00:00",
+      "source": "The Motley Fool",
+      "provider": "google_news_rss"
     },
     {
       "title": "IBEX Q1 Earnings Call Highlights - Yahoo Finance",
@@ -293,26 +82,25 @@
       "provider": "google_news_rss"
     },
     {
+      "title": "IBEX Ltd (IBEX) (Q1 2027) Earnings Call Highlights: Record Revenue, Raised Guidance and AI ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ibex-ltd-ibex-q1-2027-052557268.html",
+      "ts": "2026-11-06T05:25:57+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
       "title": "IBEX Ltd (IBEX) (Q4 2026) Earnings Call Highlights: Record Revenue and AI-Driven Growth Momentum",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ibex-ltd-ibex-q4-2026-070056480.html",
       "ts": "2026-09-11T07:00:56+00:00",
       "source": "GuruFocus.com",
       "provider": "yahoo_public"
-    },
-    {
-      "title": "IBEX (IBEX) Q4 2026 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/09/10/ibex-ibex-q4-2026-earnings-call-transcript/",
-      "ts": "2026-09-11T02:42:53+00:00",
-      "source": "Motley Fool",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "IBEX Limited (IBEX) Q1 2027 Earnings Call Transcript - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVi1HdnRqdnRIaGpXcU9zUEppbjlQQnpWX3BmQWxvMlViOUoyZDZrbXlkLUt1c2V3RHREMlNPUXpmTTc2a3VqU0I2UVpjVzluVnRtaVphVDhrbGFGM3ViZjdFUTZvajhqQzREMXZSTXljNUdNbUxJU2twZDhGTHJZblE1d214U2hma3h5MnQ5U2dycHVXOW1mN2NnTXdhV0gtNUJja1hOaEZVNk44VVE?oc=5",
-      "ts": "2026-11-06T08:00:00+00:00",
-      "source": "The Motley Fool",
-      "provider": "google_news_rss"
     }
   ],
-  "updated_at_utc": "2026-12-13T15:37:28.008527+00:00"
+  "filing_fallback": [],
+  "methodology": {
+    "source_policy": "Free public sources only",
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
+  }
 }
