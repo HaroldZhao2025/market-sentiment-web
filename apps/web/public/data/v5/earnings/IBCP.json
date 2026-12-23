@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "IBCP",
   "earnings_history": [
     {
@@ -51,7 +51,638 @@
       "surprise_pct": 5.71
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-27T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/ibcp/transcripts/714163-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 46,
+        "scored_turn_count": 46,
+        "overall_sentiment": 0.458808,
+        "prepared_sentiment": -0.059932,
+        "qa_sentiment": 0.522069,
+        "qa_tone_shift": 0.582001,
+        "uncertainty_turn_rate": 0.065217,
+        "forward_looking_turn_rate": 0.347826,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 12,
+            "sentiment": 0.252182
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 10,
+            "sentiment": 0.445728
+          },
+          {
+            "topic": "Demand",
+            "mentions": 7,
+            "sentiment": 0.295724
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 6,
+            "sentiment": 0.382557
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 5,
+            "sentiment": 0.346203
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 2,
+            "sentiment": -0.40246
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.912713
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.900382,
+          "word_count": 110,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Brad Kessel",
+          "role": "President and CEO, Independent Bank Corporation",
+          "section": "prepared",
+          "sentiment": 0.902828,
+          "word_count": 800,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Joel Rahn",
+          "role": "EVP of Commercial Banking and Chief Lending Officer, Independent Bank Corporation",
+          "section": "prepared",
+          "sentiment": -0.626645,
+          "word_count": 450,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 3,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "prepared",
+          "sentiment": -0.912713,
+          "word_count": 1370,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Brad Kessel",
+          "role": "President and CEO, Independent Bank Corporation",
+          "section": "prepared",
+          "sentiment": -0.56351,
+          "word_count": 99,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912799,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Brendan Nosal",
+          "role": "Analyst, Hovde Group",
+          "section": "qa",
+          "sentiment": -0.006248,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Brendan Nosal",
+          "role": "Analyst, Hovde Group",
+          "section": "qa",
+          "sentiment": 0.885501,
+          "word_count": 44,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Joel Rahn",
+          "role": "EVP of Commercial Banking and Chief Lending Officer, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.832401,
+          "word_count": 99,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Brendan Nosal",
+          "role": "Analyst, Hovde Group",
+          "section": "qa",
+          "sentiment": 0.696101,
+          "word_count": 102,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Joel Rahn",
+          "role": "EVP of Commercial Banking and Chief Lending Officer, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.728556,
+          "word_count": 227,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Brendan Nosal",
+          "role": "Analyst, Hovde Group",
+          "section": "qa",
+          "sentiment": 0.478723,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.848703,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Adam Kroll",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.50209,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Adam Kroll",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.820653,
+          "word_count": 75,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.107792,
+          "word_count": 102,
+          "topic_hits": [
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Adam Kroll",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.879667,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.796541,
+          "word_count": 6,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Adam Kroll",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.839692,
+          "word_count": 45,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.798729,
+          "word_count": 160,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 20,
+          "speaker": "Brad Kessel",
+          "role": "President and CEO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.58951,
+          "word_count": 13,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.746124,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Adam Kroll",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.61886,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Brad Kessel",
+          "role": "President and CEO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": -0.138236,
+          "word_count": 128,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Adam Kroll",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.406482,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.851071,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Damon DelMonte",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.162795,
+          "word_count": 52,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 27,
+          "speaker": "Joel Rahn",
+          "role": "EVP of Commercial Banking and Chief Lending Officer, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.580343,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Damon DelMonte",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.69361,
+          "word_count": 28,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Joel Rahn",
+          "role": "EVP of Commercial Banking and Chief Lending Officer, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": -0.447465,
+          "word_count": 40,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Damon DelMonte",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.795504,
+          "word_count": 63,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.684801,
+          "word_count": 57,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.85989,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Damon DelMonte",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.110335,
+          "word_count": 69,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.026194,
+          "word_count": 133,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Damon DelMonte",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.552966,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890911,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Peter Winter",
+          "role": "Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.772915,
+          "word_count": 24,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Joel Rahn",
+          "role": "EVP of Commercial Banking and Chief Lending Officer, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": -0.652788,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Peter Winter",
+          "role": "Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.48805,
+          "word_count": 56,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 40,
+          "speaker": "Gavin Mohr",
+          "role": "EVP and CFO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.439494,
+          "word_count": 35,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 41,
+          "speaker": "Peter Winter",
+          "role": "Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.658521,
+          "word_count": 50,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Brad Kessel",
+          "role": "President and CEO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": 0.353822,
+          "word_count": 111,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.91096,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Brad Kessel",
+          "role": "President and CEO, Independent Bank Corporation",
+          "section": "qa",
+          "sentiment": -0.581707,
+          "word_count": 107,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910177,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5087,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Independent Bank Corp. (IBCP) Q3 2026 Earnings Call Highlights: - GuruFocus",
@@ -94,13 +725,34 @@
       "ts": "2026-10-27T16:44:53+00:00",
       "source": "Motley Fool",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "IBCP Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/ibcp/transcripts/714163-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-27T00:00:00+00:00"
+    },
+    {
+      "title": "IBCP Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/ibcp/transcripts/653689-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-23T00:00:00+00:00"
+    },
+    {
+      "title": "IBCP Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/ibcp/transcripts/544857-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-23T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-23T01:37:24.982819+00:00"
 }

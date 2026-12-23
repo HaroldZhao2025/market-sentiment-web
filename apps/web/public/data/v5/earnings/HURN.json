@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HURN",
   "earnings_history": [
     {
@@ -51,7 +51,746 @@
       "surprise_pct": 45.33
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-03T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hurn/transcripts/717311-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 54,
+        "scored_turn_count": 54,
+        "overall_sentiment": 0.417195,
+        "prepared_sentiment": -0.003389,
+        "qa_sentiment": 0.433371,
+        "qa_tone_shift": 0.43676,
+        "uncertainty_turn_rate": 0.111111,
+        "forward_looking_turn_rate": 0.37037,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 19,
+            "sentiment": 0.156984
+          },
+          {
+            "topic": "Demand",
+            "mentions": 14,
+            "sentiment": 0.102293
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 11,
+            "sentiment": 0.317371
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 9,
+            "sentiment": 0.29457
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": -0.477216
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": 0.063249
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.923056,
+          "word_count": 189,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "prepared",
+          "sentiment": -0.929834,
+          "word_count": 1238,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 6,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 2,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": -0.535964,
+          "word_count": 1512,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907152,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Andrew Nicholas",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": 0.87071,
+          "word_count": 82,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": -0.065,
+          "word_count": 210,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.531441,
+          "word_count": 166,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Andrew Nicholas",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": -0.815011,
+          "word_count": 70,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": -0.496205,
+          "word_count": 230,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.86816,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Tobey Sommer",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.826811,
+          "word_count": 88,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.034151,
+          "word_count": 109,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Tobey Sommer",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.515071,
+          "word_count": 49,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.603317,
+          "word_count": 134,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Tobey Sommer",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.843016,
+          "word_count": 35,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 15,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.367108,
+          "word_count": 316,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.849764,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.896052,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Bill Sutherland",
+          "role": "Analyst, StoneX Financial",
+          "section": "qa",
+          "sentiment": 0.179855,
+          "word_count": 61,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": -0.21775,
+          "word_count": 297,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Bill Sutherland",
+          "role": "Analyst, StoneX Financial",
+          "section": "qa",
+          "sentiment": 0.73509,
+          "word_count": 98,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.436571,
+          "word_count": 159,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Bill Sutherland",
+          "role": "Analyst, StoneX Financial",
+          "section": "qa",
+          "sentiment": 0.881939,
+          "word_count": 67,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.469307,
+          "word_count": 286,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.848071,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Bill Sutherland",
+          "role": "Analyst, StoneX Financial",
+          "section": "qa",
+          "sentiment": 0.859622,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.582576,
+          "word_count": 132,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Bill Sutherland",
+          "role": "Analyst, StoneX Financial",
+          "section": "qa",
+          "sentiment": -0.468042,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895389,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Kevin Steinke",
+          "role": "Analyst, Barrington Research Associates",
+          "section": "qa",
+          "sentiment": 0.739031,
+          "word_count": 46,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.831641,
+          "word_count": 211,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Kevin Steinke",
+          "role": "Analyst, Barrington Research Associates",
+          "section": "qa",
+          "sentiment": 0.617862,
+          "word_count": 68,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": -0.368094,
+          "word_count": 259,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Kevin Steinke",
+          "role": "Analyst, Barrington Research Associates",
+          "section": "qa",
+          "sentiment": 0.833144,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.830297,
+          "word_count": 163,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Kevin Steinke",
+          "role": "Analyst, Barrington Research Associates",
+          "section": "qa",
+          "sentiment": 0.641697,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.848351,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Steven Wahrhaftig",
+          "role": "Analyst, Wedbush Securities",
+          "section": "qa",
+          "sentiment": 0.737846,
+          "word_count": 110,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.777133,
+          "word_count": 239,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 39,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.677435,
+          "word_count": 162,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Steven Wahrhaftig",
+          "role": "Analyst, Wedbush Securities",
+          "section": "qa",
+          "sentiment": -0.266444,
+          "word_count": 115,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": -0.392579,
+          "word_count": 180,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 42,
+          "speaker": "Steven Wahrhaftig",
+          "role": "Analyst, Wedbush Securities",
+          "section": "qa",
+          "sentiment": 0.057789,
+          "word_count": 90,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 43,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.667921,
+          "word_count": 156,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Steven Wahrhaftig",
+          "role": "Analyst, Wedbush Securities",
+          "section": "qa",
+          "sentiment": -0.399897,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.855624,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Andrew Nicholas",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": 0.802321,
+          "word_count": 45,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 47,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.518772,
+          "word_count": 179,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 48,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888581,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Tobey Sommer",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": -0.384497,
+          "word_count": 46,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 50,
+          "speaker": "John Kelly",
+          "role": "CFO, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": 0.090688,
+          "word_count": 137,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 51,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886415,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Mark Hussey",
+          "role": "CEO and President, Huron Consulting Group",
+          "section": "qa",
+          "sentiment": -0.278476,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.919553,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 8147,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Huron (HURN) Q3 2026 Earnings Call Transcript",
@@ -94,13 +833,34 @@
       "ts": "2026-11-04T09:08:01+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "HURN Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hurn/transcripts/717311-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "HURN Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hurn/transcripts/660982-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-28T00:00:00+00:00"
+    },
+    {
+      "title": "HURN Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hurn/transcripts/566817-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-05T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-23T01:36:56.806538+00:00"
 }

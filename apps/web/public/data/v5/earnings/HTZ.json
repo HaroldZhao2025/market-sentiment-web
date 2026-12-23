@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HTZ",
   "earnings_history": [
     {
@@ -51,7 +51,364 @@
       "surprise_pct": -14.62
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/htz/transcripts/726393-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 23,
+        "scored_turn_count": 23,
+        "overall_sentiment": 0.240269,
+        "prepared_sentiment": -0.139292,
+        "qa_sentiment": 0.442702,
+        "qa_tone_shift": 0.581993,
+        "uncertainty_turn_rate": 0.304348,
+        "forward_looking_turn_rate": 0.391304,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 12,
+            "sentiment": 0.004446
+          },
+          {
+            "topic": "Demand",
+            "mentions": 7,
+            "sentiment": -0.288159
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": -0.191049
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 5,
+            "sentiment": 0.090489
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 3,
+            "sentiment": -0.320452
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.028575
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.915214,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Robert LaFleur",
+          "role": "VP of Investor Relations, Hertz Global",
+          "section": "prepared",
+          "sentiment": 0.912059,
+          "word_count": 306,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Gil West",
+          "role": "CEO, Hertz Global",
+          "section": "prepared",
+          "sentiment": -0.904207,
+          "word_count": 1815,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Sandeep Dube",
+          "role": "Chief Commercial Officer, Hertz Global",
+          "section": "prepared",
+          "sentiment": -0.933475,
+          "word_count": 598,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.83562,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Sandeep Dube",
+          "role": "Chief Commercial Officer, Hertz Global",
+          "section": "prepared",
+          "sentiment": -0.862348,
+          "word_count": 168,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 6,
+          "speaker": "Scott Haralson",
+          "role": "CFO, Hertz Global",
+          "section": "prepared",
+          "sentiment": -0.372141,
+          "word_count": 2204,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 7,
+          "speaker": "Gil West",
+          "role": "CEO, Hertz Global",
+          "section": "prepared",
+          "sentiment": -0.705054,
+          "word_count": 101,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907746,
+          "word_count": 96,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Chris Woronka",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.758539,
+          "word_count": 91,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 10,
+          "speaker": "Gil West",
+          "role": "CEO, Hertz Global",
+          "section": "qa",
+          "sentiment": 0.314991,
+          "word_count": 660,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Scott Haralson",
+          "role": "CFO, Hertz Global",
+          "section": "qa",
+          "sentiment": 0.828727,
+          "word_count": 29,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Scott Haralson",
+          "role": "CFO, Hertz Global",
+          "section": "qa",
+          "sentiment": -0.188469,
+          "word_count": 170,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Chris Woronka",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.795963,
+          "word_count": 74,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Scott Haralson",
+          "role": "CFO, Hertz Global",
+          "section": "qa",
+          "sentiment": -0.03945,
+          "word_count": 68,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895694,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Rajat Gupta",
+          "role": "Analyst, JPMorgan Chase",
+          "section": "qa",
+          "sentiment": 0.854063,
+          "word_count": 86,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Sandeep Dube",
+          "role": "Chief Commercial Officer, Hertz Global",
+          "section": "qa",
+          "sentiment": 0.559737,
+          "word_count": 433,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Rajat Gupta",
+          "role": "Analyst, JPMorgan Chase",
+          "section": "qa",
+          "sentiment": 0.234153,
+          "word_count": 88,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Scott Haralson",
+          "role": "CFO, Hertz Global",
+          "section": "qa",
+          "sentiment": 0.180328,
+          "word_count": 168,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Gil West",
+          "role": "CEO, Hertz Global",
+          "section": "qa",
+          "sentiment": 0.341989,
+          "word_count": 191,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Rajat Gupta",
+          "role": "Analyst, JPMorgan Chase",
+          "section": "qa",
+          "sentiment": -0.716802,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913319,
+          "word_count": 103,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7579,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Hertz Global Holdings, Inc. 2026 Q3 - Results - Earnings Call Presentation (NASDAQ:HTZ) 2026-11-09 - Seeking Alpha",
@@ -94,13 +451,34 @@
       "ts": "2026-08-14T00:53:00+00:00",
       "source": "StockStory",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "HTZ Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/htz/transcripts/726393-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "HTZ Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/htz/transcripts/662248-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "HTZ Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/htz/transcripts/571815-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-23T01:36:23.008624+00:00"
 }

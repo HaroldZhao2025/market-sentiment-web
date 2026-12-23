@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "HY",
   "earnings_history": [
     {
@@ -51,7 +51,451 @@
       "surprise_pct": -2.04
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-06T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/hy/transcripts/725240-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 30,
+        "scored_turn_count": 30,
+        "overall_sentiment": 0.471175,
+        "prepared_sentiment": -0.14236,
+        "qa_sentiment": 0.593882,
+        "qa_tone_shift": 0.736242,
+        "uncertainty_turn_rate": 0.133333,
+        "forward_looking_turn_rate": 0.333333,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 11,
+            "sentiment": 0.141262
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 9,
+            "sentiment": 0.110794
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 9,
+            "sentiment": -0.051885
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 8,
+            "sentiment": 0.085898
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 6,
+            "sentiment": -0.107769
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.043674
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.911152,
+          "word_count": 100,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Andrea Sejba",
+          "role": "Director of Investor Relations and Treasury, Hyster-Yale",
+          "section": "prepared",
+          "sentiment": -0.043674,
+          "word_count": 355,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Rajiv Prasad",
+          "role": "President and CEO, Hyster-Yale",
+          "section": "prepared",
+          "sentiment": -0.855135,
+          "word_count": 465,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "They could continue to affect shipment timing.",
+          "role": "Our teams are focused on sequencing production, managing component availability, and coordinating deliveries.",
+          "section": "prepared",
+          "sentiment": -0.926282,
+          "word_count": 1344,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Al Rankin",
+          "role": "Executive Chairman, Hyster-Yale",
+          "section": "prepared",
+          "sentiment": 0.202141,
+          "word_count": 432,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.895734,
+          "word_count": 70,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Chip Moore",
+          "role": "Analyst, ROTH Capital Partners",
+          "section": "qa",
+          "sentiment": 0.836296,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.785225,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Chip Moore",
+          "role": "Analyst, ROTH Capital Partners",
+          "section": "qa",
+          "sentiment": 0.71255,
+          "word_count": 52,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Rajiv Prasad",
+          "role": "President and CEO, Hyster-Yale",
+          "section": "qa",
+          "sentiment": -0.422492,
+          "word_count": 143,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Thanks, Rajiv.",
+          "role": "You also talked a little bit about just sort of managing the timing of deliveries and some of the puts and takes there.",
+          "section": "qa",
+          "sentiment": 0.832678,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Rajiv Prasad",
+          "role": "President and CEO, Hyster-Yale",
+          "section": "qa",
+          "sentiment": 0.542156,
+          "word_count": 231,
+          "topic_hits": [
+            "Demand",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Chip Moore",
+          "role": "Analyst, ROTH Capital Partners",
+          "section": "qa",
+          "sentiment": 0.556559,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Rajiv Prasad",
+          "role": "President and CEO, Hyster-Yale",
+          "section": "qa",
+          "sentiment": 0.784265,
+          "word_count": 315,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.889281,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Ted Jackson",
+          "role": "Analyst, Northland Securities",
+          "section": "qa",
+          "sentiment": 0.878605,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Ted Jackson",
+          "role": "Analyst, Northland Securities",
+          "section": "qa",
+          "sentiment": 0.434179,
+          "word_count": 157,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Rajiv Prasad",
+          "role": "President and CEO, Hyster-Yale",
+          "section": "qa",
+          "sentiment": 0.265959,
+          "word_count": 256,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Ted Jackson",
+          "role": "Analyst, Northland Securities",
+          "section": "qa",
+          "sentiment": 0.280082,
+          "word_count": 103,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Rajiv Prasad",
+          "role": "President and CEO, Hyster-Yale",
+          "section": "qa",
+          "sentiment": 0.642726,
+          "word_count": 185,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Ted Jackson",
+          "role": "Analyst, Northland Securities",
+          "section": "qa",
+          "sentiment": 0.742996,
+          "word_count": 88,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Rajiv Prasad",
+          "role": "President and CEO, Hyster-Yale",
+          "section": "qa",
+          "sentiment": 0.094073,
+          "word_count": 119,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Ted Jackson",
+          "role": "Analyst, Northland Securities",
+          "section": "qa",
+          "sentiment": 0.71373,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Ted Jackson",
+          "role": "Analyst, Northland Securities",
+          "section": "qa",
+          "sentiment": 0.621997,
+          "word_count": 116,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Ted Jackson",
+          "role": "Analyst, Northland Securities",
+          "section": "qa",
+          "sentiment": 0.667315,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Rajiv Prasad",
+          "role": "President and CEO, Hyster-Yale",
+          "section": "qa",
+          "sentiment": 0.860216,
+          "word_count": 385,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Ted Jackson",
+          "role": "Analyst, Northland Securities",
+          "section": "qa",
+          "sentiment": -0.39809,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.897496,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Andrea Sejba",
+          "role": "Director of Investor Relations and Treasury, Hyster-Yale",
+          "section": "qa",
+          "sentiment": 0.816103,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.917416,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5235,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "SSE PLC (SSEZF) (HY 2027) Earnings Call Highlights: Record £2.6 Billion Investment and Reaffirmed 2030 Targets - GuruFocus",
@@ -94,13 +538,34 @@
       "ts": "2026-11-06T20:13:26+00:00",
       "source": "Motley Fool",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "HY Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/hy/transcripts/725240-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-06T00:00:00+00:00"
+    },
+    {
+      "title": "HY Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/hy/transcripts/661558-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-05T00:00:00+00:00"
+    },
+    {
+      "title": "HY Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/hy/transcripts/580706-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-23T01:37:08.410314+00:00"
 }
