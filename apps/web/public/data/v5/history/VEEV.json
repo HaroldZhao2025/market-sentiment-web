@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "VEEV",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-21T23:41:18.601514+00:00",
+  "updated_at_utc": "2026-12-24T16:37:31.298698+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1270,7 +1270,10 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
   ],
   "price": [
     269.9800109863281,
@@ -2537,7 +2540,10 @@
     266.3500061035156,
     265.4200134277344,
     270.5299987792969,
-    268.9200134277344
+    268.9200134277344,
+    273.0199890136719,
+    272.2699890136719,
+    274.73748779296875
   ],
   "sentiment": [
     null,
@@ -3079,7 +3085,7 @@
     null,
     null,
     null,
-    null,
+    0.779496,
     null,
     null,
     null,
@@ -3804,7 +3810,10 @@
     0.92525,
     0.659559,
     -0.860938,
-    null
+    null,
+    null,
+    0.444147,
+    0.912572
   ],
   "sentiment_observed": [
     false,
@@ -4346,7 +4355,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5070,8 +5079,11 @@
     true,
     true,
     true,
+    true,
+    false,
+    false,
     true,
-    false
+    true
   ],
   "history_policy": "published-vintage-v1",
   "revision_window_calendar_days": 3
