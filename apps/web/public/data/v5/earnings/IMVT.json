@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "IMVT",
   "earnings_history": [
     {
@@ -51,7 +51,551 @@
       "surprise_pct": 10.73
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-09T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/imvt/transcripts/726171-q2-2027/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 42,
+        "scored_turn_count": 42,
+        "overall_sentiment": 0.65912,
+        "prepared_sentiment": 0.772427,
+        "qa_sentiment": 0.650404,
+        "qa_tone_shift": -0.122023,
+        "uncertainty_turn_rate": 0.095238,
+        "forward_looking_turn_rate": 0.238095,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": 0.664229
+          },
+          {
+            "topic": "Demand",
+            "mentions": 3,
+            "sentiment": 0.655614
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": 0.568801
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 1,
+            "sentiment": 0.561475
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": 0.561475
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.552729
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.906468,
+          "word_count": 137,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "I'm Stephanie Lee with Roivant.",
+          "role": "Presenting today, we have Matt Gline, CEO of Roivant.",
+          "section": "prepared",
+          "sentiment": 0.849339,
+          "word_count": 96,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "prepared",
+          "sentiment": 0.561475,
+          "word_count": 3099,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 3,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90369,
+          "word_count": 64,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Dave Risinger",
+          "role": "Analyst, Leerink Partners",
+          "section": "qa",
+          "sentiment": 0.668577,
+          "word_count": 82,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.765491,
+          "word_count": 456,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.827183,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Sam Slutsky",
+          "role": "Analyst, LifeSci Capital",
+          "section": "qa",
+          "sentiment": 0.590278,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": -0.292768,
+          "word_count": 235,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.828557,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Yaron Werber",
+          "role": "Analyst, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.616428,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.609677,
+          "word_count": 321,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Thomas Smith",
+          "role": "Analyst, Leerink Partners",
+          "section": "qa",
+          "sentiment": 0.576126,
+          "word_count": 113,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.501274,
+          "word_count": 330,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.884363,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Dennis Ding",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.797164,
+          "word_count": 107,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.79569,
+          "word_count": 289,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.832292,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Brian Cheng",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.795979,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.399748,
+          "word_count": 311,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.761369,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Patrick Culliton",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.812417,
+          "word_count": 48,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.398896,
+          "word_count": 216,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.771554,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Yasmeen Rahimi",
+          "role": "Analyst, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.767101,
+          "word_count": 109,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.461151,
+          "word_count": 62,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.831151,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Jake Goell",
+          "role": "Analyst, Wells Fargo",
+          "section": "qa",
+          "sentiment": 0.649274,
+          "word_count": 69,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": -0.174014,
+          "word_count": 171,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.835344,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Samantha Semenkow",
+          "role": "Analyst, Citi",
+          "section": "qa",
+          "sentiment": 0.584404,
+          "word_count": 84,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.599171,
+          "word_count": 198,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.861298,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Douglas Tsao",
+          "role": "Analyst, HC Wainwright",
+          "section": "qa",
+          "sentiment": 0.686054,
+          "word_count": 104,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": -0.231333,
+          "word_count": 230,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Douglas Tsao",
+          "role": "Analyst, HC Wainwright",
+          "section": "qa",
+          "sentiment": 0.81066,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.850744,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Ash Verma",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.838225,
+          "word_count": 79,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.777188,
+          "word_count": 239,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90947,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Matt Gline",
+          "role": "CEO, Roivant",
+          "section": "qa",
+          "sentiment": 0.552729,
+          "word_count": 246,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.913152,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7965,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Immunovant (IMVT) Q2 2027 Earnings Call Transcript - The Globe and Mail",
@@ -94,13 +638,34 @@
       "ts": "2026-11-09T16:15:13+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "IMVT Earnings Call: Q2 2027",
+      "url": "https://stockanalysis.com/stocks/imvt/transcripts/726171-q2-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-09T00:00:00+00:00"
+    },
+    {
+      "title": "IMVT Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/imvt/transcripts/675982-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "IMVT Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/imvt/transcripts/546406-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-20T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-24T00:55:19.554519+00:00"
 }
