@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "IOVA",
   "earnings_history": [
     {
@@ -51,7 +51,384 @@
       "surprise_pct": -52.33
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/iova/transcripts/726217-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 26,
+        "scored_turn_count": 26,
+        "overall_sentiment": 0.215468,
+        "prepared_sentiment": -0.072021,
+        "qa_sentiment": 0.283917,
+        "qa_tone_shift": 0.355938,
+        "uncertainty_turn_rate": 0.076923,
+        "forward_looking_turn_rate": 0.423077,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 10,
+            "sentiment": -0.068489
+          },
+          {
+            "topic": "Demand",
+            "mentions": 6,
+            "sentiment": -0.479859
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 3,
+            "sentiment": -0.742779
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": 0.351122
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": -0.604228
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.387419
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.909066,
+          "word_count": 72,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Jen Saunders",
+          "role": "Senior Director of Investor Relations and Corporate Communications, Iovance Biotherapeutics",
+          "section": "prepared",
+          "sentiment": 0.906072,
+          "word_count": 163,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Frederick Vogt",
+          "role": "General Counsel, Interim CEO, President, Iovance Biotherapeutics",
+          "section": "prepared",
+          "sentiment": -0.916132,
+          "word_count": 1076,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Corleen Roche",
+          "role": "CFO, Iovance Biotherapeutics",
+          "section": "prepared",
+          "sentiment": -0.924787,
+          "word_count": 624,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "First, physician awareness.",
+          "role": "Our latest market research shows durability of response is the leading reason physicians choose Amtagvi over other treatments.",
+          "section": "prepared",
+          "sentiment": -0.334322,
+          "word_count": 653,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 5,
+          "speaker": "Noah Berkowitz",
+          "role": "Chief Medical Officer, Iovance Biotherapeutics",
+          "section": "qa",
+          "sentiment": -0.604228,
+          "word_count": 837,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909666,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Andrew Tsai",
+          "role": "Senior Analyst, Jefferies LLC",
+          "section": "qa",
+          "sentiment": -0.229753,
+          "word_count": 116,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Frederick Vogt",
+          "role": "General Counsel, Interim CEO, President, Iovance Biotherapeutics",
+          "section": "qa",
+          "sentiment": 0.277217,
+          "word_count": 117,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.825878,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Etzer Darout",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": -0.387419,
+          "word_count": 61,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Corleen Roche",
+          "role": "CFO, Iovance Biotherapeutics",
+          "section": "qa",
+          "sentiment": -0.776361,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.523949,
+          "word_count": 216,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Frederick Vogt",
+          "role": "General Counsel, Interim CEO, President, Iovance Biotherapeutics",
+          "section": "qa",
+          "sentiment": 0.809951,
+          "word_count": 128,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.845522,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Nick Lorusso",
+          "role": "Analyst, Equity Research Associate, TD Cowen",
+          "section": "qa",
+          "sentiment": -0.192861,
+          "word_count": 197,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Nick Lorusso",
+          "role": "Analyst, Equity Research Associate, TD Cowen",
+          "section": "qa",
+          "sentiment": 0.295684,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.828406,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Josh Korsen",
+          "role": "Analyst, H.C. Wainwright",
+          "section": "qa",
+          "sentiment": 0.736489,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Frederick Vogt",
+          "role": "General Counsel, Interim CEO, President, Iovance Biotherapeutics",
+          "section": "qa",
+          "sentiment": 0.751521,
+          "word_count": 62,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Raj Puri",
+          "role": "Chief Regulatory Officer, Iovance Biotherapeutics",
+          "section": "qa",
+          "sentiment": -0.530488,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Frederick Vogt",
+          "role": "General Counsel, Interim CEO, President, Iovance Biotherapeutics",
+          "section": "qa",
+          "sentiment": 0.845426,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Josh Korsen",
+          "role": "Analyst, H.C. Wainwright",
+          "section": "qa",
+          "sentiment": -0.155386,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907133,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Frederick Vogt",
+          "role": "General Counsel, Interim CEO, President, Iovance Biotherapeutics",
+          "section": "qa",
+          "sentiment": -0.623636,
+          "word_count": 75,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90555,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4760,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Iovance Biotherapeutics, Inc. (IOVA) Stock Earnings Call Transcripts - Yahoo Finance",
@@ -94,13 +471,34 @@
       "ts": "2026-11-06T10:23:00+00:00",
       "source": "Zacks",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "IOVA Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/iova/transcripts/726217-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "IOVA Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/iova/transcripts/662313-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "IOVA Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/iova/transcripts/544982-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-25T00:53:54.742761+00:00"
 }
