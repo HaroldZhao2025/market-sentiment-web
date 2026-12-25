@@ -6,7 +6,7 @@
   "symbol": "SPX",
   "name": "S&P 500 Index",
   "asof": "2026-12-24",
-  "updated_at_utc": "2026-12-25T09:39:53.364484+00:00",
+  "updated_at_utc": "2026-12-25T13:30:25.351281+00:00",
   "aggregation": {
     "article_level": "deduplicate ticker/day news across Finnhub, Yahoo Finance and public RSS, then FinBERT P(pos)-P(neg)",
     "ticker_day": "equal-weight mean of unique headline scores",
@@ -20,14 +20,14 @@
     "missing_name": 0,
     "missing_classification": 0,
     "missing_price": 0,
-    "missing_sentiment": 140,
+    "missing_sentiment": 137,
     "yfinance_name_fallbacks": 5,
     "metadata_cache_ttl_days": 7,
-    "observed_sentiment": 359,
-    "nonzero_observed_sentiment": 359,
-    "unique_news_count": 1000,
-    "coverage_market_cap": 0.92662309,
-    "coverage_tickers": 0.71943888
+    "observed_sentiment": 362,
+    "nonzero_observed_sentiment": 362,
+    "unique_news_count": 1008,
+    "coverage_market_cap": 0.92805905,
+    "coverage_tickers": 0.7254509
   },
   "tiles": [
     {
@@ -2029,8 +2029,8 @@
       "date": "2026-12-24",
       "price": 137.7899932861328,
       "return_1d": 0.012194140481735172,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.90166,
+      "n_total": 1
     },
     {
       "symbol": "DUK",
@@ -2099,8 +2099,8 @@
       "date": "2026-08-07",
       "price": 209.6999969482422,
       "return_1d": 0.0,
-      "sentiment": -0.011514,
-      "n_total": 3
+      "sentiment": -0.005488,
+      "n_total": 4
     },
     {
       "symbol": "EBAY",
@@ -2365,8 +2365,8 @@
       "date": "2026-12-24",
       "price": 70.30999755859375,
       "return_1d": 0.015013728395083525,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.329295,
+      "n_total": 3
     },
     {
       "symbol": "ESS",
@@ -2449,8 +2449,8 @@
       "date": "2026-12-24",
       "price": 44.04999923706055,
       "return_1d": 0.008239886053269085,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.899063,
+      "n_total": 1
     },
     {
       "symbol": "EXE",
@@ -2463,8 +2463,8 @@
       "date": "2026-12-24",
       "price": 86.13999938964844,
       "return_1d": 0.011032892899952573,
-      "sentiment": -0.000172,
-      "n_total": 3
+      "sentiment": 3e-05,
+      "n_total": 4
     },
     {
       "symbol": "EXPD",
@@ -2547,8 +2547,8 @@
       "date": "2026-12-24",
       "price": 52.43000030517578,
       "return_1d": 0.007107163313956333,
-      "sentiment": 0.715481,
-      "n_total": 4
+      "sentiment": 0.586112,
+      "n_total": 5
     },
     {
       "symbol": "FCX",
