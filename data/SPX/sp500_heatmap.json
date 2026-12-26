@@ -6,7 +6,7 @@
   "symbol": "SPX",
   "name": "S&P 500 Index",
   "asof": "2026-12-24",
-  "updated_at_utc": "2026-12-26T01:55:13.485240+00:00",
+  "updated_at_utc": "2026-12-26T05:11:48.093874+00:00",
   "aggregation": {
     "article_level": "deduplicate ticker/day news across Finnhub, Yahoo Finance and public RSS, then FinBERT P(pos)-P(neg)",
     "ticker_day": "equal-weight mean of unique headline scores",
@@ -20,14 +20,14 @@
     "missing_name": 0,
     "missing_classification": 0,
     "missing_price": 0,
-    "missing_sentiment": 135,
+    "missing_sentiment": 133,
     "yfinance_name_fallbacks": 5,
     "metadata_cache_ttl_days": 7,
-    "observed_sentiment": 364,
-    "nonzero_observed_sentiment": 364,
-    "unique_news_count": 1018,
-    "coverage_market_cap": 0.9305899,
-    "coverage_tickers": 0.72945892
+    "observed_sentiment": 366,
+    "nonzero_observed_sentiment": 366,
+    "unique_news_count": 1026,
+    "coverage_market_cap": 0.931191,
+    "coverage_tickers": 0.73346693
   },
   "tiles": [
     {
@@ -6033,8 +6033,8 @@
       "date": "2026-12-01",
       "price": 72.98999786376953,
       "return_1d": 0.009683178024304517,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.104247,
+      "n_total": 5
     },
     {
       "symbol": "TEL",
@@ -6593,8 +6593,8 @@
       "date": "2026-12-24",
       "price": 342.3699951171875,
       "return_1d": 0.01277919680584172,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": -0.007612,
+      "n_total": 3
     },
     {
       "symbol": "VRTX",
