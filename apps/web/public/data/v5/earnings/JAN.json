@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "JAN",
   "earnings_history": [
     {
@@ -51,7 +51,511 @@
       "surprise_pct": -600.0
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-03T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/jan/transcripts/725212-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 36,
+        "scored_turn_count": 36,
+        "overall_sentiment": 0.536141,
+        "prepared_sentiment": 0.003386,
+        "qa_sentiment": 0.602735,
+        "qa_tone_shift": 0.599349,
+        "uncertainty_turn_rate": 0.055556,
+        "forward_looking_turn_rate": 0.194444,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 10,
+            "sentiment": 0.128253
+          },
+          {
+            "topic": "Demand",
+            "mentions": 7,
+            "sentiment": -0.041521
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": -0.04009
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.224787
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": 0.54832
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 2,
+            "sentiment": -0.143861
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.891043
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.913891,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Jonathan Hughes",
+          "role": "Senior Vice President of Finance and Investor Relations, Janus Living",
+          "section": "prepared",
+          "sentiment": 0.891043,
+          "word_count": 141,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "prepared",
+          "sentiment": -0.856555,
+          "word_count": 703,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Jonathan Hughes",
+          "role": "Senior Vice President of Finance and Investor Relations, Janus Living",
+          "section": "prepared",
+          "sentiment": -0.934834,
+          "word_count": 507,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912445,
+          "word_count": 95,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Ronald Kamdem",
+          "role": "Managing Director and Head of U.S. REITs and Commercial Real Estate (CRE) Research, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.704259,
+          "word_count": 75,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Jonathan Hughes",
+          "role": "Senior Vice President of Finance and Investor Relations, Janus Living",
+          "section": "qa",
+          "sentiment": -0.542225,
+          "word_count": 119,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 7,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "qa",
+          "sentiment": 0.782272,
+          "word_count": 144,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.894933,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Farrell Granath",
+          "role": "Equity Research Associate, Bank of America",
+          "section": "qa",
+          "sentiment": 0.568834,
+          "word_count": 89,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "qa",
+          "sentiment": -0.262019,
+          "word_count": 167,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.674183,
+          "word_count": 69,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "qa",
+          "sentiment": 0.140809,
+          "word_count": 135,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893954,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Michael Carroll",
+          "role": "Managing Director and Head of U.S. Real Estate Research, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.851399,
+          "word_count": 76,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Thanks, Mike.",
+          "role": "For the most part, our acquisitions are being sourced by our operating partner.",
+          "section": "qa",
+          "sentiment": 0.83712,
+          "word_count": 96,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886401,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Sydney McEntee",
+          "role": "Equity Research Associate on the Real Estate Investment Trusts (REITs), JPMorgan",
+          "section": "qa",
+          "sentiment": 0.862785,
+          "word_count": 73,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Kelvin Moses",
+          "role": "CFO, Janus Living",
+          "section": "qa",
+          "sentiment": -0.680591,
+          "word_count": 232,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.887303,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Austin Wurschmidt",
+          "role": "Managing Director and Senior Equity Research Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.680813,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "qa",
+          "sentiment": 0.651194,
+          "word_count": 295,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.881561,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Michael Stroyeck",
+          "role": "Head of U.S. Health Care Research, Green Street",
+          "section": "qa",
+          "sentiment": -0.05861,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "qa",
+          "sentiment": 0.824191,
+          "word_count": 173,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.889277,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Rob Simone",
+          "role": "Managing Director and Senior REIT Research Analyst, Compass Point",
+          "section": "qa",
+          "sentiment": 0.44805,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "qa",
+          "sentiment": 0.834229,
+          "word_count": 147,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.886219,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Dave Rodgers",
+          "role": "Managing Director and Senior Equity Research Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.792543,
+          "word_count": 68,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "qa",
+          "sentiment": 0.445446,
+          "word_count": 255,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.887929,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Thank you for taking the question.",
+          "role": "At the beginning of the call, you mentioned that same-store RevPOR growth, excluding NREF, accelerated.",
+          "section": "qa",
+          "sentiment": 0.72792,
+          "word_count": 19,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Jonathan Hughes",
+          "role": "Senior Vice President of Finance and Investor Relations, Janus Living",
+          "section": "qa",
+          "sentiment": 0.236144,
+          "word_count": 144,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Scott Brinker",
+          "role": "President and CEO, Janus Living",
+          "section": "qa",
+          "sentiment": 0.836558,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.912201,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4384,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "2027 Spring Teaching Conference call for proposals open through Jan. 22 - UNM Newsroom",
@@ -59,13 +563,34 @@
       "ts": "2026-12-09T17:23:29+00:00",
       "source": "UNM Newsroom",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "JAN Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/jan/transcripts/725212-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "JAN Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/jan/transcripts/661533-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-05T00:00:00+00:00"
+    },
+    {
+      "title": "JAN Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/jan/transcripts/592493-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-26T00:38:34.558459+00:00"
 }

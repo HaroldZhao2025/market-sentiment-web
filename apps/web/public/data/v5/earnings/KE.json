@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "KE",
   "earnings_history": [
     {
@@ -51,7 +51,398 @@
       "surprise_pct": 42.11
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-11-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/ke/transcripts/732668-q1-2027/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 27,
+        "scored_turn_count": 27,
+        "overall_sentiment": 0.29881,
+        "prepared_sentiment": -0.03377,
+        "qa_sentiment": 0.393833,
+        "qa_tone_shift": 0.427602,
+        "uncertainty_turn_rate": 0.185185,
+        "forward_looking_turn_rate": 0.296296,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 8,
+            "sentiment": -0.216399
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": -0.496426
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 7,
+            "sentiment": -0.174795
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.230796
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.889044
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.268313
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.911858,
+          "word_count": 132,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Andy Regrut",
+          "role": "VP of Investor Relations, Strategic Development, and Treasurer, Kimball Electronics",
+          "section": "prepared",
+          "sentiment": 0.577493,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Welcome to our first quarter conference call.",
+          "role": "With me here today is Ric Phillips, our Chief Executive Officer, and Jana Croom, Chief Financial Officer.",
+          "section": "prepared",
+          "sentiment": 0.900227,
+          "word_count": 155,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 3,
+          "speaker": "Ric Phillips",
+          "role": "CEO, Kimball Electronics",
+          "section": "prepared",
+          "sentiment": -0.890301,
+          "word_count": 499,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Jana Croom",
+          "role": "CFO, Kimball Electronics",
+          "section": "prepared",
+          "sentiment": -0.889044,
+          "word_count": 716,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 5,
+          "speaker": "Ric Phillips",
+          "role": "CEO, Kimball Electronics",
+          "section": "prepared",
+          "sentiment": -0.812851,
+          "word_count": 424,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.907002,
+          "word_count": 90,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Mike Crawford",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.816015,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Ric Phillips",
+          "role": "CEO, Kimball Electronics",
+          "section": "qa",
+          "sentiment": 0.214955,
+          "word_count": 137,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Mike Crawford",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.020355,
+          "word_count": 37,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Jana Croom",
+          "role": "CFO, Kimball Electronics",
+          "section": "qa",
+          "sentiment": 0.268313,
+          "word_count": 94,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Mike Crawford",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.772596,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Jana Croom",
+          "role": "CFO, Kimball Electronics",
+          "section": "qa",
+          "sentiment": 0.276624,
+          "word_count": 70,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Mike Crawford",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.88318,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Mike Crawford",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.822221,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Jana Croom",
+          "role": "CFO, Kimball Electronics",
+          "section": "qa",
+          "sentiment": 0.427452,
+          "word_count": 211,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Mike Crawford",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.424472,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.892265,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Brett Fishbin",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.578785,
+          "word_count": 79,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Ric Phillips",
+          "role": "CEO, Kimball Electronics",
+          "section": "qa",
+          "sentiment": -0.474211,
+          "word_count": 173,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Brett Fishbin",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": -0.871832,
+          "word_count": 62,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Jana Croom",
+          "role": "CFO, Kimball Electronics",
+          "section": "qa",
+          "sentiment": -0.436967,
+          "word_count": 179,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 22,
+          "speaker": "Brett Fishbin",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.095077,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903629,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Luke Fingerson",
+          "role": "Analyst, Lake Street Capital",
+          "section": "qa",
+          "sentiment": 0.114536,
+          "word_count": 31,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Jana Croom",
+          "role": "CFO, Kimball Electronics",
+          "section": "qa",
+          "sentiment": 0.729096,
+          "word_count": 154,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906921,
+          "word_count": 93,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 3512,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "What KE (BEKE) Said on Its Q3 Earnings Call - NewsBreak: Local News & Alerts",
@@ -94,13 +485,34 @@
       "ts": "2025-02-06T08:00:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "KE Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/ke/transcripts/732668-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "KE Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/ke/transcripts/661481-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-13T00:00:00+00:00"
+    },
+    {
+      "title": "KE Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/ke/transcripts/552570-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-06T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-26T00:38:58.385486+00:00"
 }

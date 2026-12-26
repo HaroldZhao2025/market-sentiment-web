@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "JAKK",
   "earnings_history": [
     {
@@ -51,7 +51,376 @@
       "surprise_pct": 97.68
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-07-23T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/jakk/transcripts/658605-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 24,
+        "scored_turn_count": 24,
+        "overall_sentiment": 0.29504,
+        "prepared_sentiment": -0.347273,
+        "qa_sentiment": 0.423502,
+        "qa_tone_shift": 0.770775,
+        "uncertainty_turn_rate": 0.083333,
+        "forward_looking_turn_rate": 0.416667,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 9,
+            "sentiment": -0.038874
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 5,
+            "sentiment": 0.132982
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 5,
+            "sentiment": 0.009291
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 4,
+            "sentiment": -0.434985
+          },
+          {
+            "topic": "Demand",
+            "mentions": 4,
+            "sentiment": -0.372119
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": -0.590335
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.910512
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.924528,
+          "word_count": 368,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Stephen Berman",
+          "role": "Chairman and CEO, JAKKS Pacific",
+          "section": "prepared",
+          "sentiment": -0.939371,
+          "word_count": 908,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "John Kimble",
+          "role": "CFO, JAKKS Pacific",
+          "section": "prepared",
+          "sentiment": -0.910512,
+          "word_count": 732,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Stephen Berman",
+          "role": "Chairman and CEO, JAKKS Pacific",
+          "section": "prepared",
+          "sentiment": -0.463738,
+          "word_count": 939,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910956,
+          "word_count": 76,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Eric Beder",
+          "role": "Analyst, SmallCap Consumer Research",
+          "section": "qa",
+          "sentiment": 0.809916,
+          "word_count": 42,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Stephen Berman",
+          "role": "Chairman and CEO, JAKKS Pacific",
+          "section": "qa",
+          "sentiment": -0.488677,
+          "word_count": 221,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Eric Beder",
+          "role": "Analyst, SmallCap Consumer Research",
+          "section": "qa",
+          "sentiment": -0.121625,
+          "word_count": 29,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Eric Beder",
+          "role": "Analyst, SmallCap Consumer Research",
+          "section": "qa",
+          "sentiment": 0.647598,
+          "word_count": 45,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Stephen Berman",
+          "role": "Chairman and CEO, JAKKS Pacific",
+          "section": "qa",
+          "sentiment": 0.40331,
+          "word_count": 257,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Eric Beder",
+          "role": "Analyst, SmallCap Consumer Research",
+          "section": "qa",
+          "sentiment": 0.703546,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Stephen Berman",
+          "role": "Chairman and CEO, JAKKS Pacific",
+          "section": "qa",
+          "sentiment": 0.753754,
+          "word_count": 410,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Eric Beder",
+          "role": "Analyst, SmallCap Consumer Research",
+          "section": "qa",
+          "sentiment": -0.872809,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.870158,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Thomas Forte",
+          "role": "Analyst, Maxim Group",
+          "section": "qa",
+          "sentiment": 0.862642,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Thomas Forte",
+          "role": "Analyst, Maxim Group",
+          "section": "qa",
+          "sentiment": 0.59862,
+          "word_count": 38,
+          "topic_hits": [
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Thomas Forte",
+          "role": "Analyst, Maxim Group",
+          "section": "qa",
+          "sentiment": 0.660552,
+          "word_count": 19,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Stephen Berman",
+          "role": "Chairman and CEO, JAKKS Pacific",
+          "section": "qa",
+          "sentiment": 0.515798,
+          "word_count": 142,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Thomas Forte",
+          "role": "Analyst, Maxim Group",
+          "section": "qa",
+          "sentiment": 0.719988,
+          "word_count": 16,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Thomas Forte",
+          "role": "Analyst, Maxim Group",
+          "section": "qa",
+          "sentiment": 0.078877,
+          "word_count": 57,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Stephen Berman",
+          "role": "Chairman and CEO, JAKKS Pacific",
+          "section": "qa",
+          "sentiment": 0.141966,
+          "word_count": 209,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Thomas Forte",
+          "role": "Analyst, Maxim Group",
+          "section": "qa",
+          "sentiment": 0.188739,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Stephen Berman",
+          "role": "Chairman and CEO, JAKKS Pacific",
+          "section": "qa",
+          "sentiment": 0.176021,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.910711,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4699,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "JAKKS Pacific Inc. R (JP1A.DU) Q2 FY2026 earnings call transcript - Yahoo Finance",
@@ -94,13 +463,34 @@
       "ts": "2026-10-23T04:40:34+00:00",
       "source": "GuruFocus",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "JAKK Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/jakk/transcripts/714257-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-22T00:00:00+00:00"
+    },
+    {
+      "title": "JAKK Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/jakk/transcripts/658605-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-23T00:00:00+00:00"
+    },
+    {
+      "title": "JAKK Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/jakk/transcripts/560735-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-30T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-26T00:38:24.861407+00:00"
 }

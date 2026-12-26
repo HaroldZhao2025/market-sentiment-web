@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "JACK",
   "earnings_history": [
     {
@@ -51,7 +51,752 @@
       "surprise_pct": 4.17
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-12-09T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/jack/transcripts/710270-q4-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 56,
+        "scored_turn_count": 56,
+        "overall_sentiment": 0.445149,
+        "prepared_sentiment": 0.001438,
+        "qa_sentiment": 0.498394,
+        "qa_tone_shift": 0.496956,
+        "uncertainty_turn_rate": 0.160714,
+        "forward_looking_turn_rate": 0.267857,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 13,
+            "sentiment": 0.110755
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 11,
+            "sentiment": 0.133758
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 7,
+            "sentiment": 0.161995
+          },
+          {
+            "topic": "Demand",
+            "mentions": 4,
+            "sentiment": -0.363241
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 4,
+            "sentiment": -0.225518
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 4,
+            "sentiment": -0.114646
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.92192
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.878086,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Rachel Webb",
+          "role": "VP of Investor Relations, Jack in the Box",
+          "section": "prepared",
+          "sentiment": 0.900903,
+          "word_count": 207,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Mark King",
+          "role": "Interim CEO, Jack in the Box",
+          "section": "prepared",
+          "sentiment": -0.80181,
+          "word_count": 374,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 3,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "prepared",
+          "sentiment": 0.39004,
+          "word_count": 247,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Mark King",
+          "role": "Interim CEO, Jack in the Box",
+          "section": "prepared",
+          "sentiment": -0.436673,
+          "word_count": 1409,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Dawn Hooper",
+          "role": "CFO, Jack in the Box",
+          "section": "prepared",
+          "sentiment": -0.92192,
+          "word_count": 1511,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.90438,
+          "word_count": 93,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Sara Senatore",
+          "role": "Analyst, Managing Director, Bank of America",
+          "section": "qa",
+          "sentiment": 0.819505,
+          "word_count": 134,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.549539,
+          "word_count": 310,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906129,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Alexander Russell Slagle",
+          "role": "Analyst, SVP, Jefferies LLC",
+          "section": "qa",
+          "sentiment": 0.743041,
+          "word_count": 65,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.760921,
+          "word_count": 200,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Alexander Russell Slagle",
+          "role": "Analyst, SVP, Jefferies LLC",
+          "section": "qa",
+          "sentiment": 0.202802,
+          "word_count": 99,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": -0.545556,
+          "word_count": 92,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.905478,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Dennis Geiger",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.707439,
+          "word_count": 89,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": -0.633606,
+          "word_count": 143,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Dennis Geiger",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.776039,
+          "word_count": 100,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Dawn Hooper",
+          "role": "CFO, Jack in the Box",
+          "section": "qa",
+          "sentiment": -0.406577,
+          "word_count": 65,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.55008,
+          "word_count": 146,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Dennis Geiger",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": -0.170389,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906726,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Brian James Harbour",
+          "role": "Analyst, Executive Director, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.886747,
+          "word_count": 52,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Dawn Hooper",
+          "role": "CFO, Jack in the Box",
+          "section": "qa",
+          "sentiment": -0.803404,
+          "word_count": 117,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "Brian James Harbour",
+          "role": "Analyst, Executive Director, Morgan Stanley",
+          "section": "qa",
+          "sentiment": 0.714753,
+          "word_count": 92,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Dawn Hooper",
+          "role": "CFO, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.185255,
+          "word_count": 168,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903771,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Rachel Webb",
+          "role": "VP of Investor Relations, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.715192,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.89106,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Logan Reich",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.83946,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Mark King",
+          "role": "Interim CEO, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.562516,
+          "word_count": 263,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Logan Reich",
+          "role": "Analyst, RBC Capital Markets",
+          "section": "qa",
+          "sentiment": 0.75912,
+          "word_count": 84,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": -0.316161,
+          "word_count": 87,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.909557,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Go ahead.",
+          "role": "Gregory Francfort",
+          "section": "qa",
+          "sentiment": 0.792163,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.37896,
+          "word_count": 152,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Gregory Francfort",
+          "role": "Analyst, Guggenheim",
+          "section": "qa",
+          "sentiment": 0.883434,
+          "word_count": 109,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Dawn Hooper",
+          "role": "CFO, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.86564,
+          "word_count": 64,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Gregory Francfort",
+          "role": "Analyst, Guggenheim",
+          "section": "qa",
+          "sentiment": 0.507291,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.883663,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Rachel Webb",
+          "role": "VP of Investor Relations, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.715348,
+          "word_count": 60,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.246061,
+          "word_count": 290,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 42,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": -0.422709,
+          "word_count": 88,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Dawn Hooper",
+          "role": "CFO, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.614777,
+          "word_count": 42,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903465,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "James Sanderson",
+          "role": "Analyst, Northcoast Research",
+          "section": "qa",
+          "sentiment": 0.773097,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 46,
+          "speaker": "Dawn Hooper",
+          "role": "CFO, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.862197,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "James Sanderson",
+          "role": "Analyst, Northcoast Research",
+          "section": "qa",
+          "sentiment": 0.523627,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Taylor Montgomery",
+          "role": "President, Jack in the Box",
+          "section": "qa",
+          "sentiment": -0.428903,
+          "word_count": 131,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "James Sanderson",
+          "role": "Analyst, Northcoast Research",
+          "section": "qa",
+          "sentiment": 0.623344,
+          "word_count": 48,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 50,
+          "speaker": "Dawn Hooper",
+          "role": "CFO, Jack in the Box",
+          "section": "qa",
+          "sentiment": 0.315678,
+          "word_count": 41,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 51,
+          "speaker": "James Sanderson",
+          "role": "Analyst, Northcoast Research",
+          "section": "qa",
+          "sentiment": 0.14294,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.762012,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.908068,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Mark King",
+          "role": "Interim CEO, Jack in the Box",
+          "section": "qa",
+          "sentiment": -0.06879,
+          "word_count": 45,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.914518,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7810,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "Jack in the Box (JACK) Q4 2026 Earnings Call Transcript",
@@ -94,13 +839,34 @@
       "ts": "2026-12-10T00:20:21+00:00",
       "source": "GuruFocus.com",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "JACK Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/jack/transcripts/710270-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "title": "JACK Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/jack/transcripts/668267-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-12T00:00:00+00:00"
+    },
+    {
+      "title": "JACK Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/jack/transcripts/559405-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-13T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-26T00:38:17.998848+00:00"
 }
