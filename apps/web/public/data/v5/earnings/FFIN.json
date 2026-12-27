@@ -153,7 +153,347 @@
       "surprise_pct": 8.19
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2023-07-21T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/ffin/transcripts/64349-q2-2023/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 23,
+        "scored_turn_count": 23,
+        "overall_sentiment": 0.061854,
+        "prepared_sentiment": 0.001745,
+        "qa_sentiment": 0.067578,
+        "qa_tone_shift": 0.065834,
+        "uncertainty_turn_rate": 0.217391,
+        "forward_looking_turn_rate": 0.26087,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 5,
+            "sentiment": 0.33317
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 4,
+            "sentiment": 0.330797
+          },
+          {
+            "topic": "Demand",
+            "mentions": 4,
+            "sentiment": 0.20563
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 2,
+            "sentiment": 0.477582
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.935622
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": 0.935622
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.935622
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": -0.007606,
+          "word_count": 94,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Scott Crawley",
+          "role": "Executive Vice President and Chief Financial Officer, First Financial Bankshares",
+          "section": "prepared",
+          "sentiment": 0.011095,
+          "word_count": 159,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Archie Brown",
+          "role": "President and Chief Banking Officer, First Financial Bankshares",
+          "section": "qa",
+          "sentiment": 0.935622,
+          "word_count": 2247,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 4,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 3,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.001365,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Daniel Tamayo",
+          "role": "Director, Banking, Raymond James",
+          "section": "qa",
+          "sentiment": 0.438171,
+          "word_count": 440,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.020265,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Brendan Nosal",
+          "role": "Director, Equity Research, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.12912,
+          "word_count": 361,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Terry McEvoy",
+          "role": "Managing Director, Research Analyst, Stephens Inc.",
+          "section": "qa",
+          "sentiment": 0.087427,
+          "word_count": 68,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Archie Brown",
+          "role": "President and Chief Banking Officer, First Financial Bankshares",
+          "section": "qa",
+          "sentiment": -0.505604,
+          "word_count": 121,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Terry McEvoy",
+          "role": "Managing Director, Research Analyst, Stephens Inc.",
+          "section": "qa",
+          "sentiment": 0.234302,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.000962,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Nicholas Mutafekis",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.087598,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Nicholas Mutafekis",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.043379,
+          "word_count": 77,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Archie Brown",
+          "role": "President and Chief Banking Officer, First Financial Bankshares",
+          "section": "qa",
+          "sentiment": -0.635426,
+          "word_count": 268,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 14,
+          "speaker": "Nicholas Mutafekis",
+          "role": "Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.001132,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.005411,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Terry McEvoy",
+          "role": "Managing Director, Research Analyst, Stephens Inc.",
+          "section": "qa",
+          "sentiment": 0.019543,
+          "word_count": 49,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Archie Brown",
+          "role": "President and Chief Banking Officer, First Financial Bankshares",
+          "section": "qa",
+          "sentiment": -0.1655,
+          "word_count": 122,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Terry McEvoy",
+          "role": "Analyst, Stephens",
+          "section": "qa",
+          "sentiment": 0.032857,
+          "word_count": 235,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Archie Brown",
+          "role": "President and Chief Banking Officer, First Financial Bankshares",
+          "section": "qa",
+          "sentiment": 0.130082,
+          "word_count": 78,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.021348,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Archie Brown",
+          "role": "President and Chief Banking Officer, First Financial Bankshares",
+          "section": "qa",
+          "sentiment": 0.584822,
+          "word_count": 48,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.045805,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4666,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "FFIN Earnings Call: Q2 2023",
@@ -166,12 +506,6 @@
       "url": "https://stockanalysis.com/stocks/ffin/transcripts/5757-q2-2021/",
       "source": "Stock Analysis / Quartr",
       "ts": "2021-07-23T00:00:00+00:00"
-    },
-    {
-      "title": "Jefferson Capital (JCAP) Q2 2026 Earnings Call Transcript",
-      "url": "https://finance.yahoo.com/m/13fffdd3-0810-34ad-8aac-20643870cc4f/jefferson-capital-%28jcap%29-q2.html",
-      "source": "Motley Fool",
-      "ts": "2026-08-20T21:43:45+00:00"
     }
   ],
   "filing_fallback": [],
@@ -180,7 +514,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-20T21:47:31.809483+00:00",
+  "updated_at_utc": "2026-12-27T20:27:38.385784+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,
@@ -765,6 +1099,14 @@
       ],
       "transcript_word_count": 5991,
       "transcript_text_redistributed": false
+    }
+  ],
+  "issuer_mismatch_links": [
+    {
+      "title": "Jefferson Capital (JCAP) Q2 2026 Earnings Call Transcript",
+      "url": "https://finance.yahoo.com/m/13fffdd3-0810-34ad-8aac-20643870cc4f/jefferson-capital-%28jcap%29-q2.html",
+      "source": "Motley Fool",
+      "ts": "2026-08-20T21:43:45+00:00"
     }
   ]
 }

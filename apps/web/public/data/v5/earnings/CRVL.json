@@ -3,6 +3,12 @@
   "symbol": "CRVL",
   "earnings_history": [
     {
+      "date": "2027-02-02T08:00:00-05:00",
+      "eps_estimate": null,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
       "date": "2026-11-03T07:00:00-05:00",
       "eps_estimate": null,
       "reported_eps": null,
@@ -153,7 +159,125 @@
       "surprise_pct": 9.99
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-05-20T17:24:14+00:00",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/20/corvel-crvl-q4-2026-earnings-call-transcript/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 5,
+        "scored_turn_count": 5,
+        "overall_sentiment": 0.201774,
+        "prepared_sentiment": 0.201774,
+        "qa_sentiment": null,
+        "qa_tone_shift": null,
+        "uncertainty_turn_rate": 0.4,
+        "forward_looking_turn_rate": 0.4,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 3,
+            "sentiment": 0.293921
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 2,
+            "sentiment": 0.910124
+          },
+          {
+            "topic": "Demand",
+            "mentions": 2,
+            "sentiment": 0.910124
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.938484
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.883355
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.883355
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Brian Nichols",
+          "section": "prepared",
+          "sentiment": 0.936893,
+          "word_count": 421,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 1,
+          "speaker": "Michael Combs",
+          "section": "prepared",
+          "sentiment": 0.883355,
+          "word_count": 871,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Brian Nichols",
+          "section": "prepared",
+          "sentiment": -0.938484,
+          "word_count": 327,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 3,
+          "speaker": "Unknown Executive",
+          "section": "prepared",
+          "sentiment": 0.097294,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.02981,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 1655,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "CRVL Earnings Call: Q1 2027",
@@ -249,13 +373,134 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526444065/crvl-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526333384/crvl-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-05-20T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526231354/crvl-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526449982/0001193125-26-449982-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "8-K - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526444065/0001193125-26-444065-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526338216/0001193125-26-338216-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "8-K - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526333384/0001193125-26-333384-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-05-22T00:00:00+00:00",
+      "title": "10-K - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526237024/0001193125-26-237024-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-05-20T00:00:00+00:00",
+      "title": "8-K - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526231354/0001193125-26-231354-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-02-05T00:00:00+00:00",
+      "title": "10-Q - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526039480/0001193125-26-039480-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-02-03T00:00:00+00:00",
+      "title": "8-K - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312526034033/0001193125-26-034033-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-11-06T00:00:00+00:00",
+      "title": "10-Q - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312525269721/0001193125-25-269721-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-11-04T00:00:00+00:00",
+      "title": "8-K - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312525263061/0001193125-25-263061-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-08-07T00:00:00+00:00",
+      "title": "10-Q - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000119312525175476/0001193125-25-175476-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-08-05T00:00:00+00:00",
+      "title": "8-K - CORVEL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/874866/000095017025102270/0000950170-25-102270-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
     "source_policy": "free_public_only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-20T21:39:13.109064+00:00",
+  "updated_at_utc": "2026-12-27T20:26:03.893277+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

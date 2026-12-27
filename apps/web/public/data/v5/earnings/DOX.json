@@ -155,60 +155,109 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
       "quarter": null,
-      "date": "2026-05-13T22:02:08+00:00",
-      "source": "Benzinga",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/amdocs-q2-2026-earnings-call-220208196.html",
+      "date": "2026-11-03T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/dox/transcripts/707000-q4-2026/",
       "source_type": "free_public_transcript",
       "summary": {
-        "turn_count": 4,
-        "scored_turn_count": 4,
-        "overall_sentiment": 0.477789,
-        "prepared_sentiment": -0.708035,
-        "qa_sentiment": 0.873064,
-        "qa_tone_shift": 1.581099,
-        "uncertainty_turn_rate": 0.25,
+        "turn_count": 44,
+        "scored_turn_count": 44,
+        "overall_sentiment": 0.171523,
+        "prepared_sentiment": 0.340569,
+        "qa_sentiment": 0.149851,
+        "qa_tone_shift": -0.190718,
+        "uncertainty_turn_rate": 0.159091,
         "forward_looking_turn_rate": 0.25,
         "topics": [
           {
-            "topic": "Guidance",
-            "mentions": 1,
-            "sentiment": -0.708035
-          },
-          {
             "topic": "Demand",
-            "mentions": 1,
-            "sentiment": -0.708035
+            "mentions": 10,
+            "sentiment": 0.355306
           },
           {
-            "topic": "Margins & costs",
-            "mentions": 1,
-            "sentiment": -0.708035
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": 0.506131
           },
           {
             "topic": "AI & technology",
-            "mentions": 1,
-            "sentiment": -0.708035
+            "mentions": 7,
+            "sentiment": 0.408178
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 6,
+            "sentiment": 0.426197
           },
           {
             "topic": "Capital allocation",
-            "mentions": 1,
-            "sentiment": -0.708035
+            "mentions": 3,
+            "sentiment": 0.801116
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": 0.41715
           },
           {
             "topic": "Macro & FX",
             "mentions": 1,
-            "sentiment": -0.708035
+            "sentiment": 0.929601
           }
         ]
       },
       "turns": [
         {
           "turn": 0,
-          "speaker": "Amdocs (NASDAQ",
+          "speaker": "Operator",
+          "role": "",
           "section": "prepared",
-          "sentiment": -0.708035,
-          "word_count": 4114,
+          "sentiment": 0.04574,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Matthew Smith",
+          "role": "Head of Investor Relations, Amdocs",
+          "section": "prepared",
+          "sentiment": 0.011672,
+          "word_count": 207,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 2,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "prepared",
+          "sentiment": 0.666487,
+          "word_count": 1937,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 3,
+          "speaker": "Tal Rozenfeld",
+          "role": "CFO, Amdocs",
+          "section": "prepared",
+          "sentiment": 0.929601,
+          "word_count": 1596,
           "topic_hits": [
             "Guidance",
             "Demand",
@@ -218,40 +267,487 @@
             "Macro & FX"
           ],
           "uncertainty_hits": 4,
-          "forward_looking_hits": 6
+          "forward_looking_hits": 4
         },
         {
-          "turn": 1,
-          "speaker": "Disclaimer",
-          "section": "qa",
-          "sentiment": 0.887584,
-          "word_count": 63,
+          "turn": 4,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "prepared",
+          "sentiment": 0.049345,
+          "word_count": 14,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 2,
-          "speaker": "UNLOCKED",
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
           "section": "qa",
-          "sentiment": 0.816583,
-          "word_count": 36,
+          "sentiment": 0.012578,
+          "word_count": 38,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 3,
-          "speaker": "AMDOCS (DOX)",
+          "turn": 6,
+          "speaker": "Shlomo Rosenbaum",
+          "role": "Analyst, Stifel",
           "section": "qa",
-          "sentiment": 0.915026,
+          "sentiment": -0.255688,
+          "word_count": 125,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.095099,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.333631,
+          "word_count": 515,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.010577,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Shlomo Rosenbaum",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.003068,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": -0.531612,
+          "word_count": 52,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Shlomo Rosenbaum",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.265398,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.0284,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Tal Liani",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.076606,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.138521,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Tal Liani",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": -0.022056,
+          "word_count": 170,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.167813,
+          "word_count": 261,
+          "topic_hits": [
+            "Demand",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Tal Liani",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.001486,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.306692,
+          "word_count": 273,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Tal Liani",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.004649,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Tal Liani",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.07493,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.122226,
+          "word_count": 153,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Tal Liani",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.041565,
+          "word_count": 83,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.272527,
+          "word_count": 311,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Tal Liani",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.731621,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.024016,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.110769,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.121798,
+          "word_count": 43,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.30674,
+          "word_count": 241,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.487524,
+          "word_count": 72,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 31,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.436609,
+          "word_count": 115,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.001276,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Taran Katta",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.022509,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Taran Katta",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.567233,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.339526,
+          "word_count": 181,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.028502,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.082504,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.136996,
+          "word_count": 88,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Shimie Hortig",
+          "role": "President and CEO, Amdocs Management Limited",
+          "section": "qa",
+          "sentiment": 0.807259,
+          "word_count": 211,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 40,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.372347,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.014378,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Matthew Smith",
+          "role": "Head of Investor Relations, Amdocs",
+          "section": "qa",
+          "sentiment": 0.134939,
           "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.028767,
+          "word_count": 70,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         }
       ],
-      "transcript_word_count": 4242,
+      "transcript_word_count": 7211,
       "transcript_text_redistributed": false
     }
   ],
@@ -363,6 +859,12 @@
       "ts": "2026-11-04T13:30:00+00:00",
       "source": "Moby",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "DOX Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/dox/transcripts/707000-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-03T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
@@ -374,5 +876,107 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-09-15T00:36:04.665255+00:00"
+  "updated_at_utc": "2026-12-27T20:17:44.014700+00:00",
+  "invalid_section_calls": [
+    {
+      "quarter": null,
+      "date": "2026-05-13T22:02:08+00:00",
+      "source": "Benzinga",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/amdocs-q2-2026-earnings-call-220208196.html",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 4,
+        "scored_turn_count": 4,
+        "overall_sentiment": 0.477789,
+        "prepared_sentiment": -0.708035,
+        "qa_sentiment": 0.873064,
+        "qa_tone_shift": 1.581099,
+        "uncertainty_turn_rate": 0.25,
+        "forward_looking_turn_rate": 0.25,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 1,
+            "sentiment": -0.708035
+          },
+          {
+            "topic": "Demand",
+            "mentions": 1,
+            "sentiment": -0.708035
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 1,
+            "sentiment": -0.708035
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": -0.708035
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": -0.708035
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": -0.708035
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Amdocs (NASDAQ",
+          "section": "prepared",
+          "sentiment": -0.708035,
+          "word_count": 4114,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 4,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 1,
+          "speaker": "Disclaimer",
+          "section": "qa",
+          "sentiment": 0.887584,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "UNLOCKED",
+          "section": "qa",
+          "sentiment": 0.816583,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 3,
+          "speaker": "AMDOCS (DOX)",
+          "section": "qa",
+          "sentiment": 0.915026,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4242,
+      "transcript_text_redistributed": false
+    }
+  ]
 }

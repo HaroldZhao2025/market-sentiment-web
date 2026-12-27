@@ -155,85 +155,541 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
       "quarter": null,
-      "date": "2026-05-13T13:44:29+00:00",
-      "source": "Benzinga",
-      "source_url": "https://finance.yahoo.com/news/altimmune-q1-2026-earnings-call-134429803.html",
+      "date": "2026-05-13T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/alt/transcripts/583610-q1-2026/",
       "source_type": "free_public_transcript",
       "summary": {
-        "turn_count": 4,
-        "scored_turn_count": 4,
-        "overall_sentiment": 0.449091,
-        "prepared_sentiment": -0.79611,
-        "qa_sentiment": 0.864158,
-        "qa_tone_shift": 1.660268,
-        "uncertainty_turn_rate": 0.25,
-        "forward_looking_turn_rate": 0.25,
+        "turn_count": 42,
+        "scored_turn_count": 42,
+        "overall_sentiment": 0.153539,
+        "prepared_sentiment": 0.453276,
+        "qa_sentiment": 0.121988,
+        "qa_tone_shift": -0.331288,
+        "uncertainty_turn_rate": 0.119048,
+        "forward_looking_turn_rate": 0.309524,
         "topics": [
           {
             "topic": "Guidance",
-            "mentions": 1,
-            "sentiment": -0.79611
+            "mentions": 8,
+            "sentiment": 0.368275
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 5,
+            "sentiment": 0.266782
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 4,
+            "sentiment": 0.065679
           },
           {
             "topic": "Margins & costs",
             "mentions": 1,
-            "sentiment": -0.79611
-          },
-          {
-            "topic": "Regulation & legal",
-            "mentions": 1,
-            "sentiment": -0.79611
+            "sentiment": 0.928759
           }
         ]
       },
       "turns": [
         {
           "turn": 0,
-          "speaker": "On Wednesday, Altimmune (NASDAQ",
+          "speaker": "Operator",
+          "role": "",
           "section": "prepared",
-          "sentiment": -0.79611,
-          "word_count": 3501,
-          "topic_hits": [
-            "Guidance",
-            "Margins & costs",
-            "Regulation & legal"
-          ],
-          "uncertainty_hits": 2,
-          "forward_looking_hits": 4
+          "sentiment": 0.01213,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
         },
         {
           "turn": 1,
-          "speaker": "Disclaimer",
-          "section": "qa",
-          "sentiment": 0.887584,
-          "word_count": 63,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
+          "speaker": "Luis Sanay",
+          "role": "VP of Investor Relations, Altimmune",
+          "section": "prepared",
+          "sentiment": -0.002778,
+          "word_count": 258,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
         },
         {
           "turn": 2,
-          "speaker": "Up Next",
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "prepared",
+          "sentiment": 0.874993,
+          "word_count": 2465,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Greg Weaver",
+          "role": "CFO, Altimmune",
+          "section": "prepared",
+          "sentiment": 0.928759,
+          "word_count": 399,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
           "section": "qa",
-          "sentiment": 0.787469,
-          "word_count": 34,
+          "sentiment": -0.008085,
+          "word_count": 48,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 3,
-          "speaker": "ALTIMMUNE (ALT)",
+          "turn": 5,
+          "speaker": "Ellie Merle",
+          "role": "Analyst, Barclays",
           "section": "qa",
-          "sentiment": 0.91742,
-          "word_count": 29,
+          "sentiment": 0.174651,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.168102,
+          "word_count": 133,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.000322,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Roger Song",
+          "role": "Analyst, Jefferies",
+          "section": "qa",
+          "sentiment": 0.083499,
+          "word_count": 82,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.071449,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.114549,
+          "word_count": 95,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.470723,
+          "word_count": 194,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.007839,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Annabel Samimy",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.116546,
+          "word_count": 163,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.298289,
+          "word_count": 342,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.013167,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Michael DiFiore",
+          "role": "Analyst, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.051061,
+          "word_count": 107,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.104431,
+          "word_count": 135,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.060365,
+          "word_count": 246,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.022913,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Srikripa Devarakonda",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.100492,
+          "word_count": 430,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 21,
+          "speaker": "Srikripa Devarakonda",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.712667,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.004768,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "William Wood",
+          "role": "Analyst, B. Riley Securities",
+          "section": "qa",
+          "sentiment": 0.052224,
+          "word_count": 333,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.013513,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Arabella Ng",
+          "role": "Analyst, H.C. Wainwright",
+          "section": "qa",
+          "sentiment": 0.111407,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.101609,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.221502,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.04686,
+          "word_count": 333,
+          "topic_hits": [
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.025915,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Jon Wolleben",
+          "role": "Analyst, Citizens",
+          "section": "qa",
+          "sentiment": 0.078733,
+          "word_count": 111,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.443052,
+          "word_count": 162,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.275602,
+          "word_count": 371,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.006953,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Andy Hsieh",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": 0.033978,
+          "word_count": 60,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": -0.174207,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Andy Hsieh",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": -0.030479,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Andy Hsieh",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": 0.009267,
+          "word_count": 121,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.243663,
+          "word_count": 539,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 39,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.007044,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Jerry Durso",
+          "role": "President and CEO, Altimmune",
+          "section": "qa",
+          "sentiment": 0.663911,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.034111,
+          "word_count": 56,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         }
       ],
-      "transcript_word_count": 3627,
+      "transcript_word_count": 7744,
       "transcript_text_redistributed": false
     }
   ],
@@ -319,5 +775,89 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-20T22:01:49.433220+00:00"
+  "updated_at_utc": "2026-12-27T20:17:52.796135+00:00",
+  "invalid_section_calls": [
+    {
+      "quarter": null,
+      "date": "2026-05-13T13:44:29+00:00",
+      "source": "Benzinga",
+      "source_url": "https://finance.yahoo.com/news/altimmune-q1-2026-earnings-call-134429803.html",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 4,
+        "scored_turn_count": 4,
+        "overall_sentiment": 0.449091,
+        "prepared_sentiment": -0.79611,
+        "qa_sentiment": 0.864158,
+        "qa_tone_shift": 1.660268,
+        "uncertainty_turn_rate": 0.25,
+        "forward_looking_turn_rate": 0.25,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 1,
+            "sentiment": -0.79611
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 1,
+            "sentiment": -0.79611
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.79611
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "On Wednesday, Altimmune (NASDAQ",
+          "section": "prepared",
+          "sentiment": -0.79611,
+          "word_count": 3501,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 1,
+          "speaker": "Disclaimer",
+          "section": "qa",
+          "sentiment": 0.887584,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Up Next",
+          "section": "qa",
+          "sentiment": 0.787469,
+          "word_count": 34,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 3,
+          "speaker": "ALTIMMUNE (ALT)",
+          "section": "qa",
+          "sentiment": 0.91742,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 3627,
+      "transcript_text_redistributed": false
+    }
+  ]
 }

@@ -3,6 +3,18 @@
   "symbol": "ZD",
   "earnings_history": [
     {
+      "date": "2027-02-22T16:00:00-05:00",
+      "eps_estimate": 2.04,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T18:00:00-05:00",
+      "eps_estimate": 1.25,
+      "reported_eps": 1.39,
+      "surprise_pct": 11.11
+    },
+    {
       "date": "2026-11-05T15:00:00-05:00",
       "eps_estimate": 1.27,
       "reported_eps": null,
@@ -153,7 +165,516 @@
       "surprise_pct": 14.6
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-11-06T19:07:08+00:00",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/ziff-davis-zd-q3-2026-earnings-call-transcript/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 40,
+        "scored_turn_count": 40,
+        "overall_sentiment": 0.099061,
+        "prepared_sentiment": 0.099061,
+        "qa_sentiment": null,
+        "qa_tone_shift": null,
+        "uncertainty_turn_rate": 0.2,
+        "forward_looking_turn_rate": 0.15,
+        "topics": [
+          {
+            "topic": "AI & technology",
+            "mentions": 11,
+            "sentiment": 0.121937
+          },
+          {
+            "topic": "Demand",
+            "mentions": 7,
+            "sentiment": 0.192282
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 5,
+            "sentiment": 0.112504
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 4,
+            "sentiment": 0.108451
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 3,
+            "sentiment": 0.197489
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": 0.096396
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.499636
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.030421,
+          "word_count": 102,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Bret Richter",
+          "section": "prepared",
+          "sentiment": -0.007135,
+          "word_count": 277,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.168748,
+          "word_count": 1308,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Bret Richter",
+          "section": "prepared",
+          "sentiment": -0.087166,
+          "word_count": 1235,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.003386,
+          "word_count": 86,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Shantel",
+          "section": "prepared",
+          "sentiment": -0.022795,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": -0.853775,
+          "word_count": 259,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Shantel",
+          "section": "prepared",
+          "sentiment": 0.139953,
+          "word_count": 76,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.499636,
+          "word_count": 298,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Shantel",
+          "section": "prepared",
+          "sentiment": 0.718041,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.011884,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Ronald Josey",
+          "section": "prepared",
+          "sentiment": 0.342855,
+          "word_count": 63,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": -0.147414,
+          "word_count": 375,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Ronald Josey",
+          "section": "prepared",
+          "sentiment": 0.156346,
+          "word_count": 55,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.207607,
+          "word_count": 338,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.075531,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Rishi Jaluria",
+          "section": "prepared",
+          "sentiment": 0.104806,
+          "word_count": 183,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.121837,
+          "word_count": 422,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Rishi Jaluria",
+          "section": "prepared",
+          "sentiment": 0.118761,
+          "word_count": 147,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.155779,
+          "word_count": 472,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": -0.002083,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Robert Coolbrith",
+          "section": "prepared",
+          "sentiment": 0.108453,
+          "word_count": 84,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.011198,
+          "word_count": 237,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Robert Coolbrith",
+          "section": "prepared",
+          "sentiment": 0.085218,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.101073,
+          "word_count": 205,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Bret Richter",
+          "section": "prepared",
+          "sentiment": 0.116983,
+          "word_count": 185,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Robert Coolbrith",
+          "section": "prepared",
+          "sentiment": 0.117444,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.058765,
+          "word_count": 223,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Robert Coolbrith",
+          "section": "prepared",
+          "sentiment": 0.266329,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.073404,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Cory Carpenter",
+          "section": "prepared",
+          "sentiment": 0.077772,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.084644,
+          "word_count": 174,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.026387,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Steven Ju",
+          "section": "prepared",
+          "sentiment": 0.16027,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.082442,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Steven Ju",
+          "section": "prepared",
+          "sentiment": -0.167971,
+          "word_count": 233,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.26794,
+          "word_count": 435,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.005217,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Vivek R. Shah",
+          "section": "prepared",
+          "sentiment": 0.722966,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.028667,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7893,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "ZD Earnings Call: Q2 2026",
@@ -261,15 +782,172 @@
       "ts": "2026-11-06T23:14:26+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "ZD Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/zd/transcripts/727741-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-06T00:00:00+00:00"
+    },
+    {
+      "title": "Ziff Davis (ZD) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/ziff-davis-zd-q3-2026-earnings-call-transcript/",
+      "source": "Motley Fool",
+      "ts": "2026-11-06T19:07:08+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000048/zd20260930pressrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000048/zd20260930earningspresen.htm",
+      "source": "SEC EDGAR",
+      "document_type": "presentation",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-08-07T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000043/zd20260630pressrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-07T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000043/zd20260630earningspresen.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-05-08T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000024/zd20260331pressrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-05-08T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000024/zd20260331earningspresen.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000052/0001084048-26-000052-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "8-K - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000048/0001084048-26-000048-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-07T00:00:00+00:00",
+      "title": "10-Q - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000046/0001084048-26-000046-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-07T00:00:00+00:00",
+      "title": "8-K - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000043/0001084048-26-000043-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-05-08T00:00:00+00:00",
+      "title": "10-Q - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000026/0001084048-26-000026-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-05-08T00:00:00+00:00",
+      "title": "8-K - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000024/0001084048-26-000024-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-02-24T00:00:00+00:00",
+      "title": "10-K - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000005/0001084048-26-000005-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-02-24T00:00:00+00:00",
+      "title": "8-K - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404826000003/0001084048-26-000003-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-11-07T00:00:00+00:00",
+      "title": "10-Q - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404825000066/0001084048-25-000066-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-11-07T00:00:00+00:00",
+      "title": "8-K - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404825000063/0001084048-25-000063-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-08-07T00:00:00+00:00",
+      "title": "10-Q - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404825000057/0001084048-25-000057-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-08-07T00:00:00+00:00",
+      "title": "8-K - ZIFF DAVIS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084048/000108404825000053/0001084048-25-000053-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
     "source_policy": "free_public_only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-19T23:59:30.851116+00:00",
+  "updated_at_utc": "2026-12-27T20:21:34.827025+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

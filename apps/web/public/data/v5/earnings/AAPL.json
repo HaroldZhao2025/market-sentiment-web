@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "symbol": "AAPL",
   "earnings_history": [
     {
@@ -163,47 +163,47 @@
       "summary": {
         "turn_count": 57,
         "scored_turn_count": 57,
-        "overall_sentiment": 0.445266,
-        "prepared_sentiment": 0.244333,
-        "qa_sentiment": 0.493315,
-        "qa_tone_shift": 0.248981,
+        "overall_sentiment": 0.196699,
+        "prepared_sentiment": 0.594493,
+        "qa_sentiment": 0.166677,
+        "qa_tone_shift": -0.427816,
         "uncertainty_turn_rate": 0.035088,
         "forward_looking_turn_rate": 0.122807,
         "topics": [
           {
-            "topic": "Margins & costs",
-            "mentions": 12,
-            "sentiment": 0.086562
-          },
-          {
             "topic": "Demand",
             "mentions": 12,
-            "sentiment": 0.063409
+            "sentiment": 0.371607
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 12,
+            "sentiment": 0.216137
           },
           {
             "topic": "AI & technology",
             "mentions": 10,
-            "sentiment": 0.037962
+            "sentiment": 0.432053
           },
           {
             "topic": "Guidance",
             "mentions": 5,
-            "sentiment": -0.212268
+            "sentiment": 0.521545
           },
           {
             "topic": "Macro & FX",
             "mentions": 5,
-            "sentiment": 0.016182
+            "sentiment": 0.323252
           },
           {
             "topic": "Regulation & legal",
             "mentions": 3,
-            "sentiment": -0.261159
+            "sentiment": 0.146158
           },
           {
             "topic": "Capital allocation",
             "mentions": 2,
-            "sentiment": -0.812001
+            "sentiment": 0.880508
           }
         ]
       },
@@ -212,7 +212,7 @@
           "turn": 0,
           "speaker": "Timothy D. Cook",
           "section": "prepared",
-          "sentiment": 0.348447,
+          "sentiment": 0.304168,
           "word_count": 411,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -222,7 +222,7 @@
           "turn": 1,
           "speaker": "John Ternus",
           "section": "prepared",
-          "sentiment": 0.441648,
+          "sentiment": 0.257686,
           "word_count": 237,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -232,7 +232,7 @@
           "turn": 2,
           "speaker": "Timothy D. Cook",
           "section": "prepared",
-          "sentiment": -0.810208,
+          "sentiment": 0.88737,
           "word_count": 2075,
           "topic_hits": [
             "Guidance",
@@ -248,7 +248,7 @@
           "turn": 3,
           "speaker": "Kevan Parekh",
           "section": "prepared",
-          "sentiment": -0.931954,
+          "sentiment": 0.928748,
           "word_count": 1478,
           "topic_hits": [
             "Guidance",
@@ -265,8 +265,8 @@
         {
           "turn": 4,
           "speaker": "Suhasini Chandramouli",
-          "section": "prepared",
-          "sentiment": 0.908902,
+          "section": "qa",
+          "sentiment": -0.008751,
           "word_count": 28,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -275,8 +275,8 @@
         {
           "turn": 5,
           "speaker": "Operator",
-          "section": "prepared",
-          "sentiment": 0.704177,
+          "section": "qa",
+          "sentiment": 0.13214,
           "word_count": 15,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -285,8 +285,8 @@
         {
           "turn": 6,
           "speaker": "Erik Woodring",
-          "section": "prepared",
-          "sentiment": 0.741832,
+          "section": "qa",
+          "sentiment": 0.099587,
           "word_count": 94,
           "topic_hits": [
             "Guidance",
@@ -298,8 +298,8 @@
         {
           "turn": 7,
           "speaker": "Timothy D. Cook",
-          "section": "prepared",
-          "sentiment": 0.282155,
+          "section": "qa",
+          "sentiment": 0.111277,
           "word_count": 220,
           "topic_hits": [
             "Guidance",
@@ -312,8 +312,8 @@
         {
           "turn": 8,
           "speaker": "Erik Woodring",
-          "section": "prepared",
-          "sentiment": 0.790937,
+          "section": "qa",
+          "sentiment": 0.083634,
           "word_count": 100,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -322,8 +322,8 @@
         {
           "turn": 9,
           "speaker": "Kevan Parekh",
-          "section": "prepared",
-          "sentiment": -0.692048,
+          "section": "qa",
+          "sentiment": 0.832268,
           "word_count": 229,
           "topic_hits": [
             "Capital allocation"
@@ -334,8 +334,8 @@
         {
           "turn": 10,
           "speaker": "Suhasini Chandramouli",
-          "section": "prepared",
-          "sentiment": 0.90378,
+          "section": "qa",
+          "sentiment": 0.008319,
           "word_count": 11,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -345,7 +345,7 @@
           "turn": 11,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.897658,
+          "sentiment": 0.013891,
           "word_count": 13,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -355,7 +355,7 @@
           "turn": 12,
           "speaker": "Ben Reitzes",
           "section": "qa",
-          "sentiment": 0.815881,
+          "sentiment": 0.063565,
           "word_count": 99,
           "topic_hits": [
             "AI & technology"
@@ -367,7 +367,7 @@
           "turn": 13,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": -0.811437,
+          "sentiment": 0.88996,
           "word_count": 69,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -377,7 +377,7 @@
           "turn": 14,
           "speaker": "Ben Reitzes",
           "section": "qa",
-          "sentiment": 0.799956,
+          "sentiment": 0.04775,
           "word_count": 102,
           "topic_hits": [
             "Margins & costs",
@@ -390,7 +390,7 @@
           "turn": 15,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": -0.343163,
+          "sentiment": 0.580745,
           "word_count": 171,
           "topic_hits": [
             "Guidance",
@@ -403,7 +403,7 @@
           "turn": 16,
           "speaker": "Suhasini Chandramouli",
           "section": "qa",
-          "sentiment": 0.905446,
+          "sentiment": 0.004232,
           "word_count": 11,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -413,7 +413,7 @@
           "turn": 17,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.896356,
+          "sentiment": 0.016217,
           "word_count": 13,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -423,7 +423,7 @@
           "turn": 18,
           "speaker": "Michael Ng",
           "section": "qa",
-          "sentiment": 0.495694,
+          "sentiment": 0.237217,
           "word_count": 64,
           "topic_hits": [
             "Demand"
@@ -435,7 +435,7 @@
           "turn": 19,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": 0.538491,
+          "sentiment": 0.169371,
           "word_count": 144,
           "topic_hits": [
             "Demand",
@@ -448,7 +448,7 @@
           "turn": 20,
           "speaker": "Michael Ng",
           "section": "qa",
-          "sentiment": 0.501326,
+          "sentiment": 0.229531,
           "word_count": 79,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -458,7 +458,7 @@
           "turn": 21,
           "speaker": "Kevan Parekh",
           "section": "qa",
-          "sentiment": -0.172001,
+          "sentiment": 0.571858,
           "word_count": 108,
           "topic_hits": [
             "Demand"
@@ -470,7 +470,7 @@
           "turn": 22,
           "speaker": "Suhasini Chandramouli",
           "section": "qa",
-          "sentiment": 0.905024,
+          "sentiment": 0.005837,
           "word_count": 11,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -480,7 +480,7 @@
           "turn": 23,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.895003,
+          "sentiment": 0.027192,
           "word_count": 14,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -490,7 +490,7 @@
           "turn": 24,
           "speaker": "Wamsi Mohan",
           "section": "qa",
-          "sentiment": 0.751799,
+          "sentiment": 0.081309,
           "word_count": 98,
           "topic_hits": [
             "Margins & costs"
@@ -502,7 +502,7 @@
           "turn": 25,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": 0.783935,
+          "sentiment": 0.06317,
           "word_count": 26,
           "topic_hits": [
             "Margins & costs"
@@ -514,7 +514,7 @@
           "turn": 26,
           "speaker": "Wamsi Mohan",
           "section": "qa",
-          "sentiment": 0.691139,
+          "sentiment": 0.139874,
           "word_count": 78,
           "topic_hits": [
             "AI & technology"
@@ -526,7 +526,7 @@
           "turn": 27,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": 0.020028,
+          "sentiment": 0.468613,
           "word_count": 63,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -536,7 +536,7 @@
           "turn": 28,
           "speaker": "Kevan Parekh",
           "section": "qa",
-          "sentiment": -0.124368,
+          "sentiment": 0.546219,
           "word_count": 42,
           "topic_hits": [
             "AI & technology"
@@ -548,7 +548,7 @@
           "turn": 29,
           "speaker": "Suhasini Chandramouli",
           "section": "qa",
-          "sentiment": 0.90845,
+          "sentiment": 0.008157,
           "word_count": 11,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -558,7 +558,7 @@
           "turn": 30,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.880457,
+          "sentiment": 0.034323,
           "word_count": 12,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -568,7 +568,7 @@
           "turn": 31,
           "speaker": "Amit Daryanani",
           "section": "qa",
-          "sentiment": 0.698892,
+          "sentiment": 0.13054,
           "word_count": 55,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -578,7 +578,7 @@
           "turn": 32,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": -0.429147,
+          "sentiment": 0.694653,
           "word_count": 115,
           "topic_hits": [
             "Demand"
@@ -590,7 +590,7 @@
           "turn": 33,
           "speaker": "Amit Daryanani",
           "section": "qa",
-          "sentiment": 0.734109,
+          "sentiment": 0.116577,
           "word_count": 78,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -600,7 +600,7 @@
           "turn": 34,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": 0.365213,
+          "sentiment": 0.301571,
           "word_count": 117,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -610,7 +610,7 @@
           "turn": 35,
           "speaker": "Suhasini Chandramouli",
           "section": "qa",
-          "sentiment": 0.901991,
+          "sentiment": 0.009502,
           "word_count": 11,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -620,7 +620,7 @@
           "turn": 36,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.897076,
+          "sentiment": 0.017455,
           "word_count": 12,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -630,7 +630,7 @@
           "turn": 37,
           "speaker": "David Vogt",
           "section": "qa",
-          "sentiment": 0.837005,
+          "sentiment": 0.036367,
           "word_count": 102,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -640,7 +640,7 @@
           "turn": 38,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": 0.753274,
+          "sentiment": -0.103845,
           "word_count": 120,
           "topic_hits": [
             "Demand"
@@ -652,7 +652,7 @@
           "turn": 39,
           "speaker": "David Vogt",
           "section": "qa",
-          "sentiment": 0.112524,
+          "sentiment": 0.003015,
           "word_count": 57,
           "topic_hits": [
             "Demand",
@@ -665,7 +665,7 @@
           "turn": 40,
           "speaker": "Kevan Parekh",
           "section": "qa",
-          "sentiment": -0.757201,
+          "sentiment": 0.861042,
           "word_count": 94,
           "topic_hits": [
             "Margins & costs",
@@ -678,7 +678,7 @@
           "turn": 41,
           "speaker": "Suhasini Chandramouli",
           "section": "qa",
-          "sentiment": 0.907211,
+          "sentiment": 0.006909,
           "word_count": 11,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -688,7 +688,7 @@
           "turn": 42,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.901113,
+          "sentiment": 0.01638,
           "word_count": 12,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -698,7 +698,7 @@
           "turn": 43,
           "speaker": "Samik Chatterjee",
           "section": "qa",
-          "sentiment": 0.759265,
+          "sentiment": 0.102251,
           "word_count": 69,
           "topic_hits": [
             "AI & technology"
@@ -710,7 +710,7 @@
           "turn": 44,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": -0.532531,
+          "sentiment": 0.743038,
           "word_count": 53,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -720,7 +720,7 @@
           "turn": 45,
           "speaker": "Samik Chatterjee",
           "section": "qa",
-          "sentiment": 0.461905,
+          "sentiment": -0.360993,
           "word_count": 62,
           "topic_hits": [
             "Margins & costs",
@@ -733,7 +733,7 @@
           "turn": 46,
           "speaker": "Kevan Parekh",
           "section": "qa",
-          "sentiment": 0.028059,
+          "sentiment": -0.898483,
           "word_count": 81,
           "topic_hits": [
             "Margins & costs",
@@ -746,7 +746,7 @@
           "turn": 47,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": 0.120419,
+          "sentiment": 0.40821,
           "word_count": 109,
           "topic_hits": [
             "Demand",
@@ -760,7 +760,7 @@
           "turn": 48,
           "speaker": "Kevan Parekh",
           "section": "qa",
-          "sentiment": 0.822675,
+          "sentiment": -0.008234,
           "word_count": 26,
           "topic_hits": [
             "Margins & costs",
@@ -773,7 +773,7 @@
           "turn": 49,
           "speaker": "Suhasini Chandramouli",
           "section": "qa",
-          "sentiment": 0.906008,
+          "sentiment": -0.001377,
           "word_count": 10,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -783,7 +783,7 @@
           "turn": 50,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.894855,
+          "sentiment": 0.014232,
           "word_count": 18,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -793,7 +793,7 @@
           "turn": 51,
           "speaker": "Aaron Rakers",
           "section": "qa",
-          "sentiment": 0.848466,
+          "sentiment": 0.039727,
           "word_count": 55,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -803,7 +803,7 @@
           "turn": 52,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": -0.345044,
+          "sentiment": 0.632436,
           "word_count": 128,
           "topic_hits": [
             "AI & technology"
@@ -815,7 +815,7 @@
           "turn": 53,
           "speaker": "Aaron Rakers",
           "section": "qa",
-          "sentiment": 0.811778,
+          "sentiment": 0.070999,
           "word_count": 36,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -825,7 +825,7 @@
           "turn": 54,
           "speaker": "Timothy D. Cook",
           "section": "qa",
-          "sentiment": 0.05983,
+          "sentiment": 0.451821,
           "word_count": 117,
           "topic_hits": [
             "Demand"
@@ -837,7 +837,7 @@
           "turn": 55,
           "speaker": "Suhasini Chandramouli",
           "section": "qa",
-          "sentiment": 0.905317,
+          "sentiment": 0.019374,
           "word_count": 87,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -847,7 +847,7 @@
           "turn": 56,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.793749,
+          "sentiment": 0.07319,
           "word_count": 178,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -855,7 +855,8 @@
         }
       ],
       "transcript_word_count": 7939,
-      "transcript_text_redistributed": false
+      "transcript_text_redistributed": false,
+      "score_version": "prosus-finbert-pos-minus-neg-v2"
     }
   ],
   "call_links": [
@@ -935,7 +936,7 @@
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
     "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
-    "fulfillment": "SEC exhibits plus free public transcript pages; transcript text is analyzed transiently and not redistributed."
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed."
   },
-  "updated_at_utc": "2026-08-15T03:53:54.840656+00:00"
+  "updated_at_utc": "2026-12-27T20:17:01.114605+00:00"
 }

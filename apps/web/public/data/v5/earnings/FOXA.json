@@ -3,6 +3,18 @@
   "symbol": "FOXA",
   "earnings_history": [
     {
+      "date": "2027-02-04T08:00:00-05:00",
+      "eps_estimate": 0.66,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-02T08:00:00-05:00",
+      "eps_estimate": 2.02,
+      "reported_eps": 2.54,
+      "surprise_pct": 25.57
+    },
+    {
       "date": "2026-10-29T08:00:00-04:00",
       "eps_estimate": 2.02,
       "reported_eps": null,
@@ -153,8 +165,425 @@
       "surprise_pct": 58.9
     }
   ],
-  "calls": [],
-  "filing_fallback": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-11-02T17:58:23+00:00",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/fox-foxa-q1-2027-earnings-call-transcript/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 23,
+        "scored_turn_count": 23,
+        "overall_sentiment": 0.191408,
+        "prepared_sentiment": 0.191408,
+        "qa_sentiment": null,
+        "qa_tone_shift": null,
+        "uncertainty_turn_rate": 0.0,
+        "forward_looking_turn_rate": 0.304348,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 5,
+            "sentiment": 0.372583
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 4,
+            "sentiment": 0.456312
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 4,
+            "sentiment": 0.229978
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.943003
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.021816,
+          "word_count": 95,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Gabrielle Brown",
+          "section": "prepared",
+          "sentiment": -0.000262,
+          "word_count": 204,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Lachlan Keith Murdoch",
+          "section": "prepared",
+          "sentiment": 0.943003,
+          "word_count": 866,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 3,
+          "speaker": "Steven Silvester Tomsic",
+          "section": "prepared",
+          "sentiment": 0.869159,
+          "word_count": 630,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Gabrielle Brown",
+          "section": "prepared",
+          "sentiment": 0.020615,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": -0.008151,
+          "word_count": 110,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Michael Ng",
+          "section": "prepared",
+          "sentiment": 0.15437,
+          "word_count": 84,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Lachlan Keith Murdoch",
+          "section": "prepared",
+          "sentiment": 0.57592,
+          "word_count": 271,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.0297,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "John Hodulik",
+          "section": "prepared",
+          "sentiment": 0.20139,
+          "word_count": 96,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Lachlan Keith Murdoch",
+          "section": "prepared",
+          "sentiment": 0.107175,
+          "word_count": 412,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.034729,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Michael Morris",
+          "section": "prepared",
+          "sentiment": -0.021241,
+          "word_count": 139,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Lachlan Keith Murdoch",
+          "section": "prepared",
+          "sentiment": 0.141613,
+          "word_count": 301,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.028934,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Jessica Reif Ehrlich",
+          "section": "prepared",
+          "sentiment": 0.036253,
+          "word_count": 139,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 16,
+          "speaker": "Lachlan Keith Murdoch",
+          "section": "prepared",
+          "sentiment": 0.797148,
+          "word_count": 112,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Steven Silvester Tomsic",
+          "section": "prepared",
+          "sentiment": 0.01476,
+          "word_count": 59,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.044536,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "David Karnovsky",
+          "section": "prepared",
+          "sentiment": -0.289119,
+          "word_count": 93,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Lachlan Keith Murdoch",
+          "section": "prepared",
+          "sentiment": 0.511619,
+          "word_count": 113,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Gabrielle Brown",
+          "section": "prepared",
+          "sentiment": 0.122687,
+          "word_count": 30,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.065726,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 3908,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026068663/foxearningsreleaseq127.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053892/foxq42026earningsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-05-11T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026033145/foxearningsreleaseq326.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "10-Q - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026068670/0001628280-26-068670-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "8-K - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026068663/0001628280-26-068663-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-K - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/0001628280-26-053960-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053892/0001628280-26-053892-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-05-11T00:00:00+00:00",
+      "title": "10-Q - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026033172/0001628280-26-033172-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-05-11T00:00:00+00:00",
+      "title": "8-K - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026033145/0001628280-26-033145-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-02-04T00:00:00+00:00",
+      "title": "10-Q - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026005285/0001628280-26-005285-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-02-04T00:00:00+00:00",
+      "title": "8-K - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026005277/0001628280-26-005277-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-10-30T00:00:00+00:00",
+      "title": "10-Q - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828025047354/0001628280-25-047354-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-10-30T00:00:00+00:00",
+      "title": "8-K - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828025047323/0001628280-25-047323-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-08-06T00:00:00+00:00",
+      "title": "10-K - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828025038077/0001628280-25-038077-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2025-08-05T00:00:00+00:00",
+      "title": "8-K - Fox Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828025037611/0001628280-25-037611-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "call_links": [
     {
       "title": "FOX Q4 Earnings Call Focuses on Ad Momentum and Digital Growth",
@@ -264,6 +693,12 @@
       "ts": "2026-11-02T17:55:30+00:00",
       "source": "Moby",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "FOXA Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/foxa/transcripts/726227-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-02T00:00:00+00:00"
     }
   ],
   "methodology": {
@@ -271,7 +706,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-20T21:50:15.883120+00:00",
+  "updated_at_utc": "2026-12-27T20:29:23.362516+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

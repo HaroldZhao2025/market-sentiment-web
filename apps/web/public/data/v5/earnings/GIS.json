@@ -153,7 +153,698 @@
       "surprise_pct": 14.67
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-07-01T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/gis/transcripts/571926-q4-2026-q-a/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 49,
+        "scored_turn_count": 49,
+        "overall_sentiment": 0.146973,
+        "prepared_sentiment": 0.326901,
+        "qa_sentiment": 0.135239,
+        "qa_tone_shift": -0.191663,
+        "uncertainty_turn_rate": 0.204082,
+        "forward_looking_turn_rate": 0.44898,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 22,
+            "sentiment": 0.153391
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 14,
+            "sentiment": 0.075671
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 11,
+            "sentiment": 0.190288
+          },
+          {
+            "topic": "Demand",
+            "mentions": 10,
+            "sentiment": 0.260101
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": 0.159449
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": 0.150197
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": 0.918661
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.030928,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Jeff Siemon",
+          "role": "VP of Investor Relations and Corporate Finance, General Mills",
+          "section": "prepared",
+          "sentiment": 0.031115,
+          "word_count": 137,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Jeff Harmening",
+          "role": "Chairman and CEO, General Mills",
+          "section": "prepared",
+          "sentiment": 0.918661,
+          "word_count": 456,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.015317,
+          "word_count": 107,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Max Gumport",
+          "role": "Director of Equity Research, BNP Paribas",
+          "section": "qa",
+          "sentiment": 0.410803,
+          "word_count": 70,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 5,
+          "speaker": "Jeff Harmening",
+          "role": "Chairman and CEO, General Mills",
+          "section": "qa",
+          "sentiment": 0.143189,
+          "word_count": 294,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Max Gumport",
+          "role": "Director of Equity Research, BNP Paribas",
+          "section": "qa",
+          "sentiment": -0.442594,
+          "word_count": 307,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 7,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.021593,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Peter Grom",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": -0.069209,
+          "word_count": 84,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Jeff Harmening",
+          "role": "Chairman and CEO, General Mills",
+          "section": "qa",
+          "sentiment": 0.105817,
+          "word_count": 273,
+          "topic_hits": [
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Peter Grom",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.107343,
+          "word_count": 62,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 11,
+          "speaker": "Kofi Bruce",
+          "role": "CFO, General Mills",
+          "section": "qa",
+          "sentiment": -0.61997,
+          "word_count": 160,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 12,
+          "speaker": "Peter Grom",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.496985,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.019694,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Andrew Lazar",
+          "role": "Managing Director, Barclays",
+          "section": "qa",
+          "sentiment": 0.076375,
+          "word_count": 92,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Jeff Harmening",
+          "role": "Chairman and CEO, General Mills",
+          "section": "qa",
+          "sentiment": 0.128094,
+          "word_count": 245,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Andrew Lazar",
+          "role": "Managing Director, Barclays",
+          "section": "qa",
+          "sentiment": 0.084376,
+          "word_count": 373,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.015806,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Tom Palmer",
+          "role": "Executive Director, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.152113,
+          "word_count": 396,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Tom Palmer",
+          "role": "Executive Director, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.026685,
+          "word_count": 71,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Kofi Bruce",
+          "role": "CFO, General Mills",
+          "section": "qa",
+          "sentiment": 0.066303,
+          "word_count": 105,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.019789,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "David Palmer",
+          "role": "Senior Managing Director, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.429315,
+          "word_count": 399,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 23,
+          "speaker": "David Palmer",
+          "role": "Senior Managing Director, Evercore ISI",
+          "section": "qa",
+          "sentiment": 0.027412,
+          "word_count": 458,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.024175,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Peter Galbo",
+          "role": "Managing Director, Bank of America",
+          "section": "qa",
+          "sentiment": 0.191472,
+          "word_count": 361,
+          "topic_hits": [
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Kofi Bruce",
+          "role": "CFO, General Mills",
+          "section": "qa",
+          "sentiment": 0.166785,
+          "word_count": 131,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Peter Galbo",
+          "role": "Managing Director, Bank of America",
+          "section": "qa",
+          "sentiment": -0.021297,
+          "word_count": 104,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Kofi Bruce",
+          "role": "CFO, General Mills",
+          "section": "qa",
+          "sentiment": 0.073789,
+          "word_count": 31,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Peter Galbo",
+          "role": "Managing Director, Bank of America",
+          "section": "qa",
+          "sentiment": 0.612969,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.017627,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Matt Smith",
+          "role": "Managing Director, Stifel",
+          "section": "qa",
+          "sentiment": 0.051681,
+          "word_count": 35,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 32,
+          "speaker": "Kofi Bruce",
+          "role": "CFO, General Mills",
+          "section": "qa",
+          "sentiment": 0.248714,
+          "word_count": 71,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Matt Smith",
+          "role": "Managing Director, Stifel",
+          "section": "qa",
+          "sentiment": 0.166374,
+          "word_count": 77,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Kofi Bruce",
+          "role": "CFO, General Mills",
+          "section": "qa",
+          "sentiment": 0.303097,
+          "word_count": 64,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Matt Smith",
+          "role": "Managing Director, Stifel",
+          "section": "qa",
+          "sentiment": 0.172949,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.015401,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Chris Carey",
+          "role": "Head of Consumer Staples Research, Wells Fargo Securities",
+          "section": "qa",
+          "sentiment": 0.184855,
+          "word_count": 102,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 38,
+          "speaker": "Jeff Harmening",
+          "role": "Chairman and CEO, General Mills",
+          "section": "qa",
+          "sentiment": 0.486917,
+          "word_count": 287,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Chris Carey",
+          "role": "Head of Consumer Staples Research, Wells Fargo Securities",
+          "section": "qa",
+          "sentiment": 0.934188,
+          "word_count": 315,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.017176,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Rob Dickerson",
+          "role": "Managing Director, BTIG",
+          "section": "qa",
+          "sentiment": -0.323934,
+          "word_count": 241,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 42,
+          "speaker": "Jeff Harmening",
+          "role": "Chairman and CEO, General Mills",
+          "section": "qa",
+          "sentiment": 0.48212,
+          "word_count": 230,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 43,
+          "speaker": "Rob Dickerson",
+          "role": "Managing Director, BTIG",
+          "section": "qa",
+          "sentiment": 0.042675,
+          "word_count": 79,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Jeff Harmening",
+          "role": "Chairman and CEO, General Mills",
+          "section": "qa",
+          "sentiment": 0.337597,
+          "word_count": 190,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Rob Dickerson",
+          "role": "Managing Director, BTIG",
+          "section": "qa",
+          "sentiment": 0.730984,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.001954,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Jeff Siemon",
+          "role": "VP of Investor Relations and Corporate Finance, General Mills",
+          "section": "qa",
+          "sentiment": 0.129904,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.042435,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 6748,
+      "transcript_text_redistributed": false
+    }
+  ],
   "filing_fallback": [],
   "call_links": [
     {
@@ -215,12 +906,6 @@
       "provider": "yahoo_public"
     },
     {
-      "title": "Jefferson Capital (JCAP) Q2 2026 Earnings Call Transcript",
-      "url": "https://finance.yahoo.com/m/13fffdd3-0810-34ad-8aac-20643870cc4f/jefferson-capital-%28jcap%29-q2.html",
-      "source": "Motley Fool",
-      "ts": "2026-08-20T21:43:45+00:00"
-    },
-    {
       "title": "GIS Q2 Earnings Call Takeaways on Cost Pressure and Growth Plans",
       "url": "https://finance.yahoo.com/markets/stocks/articles/gis-q2-earnings-call-takeaways-070000522.html",
       "ts": "2026-12-18T07:00:00+00:00",
@@ -268,7 +953,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-20T21:51:59.009148+00:00",
+  "updated_at_utc": "2026-12-27T20:30:19.775496+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,
@@ -853,6 +1538,14 @@
       ],
       "transcript_word_count": 5991,
       "transcript_text_redistributed": false
+    }
+  ],
+  "issuer_mismatch_links": [
+    {
+      "title": "Jefferson Capital (JCAP) Q2 2026 Earnings Call Transcript",
+      "url": "https://finance.yahoo.com/m/13fffdd3-0810-34ad-8aac-20643870cc4f/jefferson-capital-%28jcap%29-q2.html",
+      "source": "Motley Fool",
+      "ts": "2026-08-20T21:43:45+00:00"
     }
   ]
 }
