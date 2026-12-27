@@ -155,6 +155,890 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-08-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/metc/transcripts/666663-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 58,
+        "scored_turn_count": 58,
+        "overall_sentiment": 0.169406,
+        "prepared_sentiment": 0.26654,
+        "qa_sentiment": 0.153865,
+        "qa_tone_shift": -0.112675,
+        "uncertainty_turn_rate": 0.137931,
+        "forward_looking_turn_rate": 0.327586,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 16,
+            "sentiment": 0.183622
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 14,
+            "sentiment": 0.28413
+          },
+          {
+            "topic": "Demand",
+            "mentions": 9,
+            "sentiment": 0.394555
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 6,
+            "sentiment": 0.309414
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": 0.14674
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.013872
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.00849,
+          "word_count": 104,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Jeremy Sussman",
+          "role": "CFO, Ramaco Resources",
+          "section": "prepared",
+          "sentiment": -0.013872,
+          "word_count": 250,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "prepared",
+          "sentiment": 0.371584,
+          "word_count": 1739,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Mike Woloschuk",
+          "role": "EVP of Critical Mineral Operations, Ramaco Resources",
+          "section": "prepared",
+          "sentiment": 0.05882,
+          "word_count": 744,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 4,
+          "speaker": "Orin Atkins",
+          "role": "SVP of Critical Mineral Sales, Ramaco Resources",
+          "section": "prepared",
+          "sentiment": 0.396668,
+          "word_count": 782,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 5,
+          "speaker": "Chris Blanchard",
+          "role": "EVP of Mine Planning and Development, Ramaco Resources",
+          "section": "prepared",
+          "sentiment": -0.297821,
+          "word_count": 934,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 6,
+          "speaker": "Jason Fannin",
+          "role": "Chief Commercial Officer of Met Coal, Ramaco Resources",
+          "section": "prepared",
+          "sentiment": 0.783703,
+          "word_count": 501,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 7,
+          "speaker": "Jeremy Sussman",
+          "role": "CFO, Ramaco Resources",
+          "section": "prepared",
+          "sentiment": 0.824745,
+          "word_count": 679,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 8,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.002084,
+          "word_count": 97,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Tyler Bisset",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": -0.433299,
+          "word_count": 77,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Jason Fannin",
+          "role": "Chief Commercial Officer of Met Coal, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.091985,
+          "word_count": 78,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Jeremy Sussman",
+          "role": "CFO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": -0.875645,
+          "word_count": 75,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Tyler Bisset",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.119164,
+          "word_count": 94,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.003194,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Orin Atkins",
+          "role": "SVP of Critical Mineral Sales, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.164596,
+          "word_count": 200,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.124924,
+          "word_count": 224,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Tyler Bisset",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.069798,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.031323,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Matthew Key",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.184937,
+          "word_count": 81,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.018643,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Orin Atkins",
+          "role": "SVP of Critical Mineral Sales, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.13821,
+          "word_count": 51,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": -0.02046,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Mike Woloschuk",
+          "role": "EVP of Critical Mineral Operations, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.181266,
+          "word_count": 81,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Matthew Key",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.126691,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.047119,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Mike Woloschuk",
+          "role": "EVP of Critical Mineral Operations, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.041018,
+          "word_count": 103,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Jeremy Sussman",
+          "role": "CFO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.111837,
+          "word_count": 80,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Matthew Key",
+          "role": "Analyst, Texas Capital",
+          "section": "qa",
+          "sentiment": 0.679816,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.023005,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Alex Fuhrman",
+          "role": "Analyst, Lucid Capital Markets",
+          "section": "qa",
+          "sentiment": 0.17855,
+          "word_count": 122,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Mike Woloschuk",
+          "role": "EVP of Critical Mineral Operations, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.467528,
+          "word_count": 153,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Alex Fuhrman",
+          "role": "Analyst, Lucid Capital Markets",
+          "section": "qa",
+          "sentiment": 0.565656,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.022844,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.093241,
+          "word_count": 67,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Mike Woloschuk",
+          "role": "EVP of Critical Mineral Operations, Ramaco Resources",
+          "section": "qa",
+          "sentiment": -0.109913,
+          "word_count": 103,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.114996,
+          "word_count": 81,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 36,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.308395,
+          "word_count": 136,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Jeff Grampp",
+          "role": "Analyst, Northland Capital Markets",
+          "section": "qa",
+          "sentiment": 0.128172,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.018804,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.048132,
+          "word_count": 68,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": -0.000831,
+          "word_count": 301,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.045295,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Jeremy Sussman",
+          "role": "CFO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.150942,
+          "word_count": 140,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.13564,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Jason Fannin",
+          "role": "Chief Commercial Officer of Met Coal, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.815973,
+          "word_count": 197,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Nick Giles",
+          "role": "Analyst, B. Riley",
+          "section": "qa",
+          "sentiment": 0.846313,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.034318,
+          "word_count": 32,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Nathan Martin",
+          "role": "Analyst, The Benchmark Company",
+          "section": "qa",
+          "sentiment": 0.200786,
+          "word_count": 74,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 48,
+          "speaker": "Jason Fannin",
+          "role": "Chief Commercial Officer of Met Coal, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.70228,
+          "word_count": 89,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Jeremy Sussman",
+          "role": "CFO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.705713,
+          "word_count": 67,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 50,
+          "speaker": "Nathan Martin",
+          "role": "Analyst, The Benchmark Company",
+          "section": "qa",
+          "sentiment": 0.078802,
+          "word_count": 138,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 51,
+          "speaker": "Jeremy Sussman",
+          "role": "CFO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": -0.011706,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Chris Blanchard",
+          "role": "EVP of Mine Planning and Development, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.50241,
+          "word_count": 165,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Jeremy Sussman",
+          "role": "CFO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.133081,
+          "word_count": 131,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 54,
+          "speaker": "Nathan Martin",
+          "role": "Analyst, The Benchmark Company",
+          "section": "qa",
+          "sentiment": 0.210206,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.014043,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Randy Atkins",
+          "role": "Chairman and CEO, Ramaco Resources",
+          "section": "qa",
+          "sentiment": 0.500457,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.037087,
+          "word_count": 64,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 9503,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "METC Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/metc/transcripts/666663-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-05T00:00:00+00:00"
+    },
+    {
+      "title": "METC Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/metc/transcripts/571830-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-12T00:00:00+00:00"
+    },
+    {
+      "title": "METC Earnings Call: Q4 2025",
+      "url": "https://stockanalysis.com/stocks/metc/transcripts/401896-q4-2025/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-02-26T00:00:00+00:00"
+    },
+    {
+      "title": "METC Earnings Call Transcript",
+      "url": "https://www.marketbeat.com/earnings/reports/2026-8-4-ramaco-resources-inc-stock/#transcript",
+      "source": "MarketBeat",
+      "ts": "2026-08-04T00:00:00+00:00"
+    },
+    {
+      "title": "Ramaco Resources (METC) Q2 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/ramaco-resources-metc-q2-2026-earnings-call-transcript/",
+      "source": "Motley Fool",
+      "ts": "2026-08-12T00:41:15+00:00"
+    },
+    {
+      "title": "Ramaco (METC) Q1 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/ramaco-metc-q1-2026-earnings-call-transcript/",
+      "source": "Motley Fool",
+      "ts": "2026-05-12T17:52:52+00:00"
+    },
+    {
+      "title": "Ramaco Resources (METC) Q2 2026 Earnings Call Transcript - theglobeandmail.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUUF6alZmVWo1b1hOUHg2djEyNDIxNi1NZm5fUmg2Q0VIaGRNN0ZBb0dSOG45SXBVaVZYakZ4ZE1kMDVmWnRaakhPRUk1V2NkOWdWSGgzRWdOeHVHSW5UdDU3U2ZXMWktU1JadlN2MnBfdFFRTWh4aVB6cE01WmQ4OHo1QWhfNXNDOVV3YkJEd0I4THliSFFyM1hMeTE4elRRdU80QzZlSFhqV29wU1Z2bXpYQW5hNzM3a3J3UDkwRnphTldFUUtHYUxMZWdYRGE2Y2dDcFFn?oc=5",
+      "ts": "2026-08-12T00:41:00+00:00",
+      "source": "theglobeandmail.com",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Ramaco Resources, Inc. 2026 Q2 - Results - Earnings Call Presentation (NASDAQ:METC) 2026-08-05 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXJzb2tERzZWVWUzRFBmQ3hoT1ktYU1rcWRBQklsV244TTZWUTN3SlZEMURZWExYdjZYMjhNS04wbWhXekhmbEdIQ1ZZX2FIREEydWQwQXpwODBZWTRvRHNNUlNBNkhZajd6bTZ1Nm9qNGNUMDRPQ2xBMHFYVFEzalAzcDNpdmg5Ri1pYi1ub3g5OGtSUktHV3ZFTzF1cmR5N2xXaUMzSQ?oc=5",
+      "ts": "2026-08-05T19:05:59+00:00",
+      "source": "Seeking Alpha",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Ramaco Resources Q2 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/ramaco-resources-q2-earnings-call-highlights-2026-08-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "ts": "2026-08-05T18:04:07+00:00",
+      "source": "MarketBeat",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Ramaco Resources, Inc. to Release Second Quarter 2026 Financial Results on Tuesday, August 4, 2026 and Host Conference Call and Webcast on Wednesday, August 5",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ramaco-resources-inc-release-second-120000992.html",
+      "ts": "2026-07-30T12:00:00+00:00",
+      "source": "PR Newswire",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Ramaco (METC) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/ramaco-metc-q3-2026-earnings-call-transcript/",
+      "ts": "2026-11-04T16:32:32+00:00",
+      "source": "Motley Fool",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Ramaco Resources, Inc. Q3 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-ramaco-resources-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "ts": "2026-11-04T13:30:00+00:00",
+      "source": "Moby",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Ramaco (METC) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTERrbk43UlgwRFFIUmlZQVZqZ09kNkZkcnN4MkpuYUQ2LXhkcDN0NnUxQllMWE5OejY1RXhqanBubnU0QW5uNmduaEhHUmlUVk90bHpHTnRlbVE3OVFpY3d4alQ3SnJnRnBIc19UMmN6MUNKc3d5c2d6SWJkNEZ0eFJrbE5rMk1LMV95OE9kVkJYUTVNMmRsQmNseXNTdUlVTF8zakV3?oc=5",
+      "ts": "2026-11-04T08:00:00+00:00",
+      "source": "The Motley Fool",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Ramaco Resources Inc (METC) Q3 2026 Earnings Call Highlights: Strong Liquidity, Sold-Out 2026 ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ramaco-resources-inc-metc-q3-071023539.html",
+      "ts": "2026-11-04T07:10:23+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Ramaco Resources Inc (METC) Q3 2026 Earnings Call Highlights: Strong Liquidity, Sold-Out 2026 ... - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObG1UdzMwR0FaOW5OWThoQ3ZadjQ3aWxLczZzczBFMnpsS3ppZ1RSSkJrM1R4WnJxQXJLWjVsb1lUdGpoaC15MEJNSUViaEw1UE1keFhOcjJTREtyRFQ2MU1nZ09yZUFsaEhFOW5rZ3dwaDNkaGZYRFNTaG4xcUJWZGtlWXRSeEw3WEtqdkoybGpSbVBCbWdlYw?oc=5",
+      "ts": "2026-11-04T07:10:23+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "What Ramaco Resources (METC) Said on Its Q3 Earnings Call",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-ramaco-resources-metc-said-on-its-q3-earnings-call-2026-11-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "ts": "2026-11-04T01:14:11+00:00",
+      "source": "MarketBeat",
+      "provider": "yahoo_public"
+    }
+  ],
+  "filing_fallback": [],
+  "methodology": {
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 3
+  },
+  "updated_at_utc": "2026-12-27T15:14:49.446797+00:00",
+  "issuer_mismatch_calls": [
+    {
       "quarter": null,
       "date": "2026-08-18T23:46:12+00:00",
       "source": "Motley Fool",
@@ -294,120 +1178,5 @@
       "transcript_word_count": 2073,
       "transcript_text_redistributed": false
     }
-  ],
-  "call_links": [
-    {
-      "title": "METC Earnings Call: Q2 2026",
-      "url": "https://stockanalysis.com/stocks/metc/transcripts/666663-q2-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-08-05T00:00:00+00:00"
-    },
-    {
-      "title": "METC Earnings Call: Q1 2026",
-      "url": "https://stockanalysis.com/stocks/metc/transcripts/571830-q1-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-05-12T00:00:00+00:00"
-    },
-    {
-      "title": "METC Earnings Call: Q4 2025",
-      "url": "https://stockanalysis.com/stocks/metc/transcripts/401896-q4-2025/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-02-26T00:00:00+00:00"
-    },
-    {
-      "title": "METC Earnings Call Transcript",
-      "url": "https://www.marketbeat.com/earnings/reports/2026-8-4-ramaco-resources-inc-stock/#transcript",
-      "source": "MarketBeat",
-      "ts": "2026-08-04T00:00:00+00:00"
-    },
-    {
-      "title": "Ramaco Resources (METC) Q2 2026 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/ramaco-resources-metc-q2-2026-earnings-call-transcript/",
-      "source": "Motley Fool",
-      "ts": "2026-08-12T00:41:15+00:00"
-    },
-    {
-      "title": "Ramaco (METC) Q1 2026 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/ramaco-metc-q1-2026-earnings-call-transcript/",
-      "source": "Motley Fool",
-      "ts": "2026-05-12T17:52:52+00:00"
-    },
-    {
-      "title": "Ramaco Resources (METC) Q2 2026 Earnings Call Transcript - theglobeandmail.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUUF6alZmVWo1b1hOUHg2djEyNDIxNi1NZm5fUmg2Q0VIaGRNN0ZBb0dSOG45SXBVaVZYakZ4ZE1kMDVmWnRaakhPRUk1V2NkOWdWSGgzRWdOeHVHSW5UdDU3U2ZXMWktU1JadlN2MnBfdFFRTWh4aVB6cE01WmQ4OHo1QWhfNXNDOVV3YkJEd0I4THliSFFyM1hMeTE4elRRdU80QzZlSFhqV29wU1Z2bXpYQW5hNzM3a3J3UDkwRnphTldFUUtHYUxMZWdYRGE2Y2dDcFFn?oc=5",
-      "ts": "2026-08-12T00:41:00+00:00",
-      "source": "theglobeandmail.com",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Ramaco Resources, Inc. 2026 Q2 - Results - Earnings Call Presentation (NASDAQ:METC) 2026-08-05 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXJzb2tERzZWVWUzRFBmQ3hoT1ktYU1rcWRBQklsV244TTZWUTN3SlZEMURZWExYdjZYMjhNS04wbWhXekhmbEdIQ1ZZX2FIREEydWQwQXpwODBZWTRvRHNNUlNBNkhZajd6bTZ1Nm9qNGNUMDRPQ2xBMHFYVFEzalAzcDNpdmg5Ri1pYi1ub3g5OGtSUktHV3ZFTzF1cmR5N2xXaUMzSQ?oc=5",
-      "ts": "2026-08-05T19:05:59+00:00",
-      "source": "Seeking Alpha",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Ramaco Resources Q2 Earnings Call Highlights",
-      "url": "https://www.marketbeat.com/instant-alerts/ramaco-resources-q2-earnings-call-highlights-2026-08-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-08-05T18:04:07+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Ramaco Resources, Inc. to Release Second Quarter 2026 Financial Results on Tuesday, August 4, 2026 and Host Conference Call and Webcast on Wednesday, August 5",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ramaco-resources-inc-release-second-120000992.html",
-      "ts": "2026-07-30T12:00:00+00:00",
-      "source": "PR Newswire",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Ramaco (METC) Q3 2026 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/ramaco-metc-q3-2026-earnings-call-transcript/",
-      "ts": "2026-11-04T16:32:32+00:00",
-      "source": "Motley Fool",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Ramaco Resources, Inc. Q3 2026 Earnings Call Summary",
-      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-ramaco-resources-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-      "ts": "2026-11-04T13:30:00+00:00",
-      "source": "Moby",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Ramaco (METC) Q3 2026 Earnings Call Transcript - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTERrbk43UlgwRFFIUmlZQVZqZ09kNkZkcnN4MkpuYUQ2LXhkcDN0NnUxQllMWE5OejY1RXhqanBubnU0QW5uNmduaEhHUmlUVk90bHpHTnRlbVE3OVFpY3d4alQ3SnJnRnBIc19UMmN6MUNKc3d5c2d6SWJkNEZ0eFJrbE5rMk1LMV95OE9kVkJYUTVNMmRsQmNseXNTdUlVTF8zakV3?oc=5",
-      "ts": "2026-11-04T08:00:00+00:00",
-      "source": "The Motley Fool",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Ramaco Resources Inc (METC) Q3 2026 Earnings Call Highlights: Strong Liquidity, Sold-Out 2026 ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ramaco-resources-inc-metc-q3-071023539.html",
-      "ts": "2026-11-04T07:10:23+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Ramaco Resources Inc (METC) Q3 2026 Earnings Call Highlights: Strong Liquidity, Sold-Out 2026 ... - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObG1UdzMwR0FaOW5OWThoQ3ZadjQ3aWxLczZzczBFMnpsS3ppZ1RSSkJrM1R4WnJxQXJLWjVsb1lUdGpoaC15MEJNSUViaEw1UE1keFhOcjJTREtyRFQ2MU1nZ09yZUFsaEhFOW5rZ3dwaDNkaGZYRFNTaG4xcUJWZGtlWXRSeEw3WEtqdkoybGpSbVBCbWdlYw?oc=5",
-      "ts": "2026-11-04T07:10:23+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "What Ramaco Resources (METC) Said on Its Q3 Earnings Call",
-      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-ramaco-resources-metc-said-on-its-q3-earnings-call-2026-11-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-11-04T01:14:11+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
-    }
-  ],
-  "filing_fallback": [],
-  "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
-  },
-  "updated_at_utc": "2026-08-19T00:03:05.648528+00:00"
+  ]
 }

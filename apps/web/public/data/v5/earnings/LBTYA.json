@@ -155,6 +155,928 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-05-01T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/lbtya/transcripts/559244-q1-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 61,
+        "scored_turn_count": 61,
+        "overall_sentiment": 0.122977,
+        "prepared_sentiment": -0.080407,
+        "qa_sentiment": 0.133497,
+        "qa_tone_shift": 0.213904,
+        "uncertainty_turn_rate": 0.081967,
+        "forward_looking_turn_rate": 0.262295,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 12,
+            "sentiment": 0.069214
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 11,
+            "sentiment": 0.165366
+          },
+          {
+            "topic": "Demand",
+            "mentions": 10,
+            "sentiment": 0.200669
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 9,
+            "sentiment": 0.210913
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 8,
+            "sentiment": 0.08835
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 5,
+            "sentiment": 0.237865
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 4,
+            "sentiment": 0.169493
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": -0.026375,
+          "word_count": 242,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 1,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "prepared",
+          "sentiment": 0.747664,
+          "word_count": 3864,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 2,
+          "speaker": "Charlie Bracken",
+          "role": "CFO, Liberty Global",
+          "section": "prepared",
+          "sentiment": -0.962511,
+          "word_count": 786,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.003411,
+          "word_count": 96,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Carl Murdock-Smith",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.311034,
+          "word_count": 187,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 5,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.060722,
+          "word_count": 133,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Lutz Schüler",
+          "role": "CEO, Virgin Media O2",
+          "section": "qa",
+          "sentiment": 0.873277,
+          "word_count": 112,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.006725,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Charlie Bracken",
+          "role": "CFO, Liberty Global",
+          "section": "qa",
+          "sentiment": -0.039519,
+          "word_count": 47,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Lutz Schüler",
+          "role": "CEO, Virgin Media O2",
+          "section": "qa",
+          "sentiment": 0.215953,
+          "word_count": 163,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Carl Murdock-Smith",
+          "role": "Analyst, Citigroup",
+          "section": "qa",
+          "sentiment": 0.847375,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.078982,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Polo Tang",
+          "role": "Analyst, UBS",
+          "section": "qa",
+          "sentiment": 0.135664,
+          "word_count": 157,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.142049,
+          "word_count": 324,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Lutz Schüler",
+          "role": "CEO, Virgin Media O2",
+          "section": "qa",
+          "sentiment": 0.807619,
+          "word_count": 280,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.043442,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Robert Grindle",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.080052,
+          "word_count": 94,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.11879,
+          "word_count": 42,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "John Porter",
+          "role": "CEO, Telenet",
+          "section": "qa",
+          "sentiment": 0.187565,
+          "word_count": 142,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Charlie Bracken",
+          "role": "CFO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.052314,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Charlie Bracken",
+          "role": "CFO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.062068,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": -0.407968,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Charlie Bracken",
+          "role": "CFO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.753397,
+          "word_count": 185,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.073701,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Joshua Mills",
+          "role": "Analyst, BNP Paribas Exane",
+          "section": "qa",
+          "sentiment": 0.180936,
+          "word_count": 234,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": -0.008498,
+          "word_count": 116,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Charlie Bracken",
+          "role": "CFO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.281964,
+          "word_count": 177,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Charlie Bracken",
+          "role": "CFO, Liberty Global",
+          "section": "qa",
+          "sentiment": -0.200821,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.076469,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Joshua Mills",
+          "role": "Analyst, BNP Paribas Exane",
+          "section": "qa",
+          "sentiment": 0.103943,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.019593,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.097273,
+          "word_count": 82,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Stephen van Rooyen",
+          "role": "CEO, VodafoneZiggo",
+          "section": "qa",
+          "sentiment": 0.106233,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Stephen van Rooyen",
+          "role": "CEO, VodafoneZiggo",
+          "section": "qa",
+          "sentiment": -0.80446,
+          "word_count": 252,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Stephen van Rooyen",
+          "role": "CEO, VodafoneZiggo",
+          "section": "qa",
+          "sentiment": -0.135699,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": -0.107855,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Joshua Mills",
+          "role": "Analyst, BNP Paribas Exane",
+          "section": "qa",
+          "sentiment": 0.054718,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Stephen van Rooyen",
+          "role": "CEO, VodafoneZiggo",
+          "section": "qa",
+          "sentiment": -0.030288,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Joshua Mills",
+          "role": "Analyst, BNP Paribas Exane",
+          "section": "qa",
+          "sentiment": 0.052571,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Stephen van Rooyen",
+          "role": "CEO, VodafoneZiggo",
+          "section": "qa",
+          "sentiment": 0.052734,
+          "word_count": 32,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Thank you.",
+          "role": "Our next question comes from the line of James Ratzer with New Street Research.",
+          "section": "qa",
+          "sentiment": -0.018591,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "James Ratzer",
+          "role": "Analyst, New Street Research",
+          "section": "qa",
+          "sentiment": 0.009945,
+          "word_count": 180,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": -0.026677,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "John Porter",
+          "role": "CEO, Telenet",
+          "section": "qa",
+          "sentiment": 0.518308,
+          "word_count": 221,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 44,
+          "speaker": "James Ratzer",
+          "role": "Analyst, New Street Research",
+          "section": "qa",
+          "sentiment": 0.048385,
+          "word_count": 22,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "John Porter",
+          "role": "CEO, Telenet",
+          "section": "qa",
+          "sentiment": -0.224389,
+          "word_count": 14,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.030186,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Matthew Harrigan",
+          "role": "Analyst, StoneX",
+          "section": "qa",
+          "sentiment": 0.0852,
+          "word_count": 120,
+          "topic_hits": [
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.634116,
+          "word_count": 240,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": -0.001313,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 50,
+          "speaker": "Matthew Harrigan",
+          "role": "Analyst, StoneX",
+          "section": "qa",
+          "sentiment": 0.202255,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.04849,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Ulrich Rathe",
+          "role": "Analyst, Bernstein Societe Generale Group",
+          "section": "qa",
+          "sentiment": 0.083425,
+          "word_count": 106,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 53,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.026495,
+          "word_count": 391,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Ulrich Rathe",
+          "role": "Analyst, Bernstein Societe Generale Group",
+          "section": "qa",
+          "sentiment": 0.442739,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.036273,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "David Wright",
+          "role": "Analyst, Bank of America",
+          "section": "qa",
+          "sentiment": 0.074415,
+          "word_count": 214,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 57,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.272427,
+          "word_count": 356,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 58,
+          "speaker": "John Porter",
+          "role": "CEO, Telenet",
+          "section": "qa",
+          "sentiment": 0.690006,
+          "word_count": 85,
+          "topic_hits": [
+            "Demand",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 59,
+          "speaker": "Mike Fries",
+          "role": "CEO, Liberty Global",
+          "section": "qa",
+          "sentiment": 0.728509,
+          "word_count": 101,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 60,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.056029,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 10296,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "LBTYA Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/lbtya/transcripts/659123-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-24T00:00:00+00:00"
+    },
+    {
+      "title": "LBTYA Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/lbtya/transcripts/559244-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-01T00:00:00+00:00"
+    },
+    {
+      "title": "LBTYA Earnings Call: Q4 2025",
+      "url": "https://stockanalysis.com/stocks/lbtya/transcripts/406035-q4-2025/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-02-18T00:00:00+00:00"
+    },
+    {
+      "title": "Liberty Global Ltd (LBTYA) Q2 2026 Earnings Call Highlights: Strong Broadband Performance and ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-ltd-lbtya-q2-210036873.html",
+      "ts": "2026-07-24T21:00:36+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Liberty Global Ltd. 2026 Q2 - Results - Earnings Call Presentation (NASDAQ:LBTYA) 2026-07-24 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVRfTVQyTzJHYmVMT3NrTDVIQV9NUTQtZTVOTjRfNWtIMW9yOEVTWUNZUEZKUy1KSWYxV1c5YnRBNlN5dXhESmFaRDVxbEMybHRpNzhFeW5RbFh3SmZzczc3Z3lJYnlTUElrc20yZEtueTNvdWt4MGg3RjNBWUNwckJhR29nX3NXNkgyV1UydnFhLU42ZzV3TjI3THZBckQ3cTZaRA?oc=5",
+      "ts": "2026-07-24T07:00:00+00:00",
+      "source": "Seeking Alpha",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Liberty Global Ltd (LBTYA) Q1 2026 Earnings Call Highlights: Strategic Moves and Operational ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-ltd-lbtya-q1-070257446.html",
+      "ts": "2026-05-02T07:02:57+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Liberty Global Ltd (LBTYA) Q4 2025 Earnings Call Highlights: Strategic Moves and Market Challenges",
+      "url": "https://finance.yahoo.com/news/liberty-global-ltd-lbtya-q4-210103573.html",
+      "ts": "2026-02-18T21:01:03+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "IZEA (IZEA) Q2 2026 Earnings Call Transcript",
+      "url": "https://finance.yahoo.com/m/46db80cb-8dc8-3535-92ea-047f20d3517c/izea-%28izea%29-q2-2026-earnings.html",
+      "source": "Motley Fool",
+      "ts": "2026-08-18T23:46:12+00:00"
+    },
+    {
+      "title": "Liberty Global Ltd. 2026 Q3 - Results - Earnings Call Presentation (NASDAQ:LBTYA) 2026-11-05 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEhMcVZYa3VnRFV6dTE4QmpfSzI0MllqbThYNHp4S1BROTFBV0p4WFFkNnRKWnlOMk5vbXpKQWRvQ05HTjJ3NWxsMEZFc21nLVROVXluWVBNejh5Z2JiX1JNQUtvQlhNb3lkbzd5YUNfaDB0X003VjFoS21ZUU45NnExRUdzU3g1ckNVT01FVXZid3hGMXgxbk1IXy04MFVPZmRYag?oc=5",
+      "ts": "2026-11-05T10:07:56+00:00",
+      "source": "Seeking Alpha",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Liberty Global Ltd (LBTYA) (Q3 2026) Earnings Call Highlights: V - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNEpLUWQ2SkpsbG5qNG5zbVp6U3pHTEx4X0FOSTg3SjRuVU0zMHZ2VDZuT01HRFdVcldVdlp1eTcwZFR1ZWYyc0ZTTklQODhvbndHbE9HY1IzUTdWS010OUFocW1MOFZqbGVXRHNLeHA0aHN6bHoweFVqbzJfdlBySmVodnVIeWswMjVNRVJZMnVKdE9BMzhVWGhsYXNMb1F4NE5vX1lyUE1pUHNCay1Nc1hJS0JCa1dYczMwSFAwVUgzMHByUUxtcjRwaDRfcG5rd1hFN0tldUlQMUZqQV9kTVQzbFR6Zw?oc=5",
+      "ts": "2026-11-04T22:22:15+00:00",
+      "source": "GuruFocus",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Liberty Global Ltd (LBTYA) (Q3 2026) Earnings Call Highlights: VodafoneZiggo Returns to Growth ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-ltd-lbtya-q3-210243976.html",
+      "ts": "2026-11-04T21:02:43+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Liberty Global Ltd (LBTYA) (Q3 2026) Earnings Call Highlights: VodafoneZiggo Returns to Growth ... - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdjZnSE9OcHhQSWhIRUZVcVpJaDVpRTlCc002UUlsUzBzd1VQNE8zWG00R0RVRW9QVVZ2U2ZUVXdKeGwycFl4NHAyOU01b0lEQ3FwSWJiUEw1eFNBR2FERjBvaXJkRGpjWFFLQi1scklZd3ZacjhGMVh3X3c4dlZLZHd5RVEwY1AxSVlpZ3Uxc2RPel9kQXA4?oc=5",
+      "ts": "2026-11-04T08:00:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Liberty Global Q3 2026 Earnings Call Transcript - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRU96LVc0YmRTdXhITG1YeXo5TE56WHM1Wlp0UW40aXBtY1JfeVI4ZExmREl1czJxM09mVVpYak9zZzU3VWxaT0lyUVRoSDhuT3RTNThYVjRLUG1wM1pQeHJJVTVkN0lNaWhQaVNrdjhuM1JfVHJ5aFBaSWFxdUhCSk9kSHIzU2JQZWF5Szd6V3hWRGxycHpr?oc=5",
+      "ts": "2026-11-03T15:21:37+00:00",
+      "source": "Benzinga",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Liberty Global Ltd. (LBTYA) Q3 FY2026 earnings call transcript - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDRWUFVJbzBQWXBqdVduNVlRMGtkN19RV3NxYWhXbExycXFNZVJrUnc0OEQzc21ZczlCYk96WEVsb2JNc3A4dE5LbHZCTU1ra29JMEtMdmhUX0l0RGpHbFRJQ3dOdGFQcnBpY0hEZnhkaDZWemtRa3JvSlZ6WjdOMDdtcy1YSGNjckJWUVYwUQ?oc=5",
+      "ts": "2026-11-03T14:00:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    }
+  ],
+  "filing_fallback": [],
+  "methodology": {
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 3
+  },
+  "updated_at_utc": "2026-12-27T15:13:16.681206+00:00",
+  "issuer_mismatch_calls": [
+    {
       "quarter": null,
       "date": "2026-08-18T23:46:12+00:00",
       "source": "Motley Fool",
@@ -294,108 +1216,5 @@
       "transcript_word_count": 2073,
       "transcript_text_redistributed": false
     }
-  ],
-  "call_links": [
-    {
-      "title": "LBTYA Earnings Call: Q2 2026",
-      "url": "https://stockanalysis.com/stocks/lbtya/transcripts/659123-q2-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-07-24T00:00:00+00:00"
-    },
-    {
-      "title": "LBTYA Earnings Call: Q1 2026",
-      "url": "https://stockanalysis.com/stocks/lbtya/transcripts/559244-q1-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-05-01T00:00:00+00:00"
-    },
-    {
-      "title": "LBTYA Earnings Call: Q4 2025",
-      "url": "https://stockanalysis.com/stocks/lbtya/transcripts/406035-q4-2025/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-02-18T00:00:00+00:00"
-    },
-    {
-      "title": "Liberty Global Ltd (LBTYA) Q2 2026 Earnings Call Highlights: Strong Broadband Performance and ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-ltd-lbtya-q2-210036873.html",
-      "ts": "2026-07-24T21:00:36+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Liberty Global Ltd. 2026 Q2 - Results - Earnings Call Presentation (NASDAQ:LBTYA) 2026-07-24 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVRfTVQyTzJHYmVMT3NrTDVIQV9NUTQtZTVOTjRfNWtIMW9yOEVTWUNZUEZKUy1KSWYxV1c5YnRBNlN5dXhESmFaRDVxbEMybHRpNzhFeW5RbFh3SmZzczc3Z3lJYnlTUElrc20yZEtueTNvdWt4MGg3RjNBWUNwckJhR29nX3NXNkgyV1UydnFhLU42ZzV3TjI3THZBckQ3cTZaRA?oc=5",
-      "ts": "2026-07-24T07:00:00+00:00",
-      "source": "Seeking Alpha",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Liberty Global Ltd (LBTYA) Q1 2026 Earnings Call Highlights: Strategic Moves and Operational ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-ltd-lbtya-q1-070257446.html",
-      "ts": "2026-05-02T07:02:57+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Liberty Global Ltd (LBTYA) Q4 2025 Earnings Call Highlights: Strategic Moves and Market Challenges",
-      "url": "https://finance.yahoo.com/news/liberty-global-ltd-lbtya-q4-210103573.html",
-      "ts": "2026-02-18T21:01:03+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "IZEA (IZEA) Q2 2026 Earnings Call Transcript",
-      "url": "https://finance.yahoo.com/m/46db80cb-8dc8-3535-92ea-047f20d3517c/izea-%28izea%29-q2-2026-earnings.html",
-      "source": "Motley Fool",
-      "ts": "2026-08-18T23:46:12+00:00"
-    },
-    {
-      "title": "Liberty Global Ltd. 2026 Q3 - Results - Earnings Call Presentation (NASDAQ:LBTYA) 2026-11-05 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEhMcVZYa3VnRFV6dTE4QmpfSzI0MllqbThYNHp4S1BROTFBV0p4WFFkNnRKWnlOMk5vbXpKQWRvQ05HTjJ3NWxsMEZFc21nLVROVXluWVBNejh5Z2JiX1JNQUtvQlhNb3lkbzd5YUNfaDB0X003VjFoS21ZUU45NnExRUdzU3g1ckNVT01FVXZid3hGMXgxbk1IXy04MFVPZmRYag?oc=5",
-      "ts": "2026-11-05T10:07:56+00:00",
-      "source": "Seeking Alpha",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Liberty Global Ltd (LBTYA) (Q3 2026) Earnings Call Highlights: V - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNEpLUWQ2SkpsbG5qNG5zbVp6U3pHTEx4X0FOSTg3SjRuVU0zMHZ2VDZuT01HRFdVcldVdlp1eTcwZFR1ZWYyc0ZTTklQODhvbndHbE9HY1IzUTdWS010OUFocW1MOFZqbGVXRHNLeHA0aHN6bHoweFVqbzJfdlBySmVodnVIeWswMjVNRVJZMnVKdE9BMzhVWGhsYXNMb1F4NE5vX1lyUE1pUHNCay1Nc1hJS0JCa1dYczMwSFAwVUgzMHByUUxtcjRwaDRfcG5rd1hFN0tldUlQMUZqQV9kTVQzbFR6Zw?oc=5",
-      "ts": "2026-11-04T22:22:15+00:00",
-      "source": "GuruFocus",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Liberty Global Ltd (LBTYA) (Q3 2026) Earnings Call Highlights: VodafoneZiggo Returns to Growth ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-ltd-lbtya-q3-210243976.html",
-      "ts": "2026-11-04T21:02:43+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Liberty Global Ltd (LBTYA) (Q3 2026) Earnings Call Highlights: VodafoneZiggo Returns to Growth ... - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdjZnSE9OcHhQSWhIRUZVcVpJaDVpRTlCc002UUlsUzBzd1VQNE8zWG00R0RVRW9QVVZ2U2ZUVXdKeGwycFl4NHAyOU01b0lEQ3FwSWJiUEw1eFNBR2FERjBvaXJkRGpjWFFLQi1scklZd3ZacjhGMVh3X3c4dlZLZHd5RVEwY1AxSVlpZ3Uxc2RPel9kQXA4?oc=5",
-      "ts": "2026-11-04T08:00:00+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Liberty Global Q3 2026 Earnings Call Transcript - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRU96LVc0YmRTdXhITG1YeXo5TE56WHM1Wlp0UW40aXBtY1JfeVI4ZExmREl1czJxM09mVVpYak9zZzU3VWxaT0lyUVRoSDhuT3RTNThYVjRLUG1wM1pQeHJJVTVkN0lNaWhQaVNrdjhuM1JfVHJ5aFBaSWFxdUhCSk9kSHIzU2JQZWF5Szd6V3hWRGxycHpr?oc=5",
-      "ts": "2026-11-03T15:21:37+00:00",
-      "source": "Benzinga",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Liberty Global Ltd. (LBTYA) Q3 FY2026 earnings call transcript - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDRWUFVJbzBQWXBqdVduNVlRMGtkN19RV3NxYWhXbExycXFNZVJrUnc0OEQzc21ZczlCYk96WEVsb2JNc3A4dE5LbHZCTU1ra29JMEtMdmhUX0l0RGpHbFRJQ3dOdGFQcnBpY0hEZnhkaDZWemtRa3JvSlZ6WjdOMDdtcy1YSGNjckJWUVYwUQ?oc=5",
-      "ts": "2026-11-03T14:00:00+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    }
-  ],
-  "filing_fallback": [],
-  "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
-  },
-  "updated_at_utc": "2026-08-19T00:01:23.112501+00:00"
+  ]
 }

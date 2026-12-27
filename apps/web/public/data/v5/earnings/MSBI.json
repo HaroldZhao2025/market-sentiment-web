@@ -155,6 +155,811 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2022-10-21T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/msbi/transcripts/38254-q3-2022/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 58,
+        "scored_turn_count": 58,
+        "overall_sentiment": 0.148855,
+        "prepared_sentiment": 0.546365,
+        "qa_sentiment": 0.111354,
+        "qa_tone_shift": -0.435011,
+        "uncertainty_turn_rate": 0.103448,
+        "forward_looking_turn_rate": 0.293103,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 16,
+            "sentiment": 0.125304
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 15,
+            "sentiment": 0.37622
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 8,
+            "sentiment": -0.12352
+          },
+          {
+            "topic": "Demand",
+            "mentions": 6,
+            "sentiment": 0.43414
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": 0.473158
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.013515,
+          "word_count": 89,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Tony Rossi",
+          "role": "Managing Director, Financial Profiles",
+          "section": "prepared",
+          "sentiment": -0.016403,
+          "word_count": 228,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "prepared",
+          "sentiment": 0.940536,
+          "word_count": 727,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Eric Lemke",
+          "role": "CFO, Midland",
+          "section": "prepared",
+          "sentiment": 0.858529,
+          "word_count": 1182,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "prepared",
+          "sentiment": 0.935647,
+          "word_count": 426,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.011029,
+          "word_count": 38,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Terry McEvoy",
+          "role": "Managing Director in the Institutional Equities and Research team, Stephens",
+          "section": "qa",
+          "sentiment": -0.037287,
+          "word_count": 43,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.037854,
+          "word_count": 86,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Terry McEvoy",
+          "role": "Managing Director in the Institutional Equities and Research team, Stephens",
+          "section": "qa",
+          "sentiment": 0.29527,
+          "word_count": 79,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": -0.63914,
+          "word_count": 88,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Terry McEvoy",
+          "role": "Managing Director in the Institutional Equities and Research team, Stephens",
+          "section": "qa",
+          "sentiment": 0.347577,
+          "word_count": 83,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.613466,
+          "word_count": 57,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.026528,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.890752,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.023368,
+          "word_count": 75,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 15,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.029224,
+          "word_count": 308,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": -0.210331,
+          "word_count": 84,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 17,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.860396,
+          "word_count": 146,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.00256,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.087788,
+          "word_count": 80,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": -0.0259,
+          "word_count": 63,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.933401,
+          "word_count": 48,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 22,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.13599,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.01136,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Damon DelMonte",
+          "role": "Managing Director and Senior Equity Research Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.911681,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Damon DelMonte",
+          "role": "Managing Director and Senior Equity Research Analyst, KBW",
+          "section": "qa",
+          "sentiment": -0.718048,
+          "word_count": 61,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 26,
+          "speaker": "Eric Lemke",
+          "role": "CFO, Midland",
+          "section": "qa",
+          "sentiment": -0.941551,
+          "word_count": 82,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Damon DelMonte",
+          "role": "Managing Director and Senior Equity Research Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.13368,
+          "word_count": 109,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 28,
+          "speaker": "Eric Lemke",
+          "role": "CFO, Midland",
+          "section": "qa",
+          "sentiment": -0.659875,
+          "word_count": 111,
+          "topic_hits": [
+            "Guidance",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": -0.596137,
+          "word_count": 74,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Damon DelMonte",
+          "role": "Managing Director and Senior Equity Research Analyst, KBW",
+          "section": "qa",
+          "sentiment": -0.000408,
+          "word_count": 39,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.06973,
+          "word_count": 102,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Damon DelMonte",
+          "role": "Managing Director and Senior Equity Research Analyst, KBW",
+          "section": "qa",
+          "sentiment": -0.86057,
+          "word_count": 32,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Eric Lemke",
+          "role": "CFO, Midland",
+          "section": "qa",
+          "sentiment": -0.012104,
+          "word_count": 87,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 34,
+          "speaker": "Damon DelMonte",
+          "role": "Managing Director and Senior Equity Research Analyst, KBW",
+          "section": "qa",
+          "sentiment": 0.715812,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.013742,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Senior Equity Research Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.094267,
+          "word_count": 56,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 37,
+          "speaker": "Eric Lemke",
+          "role": "CFO, Midland",
+          "section": "qa",
+          "sentiment": 0.02873,
+          "word_count": 140,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Senior Equity Research Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.085663,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Eric Lemke",
+          "role": "CFO, Midland",
+          "section": "qa",
+          "sentiment": 0.106196,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": -0.004069,
+          "word_count": 139,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Senior Equity Research Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": -0.627283,
+          "word_count": 73,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.077726,
+          "word_count": 181,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 43,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.419684,
+          "word_count": 29,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Senior Equity Research Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.886084,
+          "word_count": 38,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.099272,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.538672,
+          "word_count": 47,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Manuel Navas",
+          "role": "Managing Director and Senior Equity Research Analyst, D.A. Davidson",
+          "section": "qa",
+          "sentiment": 0.03633,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 48,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.006349,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 49,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.280241,
+          "word_count": 105,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 50,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.236451,
+          "word_count": 209,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 51,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.483054,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 52,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": -0.004787,
+          "word_count": 51,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 53,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.72068,
+          "word_count": 77,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 54,
+          "speaker": "Nathan Race",
+          "role": "Managing Director, Piper Sandler",
+          "section": "qa",
+          "sentiment": 0.730765,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 55,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.003462,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 56,
+          "speaker": "Jeff Ludwig",
+          "role": "President and CEO, Midland",
+          "section": "qa",
+          "sentiment": 0.298342,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 57,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.036992,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 6259,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "MSBI Earnings Call: Q4 2022",
+      "url": "https://stockanalysis.com/stocks/msbi/transcripts/38453-q4-2022/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2023-01-27T00:00:00+00:00"
+    },
+    {
+      "title": "MSBI Earnings Call: Q3 2022",
+      "url": "https://stockanalysis.com/stocks/msbi/transcripts/38254-q3-2022/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2022-10-21T00:00:00+00:00"
+    },
+    {
+      "title": "MSBI Earnings Call: Q2 2022",
+      "url": "https://stockanalysis.com/stocks/msbi/transcripts/26671-q2-2022/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2022-07-29T00:00:00+00:00"
+    },
+    {
+      "title": "IZEA (IZEA) Q2 2026 Earnings Call Transcript",
+      "url": "https://finance.yahoo.com/m/46db80cb-8dc8-3535-92ea-047f20d3517c/izea-%28izea%29-q2-2026-earnings.html",
+      "source": "Motley Fool",
+      "ts": "2026-08-18T23:46:12+00:00"
+    },
+    {
+      "title": "MSBI Q2 2026 Earnings: EPS Beats Estimate by 2.72% as Shares Slip 1.0% - Investor Earnings Call - https://www.dars.gov.et/",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjVHYmN1RFhXRjVzakgybFJLLWpYQ0Zwdkpua08tVDJnTHNLNjk4cnBBWHppMXVlUlotRWlENGU5N3lfM1FiZXp6M3lvY2VfVnk4amVkamIyazVOMTFzRzQ3WTNHYTBLcXVobjZXRXJYelMtYmFNajR4XzRsOTFSYVJOS2pyQXRPMmNsN2pQdHFLUG1WSlNQZDNvQ3FxbEVHMmlBN1Q1WGtLY28?oc=5",
+      "ts": "2026-10-14T07:00:00+00:00",
+      "source": "https://www.dars.gov.et/",
+      "provider": "google_news_rss"
+    }
+  ],
+  "filing_fallback": [],
+  "methodology": {
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 3
+  },
+  "updated_at_utc": "2026-12-27T15:15:31.600950+00:00",
+  "issuer_mismatch_calls": [
+    {
       "quarter": null,
       "date": "2026-08-18T23:46:12+00:00",
       "source": "Motley Fool",
@@ -294,45 +1099,5 @@
       "transcript_word_count": 2073,
       "transcript_text_redistributed": false
     }
-  ],
-  "call_links": [
-    {
-      "title": "MSBI Earnings Call: Q4 2022",
-      "url": "https://stockanalysis.com/stocks/msbi/transcripts/38453-q4-2022/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2023-01-27T00:00:00+00:00"
-    },
-    {
-      "title": "MSBI Earnings Call: Q3 2022",
-      "url": "https://stockanalysis.com/stocks/msbi/transcripts/38254-q3-2022/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2022-10-21T00:00:00+00:00"
-    },
-    {
-      "title": "MSBI Earnings Call: Q2 2022",
-      "url": "https://stockanalysis.com/stocks/msbi/transcripts/26671-q2-2022/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2022-07-29T00:00:00+00:00"
-    },
-    {
-      "title": "IZEA (IZEA) Q2 2026 Earnings Call Transcript",
-      "url": "https://finance.yahoo.com/m/46db80cb-8dc8-3535-92ea-047f20d3517c/izea-%28izea%29-q2-2026-earnings.html",
-      "source": "Motley Fool",
-      "ts": "2026-08-18T23:46:12+00:00"
-    },
-    {
-      "title": "MSBI Q2 2026 Earnings: EPS Beats Estimate by 2.72% as Shares Slip 1.0% - Investor Earnings Call - https://www.dars.gov.et/",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjVHYmN1RFhXRjVzakgybFJLLWpYQ0Zwdkpua08tVDJnTHNLNjk4cnBBWHppMXVlUlotRWlENGU5N3lfM1FiZXp6M3lvY2VfVnk4amVkamIyazVOMTFzRzQ3WTNHYTBLcXVobjZXRXJYelMtYmFNajR4XzRsOTFSYVJOS2pyQXRPMmNsN2pQdHFLUG1WSlNQZDNvQ3FxbEVHMmlBN1Q1WGtLY28?oc=5",
-      "ts": "2026-10-14T07:00:00+00:00",
-      "source": "https://www.dars.gov.et/",
-      "provider": "google_news_rss"
-    }
-  ],
-  "filing_fallback": [],
-  "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
-  },
-  "updated_at_utc": "2026-08-19T00:03:40.964321+00:00"
+  ]
 }

@@ -155,6 +155,578 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-08-06T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/cmrc/transcripts/662082-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 31,
+        "scored_turn_count": 31,
+        "overall_sentiment": 0.223304,
+        "prepared_sentiment": 0.371639,
+        "qa_sentiment": 0.194779,
+        "qa_tone_shift": -0.17686,
+        "uncertainty_turn_rate": 0.16129,
+        "forward_looking_turn_rate": 0.290323,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 11,
+            "sentiment": 0.389295
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 8,
+            "sentiment": 0.404429
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 6,
+            "sentiment": 0.381101
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 4,
+            "sentiment": 0.68246
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 4,
+            "sentiment": 0.459631
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": 0.889837
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": -0.022842
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.006982,
+          "word_count": 86,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Tyler Duncan",
+          "role": "SVP of Finance and Investor Relations, Commerce",
+          "section": "prepared",
+          "sentiment": -0.022842,
+          "word_count": 302,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 2,
+          "speaker": "Travis Hess",
+          "role": "CEO, Commerce",
+          "section": "prepared",
+          "sentiment": 0.912991,
+          "word_count": 1600,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 3,
+          "speaker": "Daniel Lentz",
+          "role": "CFO and COO, Commerce",
+          "section": "prepared",
+          "sentiment": 0.023143,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Q2 revenue was $84.5 million.",
+          "role": "Subscription solutions revenue was $63.1 million, and partner and services revenue was $21.4 million.",
+          "section": "prepared",
+          "sentiment": 0.937919,
+          "word_count": 1322,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.001875,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Scott Berg",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": -0.013068,
+          "word_count": 134,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Travis Hess",
+          "role": "CEO, Commerce",
+          "section": "qa",
+          "sentiment": 0.066063,
+          "word_count": 275,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Scott Berg",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": 0.920517,
+          "word_count": 87,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Travis Hess",
+          "role": "CEO, Commerce",
+          "section": "qa",
+          "sentiment": 0.381168,
+          "word_count": 198,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 10,
+          "speaker": "Daniel Lentz",
+          "role": "CFO and COO, Commerce",
+          "section": "qa",
+          "sentiment": 0.814057,
+          "word_count": 210,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Scott Berg",
+          "role": "Analyst, Needham",
+          "section": "qa",
+          "sentiment": 0.145487,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.008853,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Ken Wong",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.072791,
+          "word_count": 97,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Travis Hess",
+          "role": "CEO, Commerce",
+          "section": "qa",
+          "sentiment": -0.042603,
+          "word_count": 189,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Daniel Lentz",
+          "role": "CFO and COO, Commerce",
+          "section": "qa",
+          "sentiment": -0.085178,
+          "word_count": 145,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.022967,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "DJ Hynes",
+          "role": "Analyst, Canaccord",
+          "section": "qa",
+          "sentiment": 0.030609,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Travis Hess",
+          "role": "CEO, Commerce",
+          "section": "qa",
+          "sentiment": 0.093896,
+          "word_count": 331,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Daniel Lentz",
+          "role": "CFO and COO, Commerce",
+          "section": "qa",
+          "sentiment": 0.376963,
+          "word_count": 84,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Travis Hess",
+          "role": "CEO, Commerce",
+          "section": "qa",
+          "sentiment": 0.064874,
+          "word_count": 156,
+          "topic_hits": [
+            "Guidance",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 21,
+          "speaker": "DJ Hynes",
+          "role": "Analyst, Canaccord",
+          "section": "qa",
+          "sentiment": -0.864293,
+          "word_count": 38,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Daniel Lentz",
+          "role": "CFO and COO, Commerce",
+          "section": "qa",
+          "sentiment": 0.026164,
+          "word_count": 246,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "DJ Hynes",
+          "role": "Analyst, Canaccord",
+          "section": "qa",
+          "sentiment": 0.576645,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.046914,
+          "word_count": 107,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Travis Hess",
+          "role": "CEO, Commerce",
+          "section": "qa",
+          "sentiment": 0.093406,
+          "word_count": 337,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 26,
+          "speaker": "Daniel Lentz",
+          "role": "CFO and COO, Commerce",
+          "section": "qa",
+          "sentiment": 0.841755,
+          "word_count": 423,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Daniel Lentz",
+          "role": "CFO and COO, Commerce",
+          "section": "qa",
+          "sentiment": 0.593581,
+          "word_count": 151,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.00289,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Travis Hess",
+          "role": "CEO, Commerce",
+          "section": "qa",
+          "sentiment": 0.9137,
+          "word_count": 170,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.025789,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 6966,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "CMRC Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/cmrc/transcripts/662082-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "CMRC Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/cmrc/transcripts/555832-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
+    },
+    {
+      "title": "CMRC Earnings Call: Q4 2025",
+      "url": "https://stockanalysis.com/stocks/cmrc/transcripts/394258-q4-2025/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-02-12T00:00:00+00:00"
+    },
+    {
+      "title": "The 5 Most Interesting Analyst Questions From Commerce’s Q2 Earnings Call",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-interesting-analyst-questions-010900764.html",
+      "ts": "2026-08-15T01:09:00+00:00",
+      "source": "StockStory",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Commerce.com (CMRC) Q2 2026 Earnings Call Transcript - theglobeandmail.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSmI4ZjV6TDJQamlMd2lrS2U5TkQwa055LW5GT0NIWGxhZ3pLX1dtZXM5cDhZN3VFUTh3WWFuMnF1ZnlreFp0Z2wwd2hTRVJLQTU0dkl4Y09MX1BGM2R5dVladVZuQUFkN243dDg3NVpxdzlXQVdxS3lyTXpjeUt3WThGRDZMZjNiRjNVaTdZdHFrVFVCV3MzNzlYVEItWEFmWlJMSUkxRi1adVZpRjBMVDM0alkwNlBnckl2TFNGckZMYnFNakVmbnNEeDktZnlYb1E?oc=5",
+      "ts": "2026-08-13T16:44:00+00:00",
+      "source": "theglobeandmail.com",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Commerce.com, Inc. 2026 Q2 - Results - Earnings Call Presentation (NASDAQ:CMRC) 2026-08-10 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMUpwSGJEenZsbmdDcDItb1JTaC1Jdm12R0RqdllYMlFuN1NtVklLWWtJRUFza1FqUkhkZmlYU2ZKMDJTN2x1V200X3lGQ3Fnb2Zra2dNdjJMTlE2eWE2ZDFTR0Q3T3J1V0J5eEFnZHRrOHlVUkRmTUpud1NMM3VFWjItLVliYXR1R21XSGcyeU5kS3JMd2s4YVRGYjR1bHRoRXc?oc=5",
+      "ts": "2026-08-10T23:20:41+00:00",
+      "source": "Seeking Alpha",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "CMRC Q2 Earnings Call Flags Softer B2C Demand, Outlook Cut - theglobeandmail.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPXzh5NTM5bEhUWjVmU2IzUkhfOVN6dHI1UmJ5OXJwTEJaS3llcFJocm4xYWJSX1FhNWNfaGxhMEtXT0FnZFloWjctaGdRUmVYWXI4UV9DR3pLdmJUU0hhcVBHTUhRbndfd3dYeHNocmEzMWhmWWoyTWxwZW9QZ3JXVEtibm9TalBtalEyN2ZuSk5VUWlidkM4RU1FMDJIWnFxQ0xkN1BfbFM3UElTUUhHX2ozNE1Ec1BLZGJGWll2dWFqVFJXeEZUSFdkMjBwaFotQXYxVGl5amlIQQ?oc=5",
+      "ts": "2026-08-07T15:14:00+00:00",
+      "source": "theglobeandmail.com",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "CMRC Q2 Earnings Call Flags Softer B2C Demand, Outlook Cut",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cmrc-q2-earnings-call-flags-140000497.html",
+      "ts": "2026-08-07T14:00:00+00:00",
+      "source": "Zacks",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "CMRC Q2 Earnings Call Flags Softer B2C Demand, Outlook Cut - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGVVUF9PTjNfaXFoQUIwY3lhcGwwZlpwcTBXWEJoVHlZOFczOGNjMGpRMXNoMDBHUU1aSVdMU2syaExYRS0wODZ3QWRNNV9yQnQtd3FxM0ZjUXZuWTNuVlc2MjNpNmd0bGJDMi1IamlzYkxIUlJ4Yy1vVHZEc1dHZ0lESF9ielM0NDUwWlB1RzR1SzQ2WWRR?oc=5",
+      "ts": "2026-08-07T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Valens Semiconductor (VLN) Q2 2026 Earnings Call Transcript",
+      "url": "https://finance.yahoo.com/m/4c5ce522-2f21-32f5-bc1f-1f8d0fda2932/valens-semiconductor-%28vln%29-q2.html",
+      "source": "Motley Fool",
+      "ts": "2026-08-19T11:28:16+00:00"
+    },
+    {
+      "title": "Commerce.com, Inc. 2026 Q3 - Results - Earnings Call Presentation (CMRC) 2026-11-09 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMm1ZV19LaXV0dVhKS0MyYnRuSW9jWUJ1elZ4amlZakdFa3A0V3A1c3QxRkNnYWJEU3VzNnZwT25Fb3d3aXFqa043Y0szRlVVdFhOOVE4SXVGUHRGdURLcFl2ejdITGJmelY2SGxtbDU2TE5TSTRoUVZNUkNNU3o1TkZYOWRkc1RuQkxZZnpaSlpxTWh6SWdDRFgwUU9yQU5HeVE?oc=5",
+      "ts": "2026-11-09T08:00:00+00:00",
+      "source": "Seeking Alpha",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Commerce.com Inc (CMRC) Q3 2026 Earnings Call Highlights: Strong - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX0dxU1ZqbkVSbFhvalpCV0RucGZyUUtnbTZQNHpZSlBpOTBNMUs2MlBYaWc3amhMOVRmV20tdzVpZ1JMT0dISzgzakQ1Y2QzMklPcGpEVmMwQmF5WV9hUWFqallzSnUzX2FaaUhCbzlYWDNxUl9ibHV2Nm10UFNHdzA0OHJoQUdCM0cwLXRFWnROcDJJTldSbzY1OGNaNTJZTldSNW9kMUczTWRNUzlpU3Jkcng5bjc0eWU0N2tEbjJiQlZUdFdlaDdMNmFKVXpIOWpIRExYaTU3WDlGbVE1LWJ4ZnpIbExCN0E?oc=5",
+      "ts": "2026-11-06T13:02:18+00:00",
+      "source": "GuruFocus",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Commerce.com Inc (CMRC) Q3 2026 Earnings Call Highlights: Strong Pipeline and Raised Profit ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/commerce-com-inc-cmrc-q3-111117500.html",
+      "ts": "2026-11-06T11:11:17+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Commerce.com Inc (CMRC) Q3 2026 Earnings Call Highlights: Strong Pipeline and Raised Profit ... - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb1ZjbEdZNmFNVEJYajBvcHVSZ1RScm1ZbHBXVzJaZHM1TFRMWlFpR1ZlT1JyRW1MUnlrdmJpaUM2MG1BQTMySVk2UkYwdDMyT00tcVBkZlRqN05GSE12c3NZd2tqTHJYeVYzTUZ5THlmT0xOeHM5WHhPM2dHcmNjb29VWkx1N28ybG5ZT2o5QllmbkU?oc=5",
+      "ts": "2026-11-06T11:11:17+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Commerce.com, Inc. Q3 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-commercecom-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "ts": "2026-11-05T18:11:50+00:00",
+      "source": "Moby",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Bigcommerce Q3 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-bigcommerce-q3-earnings-call-highlights-2026-11-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "ts": "2026-11-05T17:14:51+00:00",
+      "source": "MarketBeat",
+      "provider": "yahoo_public"
+    }
+  ],
+  "filing_fallback": [],
+  "methodology": {
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 3
+  },
+  "updated_at_utc": "2026-12-27T15:16:32.063292+00:00",
+  "issuer_mismatch_calls": [
+    {
       "quarter": null,
       "date": "2026-08-19T11:28:16+00:00",
       "source": "Motley Fool",
@@ -481,122 +1053,5 @@
       "transcript_word_count": 3907,
       "transcript_text_redistributed": false
     }
-  ],
-  "call_links": [
-    {
-      "title": "CMRC Earnings Call: Q2 2026",
-      "url": "https://stockanalysis.com/stocks/cmrc/transcripts/662082-q2-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-08-06T00:00:00+00:00"
-    },
-    {
-      "title": "CMRC Earnings Call: Q1 2026",
-      "url": "https://stockanalysis.com/stocks/cmrc/transcripts/555832-q1-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-05-07T00:00:00+00:00"
-    },
-    {
-      "title": "CMRC Earnings Call: Q4 2025",
-      "url": "https://stockanalysis.com/stocks/cmrc/transcripts/394258-q4-2025/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-02-12T00:00:00+00:00"
-    },
-    {
-      "title": "The 5 Most Interesting Analyst Questions From Commerce’s Q2 Earnings Call",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-interesting-analyst-questions-010900764.html",
-      "ts": "2026-08-15T01:09:00+00:00",
-      "source": "StockStory",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Commerce.com (CMRC) Q2 2026 Earnings Call Transcript - theglobeandmail.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSmI4ZjV6TDJQamlMd2lrS2U5TkQwa055LW5GT0NIWGxhZ3pLX1dtZXM5cDhZN3VFUTh3WWFuMnF1ZnlreFp0Z2wwd2hTRVJLQTU0dkl4Y09MX1BGM2R5dVladVZuQUFkN243dDg3NVpxdzlXQVdxS3lyTXpjeUt3WThGRDZMZjNiRjNVaTdZdHFrVFVCV3MzNzlYVEItWEFmWlJMSUkxRi1adVZpRjBMVDM0alkwNlBnckl2TFNGckZMYnFNakVmbnNEeDktZnlYb1E?oc=5",
-      "ts": "2026-08-13T16:44:00+00:00",
-      "source": "theglobeandmail.com",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Commerce.com, Inc. 2026 Q2 - Results - Earnings Call Presentation (NASDAQ:CMRC) 2026-08-10 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMUpwSGJEenZsbmdDcDItb1JTaC1Jdm12R0RqdllYMlFuN1NtVklLWWtJRUFza1FqUkhkZmlYU2ZKMDJTN2x1V200X3lGQ3Fnb2Zra2dNdjJMTlE2eWE2ZDFTR0Q3T3J1V0J5eEFnZHRrOHlVUkRmTUpud1NMM3VFWjItLVliYXR1R21XSGcyeU5kS3JMd2s4YVRGYjR1bHRoRXc?oc=5",
-      "ts": "2026-08-10T23:20:41+00:00",
-      "source": "Seeking Alpha",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "CMRC Q2 Earnings Call Flags Softer B2C Demand, Outlook Cut - theglobeandmail.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPXzh5NTM5bEhUWjVmU2IzUkhfOVN6dHI1UmJ5OXJwTEJaS3llcFJocm4xYWJSX1FhNWNfaGxhMEtXT0FnZFloWjctaGdRUmVYWXI4UV9DR3pLdmJUU0hhcVBHTUhRbndfd3dYeHNocmEzMWhmWWoyTWxwZW9QZ3JXVEtibm9TalBtalEyN2ZuSk5VUWlidkM4RU1FMDJIWnFxQ0xkN1BfbFM3UElTUUhHX2ozNE1Ec1BLZGJGWll2dWFqVFJXeEZUSFdkMjBwaFotQXYxVGl5amlIQQ?oc=5",
-      "ts": "2026-08-07T15:14:00+00:00",
-      "source": "theglobeandmail.com",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "CMRC Q2 Earnings Call Flags Softer B2C Demand, Outlook Cut",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cmrc-q2-earnings-call-flags-140000497.html",
-      "ts": "2026-08-07T14:00:00+00:00",
-      "source": "Zacks",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "CMRC Q2 Earnings Call Flags Softer B2C Demand, Outlook Cut - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGVVUF9PTjNfaXFoQUIwY3lhcGwwZlpwcTBXWEJoVHlZOFczOGNjMGpRMXNoMDBHUU1aSVdMU2syaExYRS0wODZ3QWRNNV9yQnQtd3FxM0ZjUXZuWTNuVlc2MjNpNmd0bGJDMi1IamlzYkxIUlJ4Yy1vVHZEc1dHZ0lESF9ielM0NDUwWlB1RzR1SzQ2WWRR?oc=5",
-      "ts": "2026-08-07T07:00:00+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Valens Semiconductor (VLN) Q2 2026 Earnings Call Transcript",
-      "url": "https://finance.yahoo.com/m/4c5ce522-2f21-32f5-bc1f-1f8d0fda2932/valens-semiconductor-%28vln%29-q2.html",
-      "source": "Motley Fool",
-      "ts": "2026-08-19T11:28:16+00:00"
-    },
-    {
-      "title": "Commerce.com, Inc. 2026 Q3 - Results - Earnings Call Presentation (CMRC) 2026-11-09 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMm1ZV19LaXV0dVhKS0MyYnRuSW9jWUJ1elZ4amlZakdFa3A0V3A1c3QxRkNnYWJEU3VzNnZwT25Fb3d3aXFqa043Y0szRlVVdFhOOVE4SXVGUHRGdURLcFl2ejdITGJmelY2SGxtbDU2TE5TSTRoUVZNUkNNU3o1TkZYOWRkc1RuQkxZZnpaSlpxTWh6SWdDRFgwUU9yQU5HeVE?oc=5",
-      "ts": "2026-11-09T08:00:00+00:00",
-      "source": "Seeking Alpha",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Commerce.com Inc (CMRC) Q3 2026 Earnings Call Highlights: Strong - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX0dxU1ZqbkVSbFhvalpCV0RucGZyUUtnbTZQNHpZSlBpOTBNMUs2MlBYaWc3amhMOVRmV20tdzVpZ1JMT0dISzgzakQ1Y2QzMklPcGpEVmMwQmF5WV9hUWFqallzSnUzX2FaaUhCbzlYWDNxUl9ibHV2Nm10UFNHdzA0OHJoQUdCM0cwLXRFWnROcDJJTldSbzY1OGNaNTJZTldSNW9kMUczTWRNUzlpU3Jkcng5bjc0eWU0N2tEbjJiQlZUdFdlaDdMNmFKVXpIOWpIRExYaTU3WDlGbVE1LWJ4ZnpIbExCN0E?oc=5",
-      "ts": "2026-11-06T13:02:18+00:00",
-      "source": "GuruFocus",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Commerce.com Inc (CMRC) Q3 2026 Earnings Call Highlights: Strong Pipeline and Raised Profit ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/commerce-com-inc-cmrc-q3-111117500.html",
-      "ts": "2026-11-06T11:11:17+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Commerce.com Inc (CMRC) Q3 2026 Earnings Call Highlights: Strong Pipeline and Raised Profit ... - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb1ZjbEdZNmFNVEJYajBvcHVSZ1RScm1ZbHBXVzJaZHM1TFRMWlFpR1ZlT1JyRW1MUnlrdmJpaUM2MG1BQTMySVk2UkYwdDMyT00tcVBkZlRqN05GSE12c3NZd2tqTHJYeVYzTUZ5THlmT0xOeHM5WHhPM2dHcmNjb29VWkx1N28ybG5ZT2o5QllmbkU?oc=5",
-      "ts": "2026-11-06T11:11:17+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Commerce.com, Inc. Q3 2026 Earnings Call Summary",
-      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-commercecom-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-      "ts": "2026-11-05T18:11:50+00:00",
-      "source": "Moby",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Bigcommerce Q3 Earnings Call Highlights",
-      "url": "https://www.marketbeat.com/instant-alerts/transcript-bigcommerce-q3-earnings-call-highlights-2026-11-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-11-05T17:14:51+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
-    }
-  ],
-  "filing_fallback": [],
-  "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
-  },
-  "updated_at_utc": "2026-08-19T11:38:13.514681+00:00"
+  ]
 }

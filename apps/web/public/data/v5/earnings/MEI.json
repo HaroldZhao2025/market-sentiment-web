@@ -3,8 +3,26 @@
   "symbol": "MEI",
   "earnings_history": [
     {
+      "date": "2027-03-11T16:00:00-05:00",
+      "eps_estimate": -0.36,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-12-09T16:00:00-05:00",
+      "eps_estimate": -0.18,
+      "reported_eps": -0.33,
+      "surprise_pct": -86.79
+    },
+    {
       "date": "2026-09-08T16:00:00-04:00",
       "eps_estimate": -0.14,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-09-02T16:00:00-04:00",
+      "eps_estimate": -0.2,
       "reported_eps": null,
       "surprise_pct": null
     },
@@ -155,6 +173,665 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-12-11T07:43:30+00:00",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/methode-mei-q2-2027-earnings-call-transcript/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 42,
+        "scored_turn_count": 42,
+        "overall_sentiment": 0.107656,
+        "prepared_sentiment": 0.107656,
+        "qa_sentiment": null,
+        "qa_tone_shift": null,
+        "uncertainty_turn_rate": 0.095238,
+        "forward_looking_turn_rate": 0.119048,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 13,
+            "sentiment": 0.059232
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 9,
+            "sentiment": 0.121984
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 4,
+            "sentiment": 0.119338
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": 0.213451
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 2,
+            "sentiment": -0.182662
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.160574
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": 0.767484
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.07995,
+          "word_count": 35,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Joni Konstantelos",
+          "section": "prepared",
+          "sentiment": -0.005246,
+          "word_count": 222,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.767484,
+          "word_count": 1606,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Laura Michele Kowalchik",
+          "section": "prepared",
+          "sentiment": -0.340583,
+          "word_count": 1515,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.160946,
+          "word_count": 109,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.021603,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Ryan Sigdahl",
+          "section": "prepared",
+          "sentiment": 0.059014,
+          "word_count": 70,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": -0.024741,
+          "word_count": 129,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Ryan Sigdahl",
+          "section": "prepared",
+          "sentiment": 0.038284,
+          "word_count": 126,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.1288,
+          "word_count": 227,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Ryan Sigdahl",
+          "section": "prepared",
+          "sentiment": 0.520027,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.137998,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.011563,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "John Franzreb",
+          "section": "prepared",
+          "sentiment": 0.083065,
+          "word_count": 52,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": -0.04041,
+          "word_count": 201,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "John Franzreb",
+          "section": "prepared",
+          "sentiment": -0.540275,
+          "word_count": 51,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.426944,
+          "word_count": 235,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "John Franzreb",
+          "section": "prepared",
+          "sentiment": 0.049403,
+          "word_count": 43,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.152766,
+          "word_count": 150,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.014398,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Gary Prestopino",
+          "section": "prepared",
+          "sentiment": -0.297621,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": -0.099629,
+          "word_count": 120,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Gary Prestopino",
+          "section": "prepared",
+          "sentiment": -0.001034,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.027451,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Gary Prestopino",
+          "section": "prepared",
+          "sentiment": -0.054954,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.324707,
+          "word_count": 163,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Gary Prestopino",
+          "section": "prepared",
+          "sentiment": 0.014291,
+          "word_count": 31,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.187327,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.042702,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Ryan Sigdahl",
+          "section": "prepared",
+          "sentiment": -0.024023,
+          "word_count": 114,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.055697,
+          "word_count": 426,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 31,
+          "speaker": "Ryan Sigdahl",
+          "section": "prepared",
+          "sentiment": 0.754237,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.05946,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "John Franzreb",
+          "section": "prepared",
+          "sentiment": -0.01957,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Jonathan (Jon) DeGaynor",
+          "section": "prepared",
+          "sentiment": 0.907652,
+          "word_count": 76,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "John Franzreb",
+          "section": "prepared",
+          "sentiment": 0.019436,
+          "word_count": 21,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Laura Michele Kowalchik",
+          "section": "prepared",
+          "sentiment": 0.148181,
+          "word_count": 35,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "John Franzreb",
+          "section": "prepared",
+          "sentiment": -0.110384,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Laura Michele Kowalchik",
+          "section": "prepared",
+          "sentiment": -0.006097,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "John Franzreb",
+          "section": "prepared",
+          "sentiment": -0.037089,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Laura Michele Kowalchik",
+          "section": "prepared",
+          "sentiment": 0.836981,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.092828,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 6121,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "MEI Earnings Call: Q4 2026",
+      "url": "https://stockanalysis.com/stocks/mei/transcripts/581247-q4-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-06-25T00:00:00+00:00"
+    },
+    {
+      "title": "MEI Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/mei/transcripts/484318-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-03-06T00:00:00+00:00"
+    },
+    {
+      "title": "MEI Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/mei/transcripts/382866-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2025-12-04T00:00:00+00:00"
+    },
+    {
+      "title": "MEI Earnings Call Transcript",
+      "url": "https://www.marketbeat.com/earnings/reports/2026-6-24-methode-electronics-inc-stock/#transcript",
+      "source": "MarketBeat",
+      "ts": "2026-06-24T00:00:00+00:00"
+    },
+    {
+      "title": "Methode Electronics Inc (MEI) Q4 2026 Earnings Call Highlights: Strong EBITDA Growth Amidst ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/methode-electronics-inc-mei-q4-230023223.html",
+      "ts": "2026-06-25T23:00:23+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Methode Electronics, Inc. Q4 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-methode-electronics-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "ts": "2026-06-25T12:30:00+00:00",
+      "source": "Moby",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Methode Electronics, Inc. Q4 2026 Earnings Call Summary - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTNTc2gyZU5iN2lSQ2hsNFBfdGpEQjR3TElSWGllcC1PT25QS1lPS2VLellYeEFyNGFNNnRvWjJWXzNiaTBhTk42OGJjWVZjX2tXM2pJN1JYcGpoRGc1alJMMW5jT0ZDR1E5VGlZQ0xnWVpfY2dEVE4yZkg2eTBEaFNFVkprcUZOeUZtYXVCTXViZ1RzRmw4M2prUzg?oc=5",
+      "ts": "2026-06-25T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Methode Electronics Inc (MEI) Q4 2026 Earnings Call Highlights: Strong EBITDA Growth Amidst Sales Challenges - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRDZ5YUl1ZTVOdFNoVE56VE9WNXNXelBsVmgxR05jaTFWQUFxSjJDRy1FTzZRREowcjdNekdjdk1WbGhZY3haeHpwOVkxbk10Q25uN0RWd0o1aUFmNWtoMmxQaWE4M1lLaGtzSGNBc2lJNElfczBmLTBtWDY0Xzl2ZEJ1cUxadmYyNkZNbnlwYkkzNW5oRTYxNmJUU1MtWUg3R3VJQjFydzFVU0xBdmJJQXQ0Ykxpd09OaWkwWHpuRVk2emdRM0VIbGZUUmw3Y193aGI0NUYzc2RFQkZi?oc=5",
+      "ts": "2026-06-25T07:00:00+00:00",
+      "source": "GuruFocus",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Methode Electronics Announces Fourth Quarter and Full Year Fiscal 2026 Results Conference Call",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/methode-electronics-announces-fourth-quarter-203000474.html",
+      "ts": "2026-06-17T20:30:00+00:00",
+      "source": "GlobeNewswire",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Methode Electronics Announces Fourth Quarter and Full Year Fiscal 2026 Results Conference Call - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVmxUVzRCX3UxSjVrRC11aUFZQ0lUcVVOY1BxZFhBbG9GMmlUOFpIMXkySUxqQVJIcENjOVdCaVRsY3FkbC1BdXNRakVJbF9HcVo5OWFIR3FBeVE1M3JUZUs1S2FYaDNOYnlGZGhOTldWYXlDLWJMTDJtYWdJdGtockU2V3RhN3VZUC10VFJmSEd6UXpMZFZiWFhTNjlaZnJ3clA5cWZEa3hiWi1Pank2TW1KSnh6TmM5dVRHNlZaNXU5ZFAxRUJmMFNvQXRqQ0pFM0Vja1k2RDhKVVlkX0NaXzdLWU50eGY5Y0NaM25Wdld2aTBDMVZ0aHhB?oc=5",
+      "ts": "2026-06-17T07:00:00+00:00",
+      "source": "GlobeNewswire",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Methode Electronics, Inc. 2027 Q2 - Results - Earnings Call Presentation (NYSE:MEI) 2026-12-11 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVllPbHdvdXNLSWJKd19qVlRPREJmc0VGRHN6R3JyekpsU2ZfMk5SSnY4OHc3MXhpX1pPRkduUllPdW96cm1MWktBX1ZFOG9vZjA3Q2dVdm1hN1JoeXNxbXV4b2IzY2w0b09Tbm5uWjVQdXlDLXRNYXVPdUZmY01VUnp0LXJ2WFItZ25PRDdqOGtZTkU3M2lMZG1NRVczdUZ0SjZYbEpZOUlGd3M?oc=5",
+      "ts": "2026-12-11T19:01:17+00:00",
+      "source": "Seeking Alpha",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Methode (MEI) Q2 2027 Earnings Call Transcript - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMWN6NEFsQlo5QXdQYTR4S2xzQ0RFbGtNZXotb01IdV9WbGxFMWVFc1dFOU9BdE1CNzFWRTdnaktWclJpVV81VGd0SjdYMGNJSFphUHZoZ2dlSklNVUt0dEQwLXVJLWNZbjlES1ZOeVZIQ0RxZjJvZ0N6ZGxLZ0V6cnBFWFk3dmQtWUhxVXdVV3VfbVo1RWdqalFHS2NFdjVYLXc0N2ZB?oc=5",
+      "ts": "2026-12-11T08:00:00+00:00",
+      "source": "The Motley Fool",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Methode (MEI) Q2 2027 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/methode-mei-q2-2027-earnings-call-transcript/",
+      "ts": "2026-12-11T07:43:30+00:00",
+      "source": "Motley Fool",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "What Methode Electronics (MEI) Said on Its Q2 Earnings Call - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUxBbWgxcjRWLVlGT3dYQ2U3dWRmcnFHY21Xc21pdGxNSWdVZDNhTi1DYUlENUdIZnEwaUlKLVFER3g5QjFsY2FoNWtRSHIwekp5dkF5YXJSZjNDU2ZFTjhwNXZqYjlQaWJOcDJJZWc4aFZkRzZWSTJnV2VzUFBRVWo1b1JQWDZ0RWsxOXJHR0ZSMXFuMmhiYlRQdm5XajJwdE1sbmFjZWp5VDFTQWdzd0Zudk5HcnRuRlE?oc=5",
+      "ts": "2026-12-11T07:30:54+00:00",
+      "source": "NewsBreak: Local News & Alerts",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "What Methode Electronics (MEI) Said on Its Q2 Earnings Call",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-methode-electronics-mei-said-on-its-q2-earnings-call-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "ts": "2026-12-10T15:14:15+00:00",
+      "source": "MarketBeat",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "What Methode Electronics (MEI) Said on Its Q2 Earnings Call - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzVLNGhyWktzeXBwUFprVTc4U3RZSlJldm1nLVVZbVVKWkQzSFpVWURPZXN3aHlmbDJfNTFSNUxOWW5zZFVxSW5CLW9sSkJiUjVlc1pBTHVwTUFXTm5ydWJYM2d5SXI1TE53Wk96NU1HVFdpelBLNVVvTXFQaEJNc3I0N0U5LUZZcGtmRlV4MDM4aEwyS2tuT29SNEo?oc=5",
+      "ts": "2026-12-10T15:14:15+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "MEI Earnings Call: Q2 2027",
+      "url": "https://stockanalysis.com/stocks/mei/transcripts/743782-q2-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "title": "MEI Earnings Call: Q1 2027",
+      "url": "https://stockanalysis.com/stocks/mei/transcripts/700477-q1-2027/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-09-03T00:00:00+00:00"
+    }
+  ],
+  "filing_fallback": [],
+  "methodology": {
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 3
+  },
+  "updated_at_utc": "2026-12-27T15:14:41.213078+00:00",
+  "issuer_mismatch_calls": [
+    {
       "quarter": null,
       "date": "2026-08-18T23:46:12+00:00",
       "source": "Motley Fool",
@@ -294,122 +971,5 @@
       "transcript_word_count": 2073,
       "transcript_text_redistributed": false
     }
-  ],
-  "call_links": [
-    {
-      "title": "MEI Earnings Call: Q4 2026",
-      "url": "https://stockanalysis.com/stocks/mei/transcripts/581247-q4-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-06-25T00:00:00+00:00"
-    },
-    {
-      "title": "MEI Earnings Call: Q3 2026",
-      "url": "https://stockanalysis.com/stocks/mei/transcripts/484318-q3-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-03-06T00:00:00+00:00"
-    },
-    {
-      "title": "MEI Earnings Call: Q2 2026",
-      "url": "https://stockanalysis.com/stocks/mei/transcripts/382866-q2-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2025-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "MEI Earnings Call Transcript",
-      "url": "https://www.marketbeat.com/earnings/reports/2026-6-24-methode-electronics-inc-stock/#transcript",
-      "source": "MarketBeat",
-      "ts": "2026-06-24T00:00:00+00:00"
-    },
-    {
-      "title": "Methode Electronics Inc (MEI) Q4 2026 Earnings Call Highlights: Strong EBITDA Growth Amidst ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/methode-electronics-inc-mei-q4-230023223.html",
-      "ts": "2026-06-25T23:00:23+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Methode Electronics, Inc. Q4 2026 Earnings Call Summary",
-      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-methode-electronics-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-      "ts": "2026-06-25T12:30:00+00:00",
-      "source": "Moby",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Methode Electronics, Inc. Q4 2026 Earnings Call Summary - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTNTc2gyZU5iN2lSQ2hsNFBfdGpEQjR3TElSWGllcC1PT25QS1lPS2VLellYeEFyNGFNNnRvWjJWXzNiaTBhTk42OGJjWVZjX2tXM2pJN1JYcGpoRGc1alJMMW5jT0ZDR1E5VGlZQ0xnWVpfY2dEVE4yZkg2eTBEaFNFVkprcUZOeUZtYXVCTXViZ1RzRmw4M2prUzg?oc=5",
-      "ts": "2026-06-25T07:00:00+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Methode Electronics Inc (MEI) Q4 2026 Earnings Call Highlights: Strong EBITDA Growth Amidst Sales Challenges - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRDZ5YUl1ZTVOdFNoVE56VE9WNXNXelBsVmgxR05jaTFWQUFxSjJDRy1FTzZRREowcjdNekdjdk1WbGhZY3haeHpwOVkxbk10Q25uN0RWd0o1aUFmNWtoMmxQaWE4M1lLaGtzSGNBc2lJNElfczBmLTBtWDY0Xzl2ZEJ1cUxadmYyNkZNbnlwYkkzNW5oRTYxNmJUU1MtWUg3R3VJQjFydzFVU0xBdmJJQXQ0Ykxpd09OaWkwWHpuRVk2emdRM0VIbGZUUmw3Y193aGI0NUYzc2RFQkZi?oc=5",
-      "ts": "2026-06-25T07:00:00+00:00",
-      "source": "GuruFocus",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Methode Electronics Announces Fourth Quarter and Full Year Fiscal 2026 Results Conference Call",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/methode-electronics-announces-fourth-quarter-203000474.html",
-      "ts": "2026-06-17T20:30:00+00:00",
-      "source": "GlobeNewswire",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "Methode Electronics Announces Fourth Quarter and Full Year Fiscal 2026 Results Conference Call - GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVmxUVzRCX3UxSjVrRC11aUFZQ0lUcVVOY1BxZFhBbG9GMmlUOFpIMXkySUxqQVJIcENjOVdCaVRsY3FkbC1BdXNRakVJbF9HcVo5OWFIR3FBeVE1M3JUZUs1S2FYaDNOYnlGZGhOTldWYXlDLWJMTDJtYWdJdGtockU2V3RhN3VZUC10VFJmSEd6UXpMZFZiWFhTNjlaZnJ3clA5cWZEa3hiWi1Pank2TW1KSnh6TmM5dVRHNlZaNXU5ZFAxRUJmMFNvQXRqQ0pFM0Vja1k2RDhKVVlkX0NaXzdLWU50eGY5Y0NaM25Wdld2aTBDMVZ0aHhB?oc=5",
-      "ts": "2026-06-17T07:00:00+00:00",
-      "source": "GlobeNewswire",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Methode Electronics, Inc. 2027 Q2 - Results - Earnings Call Presentation (NYSE:MEI) 2026-12-11 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVllPbHdvdXNLSWJKd19qVlRPREJmc0VGRHN6R3JyekpsU2ZfMk5SSnY4OHc3MXhpX1pPRkduUllPdW96cm1MWktBX1ZFOG9vZjA3Q2dVdm1hN1JoeXNxbXV4b2IzY2w0b09Tbm5uWjVQdXlDLXRNYXVPdUZmY01VUnp0LXJ2WFItZ25PRDdqOGtZTkU3M2lMZG1NRVczdUZ0SjZYbEpZOUlGd3M?oc=5",
-      "ts": "2026-12-11T19:01:17+00:00",
-      "source": "Seeking Alpha",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Methode (MEI) Q2 2027 Earnings Call Transcript - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMWN6NEFsQlo5QXdQYTR4S2xzQ0RFbGtNZXotb01IdV9WbGxFMWVFc1dFOU9BdE1CNzFWRTdnaktWclJpVV81VGd0SjdYMGNJSFphUHZoZ2dlSklNVUt0dEQwLXVJLWNZbjlES1ZOeVZIQ0RxZjJvZ0N6ZGxLZ0V6cnBFWFk3dmQtWUhxVXdVV3VfbVo1RWdqalFHS2NFdjVYLXc0N2ZB?oc=5",
-      "ts": "2026-12-11T08:00:00+00:00",
-      "source": "The Motley Fool",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Methode (MEI) Q2 2027 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/methode-mei-q2-2027-earnings-call-transcript/",
-      "ts": "2026-12-11T07:43:30+00:00",
-      "source": "Motley Fool",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "What Methode Electronics (MEI) Said on Its Q2 Earnings Call - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUxBbWgxcjRWLVlGT3dYQ2U3dWRmcnFHY21Xc21pdGxNSWdVZDNhTi1DYUlENUdIZnEwaUlKLVFER3g5QjFsY2FoNWtRSHIwekp5dkF5YXJSZjNDU2ZFTjhwNXZqYjlQaWJOcDJJZWc4aFZkRzZWSTJnV2VzUFBRVWo1b1JQWDZ0RWsxOXJHR0ZSMXFuMmhiYlRQdm5XajJwdE1sbmFjZWp5VDFTQWdzd0Zudk5HcnRuRlE?oc=5",
-      "ts": "2026-12-11T07:30:54+00:00",
-      "source": "NewsBreak: Local News & Alerts",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "What Methode Electronics (MEI) Said on Its Q2 Earnings Call",
-      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-methode-electronics-mei-said-on-its-q2-earnings-call-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-12-10T15:14:15+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "What Methode Electronics (MEI) Said on Its Q2 Earnings Call - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzVLNGhyWktzeXBwUFprVTc4U3RZSlJldm1nLVVZbVVKWkQzSFpVWURPZXN3aHlmbDJfNTFSNUxOWW5zZFVxSW5CLW9sSkJiUjVlc1pBTHVwTUFXTm5ydWJYM2d5SXI1TE53Wk96NU1HVFdpelBLNVVvTXFQaEJNc3I0N0U5LUZZcGtmRlV4MDM4aEwyS2tuT29SNEo?oc=5",
-      "ts": "2026-12-10T15:14:15+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    }
-  ],
-  "filing_fallback": [],
-  "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
-  },
-  "updated_at_utc": "2026-08-19T00:02:59.249751+00:00"
+  ]
 }

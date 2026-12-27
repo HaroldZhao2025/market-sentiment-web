@@ -155,6 +155,539 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2021-05-14T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/sldb/transcripts/210755-q1-2021/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 39,
+        "scored_turn_count": 39,
+        "overall_sentiment": 0.14435,
+        "prepared_sentiment": 0.190942,
+        "qa_sentiment": 0.139025,
+        "qa_tone_shift": -0.051917,
+        "uncertainty_turn_rate": 0.102564,
+        "forward_looking_turn_rate": 0.282051,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": 0.199045
+          },
+          {
+            "topic": "Demand",
+            "mentions": 4,
+            "sentiment": 0.359492
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": 0.177181
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 1,
+            "sentiment": 0.209986
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.002474
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.002474,
+          "word_count": 269,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 1,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "prepared",
+          "sentiment": 0.270622,
+          "word_count": 435,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Cathryn Clary",
+          "role": "Acting Chief Medical Officer, Solid Biosciences",
+          "section": "prepared",
+          "sentiment": 0.280686,
+          "word_count": 315,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Carl Morris",
+          "role": "Chief Scientific Officer, Solid Biosciences",
+          "section": "prepared",
+          "sentiment": 0.209986,
+          "word_count": 1527,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 4,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.70443,
+          "word_count": 283,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.006416,
+          "word_count": 48,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Joseph Schwartz",
+          "role": "Analyst, SVB Leerink",
+          "section": "qa",
+          "sentiment": 0.226319,
+          "word_count": 106,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.248298,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Carl Morris",
+          "role": "Chief Scientific Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.093019,
+          "word_count": 123,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Cathryn Clary",
+          "role": "Acting Chief Medical Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.20365,
+          "word_count": 120,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Joseph Schwartz",
+          "role": "Analyst, SVB Leerink",
+          "section": "qa",
+          "sentiment": 0.028047,
+          "word_count": 67,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Cathryn Clary",
+          "role": "Acting Chief Medical Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.06344,
+          "word_count": 172,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.00408,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Gena Wang",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": 0.021405,
+          "word_count": 167,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.038948,
+          "word_count": 47,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Cathryn Clary",
+          "role": "Acting Chief Medical Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.015292,
+          "word_count": 135,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Carl Morris",
+          "role": "Chief Scientific Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.123762,
+          "word_count": 181,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.252928,
+          "word_count": 170,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.01888,
+          "word_count": 77,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.150416,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Cathryn Clary",
+          "role": "Acting Chief Medical Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.008564,
+          "word_count": 161,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.013426,
+          "word_count": 32,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Gbola Amusa",
+          "role": "Analyst, Chardan",
+          "section": "qa",
+          "sentiment": 0.029379,
+          "word_count": 104,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.06511,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Carl Morris",
+          "role": "Chief Scientific Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.715662,
+          "word_count": 209,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.155414,
+          "word_count": 138,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Gbola Amusa",
+          "role": "Analyst, Chardan",
+          "section": "qa",
+          "sentiment": 0.008853,
+          "word_count": 91,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 27,
+          "speaker": "Carl Morris",
+          "role": "Chief Scientific Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.144376,
+          "word_count": 160,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.001709,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Maneka Mirchandaney",
+          "role": "Analyst, Evercore",
+          "section": "qa",
+          "sentiment": 0.159878,
+          "word_count": 60,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.444895,
+          "word_count": 75,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Cathryn Clary",
+          "role": "Acting Chief Medical Officer, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.074185,
+          "word_count": 153,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.003053,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Anupam Rama",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.013615,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.002582,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Anupam Rama",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.456622,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.020199,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Ilan Ganot",
+          "role": "Co-Founder, President, and CEO, Solid Biosciences",
+          "section": "qa",
+          "sentiment": 0.478333,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.04107,
+          "word_count": 60,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5687,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "SLDB Earnings Call: Q1 2022",
+      "url": "https://stockanalysis.com/stocks/sldb/transcripts/210753-q1-2022/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2022-04-27T00:00:00+00:00"
+    },
+    {
+      "title": "SLDB Earnings Call: Q1 2021",
+      "url": "https://stockanalysis.com/stocks/sldb/transcripts/210755-q1-2021/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2021-05-14T00:00:00+00:00"
+    },
+    {
+      "title": "908 Devices (MASS) Q2 2026 Earnings Call Transcript",
+      "url": "https://finance.yahoo.com/m/d221c291-efe2-3863-8d65-ee28b5c8b40b/908-devices-%28mass%29-q2-2026.html",
+      "source": "Motley Fool",
+      "ts": "2026-08-18T15:44:41+00:00"
+    }
+  ],
+  "filing_fallback": [],
+  "methodology": {
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 3
+  },
+  "updated_at_utc": "2026-12-27T15:09:59.348170+00:00",
+  "issuer_mismatch_calls": [
+    {
       "quarter": null,
       "date": "2026-08-18T15:44:41+00:00",
       "source": "Motley Fool",
@@ -640,32 +1173,5 @@
       "transcript_word_count": 7007,
       "transcript_text_redistributed": false
     }
-  ],
-  "call_links": [
-    {
-      "title": "SLDB Earnings Call: Q1 2022",
-      "url": "https://stockanalysis.com/stocks/sldb/transcripts/210753-q1-2022/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2022-04-27T00:00:00+00:00"
-    },
-    {
-      "title": "SLDB Earnings Call: Q1 2021",
-      "url": "https://stockanalysis.com/stocks/sldb/transcripts/210755-q1-2021/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2021-05-14T00:00:00+00:00"
-    },
-    {
-      "title": "908 Devices (MASS) Q2 2026 Earnings Call Transcript",
-      "url": "https://finance.yahoo.com/m/d221c291-efe2-3863-8d65-ee28b5c8b40b/908-devices-%28mass%29-q2-2026.html",
-      "source": "Motley Fool",
-      "ts": "2026-08-18T15:44:41+00:00"
-    }
-  ],
-  "filing_fallback": [],
-  "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
-  },
-  "updated_at_utc": "2026-08-18T15:55:17.598414+00:00"
+  ]
 }

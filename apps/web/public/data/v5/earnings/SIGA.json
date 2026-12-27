@@ -149,6 +149,386 @@
   ],
   "calls": [
     {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-05-07T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/siga/transcripts/592576-q1-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 17,
+        "scored_turn_count": 17,
+        "overall_sentiment": 0.182879,
+        "prepared_sentiment": 0.031155,
+        "qa_sentiment": 0.229563,
+        "qa_tone_shift": 0.198408,
+        "uncertainty_turn_rate": 0.176471,
+        "forward_looking_turn_rate": 0.352941,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 5,
+            "sentiment": 0.166658
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 5,
+            "sentiment": 0.078039
+          },
+          {
+            "topic": "Demand",
+            "mentions": 4,
+            "sentiment": 0.254509
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": 0.075765
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.175148
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": -0.02573,
+          "word_count": 140,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 1,
+          "speaker": "Diem Nguyen",
+          "role": "CEO, SIGA",
+          "section": "prepared",
+          "sentiment": 0.743834,
+          "word_count": 824,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 2,
+          "speaker": "Dan Luckshire",
+          "role": "CFO, SIGA",
+          "section": "prepared",
+          "sentiment": -0.655611,
+          "word_count": 248,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 3,
+          "speaker": "Diem Nguyen",
+          "role": "CEO, SIGA",
+          "section": "prepared",
+          "sentiment": 0.062127,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.031878,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Jyoti Prakash",
+          "role": "Analyst, Edison Group",
+          "section": "qa",
+          "sentiment": 0.049135,
+          "word_count": 59,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Diem Nguyen",
+          "role": "CEO, SIGA",
+          "section": "qa",
+          "sentiment": 0.175148,
+          "word_count": 194,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Jyoti Prakash",
+          "role": "Analyst, Edison Group",
+          "section": "qa",
+          "sentiment": 0.59411,
+          "word_count": 65,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Dan Luckshire",
+          "role": "CFO, SIGA",
+          "section": "qa",
+          "sentiment": 0.139072,
+          "word_count": 170,
+          "topic_hits": [
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Jyoti Prakash",
+          "role": "Analyst, Edison Group",
+          "section": "qa",
+          "sentiment": 0.104471,
+          "word_count": 44,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Dan Luckshire",
+          "role": "CFO, SIGA",
+          "section": "qa",
+          "sentiment": 0.208151,
+          "word_count": 85,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Jyoti Prakash",
+          "role": "Analyst, Edison Group",
+          "section": "qa",
+          "sentiment": 0.206382,
+          "word_count": 97,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Diem Nguyen",
+          "role": "CEO, SIGA",
+          "section": "qa",
+          "sentiment": 0.721663,
+          "word_count": 188,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 13,
+          "speaker": "Jyoti Prakash",
+          "role": "Analyst, Edison Group",
+          "section": "qa",
+          "sentiment": 0.101161,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.009895,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Diem Nguyen",
+          "role": "CEO, SIGA",
+          "section": "qa",
+          "sentiment": 0.672899,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.029649,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 2286,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "SIGA Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/siga/transcripts/662794-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "SIGA Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/siga/transcripts/592576-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-05-07T00:00:00+00:00"
+    },
+    {
+      "title": "SIGA Earnings Call: Q4 2025",
+      "url": "https://stockanalysis.com/stocks/siga/transcripts/415522-q4-2025/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-03-10T00:00:00+00:00"
+    },
+    {
+      "title": "SIGA Earnings Call Transcript",
+      "url": "https://www.marketbeat.com/earnings/reports/2026-8-6-siga-technologies-inc-stock/#transcript",
+      "source": "MarketBeat",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "SIGA (SIGA) Q2 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/siga-siga-q2-2026-earnings-call-transcript/",
+      "source": "Motley Fool",
+      "ts": "2026-08-14T01:17:05+00:00"
+    },
+    {
+      "title": "SIGA (SIGA) Q1 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/siga-siga-q1-2026-earnings-call-transcript/",
+      "source": "Motley Fool",
+      "ts": "2026-05-07T21:35:20+00:00"
+    },
+    {
+      "title": "908 Devices (MASS) Q2 2026 Earnings Call Transcript",
+      "url": "https://finance.yahoo.com/m/d221c291-efe2-3863-8d65-ee28b5c8b40b/908-devices-%28mass%29-q2-2026.html",
+      "source": "Motley Fool",
+      "ts": "2026-08-18T15:44:41+00:00"
+    },
+    {
+      "title": "SIGA Technologies, Inc. Q2 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-siga-technologies-inc-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "ts": "2026-08-07T12:30:00+00:00",
+      "source": "Moby",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "SIGA Technologies, Inc. Q2 2026 Earnings Call Summary - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEswRFI0Wmp3dDctRkkwdmRfUVY3YnNidGpITm8tVUxZRUtiSGZSMTlUU3U5WkNwUTNHSndCZzhvc0xFOXo4M1pQYVFDMEc0ZXNra0FVN185QlJrek1XRVRXaTFCeFRFNE10aXVXRzN3d1VnVUVHYzd6aTZCUXpjaHpBQ0t0RWc5U0h2QnJRTGhrUXNh?oc=5",
+      "ts": "2026-08-07T12:30:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Siga Technologies Q2 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/siga-technologies-q2-earnings-call-highlights-2026-08-07/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "ts": "2026-08-07T12:03:56+00:00",
+      "source": "MarketBeat",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "SIGA Technologies Inc (SIGA) (Q3 2026) Earnings Call Highlights: - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOE45TnppbGhTZFFhMzgzYzhXd1dwbk9pRWc5eG1oenZpVWJRelhTSWlyVXYzTzRWbGhfUktYQ2VlSEp3cU9tV2c3MVlBQjhfeXZMRGprc0xUcU1ON2theHo2c1g5NHJiSmZsWEZhazcwM2plVVotZUd2UzRmUnJ4OWU1NGticVAxOWZyZjQ0dHM2dVhkRGRNX2p2dXJsSkFfQWl1bXl0Y3lhRnZ4dHZkeWM1V2Z5RFdROEY3YmlNLTYwdm5KWXJNdEhTdTc5ajhNMklrdFFWZDNhVWlrOXIwb0RsYXozUmJkSnJyOVhHN1luVGZlb1lXU2FB?oc=5",
+      "ts": "2026-11-10T07:50:53+00:00",
+      "source": "GuruFocus",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "SIGA Technologies Inc (SIGA) (Q3 2026) Earnings Call Highlights: New Canada Contract, $116 ...",
+      "url": "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q3-070856558.html",
+      "ts": "2026-11-10T07:08:56+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "SIGA Technologies Inc (SIGA) (Q3 2026) Earnings Call Highlights: New Canada Contract, $116 ... - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdndLSE9mOW1SM3B5eGYtYmQ0S2JXczF6Z2VsSDZMMGJ1bldWakNRaXppUE9vMjRfQnVibTVleTlUbG1ibXY5ZkdXYms5ci03X3lfSXM0aThHdGJnY1pseGVDSHFodGkwODlON3FfTl9NMG5nZTh5UnVGam1Xd1JMTjJQSFg?oc=5",
+      "ts": "2026-11-10T07:08:56+00:00",
+      "source": "Yahoo! Finance Canada",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "What Siga Technologies (SIGA) Said on Its Q3 Earnings Call - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT09KMTMwRmJKUi1neHdVVWhnZnZnUndBQXNRcV9UZ3pzQndPVVI5cWU4Y1hCd3d0Sk5MaVp4bUhHOHFNZFBvcktmeUV5YlM0RS1XU3BmUVFUU1Y0Rlp4RXRyc0UtTlBWRVJpQjZjY0EyTWNLQkp3c1N6ZjQ1UXVCTEsxQUhzenpUMERsTkt0SXh4bjhpeEE?oc=5",
+      "ts": "2026-11-10T03:38:09+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "What Siga Technologies (SIGA) Said on Its Q3 Earnings Call",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-siga-technologies-siga-said-on-its-q3-earnings-call-2026-11-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "ts": "2026-11-10T03:14:35+00:00",
+      "source": "MarketBeat",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "SIGA Technologies, Inc. Q3 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-siga-technologies-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "ts": "2026-11-10T02:26:03+00:00",
+      "source": "Moby",
+      "provider": "yahoo_public"
+    }
+  ],
+  "filing_fallback": [],
+  "methodology": {
+    "source_policy": "free_public_only",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 3
+  },
+  "updated_at_utc": "2026-12-27T15:09:41.643127+00:00",
+  "issuer_mismatch_calls": [
+    {
       "quarter": null,
       "date": "2026-08-18T15:44:41+00:00",
       "source": "Motley Fool",
@@ -634,119 +1014,5 @@
       "transcript_word_count": 7007,
       "transcript_text_redistributed": false
     }
-  ],
-  "call_links": [
-    {
-      "title": "SIGA Earnings Call: Q2 2026",
-      "url": "https://stockanalysis.com/stocks/siga/transcripts/662794-q2-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-08-06T00:00:00+00:00"
-    },
-    {
-      "title": "SIGA Earnings Call: Q1 2026",
-      "url": "https://stockanalysis.com/stocks/siga/transcripts/592576-q1-2026/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-05-07T00:00:00+00:00"
-    },
-    {
-      "title": "SIGA Earnings Call: Q4 2025",
-      "url": "https://stockanalysis.com/stocks/siga/transcripts/415522-q4-2025/",
-      "source": "Stock Analysis / Quartr",
-      "ts": "2026-03-10T00:00:00+00:00"
-    },
-    {
-      "title": "SIGA Earnings Call Transcript",
-      "url": "https://www.marketbeat.com/earnings/reports/2026-8-6-siga-technologies-inc-stock/#transcript",
-      "source": "MarketBeat",
-      "ts": "2026-08-06T00:00:00+00:00"
-    },
-    {
-      "title": "SIGA (SIGA) Q2 2026 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/siga-siga-q2-2026-earnings-call-transcript/",
-      "source": "Motley Fool",
-      "ts": "2026-08-14T01:17:05+00:00"
-    },
-    {
-      "title": "SIGA (SIGA) Q1 2026 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/siga-siga-q1-2026-earnings-call-transcript/",
-      "source": "Motley Fool",
-      "ts": "2026-05-07T21:35:20+00:00"
-    },
-    {
-      "title": "908 Devices (MASS) Q2 2026 Earnings Call Transcript",
-      "url": "https://finance.yahoo.com/m/d221c291-efe2-3863-8d65-ee28b5c8b40b/908-devices-%28mass%29-q2-2026.html",
-      "source": "Motley Fool",
-      "ts": "2026-08-18T15:44:41+00:00"
-    },
-    {
-      "title": "SIGA Technologies, Inc. Q2 2026 Earnings Call Summary",
-      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-siga-technologies-inc-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-      "ts": "2026-08-07T12:30:00+00:00",
-      "source": "Moby",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "SIGA Technologies, Inc. Q2 2026 Earnings Call Summary - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEswRFI0Wmp3dDctRkkwdmRfUVY3YnNidGpITm8tVUxZRUtiSGZSMTlUU3U5WkNwUTNHSndCZzhvc0xFOXo4M1pQYVFDMEc0ZXNra0FVN185QlJrek1XRVRXaTFCeFRFNE10aXVXRzN3d1VnVUVHYzd6aTZCUXpjaHpBQ0t0RWc5U0h2QnJRTGhrUXNh?oc=5",
-      "ts": "2026-08-07T12:30:00+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "Siga Technologies Q2 Earnings Call Highlights",
-      "url": "https://www.marketbeat.com/instant-alerts/siga-technologies-q2-earnings-call-highlights-2026-08-07/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-08-07T12:03:56+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "SIGA Technologies Inc (SIGA) (Q3 2026) Earnings Call Highlights: - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOE45TnppbGhTZFFhMzgzYzhXd1dwbk9pRWc5eG1oenZpVWJRelhTSWlyVXYzTzRWbGhfUktYQ2VlSEp3cU9tV2c3MVlBQjhfeXZMRGprc0xUcU1ON2theHo2c1g5NHJiSmZsWEZhazcwM2plVVotZUd2UzRmUnJ4OWU1NGticVAxOWZyZjQ0dHM2dVhkRGRNX2p2dXJsSkFfQWl1bXl0Y3lhRnZ4dHZkeWM1V2Z5RFdROEY3YmlNLTYwdm5KWXJNdEhTdTc5ajhNMklrdFFWZDNhVWlrOXIwb0RsYXozUmJkSnJyOVhHN1luVGZlb1lXU2FB?oc=5",
-      "ts": "2026-11-10T07:50:53+00:00",
-      "source": "GuruFocus",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "SIGA Technologies Inc (SIGA) (Q3 2026) Earnings Call Highlights: New Canada Contract, $116 ...",
-      "url": "https://finance.yahoo.com/healthcare/articles/siga-technologies-inc-siga-q3-070856558.html",
-      "ts": "2026-11-10T07:08:56+00:00",
-      "source": "GuruFocus.com",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "SIGA Technologies Inc (SIGA) (Q3 2026) Earnings Call Highlights: New Canada Contract, $116 ... - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdndLSE9mOW1SM3B5eGYtYmQ0S2JXczF6Z2VsSDZMMGJ1bldWakNRaXppUE9vMjRfQnVibTVleTlUbG1ibXY5ZkdXYms5ci03X3lfSXM0aThHdGJnY1pseGVDSHFodGkwODlON3FfTl9NMG5nZTh5UnVGam1Xd1JMTjJQSFg?oc=5",
-      "ts": "2026-11-10T07:08:56+00:00",
-      "source": "Yahoo! Finance Canada",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "What Siga Technologies (SIGA) Said on Its Q3 Earnings Call - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT09KMTMwRmJKUi1neHdVVWhnZnZnUndBQXNRcV9UZ3pzQndPVVI5cWU4Y1hCd3d0Sk5MaVp4bUhHOHFNZFBvcktmeUV5YlM0RS1XU3BmUVFUU1Y0Rlp4RXRyc0UtTlBWRVJpQjZjY0EyTWNLQkp3c1N6ZjQ1UXVCTEsxQUhzenpUMERsTkt0SXh4bjhpeEE?oc=5",
-      "ts": "2026-11-10T03:38:09+00:00",
-      "source": "Yahoo Finance",
-      "provider": "google_news_rss"
-    },
-    {
-      "title": "What Siga Technologies (SIGA) Said on Its Q3 Earnings Call",
-      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-siga-technologies-siga-said-on-its-q3-earnings-call-2026-11-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "ts": "2026-11-10T03:14:35+00:00",
-      "source": "MarketBeat",
-      "provider": "yahoo_public"
-    },
-    {
-      "title": "SIGA Technologies, Inc. Q3 2026 Earnings Call Summary",
-      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-siga-technologies-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-      "ts": "2026-11-10T02:26:03+00:00",
-      "source": "Moby",
-      "provider": "yahoo_public"
-    }
-  ],
-  "filing_fallback": [],
-  "methodology": {
-    "source_policy": "free_public_only",
-    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
-  },
-  "updated_at_utc": "2026-08-18T15:54:44.895831+00:00"
+  ]
 }
