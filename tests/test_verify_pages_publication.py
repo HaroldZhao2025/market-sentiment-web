@@ -3,9 +3,15 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+import subprocess
+import tempfile
+import os
+from unittest.mock import patch
+from urllib.error import HTTPError
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import verify_pages_publication as live
 from verify_pages_publication import verify, RAW_PREFIX, SAMPLES, KINDS, ROUTES, ARCHIVE
 
 SNAP = "a" * 40
@@ -52,6 +58,70 @@ class PublicationTests(unittest.TestCase):
         def get(url):
             return files[url.split("?")[0]]
         return files, get, name
+
+    def test_sparse_checkout_checks_exact_mirrors_without_raw(self):
+        files, _, _ = self.fixture()
+        with tempfile.TemporaryDirectory() as tmp:
+            def git(*args):
+                return subprocess.check_output(["git", "-C", tmp, *args]).decode().strip()
+
+            git("init", "-q")
+            for url, data in files.items():
+                if url.startswith(RAW):
+                    path = Path(tmp, "apps/web/public", url[len(RAW):])
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_bytes(data)
+            git("add", "-f", "apps")
+            git("-c", "user.name=test", "-c", "user.email=test@example.org", "commit", "-qm", "snapshot")
+            commit = git("rev-parse", "HEAD")
+            git("sparse-checkout", "set", "--cone", "scripts")
+            self.assertFalse(Path(tmp, "apps").exists())
+            key = SITE + "/agent-manifest.json"
+            files[key] = files[key].replace(SNAP.encode(), commit.encode())
+
+            def pages_only(url):
+                if url.startswith(RAW_PREFIX):
+                    raise HTTPError(url, 503, "Backend.max_conn reached", {}, None)
+                return files[url.split("?")[0]]
+
+            with patch.dict(os.environ, {"GIT_DIR": str(Path(tmp, ".git")), "GIT_WORK_TREE": tmp}):
+                self.assertEqual(verify(SITE, commit, pages_only)["company_files"], 9)
+                files[SITE + "/data/v5/news/AAPL.json.gz"] = gzip.compress(b'{"wrong":true}')
+                with self.assertRaisesRegex(ValueError, "differ from Git snapshot"):
+                    verify(SITE, commit, pages_only)
+
+    def test_remote_only_outage_stays_a_failure(self):
+        _, get, _ = self.fixture(["data/v5/news"])
+        def outage(url):
+            if url.startswith(RAW_PREFIX):
+                raise HTTPError(url, 503, "Backend.max_conn reached", {}, None)
+            return get(url)
+        with patch.object(live, "matches_checkout", return_value=True):
+            with self.assertRaises(HTTPError):
+                verify(SITE, SNAP, outage)
+
+    def test_retry_honors_server_and_reuses_immutable_data(self):
+        _, get, _ = self.fixture(["data/v5/news"])
+        calls = []
+        def busy_once(url):
+            calls.append(url)
+            if url.endswith("/news/MSFT.json") and calls.count(url) == 1:
+                raise HTTPError(url, 503, "Backend.max_conn reached", {"Retry-After": "35"}, None)
+            return get(url)
+        with patch.object(sys, "argv", ["verify", "--site", SITE, "--snapshot", SNAP]), \
+                patch.object(live, "get_bytes", busy_once), patch.object(live.time, "sleep") as sleep:
+            live.main()
+        self.assertGreaterEqual(sleep.call_args.args[0], 35)
+        self.assertEqual(calls.count(RAW + "data/v5/news/AAPL.json"), 1)
+        self.assertEqual(sum("agent-manifest.json?" in url for url in calls), 2)
+
+    def test_retry_budget_is_bounded(self):
+        error = HTTPError(SITE, 429, "Busy", {"Retry-After": "1800"}, None)
+        with patch.object(sys, "argv", ["verify", "--site", SITE, "--snapshot", SNAP]), \
+                patch.object(live, "get_bytes", side_effect=error), patch.object(live.time, "sleep") as sleep:
+            with self.assertRaises(HTTPError):
+                live.main()
+            sleep.assert_not_called()
 
     def test_local_gzip_matches_raw(self):
         _, get, _ = self.fixture()

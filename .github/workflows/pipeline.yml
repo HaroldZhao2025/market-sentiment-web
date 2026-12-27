@@ -764,6 +764,7 @@ jobs:
 
               manifest: list[dict[str, Any]] = []
               touched = unchanged = empty = 0
+              retained = 0
               for ticker in universe:
                   t_rec = records.setdefault(ticker, {})
                   news_root = Path(args.data_root) / ticker / "news"
@@ -782,7 +783,9 @@ jobs:
                           continue
                       if record_is_current(current) and int(current.get("n_total", 0) or 0) > len(dedup):
                           # A partial/missing source refresh cannot erase validated evidence.
-                          print(f"::warning::Retaining prior scored evidence for {ticker} {day}")
+                          retained += 1
+                          if retained <= 10:
+                              print(f"Retaining prior scored evidence for {ticker} {day}")
                           unchanged += 1
                           continue
                       if not dedup:
@@ -815,6 +818,8 @@ jobs:
               manifest_path = Path(args.manifest)
               manifest_path.parent.mkdir(parents=True, exist_ok=True)
               manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+              if retained:
+                  print(f"::warning::Preserved existing scores for {retained} ticker-days with incomplete raw data")
               print(f"SENTIMENT SCAN | range={start}..{end} universe={len(universe)} pending={len(manifest)} "
                     f"unchanged={unchanged} empty={empty} touched={touched}")
 
@@ -2568,5 +2573,6 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python3 scripts/verify_pages_publication.py --site "$PAGES_URL" --snapshot "$EXPECTED_SNAPSHOT" | tee /tmp/live-publication.log
-          cat /tmp/live-publication.log >> "$GITHUB_STEP_SUMMARY"
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SNAPSHOT"
+          trap 'cat /tmp/live-publication.log >> "$GITHUB_STEP_SUMMARY"' EXIT
+          python3 scripts/verify_pages_publication.py --site "$PAGES_URL" --snapshot "$EXPECTED_SNAPSHOT" 2>&1 | tee /tmp/live-publication.log

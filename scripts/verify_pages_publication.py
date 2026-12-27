@@ -5,8 +5,15 @@ import argparse
 import gzip
 import hashlib
 import json
+import random
 import re
+import subprocess
 import time
+import zlib
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from http.client import IncompleteRead
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 RAW_PREFIX = "https://raw.githubusercontent.com/HaroldZhao2025/market-sentiment-web/"
@@ -29,6 +36,24 @@ def get_bytes(url: str) -> bytes:
         return data
 
 
+def matches_checkout(snapshot: str) -> bool:
+    # The deployment job already has this exact commit in a sparse checkout.
+    try:
+        result = subprocess.run(["git", "rev-parse", "--verify", "HEAD"], capture_output=True)
+    except FileNotFoundError:
+        return False
+    return result.returncode == 0 and result.stdout.strip() == snapshot.encode("ascii")
+
+
+def check_blob(snapshot: str, path: str, data: bytes) -> None:
+    # Tree entries are available even when checkout omitted all the large blobs.
+    # Compare exact bytes without making Git download any missing blob.
+    entry = subprocess.check_output(["git", "ls-tree", "-z", snapshot, "--", "apps/web/public/" + path])
+    oid = subprocess.check_output(["git", "hash-object", "--stdin"], input=data).strip()
+    if not entry.startswith(b"100644 blob " + oid + b"\t"):
+        raise ValueError(f"Published bytes differ from Git snapshot: {path}")
+
+
 def verify(site: str, snapshot: str, get=get_bytes, attempt: int = 1) -> dict[str, int]:
     if not re.fullmatch(r"[0-9a-f]{40}", snapshot):
         raise ValueError("Expected an immutable 40-character Git snapshot")
@@ -37,6 +62,18 @@ def verify(site: str, snapshot: str, get=get_bytes, attempt: int = 1) -> dict[st
     raw = RAW_PREFIX + snapshot + "/apps/web/public/"
     def pages(path: str) -> str:
         return site.rstrip("/") + "/" + path.lstrip("/") + f"?snapshot={snapshot}&check={attempt}"
+
+    use_tree = matches_checkout(snapshot)
+
+    def source(path: str, mirrored: bytes | None, error: str) -> bytes:
+        if mirrored is None:
+            # Remote-only data must actually be available to public clients.
+            return get(raw + path)
+        if use_tree:
+            check_blob(snapshot, path, mirrored)
+        elif get(raw + path) != mirrored:
+            raise ValueError(error)
+        return mirrored
 
     manifest = json.loads(get(pages("agent-manifest.json")))
     if manifest.get("company_data_snapshot") != snapshot or manifest.get("schema_version", 0) < 5:
@@ -61,13 +98,12 @@ def verify(site: str, snapshot: str, get=get_bytes, attempt: int = 1) -> dict[st
         elif resource.get("storage") != "pages_gzip" or resource.get("path_template") != "/" + directory + "/{SYMBOL}.json.gz":
             raise ValueError(f"Inconsistent gzip storage contract for {kind}")
         for symbol in SAMPLES:
-            original = get(expected.replace("{SYMBOL}", symbol))
-            json.loads(original)
+            decoded = None
             if not offloaded:
                 packed = get(pages(resource["path_template"].replace("{SYMBOL}", symbol)))
                 decoded = gzip.decompress(packed) if packed.startswith(b"\x1f\x8b") else packed
-                if decoded != original:
-                    raise ValueError(f"Live gzip/source mismatch: {kind}/{symbol}")
+            original = source(f"{directory}/{symbol}.json", decoded, f"Live gzip/source mismatch: {kind}/{symbol}")
+            json.loads(original)
             metrics["company_files"] += 1
     event = resources["event_archive"]
     expected_url = raw + ARCHIVE + "/manifest.json"
@@ -79,10 +115,8 @@ def verify(site: str, snapshot: str, get=get_bytes, attempt: int = 1) -> dict[st
             raise ValueError("Inconsistent remote event archive contract")
     elif event.get("storage") != "pages_json" or event.get("path") != "/" + ARCHIVE + "/manifest.json":
         raise ValueError("Inconsistent local event archive contract")
-    original = get(expected_url)
-    archive = json.loads(original)
-    if not offloaded and get(pages(event["path"])) != original:
-        raise ValueError("Live event archive manifest changed")
+    mirrored = None if offloaded else get(pages(event["path"]))
+    archive = json.loads(source(ARCHIVE + "/manifest.json", mirrored, "Live event archive manifest changed"))
     shards = archive["article_shards"] + archive["instance_shards"]
     if not shards:
         raise ValueError("No event archive shards")
@@ -96,8 +130,26 @@ def verify(site: str, snapshot: str, get=get_bytes, attempt: int = 1) -> dict[st
     if len(blob) != shard["bytes"] or hashlib.sha256(blob).hexdigest() != shard["sha256"]:
         raise ValueError(f"Live event shard integrity mismatch: {name}")
     metrics["archive_shards"] += 1
+    print("Mirror reference: " + ("exact Git tree" if use_tree else "public snapshot"), flush=True)
     print("LIVE PUBLICATION OK | " + " ".join(f"{k}={v}" for k, v in metrics.items()), flush=True)
     return metrics
+
+
+def retry_delay(exc: Exception, attempt: int, base: int) -> float:
+    if not isinstance(exc, (HTTPError, OSError, IncompleteRead)):
+        return base
+    wait = min(90, base * 2 ** min(attempt - 1, 3))
+    if isinstance(exc, HTTPError):
+        hint = (exc.headers or {}).get("Retry-After", "").strip()
+        if hint.isdecimal():
+            wait = max(wait, int(hint))
+        elif hint:
+            try:
+                until = parsedate_to_datetime(hint)
+                wait = max(wait, (until - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                pass
+    return wait + random.uniform(0, min(5, wait / 4))
 
 
 def main() -> None:
@@ -109,15 +161,30 @@ def main() -> None:
     args = parser.parse_args()
     if args.attempts < 1 or args.delay < 0:
         parser.error("attempts must be positive and delay nonnegative")
+    # Cache only small, valid immutable JSON within this snapshot check.
+    cache: dict[str, bytes] = {}
+
+    def fetch(url: str) -> bytes:
+        if url in cache:
+            return cache[url]
+        data = get_bytes(url)
+        if url.startswith(RAW_PREFIX) and len(data) <= 2_000_000:
+            json.loads(data)
+            cache[url] = data
+        return data
+
+    deadline = time.monotonic() + 900
     for attempt in range(1, args.attempts + 1):
         try:
-            verify(args.site, args.snapshot, attempt=attempt)
+            verify(args.site, args.snapshot, get=fetch, attempt=attempt)
             return
-        except (OSError, ValueError, KeyError, TypeError, EOFError) as exc:
-            print(f"Live verification attempt {attempt}/{args.attempts}: {exc}", flush=True)
-            if attempt == args.attempts:
+        except (OSError, ValueError, KeyError, TypeError, EOFError, IncompleteRead, zlib.error) as exc:
+            url = exc.geturl().split("?")[0] if isinstance(exc, HTTPError) else ""
+            print(f"Live verification attempt {attempt}/{args.attempts}: {exc} {url}", flush=True)
+            delay = retry_delay(exc, attempt, args.delay)
+            if attempt == args.attempts or time.monotonic() + delay >= deadline:
                 raise
-            time.sleep(args.delay)
+            time.sleep(delay)
 
 
 if __name__ == "__main__":
