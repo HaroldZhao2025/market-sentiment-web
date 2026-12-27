@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SHOE",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-04-01T08:00:00-04:00",
+      "eps_estimate": 0.33,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-24T06:00:00-05:00",
+      "eps_estimate": 0.23,
+      "reported_eps": 0.05,
+      "surprise_pct": -78.26
+    },
+    {
+      "date": "2026-09-10T08:00:00-04:00",
+      "eps_estimate": 0.61,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-05-21T06:00:00-04:00",
+      "eps_estimate": 0.23,
+      "reported_eps": 0.23,
+      "surprise_pct": 1.47
+    },
+    {
+      "date": "2026-03-26T06:00:00-04:00",
+      "eps_estimate": 0.33,
+      "reported_eps": 0.33,
+      "surprise_pct": null
+    },
+    {
+      "date": "2025-11-20T06:00:00-05:00",
+      "eps_estimate": 0.53,
+      "reported_eps": 0.53,
+      "surprise_pct": null
+    },
+    {
+      "date": "2025-09-04T06:00:00-04:00",
+      "eps_estimate": 0.61,
+      "reported_eps": 0.7,
+      "surprise_pct": 15.38
+    },
+    {
+      "date": "2025-05-30T06:00:00-04:00",
+      "eps_estimate": 0.3,
+      "reported_eps": 0.34,
+      "surprise_pct": 14.61
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1394,11 +1443,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-24T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526473085/shoe-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-09-10T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387134/shoe-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-08T00:00:00+00:00",
+      "title": "10-Q - SHOE STATION GROUP INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526491007/0001193125-26-491007-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-24T00:00:00+00:00",
+      "title": "8-K - SHOE STATION GROUP INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526473085/0001193125-26-473085-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-09-10T00:00:00+00:00",
+      "title": "10-Q - SHOE STATION GROUP INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-09-10T00:00:00+00:00",
+      "title": "8-K - SHOE STATION GROUP INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387134/0001193125-26-387134-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:09:50.068730+00:00"
 }

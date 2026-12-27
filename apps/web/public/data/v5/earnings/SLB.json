@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SLB",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-22T08:00:00-05:00",
+      "eps_estimate": 0.74,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-23T06:00:00-04:00",
+      "eps_estimate": 0.61,
+      "reported_eps": 0.64,
+      "surprise_pct": 4.11
+    },
+    {
+      "date": "2026-07-24T06:00:00-04:00",
+      "eps_estimate": 0.52,
+      "reported_eps": 0.55,
+      "surprise_pct": 6.3
+    },
+    {
+      "date": "2026-04-24T06:00:00-04:00",
+      "eps_estimate": 0.51,
+      "reported_eps": 0.52,
+      "surprise_pct": 1.13
+    },
+    {
+      "date": "2026-01-23T06:00:00-05:00",
+      "eps_estimate": 0.74,
+      "reported_eps": 0.78,
+      "surprise_pct": 4.96
+    },
+    {
+      "date": "2025-10-17T06:00:00-04:00",
+      "eps_estimate": 0.66,
+      "reported_eps": 0.69,
+      "surprise_pct": 3.95
+    },
+    {
+      "date": "2025-07-18T06:00:00-04:00",
+      "eps_estimate": 0.73,
+      "reported_eps": 0.74,
+      "surprise_pct": 1.68
+    },
+    {
+      "date": "2025-04-25T06:00:00-04:00",
+      "eps_estimate": 0.73,
+      "reported_eps": 0.72,
+      "surprise_pct": -1.34
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1478,13 +1527,77 @@
       "ts": "2026-12-22T18:00:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/293449855",
+      "source": "SEC filing link",
+      "ts": "2026-10-23T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/157027565",
+      "source": "SEC filing link",
+      "ts": "2026-07-24T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-23T00:00:00+00:00",
+      "title": "EX-99",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526429435/d151271dex99.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99"
+    },
+    {
+      "ts": "2026-07-24T00:00:00+00:00",
+      "title": "EX-99",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526315068/d122193dex99.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - SLB LIMITED/NV",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526435577/0001193125-26-435577-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-23T00:00:00+00:00",
+      "title": "8-K - SLB LIMITED/NV",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526429435/0001193125-26-429435-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - SLB LIMITED/NV",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526322595/0001193125-26-322595-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-24T00:00:00+00:00",
+      "title": "8-K - SLB LIMITED/NV",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526315068/0001193125-26-315068-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T19:57:44.609672+00:00"
 }

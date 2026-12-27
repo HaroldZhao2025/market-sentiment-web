@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SKYD",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-24T16:00:00-05:00",
+      "eps_estimate": -0.12,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-09T16:00:00-05:00",
+      "eps_estimate": 0.2,
+      "reported_eps": 0.45,
+      "surprise_pct": 129.42
+    },
+    {
+      "date": "2026-08-04T16:00:00-04:00",
+      "eps_estimate": 0.16,
+      "reported_eps": 0.18,
+      "surprise_pct": 9.72
+    },
+    {
+      "date": "2026-05-04T16:00:00-04:00",
+      "eps_estimate": 0.15,
+      "reported_eps": 0.23,
+      "surprise_pct": 51.38
+    },
+    {
+      "date": "2026-02-25T16:00:00-05:00",
+      "eps_estimate": -0.01,
+      "reported_eps": -0.12,
+      "surprise_pct": -732.18
+    },
+    {
+      "date": "2025-11-10T16:00:00-05:00",
+      "eps_estimate": 0.41,
+      "reported_eps": -0.12,
+      "surprise_pct": -129.59
+    },
+    {
+      "date": "2025-07-31T16:00:00-04:00",
+      "eps_estimate": 0.36,
+      "reported_eps": 0.46,
+      "surprise_pct": 27.42
+    },
+    {
+      "date": "2025-05-08T16:00:00-04:00",
+      "eps_estimate": 0.19,
+      "reported_eps": 0.29,
+      "surprise_pct": 52.63
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -550,11 +599,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "EX-99",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000062/ex99_q326.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "EX-99",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000052/ex99_q226.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99"
+    },
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "10-Q - Skydance Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000067/0002041610-26-000067-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "8-K - Skydance Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000062/0002041610-26-000062-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "10-Q - Skydance Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000054/0002041610-26-000054-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "8-K - Skydance Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000052/0002041610-26-000052-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-12-13T15:40:44.284358+00:00"
 }

@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SHW",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-26T08:00:00-05:00",
+      "eps_estimate": 2.34,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-27T07:00:00-04:00",
+      "eps_estimate": 3.69,
+      "reported_eps": 3.63,
+      "surprise_pct": -1.57
+    },
+    {
+      "date": "2026-07-28T07:00:00-04:00",
+      "eps_estimate": 3.52,
+      "reported_eps": 3.7,
+      "surprise_pct": 5.13
+    },
+    {
+      "date": "2026-04-28T07:00:00-04:00",
+      "eps_estimate": 2.27,
+      "reported_eps": 2.35,
+      "surprise_pct": 3.56
+    },
+    {
+      "date": "2026-01-29T07:00:00-05:00",
+      "eps_estimate": 2.16,
+      "reported_eps": 2.23,
+      "surprise_pct": 3.12
+    },
+    {
+      "date": "2025-10-28T07:00:00-04:00",
+      "eps_estimate": 3.44,
+      "reported_eps": 3.59,
+      "surprise_pct": 4.38
+    },
+    {
+      "date": "2025-07-22T07:00:00-04:00",
+      "eps_estimate": 3.81,
+      "reported_eps": 3.38,
+      "surprise_pct": -11.19
+    },
+    {
+      "date": "2025-04-29T07:00:00-04:00",
+      "eps_estimate": 2.16,
+      "reported_eps": 2.25,
+      "surprise_pct": 4.13
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1497,13 +1546,71 @@
       "ts": "2024-07-24T07:00:00+00:00",
       "source": "Investing.com UK",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investors.sherwin-williams.com/financials/quarterly-results/",
+      "source": "SEC filing link",
+      "ts": "2026-10-27T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000054/shwearningsrelease3q2026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000046/shwearningsrelease2q2026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "10-Q - SHERWIN WILLIAMS CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000056/0000089800-26-000056-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "8-K - SHERWIN WILLIAMS CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000054/0000089800-26-000054-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "10-Q - SHERWIN WILLIAMS CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000049/0000089800-26-000049-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "8-K - SHERWIN WILLIAMS CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000046/0000089800-26-000046-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T19:56:10.640984+00:00"
 }

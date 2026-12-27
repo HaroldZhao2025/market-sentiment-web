@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SKYW",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-28T16:00:00-05:00",
+      "eps_estimate": 2.45,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-29T16:00:00-04:00",
+      "eps_estimate": 3.07,
+      "reported_eps": 3.08,
+      "surprise_pct": 0.41
+    },
+    {
+      "date": "2026-07-23T16:00:00-04:00",
+      "eps_estimate": 2.55,
+      "reported_eps": 2.54,
+      "surprise_pct": -0.26
+    },
+    {
+      "date": "2026-04-23T16:00:00-04:00",
+      "eps_estimate": 2.17,
+      "reported_eps": 2.5,
+      "surprise_pct": 15.4
+    },
+    {
+      "date": "2026-01-29T16:00:00-05:00",
+      "eps_estimate": 2.24,
+      "reported_eps": 2.21,
+      "surprise_pct": -1.13
+    },
+    {
+      "date": "2025-10-30T16:00:00-04:00",
+      "eps_estimate": 2.56,
+      "reported_eps": 2.81,
+      "surprise_pct": 9.87
+    },
+    {
+      "date": "2025-07-24T16:00:00-04:00",
+      "eps_estimate": 2.4,
+      "reported_eps": 2.91,
+      "surprise_pct": 21.5
+    },
+    {
+      "date": "2025-04-24T16:00:00-04:00",
+      "eps_estimate": 2.05,
+      "reported_eps": 2.42,
+      "surprise_pct": 18.19
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -951,13 +1000,77 @@
       "ts": "2026-10-30T02:14:09+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/862394355",
+      "source": "SEC filing link",
+      "ts": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/759519720",
+      "source": "SEC filing link",
+      "ts": "2026-07-23T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/793733/000110465926120182/skyw-ex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/793733/000110465926086251/skyw-20260723xex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-30T00:00:00+00:00",
+      "title": "10-Q - SKYWEST INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/793733/000110465926120651/0001104659-26-120651-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "8-K - SKYWEST INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/793733/000110465926120182/0001104659-26-120182-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-24T00:00:00+00:00",
+      "title": "10-Q - SKYWEST INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/793733/000110465926086641/0001104659-26-086641-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "8-K - SKYWEST INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/793733/000110465926086251/0001104659-26-086251-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T19:57:22.710792+00:00"
 }

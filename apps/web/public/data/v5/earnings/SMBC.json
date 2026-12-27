@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SMBC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-20T16:00:00-05:00",
+      "eps_estimate": 1.71,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-21T16:00:00-04:00",
+      "eps_estimate": 1.66,
+      "reported_eps": 1.73,
+      "surprise_pct": 4.22
+    },
+    {
+      "date": "2026-07-22T17:00:00-04:00",
+      "eps_estimate": 1.52,
+      "reported_eps": 1.83,
+      "surprise_pct": 20.13
+    },
+    {
+      "date": "2026-04-22T18:00:00-04:00",
+      "eps_estimate": 1.52,
+      "reported_eps": 1.6,
+      "surprise_pct": 5.26
+    },
+    {
+      "date": "2026-01-21T17:00:00-05:00",
+      "eps_estimate": 1.54,
+      "reported_eps": 1.62,
+      "surprise_pct": 4.97
+    },
+    {
+      "date": "2025-10-23T06:00:00-04:00",
+      "eps_estimate": 1.31,
+      "reported_eps": 1.38,
+      "surprise_pct": 5.61
+    },
+    {
+      "date": "2025-07-23T16:00:00-04:00",
+      "eps_estimate": 1.25,
+      "reported_eps": 1.39,
+      "surprise_pct": 10.76
+    },
+    {
+      "date": "2025-04-22T06:00:00-04:00",
+      "eps_estimate": 1.29,
+      "reported_eps": 1.39,
+      "surprise_pct": 8.03
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -829,11 +878,63 @@
       "provider": "yahoo_public"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-21T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926117871/smbc-ex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "webcast_or_replay",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-22T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926085879/smbc-20260721xex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "webcast_or_replay",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - SOUTHERN MISSOURI BANCORP, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926123927/0001104659-26-123927-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-21T00:00:00+00:00",
+      "title": "8-K - SOUTHERN MISSOURI BANCORP, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926117871/0001104659-26-117871-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-09-11T00:00:00+00:00",
+      "title": "10-K - SOUTHERN MISSOURI BANCORP, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926107119/0001104659-26-107119-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-07-22T00:00:00+00:00",
+      "title": "8-K - SOUTHERN MISSOURI BANCORP, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926085879/0001104659-26-085879-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:11:15.543839+00:00"
 }

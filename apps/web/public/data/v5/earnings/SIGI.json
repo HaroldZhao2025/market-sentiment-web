@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SIGI",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-28T16:00:00-05:00",
+      "eps_estimate": 2.73,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-21T20:00:00-04:00",
+      "eps_estimate": 1.93,
+      "reported_eps": 2.37,
+      "surprise_pct": 22.88
+    },
+    {
+      "date": "2026-07-23T16:00:00-04:00",
+      "eps_estimate": 1.67,
+      "reported_eps": 1.95,
+      "surprise_pct": 16.94
+    },
+    {
+      "date": "2026-04-22T16:00:00-04:00",
+      "eps_estimate": 1.82,
+      "reported_eps": 1.69,
+      "surprise_pct": -7.08
+    },
+    {
+      "date": "2026-01-29T16:00:00-05:00",
+      "eps_estimate": 2.18,
+      "reported_eps": 2.57,
+      "surprise_pct": 17.74
+    },
+    {
+      "date": "2025-10-22T16:00:00-04:00",
+      "eps_estimate": 1.99,
+      "reported_eps": 1.75,
+      "surprise_pct": -11.87
+    },
+    {
+      "date": "2025-07-23T16:00:00-04:00",
+      "eps_estimate": 1.52,
+      "reported_eps": 1.31,
+      "surprise_pct": -13.57
+    },
+    {
+      "date": "2025-04-23T16:00:00-04:00",
+      "eps_estimate": 1.91,
+      "reported_eps": 1.76,
+      "surprise_pct": -7.85
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1197,11 +1246,95 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-22T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000024/pressreleaseexh991q32026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-22T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000024/pressreleasesupplementexh9.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-22T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000024/thirdquarter2026investor.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000018/q22026pressreleaseexh991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000018/q22026pressreleasesuppleme.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000018/sigisecondquarter2026inv.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-10-23T00:00:00+00:00",
+      "title": "10-Q - SELECTIVE INSURANCE GROUP INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000027/0000230557-26-000027-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-22T00:00:00+00:00",
+      "title": "8-K - SELECTIVE INSURANCE GROUP INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000024/0000230557-26-000024-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-24T00:00:00+00:00",
+      "title": "10-Q - SELECTIVE INSURANCE GROUP INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000020/0000230557-26-000020-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "8-K - SELECTIVE INSURANCE GROUP INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055726000018/0000230557-26-000018-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T19:56:50.865953+00:00"
 }

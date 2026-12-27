@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SHLS",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-23T08:00:00-05:00",
+      "eps_estimate": 0.14,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T07:00:00-05:00",
+      "eps_estimate": 0.12,
+      "reported_eps": 0.14,
+      "surprise_pct": 14.94
+    },
+    {
+      "date": "2026-08-04T07:00:00-04:00",
+      "eps_estimate": 0.1,
+      "reported_eps": 0.12,
+      "surprise_pct": 21.02
+    },
+    {
+      "date": "2026-05-05T07:00:00-04:00",
+      "eps_estimate": 0.06,
+      "reported_eps": 0.07,
+      "surprise_pct": 10.22
+    },
+    {
+      "date": "2026-02-24T07:00:00-05:00",
+      "eps_estimate": 0.14,
+      "reported_eps": 0.1,
+      "surprise_pct": -28.41
+    },
+    {
+      "date": "2025-11-04T07:00:00-05:00",
+      "eps_estimate": 0.13,
+      "reported_eps": 0.12,
+      "surprise_pct": -4.15
+    },
+    {
+      "date": "2025-08-05T07:00:00-04:00",
+      "eps_estimate": 0.08,
+      "reported_eps": 0.1,
+      "surprise_pct": 19.3
+    },
+    {
+      "date": "2025-05-06T07:00:00-04:00",
+      "eps_estimate": 0.04,
+      "reported_eps": 0.03,
+      "surprise_pct": -22.64
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1074,13 +1123,71 @@
       "ts": "2026-11-04T20:14:41+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investors.shoals.com",
+      "source": "SEC filing link",
+      "ts": "2026-11-04T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000121/exhibit991earningsrelease2.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000105/exhibit991earningsrelease2.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "10-Q - Shoals Technologies Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000123/0001831651-26-000123-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - Shoals Technologies Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000121/0001831651-26-000121-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "10-Q - Shoals Technologies Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000108/0001831651-26-000108-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "8-K - Shoals Technologies Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000105/0001831651-26-000105-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-12-27T20:16:46.065440+00:00",
   "issuer_mismatch_links": [

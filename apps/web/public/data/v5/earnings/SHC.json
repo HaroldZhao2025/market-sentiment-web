@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SHC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-23T08:00:00-05:00",
+      "eps_estimate": 0.26,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-03T07:00:00-05:00",
+      "eps_estimate": 0.27,
+      "reported_eps": 0.29,
+      "surprise_pct": 7.95
+    },
+    {
+      "date": "2026-08-06T07:00:00-04:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.26,
+      "surprise_pct": 8.7
+    },
+    {
+      "date": "2026-05-05T07:00:00-04:00",
+      "eps_estimate": 0.17,
+      "reported_eps": 0.18,
+      "surprise_pct": 3.36
+    },
+    {
+      "date": "2026-02-24T07:00:00-05:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.26,
+      "surprise_pct": 7.05
+    },
+    {
+      "date": "2025-11-04T07:00:00-05:00",
+      "eps_estimate": 0.22,
+      "reported_eps": 0.26,
+      "surprise_pct": 19.13
+    },
+    {
+      "date": "2025-08-08T07:00:00-04:00",
+      "eps_estimate": 0.17,
+      "reported_eps": 0.2,
+      "surprise_pct": 15.87
+    },
+    {
+      "date": "2025-05-01T07:00:00-04:00",
+      "eps_estimate": 0.12,
+      "reported_eps": 0.14,
+      "surprise_pct": 14.9
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1388,11 +1437,63 @@
       "provider": "yahoo_public"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247926000055/november32026-ex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247926000044/august62026-ex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "10-Q - Sotera Health Co",
+      "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247926000058/0001822479-26-000058-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "8-K - Sotera Health Co",
+      "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247926000055/0001822479-26-000055-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - Sotera Health Co",
+      "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247926000047/0001822479-26-000047-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - Sotera Health Co",
+      "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247926000044/0001822479-26-000044-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T19:51:32.348708+00:00"
 }

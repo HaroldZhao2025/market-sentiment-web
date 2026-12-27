@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SHO",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-25T08:00:00-05:00",
+      "eps_estimate": 0.02,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-06T07:00:00-05:00",
+      "eps_estimate": -0.01,
+      "reported_eps": 0.21,
+      "surprise_pct": 1500.0
+    },
+    {
+      "date": "2026-08-06T07:00:00-04:00",
+      "eps_estimate": 0.82,
+      "reported_eps": 0.14,
+      "surprise_pct": -82.93
+    },
+    {
+      "date": "2026-05-05T07:00:00-04:00",
+      "eps_estimate": 0.02,
+      "reported_eps": 0.08,
+      "surprise_pct": 300.0
+    },
+    {
+      "date": "2026-02-27T07:00:00-05:00",
+      "eps_estimate": -0.04,
+      "reported_eps": 0.02,
+      "surprise_pct": 139.0
+    },
+    {
+      "date": "2025-11-07T07:00:00-05:00",
+      "eps_estimate": -0.01,
+      "reported_eps": -0.02,
+      "surprise_pct": -19.33
+    },
+    {
+      "date": "2025-08-06T07:00:00-04:00",
+      "eps_estimate": 0.08,
+      "reported_eps": 0.05,
+      "surprise_pct": -37.5
+    },
+    {
+      "date": "2025-05-06T07:00:00-04:00",
+      "eps_estimate": 0.01,
+      "reported_eps": 0.03,
+      "surprise_pct": 215.0
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1047,11 +1096,79 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295810/000129581026000005/sho-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295810/000129581026000005/sho-ex99_2.htm",
+      "source": "SEC EDGAR",
+      "document_type": "presentation",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295810/000110465926091645/sho-20260806xex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295810/000110465926091645/sho-20260806xex99d2.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - Sunstone Hotel Investors, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295810/000129581026000007/0001295810-26-000007-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "8-K - Sunstone Hotel Investors, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295810/000129581026000005/0001295810-26-000005-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - Sunstone Hotel Investors, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295810/000110465926091907/0001104659-26-091907-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - Sunstone Hotel Investors, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295810/000110465926091645/0001104659-26-091645-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T19:51:49.243250+00:00"
 }

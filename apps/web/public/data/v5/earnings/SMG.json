@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SMG",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-27T08:00:00-05:00",
+      "eps_estimate": -0.98,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T06:00:00-05:00",
+      "eps_estimate": -2.21,
+      "reported_eps": -2.16,
+      "surprise_pct": 2.42
+    },
+    {
+      "date": "2026-07-29T07:00:00-04:00",
+      "eps_estimate": 2.52,
+      "reported_eps": 2.82,
+      "surprise_pct": 11.68
+    },
+    {
+      "date": "2026-04-29T08:00:00-04:00",
+      "eps_estimate": 4.01,
+      "reported_eps": 4.53,
+      "surprise_pct": 12.94
+    },
+    {
+      "date": "2026-01-28T07:00:00-05:00",
+      "eps_estimate": -1.0,
+      "reported_eps": -0.77,
+      "surprise_pct": 23.29
+    },
+    {
+      "date": "2025-11-05T07:00:00-05:00",
+      "eps_estimate": -1.98,
+      "reported_eps": -1.96,
+      "surprise_pct": 0.8
+    },
+    {
+      "date": "2025-07-30T07:00:00-04:00",
+      "eps_estimate": 2.26,
+      "reported_eps": 2.59,
+      "surprise_pct": 14.53
+    },
+    {
+      "date": "2025-04-30T07:00:00-04:00",
+      "eps_estimate": 3.93,
+      "reported_eps": 3.98,
+      "surprise_pct": 1.29
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -864,11 +913,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/825542/000082554226000061/exhibit991q4f26newsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/825542/000082554226000036/exhibit991q3f26newsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-24T00:00:00+00:00",
+      "title": "10-K - SCOTTS MIRACLE-GRO CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/825542/000082554226000066/0000825542-26-000066-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - SCOTTS MIRACLE-GRO CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/825542/000082554226000061/0000825542-26-000061-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "10-Q - SCOTTS MIRACLE-GRO CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/825542/000082554226000041/0000825542-26-000041-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - SCOTTS MIRACLE-GRO CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/825542/000082554226000036/0000825542-26-000036-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T19:58:51.357637+00:00"
 }

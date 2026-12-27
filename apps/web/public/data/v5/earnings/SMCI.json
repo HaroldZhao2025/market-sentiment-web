@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SMCI",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-02T16:00:00-05:00",
+      "eps_estimate": 1.78,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-03T16:00:00-05:00",
+      "eps_estimate": 1.23,
+      "reported_eps": 1.81,
+      "surprise_pct": 46.61
+    },
+    {
+      "date": "2026-08-11T16:00:00-04:00",
+      "eps_estimate": 0.96,
+      "reported_eps": 1.7,
+      "surprise_pct": 77.55
+    },
+    {
+      "date": "2026-05-05T16:00:00-04:00",
+      "eps_estimate": 0.62,
+      "reported_eps": 0.84,
+      "surprise_pct": 34.51
+    },
+    {
+      "date": "2026-02-03T16:00:00-05:00",
+      "eps_estimate": 0.49,
+      "reported_eps": 0.69,
+      "surprise_pct": 41.43
+    },
+    {
+      "date": "2025-11-04T16:00:00-05:00",
+      "eps_estimate": 0.39,
+      "reported_eps": 0.35,
+      "surprise_pct": -10.08
+    },
+    {
+      "date": "2025-08-05T16:00:00-04:00",
+      "eps_estimate": 0.44,
+      "reported_eps": 0.41,
+      "surprise_pct": -6.58
+    },
+    {
+      "date": "2025-05-06T16:00:00-04:00",
+      "eps_estimate": 0.3,
+      "reported_eps": 0.31,
+      "surprise_pct": 3.78
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1280,13 +1329,95 @@
       "ts": "2026-08-12T01:04:12+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.supermicro.com",
+      "source": "SEC filing link",
+      "ts": "2026-11-03T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-20T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smcifirstquarterfy2027busi.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-11T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/exhibit991_20260630.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - Super Micro Computer, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/0001375365-26-000027-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "8-K - Super Micro Computer, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/0001375365-26-000026-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-10-20T00:00:00+00:00",
+      "title": "8-K - Super Micro Computer, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/0001375365-26-000025-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-31T00:00:00+00:00",
+      "title": "10-K - Super Micro Computer, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/0001375365-26-000022-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-08-11T00:00:00+00:00",
+      "title": "8-K - Super Micro Computer, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/0001375365-26-000021-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-21T00:00:00+00:00",
+      "title": "8-K - Super Micro Computer, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000019/0001375365-26-000019-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T19:58:39.708265+00:00"
 }

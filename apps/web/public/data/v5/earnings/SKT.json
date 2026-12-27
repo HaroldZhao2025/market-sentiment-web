@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SKT",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-23T16:00:00-05:00",
+      "eps_estimate": 0.3,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T16:00:00-05:00",
+      "eps_estimate": 0.28,
+      "reported_eps": 0.29,
+      "surprise_pct": 5.11
+    },
+    {
+      "date": "2026-08-04T16:00:00-04:00",
+      "eps_estimate": 0.26,
+      "reported_eps": 0.29,
+      "surprise_pct": 13.12
+    },
+    {
+      "date": "2026-04-30T16:00:00-04:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.24,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-02-24T16:00:00-05:00",
+      "eps_estimate": 0.27,
+      "reported_eps": 0.29,
+      "surprise_pct": 8.7
+    },
+    {
+      "date": "2025-11-04T16:00:00-05:00",
+      "eps_estimate": 0.26,
+      "reported_eps": 0.28,
+      "surprise_pct": 9.43
+    },
+    {
+      "date": "2025-08-04T16:00:00-04:00",
+      "eps_estimate": 0.22,
+      "reported_eps": 0.26,
+      "surprise_pct": 16.28
+    },
+    {
+      "date": "2025-04-30T16:00:00-04:00",
+      "eps_estimate": 0.22,
+      "reported_eps": 0.2,
+      "surprise_pct": -5.8
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -854,11 +903,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/899715/000162828026070124/skt8kex991september302026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/899715/000162828026052544/skt8kex991june302026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - TANGER INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/899715/000162828026071352/0001628280-26-071352-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - TANGER INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/899715/000162828026070124/0001628280-26-070124-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - TANGER INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/899715/000162828026053864/0001628280-26-053864-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "8-K - TANGER INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/899715/000162828026052544/0001628280-26-052544-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 2
+    "fulfillment_stage": 2,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T22:36:59.519043+00:00"
 }

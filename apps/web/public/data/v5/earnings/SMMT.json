@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SMMT",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-22T16:00:00-05:00",
+      "eps_estimate": -0.22,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T16:00:00-05:00",
+      "eps_estimate": -0.21,
+      "reported_eps": -0.19,
+      "surprise_pct": 7.24
+    },
+    {
+      "date": "2026-07-23T16:00:00-04:00",
+      "eps_estimate": -0.21,
+      "reported_eps": -0.21,
+      "surprise_pct": 2.05
+    },
+    {
+      "date": "2026-04-30T17:00:00-04:00",
+      "eps_estimate": -0.21,
+      "reported_eps": -0.18,
+      "surprise_pct": 14.25
+    },
+    {
+      "date": "2026-02-23T16:00:00-05:00",
+      "eps_estimate": -0.01,
+      "reported_eps": -0.21,
+      "surprise_pct": -1386.3
+    },
+    {
+      "date": "2025-10-20T06:00:00-04:00",
+      "eps_estimate": -0.04,
+      "reported_eps": -0.23,
+      "surprise_pct": -429.27
+    },
+    {
+      "date": "2025-08-11T17:00:00-04:00",
+      "eps_estimate": -0.07,
+      "reported_eps": -0.57,
+      "surprise_pct": -721.43
+    },
+    {
+      "date": "2025-05-01T16:00:00-04:00",
+      "eps_estimate": -0.07,
+      "reported_eps": -0.07,
+      "surprise_pct": 0.65
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1243,11 +1292,71 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000067/a2026_prx0723xq22026earn.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000067/a20260723q2earningsdeck_.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "10-Q - Summit Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000090/0001599298-26-000090-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - Summit Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/0001599298-26-000088-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "10-Q - Summit Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000068/0001599298-26-000068-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "8-K - Summit Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000067/0001599298-26-000067-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:11:37.549372+00:00"
 }
