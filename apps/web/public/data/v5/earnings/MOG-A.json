@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "MOG-A",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-29T08:00:00-05:00",
+      "eps_estimate": 2.89,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-20T07:00:00-05:00",
+      "eps_estimate": 2.68,
+      "reported_eps": 3.37,
+      "surprise_pct": 25.67
+    },
+    {
+      "date": "2026-07-31T07:00:00-04:00",
+      "eps_estimate": 2.66,
+      "reported_eps": 3.72,
+      "surprise_pct": 39.89
+    },
+    {
+      "date": "2026-04-24T07:00:00-04:00",
+      "eps_estimate": 2.36,
+      "reported_eps": 2.64,
+      "surprise_pct": 11.71
+    },
+    {
+      "date": "2026-01-30T07:00:00-05:00",
+      "eps_estimate": 2.21,
+      "reported_eps": 2.63,
+      "surprise_pct": 18.87
+    },
+    {
+      "date": "2025-11-21T07:00:00-05:00",
+      "eps_estimate": 2.22,
+      "reported_eps": 2.56,
+      "surprise_pct": 15.45
+    },
+    {
+      "date": "2025-07-25T07:00:00-04:00",
+      "eps_estimate": 2.15,
+      "reported_eps": 2.37,
+      "surprise_pct": 9.98
+    },
+    {
+      "date": "2025-04-25T07:00:00-04:00",
+      "eps_estimate": 1.78,
+      "reported_eps": 1.92,
+      "surprise_pct": 8.17
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1338,13 +1387,37 @@
       "ts": "2026-12-03T07:40:53+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "MOOG INC. R (MO7A.HA) Q2 FY2026 earnings call transcript - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSVphOHVHYUlmMUtnOUZCZTRtaUNDTkt2V1lVQnh3R2kxNU81dzFpdXE3MkE4c3FiM0VMU1pzRDRaTFN0U1RzY0FLM2RkZVVRazgxVXkxU0NsTC1Zb3dJVGdTcVdPSU1SdHB4LTVVTXo3Wm5CY0xhVi12Wk9CWl9ubHJBbWF1UHZmdllmTG1mVzM3SGJZ?oc=5",
+      "ts": "2026-12-11T20:36:43+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Moog Inc. 2026 Q4 - Results - Earnings Call Presentation (NYSE:MOG.A) 2026-11-20 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUNUdXFNR3lBMjlPTmpGNUtrR0FHVEhNSGdpLXd1UXBEUlVmZzVGZElNMGRlT3BrY0tLZjdpemtIVFVRS1hzbkVEa0VOSG9jS3pSX2JuNGM2UTh6N0p5aXZuQXpZeGtWNnRDQS12a0EzRlpuRzBIell5WllYcUZkZlRzODNfUlUtZGEwUXVBNjRGX28zTWxz?oc=5",
+      "ts": "2026-11-21T01:31:26+00:00",
+      "source": "Seeking Alpha",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Moog Inc (MOG.A) (Q4 2026) Earnings Call Highlights: Record Fisc - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLV8tbUMtT0drc1UwMzk2NXVxREFqeG54STlub3poR19YTTFwSGJUTC1JeGlzTm5CZ1NtejJhb2l1SHpKdlZPMkRtM0l6dmprNTBtOGpDTFJwNWJTTnhwalE4MU5xOE5fZlBPNkRPVm5rODh0Q0hFR0VOTlQ4dEdGMU5uYXNEUGpVbl94eUE1WTE4bkFWU0FrQnFyTzdKSWt5SzRoQVl3Z3V0a2pDWldrTERoMW54ekFuaVpMVWZZN240U29UejNNOWNrcjd2Q2xKd1FaWTh3d0ZqQXd1NlNaRw?oc=5",
+      "ts": "2026-11-20T23:53:36+00:00",
+      "source": "GuruFocus",
+      "provider": "google_news_rss"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T18:12:25.922336+00:00"
 }

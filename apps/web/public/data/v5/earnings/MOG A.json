@@ -428,10 +428,10 @@
       "provider": "google_news_rss"
     },
     {
-      "title": "Moog Q3 Earnings Call Highlights - finance.yahoo.com",
+      "title": "Moog Q3 Earnings Call Highlights - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVU9VMUpqN1RGN3NoWDhIMy1Cb3VjUFpmZXRERzZIRm5LakZoaFRSTjI5VXhsSVVKZ0lOWGNwY1BnZ1ZZSE55X05faG54YXZmQlk0ZXo3YWZVSVVBZ1VLUHlYNEhDaVBSUTNrUHNhSHRfdHhXZTNITW9XeEZianl3WTZCMlVTOW13dHhNU3JtZmVEeGh0Z1dXVWJUYWVCdw?oc=5",
       "ts": "2026-07-31T07:00:00+00:00",
-      "source": "finance.yahoo.com",
+      "source": "Yahoo Finance",
       "provider": "google_news_rss"
     },
     {
@@ -492,9 +492,12 @@
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 3
+    "fulfillment_stage": 3,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-12-27T03:08:25.976732+00:00"
 }

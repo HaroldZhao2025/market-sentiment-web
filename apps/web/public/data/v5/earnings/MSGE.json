@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "MSGE",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-03T08:00:00-05:00",
+      "eps_estimate": 2.51,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T07:00:00-05:00",
+      "eps_estimate": 0.08,
+      "reported_eps": 0.41,
+      "surprise_pct": 406.88
+    },
+    {
+      "date": "2026-08-12T07:00:00-04:00",
+      "eps_estimate": -0.47,
+      "reported_eps": -0.14,
+      "surprise_pct": 69.85
+    },
+    {
+      "date": "2026-05-07T06:00:00-04:00",
+      "eps_estimate": 0.18,
+      "reported_eps": 0.23,
+      "surprise_pct": 26.78
+    },
+    {
+      "date": "2026-02-03T07:00:00-05:00",
+      "eps_estimate": 2.51,
+      "reported_eps": 1.97,
+      "surprise_pct": -21.42
+    },
+    {
+      "date": "2025-11-06T07:00:00-05:00",
+      "eps_estimate": -0.59,
+      "reported_eps": -0.29,
+      "surprise_pct": 51.34
+    },
+    {
+      "date": "2025-08-13T07:00:00-04:00",
+      "eps_estimate": -0.54,
+      "reported_eps": -0.44,
+      "surprise_pct": 17.63
+    },
+    {
+      "date": "2025-05-06T08:00:00-04:00",
+      "eps_estimate": 0.2,
+      "reported_eps": 0.27,
+      "surprise_pct": 35.73
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -699,13 +748,58 @@
       "ts": "2026-08-06T20:30:00+00:00",
       "source": "Business Wire",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Madison Square Garden Entertainment Q1 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-madison-square-garden-entertainment-q1-earnings-call-highlights-2026-11-07/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "ts": "2026-11-07T23:14:11+00:00",
+      "source": "MarketBeat",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "MSG Knickerbockers (MSGK) Q1 2027 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/msg-knickerbockers-msgk-q1-2027-earnings-call-transcript/",
+      "ts": "2026-11-06T13:13:18+00:00",
+      "source": "Motley Fool",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Madison Square Garden Entertainment Corp (MSGE) (Q1 2027) Earnings Call Highlights: Record ...",
+      "url": "https://finance.yahoo.com/media-advertising/articles/madison-square-garden-entertainment-corp-050907891.html",
+      "ts": "2026-11-05T05:09:07+00:00",
+      "source": "GuruFocus.com",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "Madison Square Garden Entertainment Corp (MSGE) (Q1 2027) Earnings Call Highlights: Record ... - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWc0S085ODQ4bzY5S0VtdWRYNlNnNzAyRXZVMUpNTzlqUDlhV2FNQmo5R1E4TUk4RzdqSVBzSXVvT0dxQnFUSHQ5S1JCb2JwYWlXVHdkUnE0bld2ZnpSUUhRNFl5UDVMQ2FmUmFMTXFEakZ1bHJBSzg1dGM5UzVydTA2X2tzSGV3ZUxLcjVaNHBZMFlpbm9UcmNDdTZ0Nm8wVUQ3Y3NJajctdmRx?oc=5",
+      "ts": "2026-11-05T05:09:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Madison Square Garden Entertainment Corp. Q1 2027 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-madison-square-garden-entertainment-corp-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "ts": "2026-11-04T22:58:51+00:00",
+      "source": "Moby",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "MSG Entertainment (MSGE) Q1 2027 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/msg-entertainment-msge-q1-2027-earnings-call-transcript/",
+      "ts": "2026-11-04T19:45:28+00:00",
+      "source": "Motley Fool",
+      "provider": "yahoo_public"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:05:47.049304+00:00"
 }

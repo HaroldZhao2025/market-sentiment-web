@@ -1,7 +1,26 @@
 {
   "schema_version": 8,
   "symbol": "MWH",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-18T08:00:00-04:00",
+      "eps_estimate": 0.55,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-12T07:00:00-05:00",
+      "eps_estimate": 0.56,
+      "reported_eps": 0.56,
+      "surprise_pct": -1.33
+    },
+    {
+      "date": "2026-08-13T07:00:00-04:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.33,
+      "surprise_pct": 35.84
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1106,13 +1125,51 @@
       "ts": "2026-11-12T23:05:48+00:00",
       "source": "GuruFocus.com",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "SOLV Energy Inc (MWH) (Q3 2026) Earnings Call Highlights: Record Revenue, $9. ... - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUE82TGl0MGdGM0I1ckFHUEtZcmJLNTNXUjJYSWxKT0xOQ2RoRU9JclBLMEVmR0dKOUNhWTVqZ3NhNkVQZ19QSlN1alVfTHdwMHA1U0pYamJHMlBaZmVxeHNrdVlYN2t5R1hvWnlRQi1qVmJtMmx5VWMwcGNiV1VaaW5GTlhpbzNsTVpEZ1Uxa1Y?oc=5",
+      "ts": "2026-11-12T23:05:48+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "SOLV Energy (MWH) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/solv-energy-mwh-q3-2026-earnings-call-transcript/",
+      "ts": "2026-11-12T19:29:13+00:00",
+      "source": "Motley Fool",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "SOLV Energy Q3 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-solv-energy-q3-earnings-call-highlights-2026-11-12/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "ts": "2026-11-12T19:14:51+00:00",
+      "source": "MarketBeat",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "SOLV Energy Q3 2026 Earnings Call Transcript - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdEJWaHVCRjZTSnBfOWdOclAyRzN2TVYxMHBOdjFac0xXYjRGVXI3T0NyM2FjaWZvV3hlV1UzN214NW5rOVNieWMzYjVkbm5NQ01BaHZhekt6cWF3WjE2VnlJRFowVDhJanlVNEUyN3ZidUZsNDR1N080ckctNjJ0Zm04U1d0T1FfM2c1ZUV3V1FoU2s?oc=5",
+      "ts": "2026-11-12T14:49:34+00:00",
+      "source": "Benzinga",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "SOLV Energy (MWH) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWZ2WkZkVE5HNFhNSjlfcEhpY3dvZkZORnF0ZWpZdVpfUGdzR0ZzSFBnQUpzc3MyTlRFbjc0TFBMMXZjUU1COWI0eVFSemZqYzF4TWlCYVZweEZkaDgxQkhJWXBNbV91S01CVEdxaHlBeFZwN19FOTdHZ2oxSjl1Nng1azhwcUFVczVfY1pUelVPVGFSV2tmM185NVNhQWhLcnRoWDZFS0p3WWc?oc=5",
+      "ts": "2026-11-12T08:00:00+00:00",
+      "source": "The Motley Fool",
+      "provider": "google_news_rss"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:06:39.627998+00:00"
 }

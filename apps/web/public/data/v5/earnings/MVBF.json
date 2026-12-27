@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "MVBF",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-11T16:00:00-05:00",
+      "eps_estimate": 0.47,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-29T16:00:00-04:00",
+      "eps_estimate": 0.41,
+      "reported_eps": 0.03,
+      "surprise_pct": -92.68
+    },
+    {
+      "date": "2026-07-28T16:00:00-04:00",
+      "eps_estimate": 0.34,
+      "reported_eps": 0.93,
+      "surprise_pct": 173.53
+    },
+    {
+      "date": "2026-04-29T16:00:00-04:00",
+      "eps_estimate": 0.37,
+      "reported_eps": 0.39,
+      "surprise_pct": 6.36
+    },
+    {
+      "date": "2026-02-12T16:00:00-05:00",
+      "eps_estimate": 0.32,
+      "reported_eps": 0.31,
+      "surprise_pct": -2.03
+    },
+    {
+      "date": "2025-10-29T16:00:00-04:00",
+      "eps_estimate": 0.28,
+      "reported_eps": 1.32,
+      "surprise_pct": 371.43
+    },
+    {
+      "date": "2025-07-28T16:00:00-04:00",
+      "eps_estimate": 0.26,
+      "reported_eps": 0.15,
+      "surprise_pct": -42.31
+    },
+    {
+      "date": "2025-04-30T16:00:00-04:00",
+      "eps_estimate": 0.21,
+      "reported_eps": 0.27,
+      "surprise_pct": 30.64
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -854,13 +903,51 @@
       "ts": "2026-11-03T23:11:12+00:00",
       "source": "Seeking Alpha",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "MVB Financial (MVBF) Q3 2026 Earnings Call: Fintech-Einlagenwachstum, Kreditrisikovorsorge - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PN210RG1Jb0JFYlBNbG1ETjVEcFpaOUx4OHNNYXl6bFVJM1dwcklGWHdfNHpnX3VpV0g4SFMtb1UybjlMUTd1NGlwZk1HZGtLUDRCTTFlTGZ4QXNXRzkzLXUzUjIxVnFJ?oc=5",
+      "ts": "2026-10-30T20:11:29+00:00",
+      "source": "TradingKey",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "MVB Financial (MVBF) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/mvb-financial-mvbf-q3-2026-earnings-call-transcript/",
+      "ts": "2026-10-30T15:00:23+00:00",
+      "source": "Motley Fool",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "MVB Financial Corp. Q3 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-mvb-financial-corp-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "ts": "2026-10-30T12:30:00+00:00",
+      "source": "Moby",
+      "provider": "yahoo_public"
+    },
+    {
+      "title": "MVB Financial Corp. Q3 2026 Earnings Call Summary - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWngyNmxPallFVks1RHk0OXNCT1N4c2YyQ1AwMTktNjVQOTl6SkZ6TlRZTjBzLUtxRDFvZDNzemp4dkw0bm9XSEZSWmk1Q1lpUDhNY1hvaWRfb0RUdVZfV0dpS3l6dVZlVjd4NF8zU2VvRHF6QzVual9wUDgxbkprWDRJM2E1clRCZDdudUloTUREbUtoX3c?oc=5",
+      "ts": "2026-10-30T12:30:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "MVB Financial (MVBF) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXZQZVh1UkdsR25oa1liQmcwaG5FSnV3cEQ2el9SeHNSTlFSQm11SkpMc0kzNkxQMy05V2h3SHBZOGg0Tk9VOXZVTnhuT3EzN1FHREdzSk9VVEthN0x3cjd0N3BnTnRGcjgxcGEzbXc3OTktdzhhb1R1UFd1aGlWdkc2MmJiYk9MT3VrTGhKQkx6aFJ5LTFITTUtMU1UVlBRV2hWVFZ0eFJ5Tk9Zd2pZ?oc=5",
+      "ts": "2026-10-30T07:00:00+00:00",
+      "source": "The Motley Fool",
+      "provider": "google_news_rss"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:06:21.719631+00:00"
 }

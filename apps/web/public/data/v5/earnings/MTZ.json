@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "MTZ",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-25T16:00:00-05:00",
+      "eps_estimate": 2.52,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-29T16:00:00-04:00",
+      "eps_estimate": 2.96,
+      "reported_eps": 2.96,
+      "surprise_pct": 0.11
+    },
+    {
+      "date": "2026-07-30T16:00:00-04:00",
+      "eps_estimate": 2.23,
+      "reported_eps": 2.22,
+      "surprise_pct": -0.61
+    },
+    {
+      "date": "2026-04-30T16:00:00-04:00",
+      "eps_estimate": 0.99,
+      "reported_eps": 1.39,
+      "surprise_pct": 40.58
+    },
+    {
+      "date": "2026-02-26T16:00:00-05:00",
+      "eps_estimate": 1.95,
+      "reported_eps": 2.07,
+      "surprise_pct": 6.42
+    },
+    {
+      "date": "2025-10-30T16:00:00-04:00",
+      "eps_estimate": 2.3,
+      "reported_eps": 2.48,
+      "surprise_pct": 7.74
+    },
+    {
+      "date": "2025-07-31T16:00:00-04:00",
+      "eps_estimate": 1.4,
+      "reported_eps": 1.49,
+      "surprise_pct": 6.41
+    },
+    {
+      "date": "2025-05-01T16:00:00-04:00",
+      "eps_estimate": 0.34,
+      "reported_eps": 0.51,
+      "surprise_pct": 51.2
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1708,13 +1757,44 @@
       "ts": "2026-07-31T12:30:00+00:00",
       "source": "Moby",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "MasTec, Inc. Q4 2025 Earnings Call Summary - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWROeGpRbTRuYXE3OTdGZ2xtSklnWG1xc0JEa2xodXliNFFIeDVkei11UUlEaEw1cjNCREhLZzRXYWRFMTVlemdXU1NfRVN4RjZNc3B4cUJsa1F3RDZNUHpkLUU1OUFLNmxmWVcza2Jnd0pDUWYwOEs4aENUbTR3TDhYTlVQNEhBbGNRZkZacFA2dklvejZZ?oc=5",
+      "ts": "2026-02-27T08:00:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "MasTec, Inc. 2025 Q4 - Results - Earnings Call Presentation (NYSE:MTZ) 2026-02-27 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFdUWC1iN1ZwY3VBcUxZTlZPNF8wc2VEOENWWURmQlJNa1lrNlVLVnU0NDFIeDlzc1dCZGc3QmxtZDNUVTd2YXpKTGU0Q3FsOWJ4NjFLLVdYMWNnWGx3SHlqR0VWTWRxYThiMHRKR3hZTEZyX2NuZERzUnEyWHFvdlgyUV9ZVEwwUzlBZ0tYV3Z5aFlpRWZsZi1R?oc=5",
+      "ts": "2026-02-27T08:00:00+00:00",
+      "source": "Seeking Alpha",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "MASTEC INC (MTZ.MX) Q3 FY2025 earnings call transcript - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0RzM0RmbWJtMy15d2NYY0E0MEtlWTQ1d0Jwbi1EdVJpTG1EVy1hZmlBUm8xcXhNYlpUdm1lVHNnQWY5N2JfY1ZGaFluUmhpaEU1eENqck9XcDB4UThKbTNsYzh3OE11VjdoMmtfNGVNVG5CM0lTYjNudTdlNnJkTVhXUkI1YXdFNk45SXNQekFodw?oc=5",
+      "ts": "2025-10-31T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "provider": "google_news_rss"
+    },
+    {
+      "title": "Q4 2024 MasTec Inc Earnings Call Transcript - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RWkFUTGpsYmt0MVJRWVB0aEJhelh3WVUwZXJuNjZIem5vQTByaXFNSXJ0d0ItbUg2b1l3WDA2ZG41cU0teFVOejBkd3JhaGtiMjgxWUNRWlR6T1JpbHNqbnp3T0IydnliYm1r?oc=5",
+      "ts": "2025-02-28T08:00:00+00:00",
+      "source": "GuruFocus",
+      "provider": "google_news_rss"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T18:41:43.398445+00:00"
 }
