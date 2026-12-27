@@ -105,6 +105,24 @@ def verify(site: str, snapshot: str, get=get_bytes, attempt: int = 1) -> dict[st
             original = source(f"{directory}/{symbol}.json", decoded, f"Live gzip/source mismatch: {kind}/{symbol}")
             json.loads(original)
             metrics["company_files"] += 1
+    # Both files are copied without transformation. Verify live bytes, not
+    # just the batch number or a matching manifest pointing to stale data.
+    summaries = {}
+    for name in ("earnings_coverage", "earnings_fulfillment_status"):
+        path = f"data/v5/{name}.json"
+        data = json.loads(source(path, get(pages(path)), f"Stale earnings summary: {path}"))
+        if data.get("source_policy") != "free_public_only":
+            raise ValueError(f"Unexpected earnings policy: {path}")
+        summaries[name] = data
+    coverage = summaries["earnings_coverage"]
+    batch = summaries["earnings_fulfillment_status"]
+    if (len(coverage["companies"]) != coverage["company_count"]
+            or sum(r["status"] == "complete" for r in coverage["companies"]) != coverage["complete_company_count"]):
+        raise ValueError("Invalid published earnings totals")
+    metrics["earnings_summaries"] = len(summaries)
+    print(f"LIVE EARNINGS | batch={batch['batch_index']} "
+          f"complete={coverage['complete_company_count']}/{coverage['company_count']} "
+          f"rescored={batch['rescore']['corrected']}/{batch['rescore']['attempted']}", flush=True)
     event = resources["event_archive"]
     expected_url = raw + ARCHIVE + "/manifest.json"
     if event.get("url") != expected_url:

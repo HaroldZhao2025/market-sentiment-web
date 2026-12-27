@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -9,7 +10,7 @@ from market_sentiment.broad_transcripts import fulfill_broad_transcript
 from market_sentiment.cli.build_v5_market import atomic_json, load_json
 from market_sentiment.earnings_store import complete_call, merge_earnings, read_earnings
 from market_sentiment.edgar import fetch_earnings_evidence
-from market_sentiment.finbert import FinBERT
+from market_sentiment.finbert import FinBERT, SCORE_VERSION
 from market_sentiment.free_transcripts import fulfill_public_transcript
 from market_sentiment.v5_earnings import build_free_earnings_intelligence
 
@@ -118,7 +119,7 @@ def coverage_summary(companies: list[dict[str, Any]], earnings_dir: Path) -> dic
     for company in companies:
         symbol = str(company.get("ticker") or "").upper()
         universe = str(company.get("universe") or "Other")
-        artifact = load_json(earnings_dir / f"{symbol}.json", {})
+        artifact = read_earnings(earnings_dir / f"{symbol}.json")
         calls = rows(artifact.get("calls") if isinstance(artifact, dict) else None)
         complete = [call for call in calls if complete_call(call)]
         links = rows(artifact.get("call_links") if isinstance(artifact, dict) else None)
@@ -139,15 +140,32 @@ def coverage_summary(companies: list[dict[str, Any]], earnings_dir: Path) -> dic
             "ticker": symbol,
             "status": status,
             "complete_calls": len(complete),
+            "current_score_calls": sum(c.get("score_version") == SCORE_VERSION for c in complete),
+            "issuer_mismatch_calls": len(artifact.get("issuer_mismatch_calls", [])),
+            "issuer_mismatch_links": len(artifact.get("issuer_mismatch_links", [])),
+            "invalid_section_calls": len(artifact.get("invalid_section_calls", [])),
+            "sec_transcript": any(c.get("source_type") == "sec_transcript_exhibit" for c in calls),
+            "earnings_available": bool(calls or links or filings or artifact.get("earnings_history")),
             "structured_calls": len(calls),
             "call_links": len(links),
             "filings": len(filings),
             "source": str(complete[0].get("source") or "") if complete else "",
         })
 
-    total = max(1, len(companies))
+    total = len(companies)
+    if not total or any(not r["ticker"] for r in company_rows) or len({r["ticker"] for r in company_rows}) != total:
+        raise ValueError("Expected a non-empty universe of unique tickers")
+    all_calls = sum(r["complete_calls"] for r in company_rows)
+    current = sum(r["current_score_calls"] for r in company_rows)
     return {
-        "schema_version": 1,
+        "schema_version": 2,
+        "score_version": SCORE_VERSION,
+        "complete_call_count": all_calls,
+        "current_score_call_count": current,
+        "current_score_company_count": sum(r["current_score_calls"] > 0 for r in company_rows),
+        "legacy_complete_call_count": all_calls - current,
+        "quarantined": {k: sum(r[k] for r in company_rows) for k in
+                        ("issuer_mismatch_calls", "issuer_mismatch_links", "invalid_section_calls")},
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "source_policy": "free_public_only",
         "company_count": len(companies),
@@ -157,6 +175,36 @@ def coverage_summary(companies: list[dict[str, Any]], earnings_dir: Path) -> dic
         "by_universe": by_universe,
         "companies": company_rows,
     }
+
+
+def validate_coverage_change(path: Path, coverage: dict) -> None:
+    """Never publish a lost complete company without matching exclusion evidence."""
+    if not path.exists():
+        return
+    prior = json.loads(path.read_text(encoding="utf-8"))
+    before = {r["ticker"]: r for r in prior["companies"]}
+    for row in coverage["companies"]:
+        old = before.get(row["ticker"])
+        if not old or old["complete_calls"] <= row["complete_calls"]:
+            continue
+        excluded = sum(row[k] - old.get(k, 0) for k in ("issuer_mismatch_calls", "invalid_section_calls"))
+        if old["complete_calls"] - row["complete_calls"] > excluded:
+            raise ValueError(f"Unexplained loss of complete earnings records for {row['ticker']}")
+
+
+def update_universe_earnings(universe: dict, coverage: dict) -> None:
+    """Count only retained records in the active universe, not delisted files or news hits."""
+    by_ticker = {row["ticker"]: row for row in coverage["companies"]}
+    if len(universe["companies"]) != len(by_ticker):
+        raise ValueError("Universe changed during earnings aggregation")
+    for company in universe["companies"]:
+        company["earnings_available"] = by_ticker[company["ticker"].upper()]["earnings_available"]
+    for key, field in (("structured_call_companies", "structured_calls"),
+                       ("earnings_call_link_companies", "call_links"),
+                       ("sec_transcript_companies", "sec_transcript")):
+        universe[key] = sum(bool(r[field]) for r in by_ticker.values())
+    universe["complete_call_companies"] = coverage["complete_company_count"]
+    universe["current_score_companies"] = coverage["current_score_company_count"]
 
 
 def main() -> None:

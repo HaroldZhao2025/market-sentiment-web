@@ -49,6 +49,7 @@ jobs:
           fetch-depth: 1
           persist-credentials: true
           sparse-checkout: |
+            /README.md
             src/market_sentiment
             apps/web/public/data/v5
           sparse-checkout-cone-mode: false
@@ -95,6 +96,8 @@ jobs:
           PY
 
       - name: Fulfill free public earnings calls
+        env:
+          SEC_UA: ${{ secrets.SEC_UA || vars.SEC_UA }}
         run: |
           set -euo pipefail
           python -m market_sentiment.cli.fulfill_earnings_calls_tiered_parallel \
@@ -126,17 +129,38 @@ jobs:
           results = status.get("results")
           if not isinstance(results, list) or len(results) > status["batch_size"]:
               raise SystemExit("Invalid earnings batch")
-          for record in results:
+          from market_sentiment.earnings_store import complete_call
+          from market_sentiment.finbert import SCORE_VERSION
+          from market_sentiment.cli.fulfill_earnings_calls_tiered import document_key
+          rescore = status["rescore"]
+          checked = rescore["results"]
+          if (rescore["version"] != SCORE_VERSION or rescore["attempted"] != len(checked)
+                  or rescore["corrected"] != sum(row["status"] == "corrected" for row in checked)
+                  or len(checked) + len(results) > status["batch_size"]
+                  or len({r["symbol"] for r in results + checked}) != len(results) + len(checked)):
+              raise SystemExit("Inconsistent earnings rescore audit")
+          if (status["newly_complete"] != sum(r["newly_complete"] for r in results)
+                  or status["coverage"]["complete_company_count"] != coverage["complete_company_count"]
+                  or coverage["company_count"] != len(coverage["companies"])
+                  or coverage["complete_company_count"] != sum(c["complete_calls"] > 0 for c in coverage["companies"])
+                  or coverage["complete_call_count"] != coverage["current_score_call_count"] + coverage["legacy_complete_call_count"]):
+              raise SystemExit("Inconsistent earnings coverage")
+          for record in results + checked:
               payload = json.loads((root / "earnings" / (record["symbol"] + ".json")).read_text())
+              if record.get("status") == "corrected" and not any(
+                      complete_call(c) and c.get("score_version") == SCORE_VERSION
+                      and document_key(c.get("source_url") or "") == record["document"] for c in payload["calls"]):
+                  raise SystemExit("Reported rescore not present in published calls")
               for call in payload["calls"]:
                   if any(turn.get("text") for turn in call.get("turns", [])):
                       raise SystemExit("Transcript text cannot be published")
-          print("EARNINGS AUDIT", status.get("rescore"), "mismatched calls excluded", status.get("issuer_mismatches_excluded"))
+          print("EARNINGS AUDIT", {k:v for k,v in rescore.items() if k != "results"},
+                "mismatched calls excluded", status["issuer_mismatches_excluded"],
+                "newly complete", status["newly_complete"], "SEC", status["sec"])
           aapl = json.loads((root / "earnings" / "AAPL.json").read_text())
           complete = []
           for call in aapl.get("calls") or []:
-              summary = call.get("summary") or {}
-              if all(summary.get(k) is not None for k in ("overall_sentiment", "prepared_sentiment", "qa_sentiment", "qa_tone_shift")):
+              if complete_call(call):
                   complete.append(call)
               for turn in call.get("turns") or []:
                   if turn.get("text"):
@@ -151,7 +175,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f apps/web/public/data/v5/earnings apps/web/public/data/v5/earnings_fulfillment_status.json apps/web/public/data/v5/earnings_fulfillment_attempts.json apps/web/public/data/v5/earnings_coverage.json
+          git add -f apps/web/public/data/v5/universe.json apps/web/public/data/v5/earnings apps/web/public/data/v5/earnings_fulfillment_status.json apps/web/public/data/v5/earnings_fulfillment_attempts.json apps/web/public/data/v5/earnings_coverage.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: tiered free earnings sweep ${{ steps.batch.outputs.index }} [skip ci]"
             git pull --rebase origin main

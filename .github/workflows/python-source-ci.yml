@@ -7,11 +7,17 @@ on:
       - "src/market_sentiment/**"
       - "tests/test_earnings_recovery.py"
       - "tests/test_market_reliability.py"
+      - "tests/test_rescore_queue.py"
+      - "tests/test_issuer_integrity.py"
+      - "tests/test_edgar_recovery.py"
       - ".github/workflows/python-source-ci.yml"
   pull_request:
     paths:
       - "tests/test_earnings_recovery.py"
       - "tests/test_market_reliability.py"
+      - "tests/test_rescore_queue.py"
+      - "tests/test_issuer_integrity.py"
+      - "tests/test_edgar_recovery.py"
       - "src/market_sentiment/**"
       - ".github/workflows/python-source-ci.yml"
       - ".github/workflows/extended-intelligence.yml"
@@ -35,6 +41,9 @@ jobs:
             tests/test_event_archive.py
             tests/test_earnings_recovery.py
             tests/test_market_reliability.py
+            tests/test_rescore_queue.py
+            tests/test_issuer_integrity.py
+            tests/test_edgar_recovery.py
             .github/workflows/extended-intelligence.yml
             .github/workflows/earnings-call-fulfillment.yml
           sparse-checkout-cone-mode: false
@@ -64,6 +73,9 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_earnings_recovery.py' -v
           python -m unittest discover -s tests -p 'test_market_reliability.py' -v
+          python -m unittest discover -s tests -p 'test_rescore_queue.py' -v
+          python -m unittest discover -s tests -p 'test_issuer_integrity.py' -v
+          python -m unittest discover -s tests -p 'test_edgar_recovery.py' -v
 
       - name: Validate S&P metadata helpers
         env:

@@ -17,10 +17,13 @@ from market_sentiment.cli.fulfill_earnings_calls import (
     merge_artifact,
     rows,
     symbol_rows,
+    update_universe_earnings,
+    validate_coverage_change,
+    _parse_iso,
 )
 from market_sentiment.cli.fulfill_earnings_calls_fast import base_artifact, merge_sec_fields
-from market_sentiment.edgar import fetch_earnings_evidence
-from market_sentiment.earnings_store import merge_earnings, populated, read_earnings
+from market_sentiment.edgar import fetch_earnings_evidence, sec_batch_status
+from market_sentiment.earnings_store import populated, read_earnings
 from market_sentiment.finbert import FinBERT, SCORE_VERSION
 from market_sentiment.retained_transcripts import recover_call, retained_candidates, separate_mismatches
 from market_sentiment.free_transcripts import fulfill_public_transcript
@@ -34,39 +37,100 @@ def attempt_meta(attempts: dict[str, Any], symbol: str) -> dict[str, Any]:
 
 def evidence_key(candidates) -> str:
     urls = sorted({c.url for c in candidates})
-    return hashlib.sha256("\n".join([SCORE_VERSION, *urls]).encode()).hexdigest() if urls else ""
+    return hashlib.sha256("\n".join([SCORE_VERSION, "issuer-qa-v2", *urls]).encode()).hexdigest() if urls else ""
 
 
-def plan_recovery(companies, directory, attempts, now):
-    """Reopen a miss once for new evidence. Keep rescoring separate from missing-call attempts."""
+QUARANTINE = ("issuer_mismatch_calls", "issuer_mismatch_links", "invalid_section_calls")
+
+
+def audit_sources(symbol, artifact, counts):
+    checked = separate_mismatches(symbol, artifact)
+    if checked is not artifact:
+        for key in QUARANTINE:
+            counts[key] += len(checked.get(key, [])) - len(artifact.get(key, []))
+        checked["updated_at_utc"] = datetime.now(timezone.utc).isoformat()
+    return checked
+
+
+def document_key(url):
+    return hashlib.sha256(url.encode("utf-8")).hexdigest()
+
+
+def plan_recovery(companies, directory, attempts, now, priority_symbols=()):
+    """Queue one eligible legacy document per issuer, independent of the missing-call ledger."""
     schedule = dict(attempts)
     legacy = []
-    excluded = 0
+    excluded = dict.fromkeys(QUARANTINE, 0)
+    ranks = {s: i for i, s in enumerate(priority_symbols)}
     for company in companies:
         symbol = str(company["ticker"]).upper()
         path = directory / f"{symbol}.json"
         previous = read_earnings(path)
-        artifact = separate_mismatches(symbol, previous)
+        artifact = audit_sources(symbol, previous, excluded)
         meta = attempt_meta(attempts, symbol)
-        if artifact is not previous:
-            excluded += len(previous["calls"]) - len(artifact["calls"])
-            atomic_json(path, artifact)
-            meta = {**meta, "complete": any(complete_call(c) for c in artifact["calls"])}
-            attempts[symbol] = meta
         calls = [c for c in artifact.get("calls", []) if complete_call(c)]
-        if any(c.get("score_version") == SCORE_VERSION for c in calls):
+        if artifact is not previous:
+            atomic_json(path, artifact)
+            if len(previous.get("calls", [])) != len(artifact.get("calls", [])):
+                meta = {**meta, "complete": bool(calls)}
+                if not calls:
+                    meta.update(miss_streak=0, latest_source="")
+                attempts[symbol] = schedule[symbol] = meta
+        urls = {c.get("source_url") for c in calls if c.get("score_version") != SCORE_VERSION}
+        if calls and not urls:
             continue
         candidates = list(retained_candidates(symbol, str(company.get("name") or ""), artifact))
-        if calls:
-            # Recompute only from the same document, never a substitute call.
-            urls = {c.get("source_url") for c in calls}
-            same = next((c for c in candidates if c.url in urls), None)
-            last = str(meta.get("last_rescore_utc") or "")
-            if same and (not last or last < (now - timedelta(days=7)).isoformat()):
-                legacy.append((last, symbol, same))
-        elif candidates and evidence_key(candidates) != meta.get("evidence_key"):
-            schedule[symbol] = {**meta, "miss_streak": 0}
-    return schedule, sorted(legacy, key=lambda row: row[:2]), excluded
+        if not calls:
+            if candidates and evidence_key(candidates) != meta.get("evidence_key"):
+                schedule[symbol] = {**meta, "miss_streak": 0}
+            continue
+
+        # One inaccessible URL must not block the next quarter or an unrelated document.
+        history = meta.get("rescore_documents", {})
+        options = []
+        for candidate in candidates:
+            if candidate.url not in urls:
+                continue
+            record = history.get(document_key(candidate.url), {})
+            last = _parse_iso(record.get("at")) if record.get("version") == SCORE_VERSION else None
+            if last and now - timedelta(days=7) < last <= now + timedelta(minutes=5):
+                continue
+            options.append((last.isoformat() if last else "", candidate))
+        if options:
+            last, candidate = min(options, key=lambda row: row[0])
+            legacy.append((last, symbol, candidate))
+    legacy.sort(key=lambda row: (row[0], ranks.get(row[1], len(ranks)), row[1]))
+    return schedule, legacy, excluded
+
+
+def allocate_batch(targets, legacy, batch_size, rescore_limit):
+    """Reserve a fifth of a busy batch, then lend unused capacity to either queue."""
+    reserve = min(max(1, batch_size // 5), batch_size - 1) if targets else 0
+    count = min(len(legacy), rescore_limit, max(reserve, batch_size - len(targets)))
+    return targets[:batch_size - count], legacy[:count]
+
+
+def rescore_document(path, candidate, model):
+    call = recover_call(candidate, model)
+    if not call:
+        return False
+    previous = read_earnings(path)
+    if (call.get("source_url") != candidate.url or call.get("score_version") != SCORE_VERSION
+            or not complete_call(call) or not any(
+                c.get("source_url") == candidate.url and complete_call(c)
+                and c.get("score_version") != SCORE_VERSION for c in previous["calls"])):
+        raise ValueError(f"Unexpected rescore document or model for {path.stem}")
+    if call.get("transcript_text_redistributed") or any(t.get("text") for t in call.get("turns", [])):
+        raise ValueError("Rescore contains transcript text")
+    merged = merge_artifact(previous, [call], [])
+    if separate_mismatches(path.stem, merged) is not merged:
+        return False
+    atomic_json(path, merged)
+    saved = read_earnings(path)
+    if not any(c.get("source_url") == candidate.url and c.get("score_version") == SCORE_VERSION
+               and c.get("summary") == call["summary"] for c in saved["calls"]):
+        raise ValueError(f"Rescore was not persisted for {path.stem}")
+    return True
 
 
 def main() -> None:
@@ -77,7 +141,7 @@ def main() -> None:
     parser.add_argument("--priority-symbols", default="AAPL,MSFT,NVDA,AMZN,GOOGL,META,TSLA")
     parser.add_argument("--sec-days", type=int, default=550)
     parser.add_argument("--retry-cooldown-hours", type=int, default=1)
-    parser.add_argument("--rescore-limit", type=int, default=12)
+    parser.add_argument("--rescore-limit", type=int, default=100)
     args = parser.parse_args()
     if not 1 <= args.batch_size <= 500 or not 0 <= args.rescore_limit <= 100:
         parser.error("batch size must be 1..500 and rescore limit 0..100")
@@ -101,7 +165,7 @@ def main() -> None:
         raise RuntimeError("No extended-universe companies available for fulfillment")
     priority_symbols = [value.strip().upper() for value in args.priority_symbols.split(",") if value.strip()]
     now = datetime.now(timezone.utc)
-    schedule, legacy, excluded = plan_recovery(companies, earnings_dir, attempts, now)
+    schedule, legacy, excluded = plan_recovery(companies, earnings_dir, attempts, now, priority_symbols)
     targets = batch_targets(
         companies,
         earnings_dir,
@@ -111,6 +175,7 @@ def main() -> None:
         args.retry_cooldown_hours,
     )
 
+    targets, rescore_queue = allocate_batch(targets, legacy, args.batch_size, args.rescore_limit)
     if not targets:
         # Keep search_progress and a current empty batch for workflow validation.
         print("No eligible incomplete calls")
@@ -119,19 +184,22 @@ def main() -> None:
     results: list[dict[str, Any]] = []
     deadline = time.monotonic() + 85 * 60
     rescored = 0
-    rescore_attempts = 0
-    for _, symbol, candidate in legacy[:min(args.rescore_limit, args.batch_size - len(targets))]:
+    rescore_results = []
+    for _, symbol, candidate in rescore_queue:
         if time.monotonic() >= deadline:
             break
         model = model or FinBERT()
-        call = recover_call(candidate, model)
-        rescore_attempts += 1
-        path = earnings_dir / f"{symbol}.json"
-        if call:
-            atomic_json(path, merge_earnings(read_earnings(path), {"calls": [call]}))
-            rescored += 1
-        attempts[symbol] = {**attempt_meta(attempts, symbol), "last_rescore_utc": now.isoformat(),
-                            "rescore_status": "corrected" if call else "source_unavailable_or_incomplete"}
+        corrected = rescore_document(earnings_dir / f"{symbol}.json", candidate, model)
+        rescored += int(corrected)
+        key = document_key(candidate.url)
+        status = "corrected" if corrected else "source_unavailable_or_incomplete"
+        previous = attempt_meta(attempts, symbol)
+        record = {"at": now.isoformat(), "version": SCORE_VERSION, "status": status}
+        attempts[symbol] = {**previous, "last_rescore_utc": now.isoformat(), "rescore_status": status,
+                            "rescore_documents": {**previous.get("rescore_documents", {}), key: record}}
+        rescore_results.append({"symbol": symbol, "document": key, "status": status})
+        print(f"[RESCORE] {symbol} {status}", flush=True)
+    rescore_attempts = len(rescore_results)
 
     for index, company in enumerate(targets, 1):
         if time.monotonic() >= deadline:
@@ -154,7 +222,7 @@ def main() -> None:
         discovered_links: list[dict[str, Any]] = []
         sec_evidence: list[dict[str, Any]] = []
 
-        sec_error = None
+        sec_error = sec_skipped = None
         broad_links = []
         search_path = "retained"
         retained = list(retained_candidates(symbol, name, existing))
@@ -181,19 +249,23 @@ def main() -> None:
         if stage >= 3 and not any(complete_call(call) for call in discovered_calls):
             end = datetime.now(timezone.utc).date()
             start = end.fromordinal(max(1, end.toordinal() - max(90, args.sec_days)))
-            try:
-                sec_evidence = fetch_earnings_evidence(symbol, start.isoformat(), end.isoformat())
-            except (OSError, TimeoutError, ValueError) as exc:
-                status = getattr(getattr(exc, "response", None), "status_code", None)
-                sec_error = f"HTTP_{status}" if status else type(exc).__name__
-                sec_evidence = []
+            sec_skipped = sec_batch_status()["circuit_open"]
+            if not sec_skipped:
+                try:
+                    sec_evidence = fetch_earnings_evidence(symbol, start.isoformat(), end.isoformat())
+                    sec_error = next((r["sec_error"] for r in sec_evidence if r.get("sec_error")), None)
+                except (OSError, ValueError) as exc:
+                    status = getattr(getattr(exc, "response", None), "status_code", None)
+                    sec_error = f"HTTP_{status}" if status else type(exc).__name__
+            # Preserve the independent public EPS calendar even when EDGAR is unavailable.
             sec_base = build_free_earnings_intelligence(symbol, sec_evidence)
             base = merge_sec_fields(base, sec_base)
             discovered_calls.extend(rows(sec_base.get("calls")))
             discovered_links.extend(rows(sec_base.get("call_links")))
-            search_path += "+sec_edgar"
+            search_path += "+sec_deferred" if sec_skipped else "+sec_edgar"
 
         artifact = merge_artifact(base, discovered_calls, discovered_links)
+        artifact = audit_sources(symbol, artifact, excluded)
         artifact.setdefault("methodology", {})
         artifact["methodology"]["fulfillment_stage"] = stage
         atomic_json(earnings_dir / f"{symbol}.json", artifact)
@@ -211,6 +283,8 @@ def main() -> None:
         result = {
             "outcome": outcome,
             "sec_error": sec_error,
+            "sec_skipped": sec_skipped,
+            "newly_complete": bool(complete) and not any(complete_call(c) for c in existing.get("calls", [])),
             "new_evidence": progress,
             "symbol": symbol,
             "stage": stage,
@@ -242,7 +316,7 @@ def main() -> None:
             flush=True,
         )
 
-    if results or rescore_attempts or excluded:
+    if results or rescore_attempts or any(excluded.values()):
         atomic_json(attempts_path, {
             **attempts_payload,
             "schema_version": 3,
@@ -258,9 +332,15 @@ def main() -> None:
         "tier2_attempted": attempted_twice,
         "tier3_attempted": attempted_thrice,
     }
+    validate_coverage_change(v5 / "earnings_coverage.json", coverage)
+    universe_path = v5 / "universe.json"
+    if universe_path.is_file():
+        universe = json.loads(universe_path.read_text(encoding="utf-8"))
+        update_universe_earnings(universe, coverage)
+        atomic_json(universe_path, universe)
     atomic_json(v5 / "earnings_coverage.json", coverage)
     atomic_json(v5 / "earnings_fulfillment_status.json", {
-        "schema_version": 5,
+        "schema_version": 6,
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "batch_index": args.batch_index,
         "batch_size": args.batch_size,
@@ -271,9 +351,15 @@ def main() -> None:
             "tier3": ["SEC EDGAR exhibits"],
         },
         "results": results,
-        "issuer_mismatches_excluded": excluded,
-        "rescore": {"version": SCORE_VERSION, "attempted": rescore_attempts, "corrected": rescored},
-        "deferred": len(targets) - len(results),
+        "issuer_mismatches_excluded": excluded["issuer_mismatch_calls"],
+        "issuer_links_excluded": excluded["issuer_mismatch_links"],
+        "invalid_sections_excluded": excluded["invalid_section_calls"],
+        "newly_complete": sum(r["newly_complete"] for r in results),
+        "sec": {**sec_batch_status(), "skipped": sum(bool(r["sec_skipped"]) for r in results),
+                "companies_with_evidence": sum(bool(r["sec_evidence"]) for r in results)},
+        "rescore": {"version": SCORE_VERSION, "attempted": rescore_attempts, "corrected": rescored,
+                    "eligible_companies": len(legacy), "results": rescore_results},
+        "deferred": len(targets) - len(results) + len(rescore_queue) - rescore_attempts,
         "coverage": {
             "company_count": coverage["company_count"],
             "complete_company_count": coverage["complete_company_count"],
@@ -281,6 +367,7 @@ def main() -> None:
             "search_progress": coverage["search_progress"],
         },
     })
+    print(f"SEC BATCH | {sec_batch_status()}", flush=True)
     print(f"SOURCE AUDIT | excluded={excluded} rescored={rescored}/{rescore_attempts} "
           f"sec_errors={sum(1 for r in results if r['sec_error'])}")
     successful = sum(1 for row in results if int(row["complete_calls"]) > 0)

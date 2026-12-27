@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -10,7 +11,9 @@ import yfinance as yf
 
 from market_sentiment.cli.build_v5_market import atomic_json, close_series, finite, load_json
 from market_sentiment.earnings_store import merge_earnings, read_earnings
-from market_sentiment.edgar import fetch_earnings_evidence
+from market_sentiment.cli.fulfill_earnings_calls import coverage_summary, update_universe_earnings, validate_coverage_change
+from market_sentiment.edgar import fetch_earnings_evidence, sec_batch_status
+from market_sentiment.retained_transcripts import separate_mismatches
 from market_sentiment.event_archive import load_article_archive, persist_event_archive
 from market_sentiment.news_freshness import news_refresh_metadata
 from market_sentiment.v5_earnings import build_free_earnings_intelligence
@@ -255,12 +258,18 @@ def main() -> None:
     end = pd.Timestamp.now(tz="UTC")
     start = end - pd.Timedelta(days=max(30, args.earnings_days))
 
+    sec_errors = sec_skipped = 0
     for index, company in enumerate(earnings_targets, 1):
         ticker = str(company["ticker"])
-        try:
-            sec_evidence = fetch_earnings_evidence(ticker, start.date().isoformat(), end.date().isoformat())
-        except Exception:
-            sec_evidence = []
+        sec_evidence = []
+        if sec_batch_status()["circuit_open"]:
+            sec_skipped += 1
+        else:
+            try:
+                sec_evidence = fetch_earnings_evidence(ticker, start.date().isoformat(), end.date().isoformat())
+                sec_errors += int(any(r.get("sec_error") for r in sec_evidence))
+            except (OSError, ValueError):
+                sec_errors += 1
         artifact = build_free_earnings_intelligence(ticker, sec_evidence)
 
         news_payload = load_json(news_dir / f"{ticker}.json", {})
@@ -271,7 +280,7 @@ def main() -> None:
         )
         path = earnings_dir / f"{ticker}.json"
         artifact = merge_earnings(read_earnings(path), artifact)
-        atomic_json(path, artifact)
+        atomic_json(path, separate_mismatches(ticker, artifact))
         company_by_ticker[ticker]["earnings_available"] = bool(
             artifact.get("calls")
             or artifact.get("call_links")
@@ -282,7 +291,6 @@ def main() -> None:
             print(f"[EARNINGS] refreshed {index}/{len(earnings_targets)}")
 
     # Backfill free public call links from all retained news artifacts.
-    call_link_companies = 0
     for company in companies:
         ticker = str(company["ticker"])
         news_payload = load_json(news_dir / f"{ticker}.json", {})
@@ -290,7 +298,6 @@ def main() -> None:
         links = earnings_call_links(news_rows)
         if not links:
             continue
-        call_link_companies += 1
         earnings_path = earnings_dir / f"{ticker}.json"
         artifact = read_earnings(earnings_path)
         artifact.setdefault("schema_version", 5)
@@ -300,7 +307,7 @@ def main() -> None:
         artifact.setdefault("filing_fallback", [])
         artifact.setdefault("methodology", {"source_policy": "Free public sources only"})
         artifact = merge_earnings(artifact, {"call_links": links})
-        atomic_json(earnings_path, artifact)
+        atomic_json(earnings_path, separate_mismatches(ticker, artifact))
         company_by_ticker[ticker]["earnings_available"] = True
 
     existing_events = load_article_archive(v5_public, state_root)
@@ -308,20 +315,8 @@ def main() -> None:
     event_store_v3 = build_event_store_v3(article_store, window_days=2)
     persist_event_archive(v5_public, state_root, article_store, event_store_v3)
 
-    structured_call_companies = 0
-    earnings_artifact_count = 0
-    sec_transcript_companies = 0
-    for path in earnings_dir.glob("*.json"):
-        artifact = load_json(path, {})
-        if not isinstance(artifact, dict):
-            continue
-        earnings_artifact_count += 1
-        calls = object_rows(artifact.get("calls"))
-        if calls:
-            structured_call_companies += 1
-            if any(str(call.get("source") or "").startswith("SEC EDGAR") for call in calls):
-                sec_transcript_companies += 1
-
+    print(f"SEC BATCH | {sec_batch_status()} companies_with_errors={sec_errors} skipped={sec_skipped}")
+    earnings_artifact_count = len(list(earnings_dir.glob("*.json")))
     news_artifact_count = len(list(news_dir.glob("*.json")))
     payload = {
         "schema_version": 5,
@@ -336,11 +331,22 @@ def main() -> None:
         "news_artifact_count": news_artifact_count,
         "earnings_refreshed_this_run": len(earnings_targets),
         "earnings_artifact_count": earnings_artifact_count,
-        "earnings_call_link_companies": call_link_companies,
-        "structured_call_companies": structured_call_companies,
-        "sec_transcript_companies": sec_transcript_companies,
         "companies": companies,
     }
+    coverage = coverage_summary(companies, earnings_dir)
+    # The batch status describes the last sweep. Coverage reflects all current
+    # records, including updates from this independent refresh.
+    coverage_path = v5_public / "earnings_coverage.json"
+    validate_coverage_change(coverage_path, coverage)
+    if coverage_path.exists():
+        prior = json.loads(coverage_path.read_text(encoding="utf-8"))
+        if "search_progress" in prior:
+            coverage["search_progress"] = prior["search_progress"]
+    update_universe_earnings(payload, coverage)
+    call_link_companies = payload["earnings_call_link_companies"]
+    structured_call_companies = payload["structured_call_companies"]
+    sec_transcript_companies = payload["sec_transcript_companies"]
+    atomic_json(coverage_path, coverage)
     atomic_json(v5_public / "universe.json", payload)
     atomic_json(state_root / "universe.json", payload)
 

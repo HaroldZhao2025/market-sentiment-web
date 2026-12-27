@@ -61,6 +61,8 @@ jobs:
           pip install --no-cache-dir "torch==2.3.1+cpu" --index-url https://download.pytorch.org/whl/cpu
           pip install --no-cache-dir "transformers==4.45.2" "tokenizers==0.20.3"
       - name: Refresh free public intelligence
+        env:
+          SEC_UA: ${{ secrets.SEC_UA || vars.SEC_UA }}
         run: |
           set -euo pipefail
           python -m market_sentiment.cli.build_v6_market_safe \

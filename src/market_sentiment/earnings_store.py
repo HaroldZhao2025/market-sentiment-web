@@ -28,7 +28,8 @@ def read_earnings(path: Path) -> dict:
         return {}
     if not isinstance(data, dict) or (data.get("symbol") and data["symbol"] != path.stem):
         raise ValueError(f"Unexpected earnings record: {path}")
-    for field in ("calls", "earnings_history", "filing_fallback", "call_links"):
+    for field in ("calls", "earnings_history", "filing_fallback", "call_links",
+                  "issuer_mismatch_calls", "issuer_mismatch_links", "invalid_section_calls"):
         rows = data.get(field, [])
         if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
             raise ValueError(f"Invalid retained {field}: {path}")
@@ -56,14 +57,18 @@ def merge_rows(old: list, fresh: list, key: str) -> list:
             corrected = (complete_call(row) and row.get("score_version") == SCORE_VERSION
                          and prior.get("score_version") != SCORE_VERSION)
             if better or corrected:
-                result[i] = row
+                # Keep non-score annotations on this document (e.g. price reaction).
+                result[i] = {**prior, **row}
+                for field in ("date", "quarter"):
+                    if prior.get(field) and not row.get(field):
+                        result[i][field] = prior[field]
         else:
             result[i] = {**prior, **{k: v for k, v in row.items() if v is not None and v != ""}}
     if key == "date":
         result.sort(key=lambda r: str(r.get("date") or ""), reverse=True)
     if key == "source_url":
-        result.sort(key=lambda r: (complete_call(r), r.get("score_version") == SCORE_VERSION,
-                                   str(r.get("date") or "")), reverse=True)
+        result.sort(key=lambda r: (complete_call(r), str(r.get("date") or ""),
+                                   r.get("score_version") == SCORE_VERSION), reverse=True)
     return result
 
 

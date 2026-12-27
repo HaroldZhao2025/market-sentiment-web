@@ -37,6 +37,14 @@ class PublicationTests(unittest.TestCase):
                 files[RAW + path] = payload
                 if directory not in remote:
                     files[SITE + "/" + path + ".gz"] = gzip.compress(payload)
+        for name, summary in (
+            ("earnings_coverage", {"company_count": 1, "complete_company_count": 1,
+                                   "companies": [{"ticker": "AAPL", "status": "complete"}]}),
+            ("earnings_fulfillment_status", {"batch_index": 2, "rescore": {"attempted": 1, "corrected": 1}}),
+        ):
+            path = "data/v5/" + name + ".json"
+            data = json.dumps({**summary, "source_policy": "free_public_only"}).encode()
+            files[RAW + path] = files[SITE + "/" + path] = data
         digest = hashlib.sha256(payload).hexdigest()
         name = "articles-" + digest + ".json"
         archive = json.dumps({"article_shards": [{"file": name, "bytes": len(payload), "sha256": digest}], "instance_shards": []}).encode()
@@ -125,7 +133,14 @@ class PublicationTests(unittest.TestCase):
 
     def test_local_gzip_matches_raw(self):
         _, get, _ = self.fixture()
-        self.assertEqual(verify(SITE, SNAP, get), {"pages": 7, "company_files": 9, "archive_shards": 1})
+        self.assertEqual(verify(SITE, SNAP, get), {"pages": 7, "company_files": 9, "archive_shards": 1, "earnings_summaries": 2})
+
+    def test_rejects_changed_earnings_bytes_even_with_current_manifest(self):
+        for name in ("earnings_coverage", "earnings_fulfillment_status"):
+            files, get, _ = self.fixture()
+            files[SITE + "/data/v5/" + name + ".json"] += b" "
+            with self.assertRaisesRegex(ValueError, "Stale earnings summary"):
+                verify(SITE, SNAP, get)
 
     def test_all_data_remote(self):
         _, get, _ = self.fixture([*["data/v5/" + kind for kind in KINDS], ARCHIVE])

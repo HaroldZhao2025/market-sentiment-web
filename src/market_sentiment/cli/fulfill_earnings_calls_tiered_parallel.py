@@ -1,10 +1,6 @@
 from __future__ import annotations
 
-import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from urllib.parse import urljoin
-
-from bs4 import BeautifulSoup
 
 from market_sentiment import broad_transcripts as broad
 from market_sentiment.cli import fulfill_earnings_calls_tiered as tiered
@@ -43,41 +39,7 @@ def _marketbeat_candidates_parallel(symbol: str, limit: int = 2):
                 valid.append((url, response))
 
     for index_url, response in sorted(valid, key=lambda pair: urls.index(pair[0])):
-        soup = BeautifulSoup(response.content, "lxml")
-        h1 = soup.find("h1")
-        heading = h1.get_text(" ", strip=True) if h1 else ""
-        if not broad.marketbeat_heading(ticker, heading):
-            continue
-        out = []
-        seen: set[str] = set()
-        for anchor in soup.find_all("a", href=True):
-            text = " ".join(anchor.get_text(" ", strip=True).split())
-            href = str(anchor.get("href") or "")
-            lower = text.lower()
-            if not ("conference call transcript" in lower or "read transcript" in lower):
-                continue
-            if "/earnings/reports/" not in href:
-                continue
-            url = urljoin(index_url, href)
-            if url in seen:
-                continue
-            seen.add(url)
-            date_match = re.search(r"/earnings/reports/(20\d{2})-(\d{1,2})-(\d{1,2})-", url)
-            published = (
-                f"{date_match.group(1)}-{int(date_match.group(2)):02d}-{int(date_match.group(3)):02d}T00:00:00+00:00"
-                if date_match
-                else ""
-            )
-            out.append(
-                broad.BroadCandidate(
-                    url=url,
-                    title=f"{ticker} Earnings Call Transcript",
-                    source="MarketBeat",
-                    published=published,
-                )
-            )
-            if len(out) >= limit:
-                return out
+        out = broad.marketbeat_reports(ticker, index_url, response, limit)
         if out:
             return out
     return []

@@ -9,7 +9,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from .finbert import SCORE_VERSION
-from .transcript_checks import starts_qa, ticker_slug
+from .transcript_checks import explicit_tickers, parse_page, starts_qa, ticker_slug
 
 UA = "market-sentiment-web/1.0 (+https://github.com/HaroldZhao2025/market-sentiment-web)"
 ROLE_TERMS = (
@@ -40,6 +40,7 @@ class BroadCandidate:
     title: str
     source: str
     published: str = ""
+    symbol: str = ""
 
 
 def _get(url: str, timeout: int = 25) -> requests.Response | None:
@@ -53,6 +54,25 @@ def _get(url: str, timeout: int = 25) -> requests.Response | None:
 
 def _clean_symbol(symbol: str) -> str:
     return ticker_slug(symbol).lower()
+
+
+def _report_path(symbol: str, url: str) -> str:
+    """Only article paths on the intended issuer's transcript provider."""
+    try:
+        parsed = urlparse(url)
+    except ValueError:
+        return ""
+    if parsed.scheme != "https":
+        return ""
+    path = parsed.path.rstrip("/")
+    if parsed.netloc == "stockanalysis.com":
+        prefix = "/stocks/" + _clean_symbol(symbol) + "/transcripts/"
+        if path.startswith(prefix) and re.fullmatch(r"[\w-]+", path[len(prefix):]):
+            return parsed.netloc + path
+    elif parsed.netloc == "www.marketbeat.com":
+        if re.fullmatch(r"/earnings/reports/20\d{2}-\d{1,2}-\d{1,2}-[\w.-]+", path):
+            return parsed.netloc + path
+    return ""
 
 
 def _date_from_text(text: str) -> str:
@@ -70,7 +90,9 @@ def stockanalysis_candidates(symbol: str, limit: int = 3) -> list[BroadCandidate
     response = _get(index_url)
     if response is None:
         return []
-    soup = BeautifulSoup(response.content, "lxml")
+    soup = parse_page(response.content)
+    if soup is None:
+        return []
     heading = soup.find("h1")
     if heading is None or "earnings call transcripts" not in heading.get_text(" ", strip=True).lower():
         return []
@@ -81,20 +103,57 @@ def stockanalysis_candidates(symbol: str, limit: int = 3) -> list[BroadCandidate
         href = str(anchor.get("href") or "")
         if not title.lower().startswith("earnings call:") or "/transcripts/" not in href:
             continue
-        url = urljoin(index_url, href)
-        if url in seen:
+        try:
+            url = urljoin(index_url, href)
+        except ValueError:
+            continue
+        if url in seen or not _report_path(symbol, url).startswith("stockanalysis.com/"):
             continue
         seen.add(url)
         parent_text = " ".join((anchor.parent or anchor).get_text(" ", strip=True).split())
-        out.append(BroadCandidate(url=url, title=f"{symbol.upper()} {title}", source="Stock Analysis / Quartr", published=_date_from_text(parent_text)))
+        out.append(BroadCandidate(url=url, title=f"{symbol.upper()} {title}", source="Stock Analysis / Quartr", published=_date_from_text(parent_text), symbol=symbol))
         if len(out) >= limit:
             break
     return out
 
 
 def marketbeat_heading(ticker: str, heading: str) -> bool:
+    codes = explicit_tickers(heading)
+    if codes:
+        return codes == {ticker_slug(ticker)}
     token = re.escape(ticker_slug(ticker)).replace(r"\-", r"[. -]")
-    return bool(re.search(r"(?<![A-Z0-9])" + token + r"(?![A-Z0-9])", heading.upper()))
+    return bool(re.search(r"\b" + token + r"\s+(?:Q[1-4]|Earnings)\b", heading))
+
+
+def marketbeat_reports(ticker: str, index_url: str, response, limit: int) -> list[BroadCandidate]:
+    """Parse both the serial and parallel listings with the same checks."""
+    soup = parse_page(response.content)
+    if soup is None:
+        return []
+    headings = [node.get_text(" ", strip=True) for node in soup.find_all(["title", "h1"])]
+    if (any(explicit_tickers(line) - {ticker_slug(ticker)} for line in headings)
+            or not any(marketbeat_heading(ticker, line) for line in headings)):
+        return []
+    out: list[BroadCandidate] = []
+    seen: set[str] = set()
+    for anchor in soup.find_all("a", href=True):
+        lower = " ".join(anchor.get_text(" ", strip=True).split()).lower()
+        if "conference call transcript" not in lower and "read transcript" not in lower:
+            continue
+        try:
+            url = urljoin(index_url, str(anchor["href"]))
+        except ValueError:
+            continue
+        path = _report_path(ticker, url)
+        if not path.startswith("www.marketbeat.com/") or path in seen:
+            continue
+        seen.add(path)
+        match = re.search(r"/earnings/reports/(20\d{2})-(\d{1,2})-(\d{1,2})-", path)
+        published = f"{match[1]}-{int(match[2]):02d}-{int(match[3]):02d}T00:00:00+00:00"
+        out.append(BroadCandidate(url, f"{ticker} Earnings Call Transcript", "MarketBeat", published, ticker))
+        if len(out) >= limit:
+            break
+    return out
 
 
 def marketbeat_candidates(symbol: str, limit: int = 2) -> list[BroadCandidate]:
@@ -107,30 +166,7 @@ def marketbeat_candidates(symbol: str, limit: int = 2) -> list[BroadCandidate]:
             response = _get(index_url)
             if response is None:
                 continue
-            soup = BeautifulSoup(response.content, "lxml")
-            h1 = soup.find("h1")
-            heading = h1.get_text(" ", strip=True) if h1 else ""
-            if not marketbeat_heading(ticker, heading):
-                continue
-            out: list[BroadCandidate] = []
-            seen: set[str] = set()
-            for anchor in soup.find_all("a", href=True):
-                text = " ".join(anchor.get_text(" ", strip=True).split())
-                href = str(anchor.get("href") or "")
-                lower = text.lower()
-                if not ("conference call transcript" in lower or "read transcript" in lower):
-                    continue
-                if "/earnings/reports/" not in href:
-                    continue
-                url = urljoin(index_url, href)
-                if url in seen:
-                    continue
-                seen.add(url)
-                date_match = re.search(r"/earnings/reports/(20\d{2})-(\d{1,2})-(\d{1,2})-", url)
-                published = f"{date_match.group(1)}-{int(date_match.group(2)):02d}-{int(date_match.group(3)):02d}T00:00:00+00:00" if date_match else ""
-                out.append(BroadCandidate(url=url, title=f"{ticker} Earnings Call Transcript", source="MarketBeat", published=published))
-                if len(out) >= limit:
-                    return out
+            out = marketbeat_reports(ticker, index_url, response, limit)
             if out:
                 return out
     return []
@@ -235,6 +271,12 @@ def _marketbeat_turns(soup: BeautifulSoup) -> list[dict[str, Any]]:
     lines = [" ".join(text.split()) for text in root.stripped_strings if " ".join(text.split())]
     start = next((i + 1 for i, text in enumerate(lines) if re.search(r"earnings call transcript$", text, flags=re.I)), 0)
     lines = lines[start:]
+    # MarketBeat appends other quarter links, analyst forecasts and ads to
+    # the same <main>. They are not the closing operator's remarks.
+    for i, line in enumerate(lines):
+        if re.search(r"\byou may (?:now )?disconnect\b|\bthis concludes (?:today's |the )?(?:conference )?call\b", line, re.I):
+            lines = lines[:i + 1]
+            break
     timestamp_re = re.compile(r"^\d{2}:\d{2}:\d{2}$")
     timestamp_idx = [i for i, text in enumerate(lines) if timestamp_re.match(text)]
     records: list[tuple[int, int, str, str]] = []
@@ -270,14 +312,23 @@ def _marketbeat_turns(soup: BeautifulSoup) -> list[dict[str, Any]]:
 
 
 def extract_broad_transcript(candidate: BroadCandidate) -> dict[str, Any] | None:
-    response = _get(candidate.url)
-    if response is None:
+    expected = _report_path(candidate.symbol, candidate.url)
+    if not expected:
         return None
-    soup = BeautifulSoup(response.content, "lxml")
-    host = (urlparse(response.url).hostname or urlparse(candidate.url).hostname or "").lower()
-    if host.removeprefix("www.") == "stockanalysis.com":
+    response = _get(candidate.url)
+    if response is None or _report_path(candidate.symbol, response.url) != expected:
+        return None
+    soup = parse_page(response.content)
+    if soup is None:
+        return None
+    # The discovery code constructs candidate titles from the requested
+    # ticker. Verify each destination independently before scoring.
+    headings = [node.get_text(" ", strip=True) for node in soup.find_all(["title", "h1"])]
+    if any(explicit_tickers(line) - {ticker_slug(candidate.symbol)} for line in headings):
+        return None
+    if expected.startswith("stockanalysis.com/"):
         turns = _stockanalysis_turns(soup)
-    elif host.removeprefix("www.") == "marketbeat.com":
+    elif any(marketbeat_heading(candidate.symbol, line) for line in headings):
         turns = _marketbeat_turns(soup)
     else:
         return None

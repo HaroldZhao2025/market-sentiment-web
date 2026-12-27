@@ -2,16 +2,16 @@ from __future__ import annotations
 
 import html
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 from typing import Any
-from urllib.parse import quote_plus, urlparse
+from urllib.parse import quote_plus, unquote, urlparse
 
 import requests
 from bs4 import BeautifulSoup
 
 from .finbert import FinBERT, SCORE_VERSION
-from .transcript_checks import issuer_matches, starts_qa
+from .transcript_checks import issuer_matches, parse_page, starts_qa
 from .v5_earnings import FORWARD_TERMS, TOPICS, UNCERTAINTY_TERMS, summarize_transcript
 
 UA = "market-sentiment-web/1.0 (+https://github.com/HaroldZhao2025/market-sentiment-web)"
@@ -47,6 +47,8 @@ class TranscriptCandidate:
     title: str
     source: str
     published: str = ""
+    symbol: str = ""
+    company_name: str = ""
 
 
 def _get(url: str, timeout: int = 10, params: dict[str, Any] | None = None) -> requests.Response | None:
@@ -64,9 +66,9 @@ def _allowed(url: str) -> bool:
         host = (parsed.hostname or "").lower().removeprefix("www.")
     except ValueError:
         return False
-    if parsed.scheme != "https" or parsed.username is not None:
+    if parsed.scheme != "https" or parsed.username is not None or ":" in parsed.netloc:
         return False
-    return any(host == allowed or host.endswith(f".{allowed}") for allowed in ALLOWED_PUBLIC_HOSTS)
+    return host in ALLOWED_PUBLIC_HOSTS
 
 
 def _looks_like_transcript(title: str) -> bool:
@@ -79,7 +81,7 @@ def _published(value: object) -> str:
         raw = int(value)
         if raw > 0:
             return datetime.fromtimestamp(raw, tz=timezone.utc).isoformat()
-    except (TypeError, ValueError, OverflowError):
+    except (TypeError, ValueError, OverflowError, OSError):
         pass
     return str(value or "")
 
@@ -135,7 +137,9 @@ def google_transcript_candidates(symbol: str, company_name: str = "", limit: int
     response = _get(url)
     if response is None:
         return []
-    soup = BeautifulSoup(response.content, "xml")
+    soup = parse_page(response.content, "xml")
+    if soup is None:
+        return []
     out: list[TranscriptCandidate] = []
     seen: set[str] = set()
     for item in soup.find_all("item")[:limit * 2]:
@@ -185,7 +189,7 @@ def discover_transcripts(symbol: str, company_name: str = "", news_rows: list[di
         if candidate.url in seen or not issuer_matches(symbol, company_name, candidate.title, candidate.url):
             continue
         seen.add(candidate.url)
-        out.append(candidate)
+        out.append(replace(candidate, symbol=symbol, company_name=company_name))
         if len(out) >= limit:
             break
     return out
@@ -219,7 +223,8 @@ def _trim_to_transcript(blocks: list[str]) -> list[str]:
     trimmed: list[str] = []
     for block in selected:
         lower = block.lower()
-        if trimmed and any(marker in lower for marker in stop_markers):
+        if trimmed and (any(marker in lower for marker in stop_markers)
+                        or re.match(r"^(?:disclaimer|up next|unlocked)(?:\s*:|$)", lower)):
             break
         trimmed.append(block)
     return trimmed
@@ -230,6 +235,8 @@ def _speaker_from_block(block: str) -> tuple[str, str] | None:
     if not match:
         return None
     speaker = " ".join(match.group(1).split()).strip()
+    if speaker.count("(") != speaker.count(")") or speaker.lower() in {"disclaimer", "up next", "unlocked"}:
+        return None
     text = " ".join(match.group(2).split()).strip()
     if len(text.split()) < 3:
         return None
@@ -240,13 +247,41 @@ def _starts_qa(block: str, speaker: str = "", text: str = "") -> bool:
     return starts_qa(text or block)
 
 
+def _same_article(candidate: TranscriptCandidate, final_url: str, soup: BeautifulSoup) -> bool:
+    requested, final = urlparse(candidate.url), urlparse(final_url)
+    if requested.hostname.removeprefix("www.") != final.hostname.removeprefix("www."):
+        return False
+    same_path = unquote(requested.path).rstrip("/") == unquote(final.path).rstrip("/")
+    if not same_path:
+        # Yahoo's old /m/ links can redirect to a canonical article. A
+        # different calendar quarter or unrelated article is not a rescore.
+        if requested.hostname != "finance.yahoo.com" or not requested.path.startswith("/m/"):
+            return False
+        quarter = re.search(r"\bq[1-4]-20\d{2}\b", requested.path, re.I)
+        if not quarter or quarter.group().lower() not in final.path.lower():
+            return False
+    if not candidate.symbol:
+        return same_path
+    heading = soup.find("h1") or soup.find("title")
+    if heading is None:
+        # Never trust a missing link title or changed destination by itself.
+        return same_path and _looks_like_transcript(candidate.title) and issuer_matches(
+            candidate.symbol, candidate.company_name, candidate.title, candidate.url)
+    title = heading.get_text(" ", strip=True)
+    return (_looks_like_transcript(title)
+            and issuer_matches(candidate.symbol, candidate.company_name, title, final_url)
+            and issuer_matches(candidate.symbol, candidate.company_name, title))
+
+
 def extract_public_transcript(candidate: TranscriptCandidate) -> dict[str, Any] | None:
     if not _allowed(candidate.url):
         return None
     response = _get(candidate.url)
     if response is None or not _allowed(response.url):
         return None
-    soup = BeautifulSoup(response.content, "lxml")
+    soup = parse_page(response.content)
+    if soup is None or not _same_article(candidate, response.url, soup):
+        return None
     blocks = _trim_to_transcript(_article_blocks(soup))
     if not blocks:
         return None

@@ -99,17 +99,24 @@ def earnings_history(symbol: str, limit: int = 8) -> list[dict[str, Any]]:
 def _sec_transcript_turns(text: str, model: FinBERT) -> list[dict[str, Any]]:
     if not text.strip():
         return []
-    parts = [" ".join(part.split()) for part in re.split(r"\n{1,}|(?<=\.)\s{2,}", text) if len(part.split()) >= 12]
-    if len(parts) < 3:
-        parts = _chunks(text, words=140)
+    # Preserve short operator handoffs and isolated Q&A headings. A heading
+    # changes the section but must never create a score by itself.
     qa_started = False
     texts: list[str] = []
     sections: list[str] = []
-    for part in parts[:200]:
-        if starts_qa(part):
+    for line in re.split(r"\n+|(?<=\.)\s{2,}", text):
+        line = " ".join(line.split())
+        if starts_qa(line):
             qa_started = True
-        texts.append(part)
-        sections.append("qa" if qa_started else "prepared")
+        if len(line.split()) < 12:
+            continue
+        for part in _chunks(line, words=140):
+            if len(texts) >= 200:
+                break
+            texts.append(part)
+            sections.append("qa" if qa_started else "prepared")
+        if len(texts) >= 200:
+            break
     if not texts:
         return []
     scores = model.score(texts, batch_size=12)
@@ -122,7 +129,7 @@ def _sec_transcript_turns(text: str, model: FinBERT) -> list[dict[str, Any]]:
             "text": part,
             "sentiment": round(float(score), 6),
         }
-        for index, (part, section, score) in enumerate(zip(texts, sections, scores))
+        for index, (part, section, score) in enumerate(zip(texts, sections, scores, strict=True))
     ]
 
 
