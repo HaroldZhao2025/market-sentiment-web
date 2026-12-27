@@ -3,6 +3,18 @@
   "symbol": "SBAC",
   "earnings_history": [
     {
+      "date": "2027-03-01T16:00:00-05:00",
+      "eps_estimate": 1.97,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-02T16:00:00-05:00",
+      "eps_estimate": 2.1,
+      "reported_eps": 2.19,
+      "surprise_pct": 4.44
+    },
+    {
       "date": "2026-11-02T15:00:00-05:00",
       "eps_estimate": 2.09,
       "reported_eps": null,
@@ -153,14 +165,591 @@
       "surprise_pct": -58.36
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-04-30T14:24:08+00:00",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/sba-sbac-q1-2026-earnings-call-transcript/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 35,
+        "scored_turn_count": 35,
+        "overall_sentiment": 0.152138,
+        "prepared_sentiment": 0.152138,
+        "qa_sentiment": null,
+        "qa_tone_shift": null,
+        "uncertainty_turn_rate": 0.085714,
+        "forward_looking_turn_rate": 0.314286,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 11,
+            "sentiment": 0.318284
+          },
+          {
+            "topic": "Demand",
+            "mentions": 8,
+            "sentiment": 0.384657
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 5,
+            "sentiment": 0.496139
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 5,
+            "sentiment": 0.326842
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 4,
+            "sentiment": 0.569005
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": 0.924161
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Marc Montagner",
+          "section": "prepared",
+          "sentiment": 0.937723,
+          "word_count": 447,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 6
+        },
+        {
+          "turn": 1,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.924161,
+          "word_count": 699,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.010337,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 3,
+          "speaker": "Ric Prentiss",
+          "section": "prepared",
+          "sentiment": 0.011348,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Ric Prentiss",
+          "section": "prepared",
+          "sentiment": 0.05537,
+          "word_count": 69,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.02078,
+          "word_count": 94,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Ric Prentiss",
+          "section": "prepared",
+          "sentiment": -0.002612,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.330565,
+          "word_count": 182,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Ric Prentiss",
+          "section": "prepared",
+          "sentiment": 0.043195,
+          "word_count": 47,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.106367,
+          "word_count": 226,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": -6.1e-05,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Michael Rollins",
+          "section": "prepared",
+          "sentiment": 0.068927,
+          "word_count": 159,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 12,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.469247,
+          "word_count": 321,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.036269,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Batya Levi",
+          "section": "prepared",
+          "sentiment": 0.175699,
+          "word_count": 117,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.213034,
+          "word_count": 323,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.019403,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Brendan Lynch",
+          "section": "prepared",
+          "sentiment": 0.021356,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Brendan Lynch",
+          "section": "prepared",
+          "sentiment": 0.201382,
+          "word_count": 71,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.119932,
+          "word_count": 229,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Brendan Lynch",
+          "section": "prepared",
+          "sentiment": 0.003116,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.563247,
+          "word_count": 120,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": -0.010039,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Nicholas Del Deo",
+          "section": "prepared",
+          "sentiment": -0.140306,
+          "word_count": 60,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 24,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.322055,
+          "word_count": 142,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Nicholas Del Deo",
+          "section": "prepared",
+          "sentiment": 0.215132,
+          "word_count": 47,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.238439,
+          "word_count": 232,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.016068,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "David Barden",
+          "section": "prepared",
+          "sentiment": 0.016058,
+          "word_count": 105,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.027071,
+          "word_count": 165,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "David Barden",
+          "section": "prepared",
+          "sentiment": -0.062757,
+          "word_count": 55,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": -0.002621,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.031161,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Brendan Cavanagh",
+          "section": "prepared",
+          "sentiment": 0.397146,
+          "word_count": 29,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": -0.051345,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4225,
+      "transcript_text_redistributed": false
+    }
+  ],
   "methodology": {
     "transcript_status": "No transcript API key configured; SEC filing fallback only",
     "source_policy": "free_public_only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526443666/d185668dex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526330639/d154311dex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-04-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526191545/d49075dex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000103405426000013/0001034054-26-000013-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "8-K - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526443666/0001193125-26-443666-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000103405426000011/0001034054-26-000011-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "8-K - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526330639/0001193125-26-330639-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-05-05T00:00:00+00:00",
+      "title": "10-Q - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000103405426000009/0001034054-26-000009-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-04-29T00:00:00+00:00",
+      "title": "8-K - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526191545/0001193125-26-191545-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-02-27T00:00:00+00:00",
+      "title": "10-K - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000103405426000002/0001034054-26-000002-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-02-26T00:00:00+00:00",
+      "title": "8-K - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526076767/0001193125-26-076767-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-11-06T00:00:00+00:00",
+      "title": "10-Q - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000103405425000010/0001034054-25-000010-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-11-03T00:00:00+00:00",
+      "title": "8-K - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312525262644/0001193125-25-262644-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-08-07T00:00:00+00:00",
+      "title": "10-Q - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000103405425000008/0001034054-25-000008-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-08-04T00:00:00+00:00",
+      "title": "8-K - SBA COMMUNICATIONS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312525172604/0001193125-25-172604-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "call_links": [
     {
       "title": "SBAC Earnings Call: Q2 2026",
@@ -246,9 +835,15 @@
       "ts": "2024-05-01T07:00:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "SBAC Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/sbac/transcripts/722807-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-02T00:00:00+00:00"
     }
   ],
-  "updated_at_utc": "2026-08-21T14:48:02.719609+00:00",
+  "updated_at_utc": "2026-12-27T21:15:35.546093+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

@@ -33,7 +33,644 @@
       "surprise_pct": 44.05
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-08-04T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/q/transcripts/666531-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 45,
+        "scored_turn_count": 45,
+        "overall_sentiment": 0.332627,
+        "prepared_sentiment": 0.304123,
+        "qa_sentiment": 0.335408,
+        "qa_tone_shift": 0.031284,
+        "uncertainty_turn_rate": 0.155556,
+        "forward_looking_turn_rate": 0.377778,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 17,
+            "sentiment": 0.562651
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 15,
+            "sentiment": 0.38623
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 9,
+            "sentiment": 0.448844
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 8,
+            "sentiment": 0.520211
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 6,
+            "sentiment": 0.448795
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": 0.566337
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.022158,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Meg Miller",
+          "role": "VP of Global Communications, Qnity Electronics",
+          "section": "prepared",
+          "sentiment": 0.033955,
+          "word_count": 146,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "prepared",
+          "sentiment": 0.221558,
+          "word_count": 1329,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Mike Goss",
+          "role": "Interim CFO, Qnity Electronics",
+          "section": "prepared",
+          "sentiment": 0.938823,
+          "word_count": 1050,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.860296,
+          "word_count": 252,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.013207,
+          "word_count": 81,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Jim Schneider",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": -0.336503,
+          "word_count": 107,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 7,
+          "speaker": "Mike Goss",
+          "role": "Interim CFO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.860844,
+          "word_count": 276,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 8,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": -0.068996,
+          "word_count": 84,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 9,
+          "speaker": "Jim Schneider",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.17407,
+          "word_count": 129,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Mike Goss",
+          "role": "Interim CFO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.334379,
+          "word_count": 214,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.922582,
+          "word_count": 113,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.049194,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Melissa Weathers",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.452884,
+          "word_count": 89,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.309467,
+          "word_count": 277,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Melissa Weathers",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.456552,
+          "word_count": 88,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.678323,
+          "word_count": 197,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.057232,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Chris Parkinson",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.074,
+          "word_count": 109,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.479015,
+          "word_count": 239,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "Chris Parkinson",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.064694,
+          "word_count": 78,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.441642,
+          "word_count": 228,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Chris Parkinson",
+          "role": "Analyst, Wolfe Research",
+          "section": "qa",
+          "sentiment": 0.713705,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.071842,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Saurabh Dhir",
+          "role": "Analyst, Mizuho",
+          "section": "qa",
+          "sentiment": 0.077422,
+          "word_count": 63,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.125118,
+          "word_count": 237,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Saurabh Dhir",
+          "role": "Analyst, Mizuho",
+          "section": "qa",
+          "sentiment": 0.547841,
+          "word_count": 47,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 27,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.846653,
+          "word_count": 222,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.056573,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Frank Mitsch",
+          "role": "Analyst, Fermium Research",
+          "section": "qa",
+          "sentiment": 0.336744,
+          "word_count": 69,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 30,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.759264,
+          "word_count": 276,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Frank Mitsch",
+          "role": "Analyst, Fermium Research",
+          "section": "qa",
+          "sentiment": 0.116986,
+          "word_count": 30,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 32,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.243163,
+          "word_count": 51,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.055775,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Bhavesh Lodaya",
+          "role": "Analyst, BMO Capital Markets",
+          "section": "qa",
+          "sentiment": 0.515281,
+          "word_count": 95,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.81398,
+          "word_count": 277,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Bhavesh Lodaya",
+          "role": "Analyst, BMO Capital Markets",
+          "section": "qa",
+          "sentiment": 0.805035,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Mike Goss",
+          "role": "Interim CFO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.19385,
+          "word_count": 166,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.006411,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Edward Yang",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.259781,
+          "word_count": 41,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Mike Goss",
+          "role": "Interim CFO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.37231,
+          "word_count": 148,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 41,
+          "speaker": "Jon Kemp",
+          "role": "CEO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.298899,
+          "word_count": 177,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 42,
+          "speaker": "Edward Yang",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.118921,
+          "word_count": 51,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Mike Goss",
+          "role": "Interim CFO, Qnity Electronics",
+          "section": "qa",
+          "sentiment": 0.667368,
+          "word_count": 160,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 44,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.047675,
+          "word_count": 96,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7497,
+      "transcript_text_redistributed": false
+    }
+  ],
   "methodology": {
     "transcript_status": "No transcript API key configured; SEC filing fallback only",
     "source_policy": "free_public_only",
@@ -122,7 +759,7 @@
       "provider": "google_news_rss"
     }
   ],
-  "updated_at_utc": "2026-08-20T23:06:38.736814+00:00",
+  "updated_at_utc": "2026-12-27T21:08:07.115824+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

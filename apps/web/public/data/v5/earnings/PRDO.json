@@ -3,10 +3,22 @@
   "symbol": "PRDO",
   "earnings_history": [
     {
+      "date": "2027-02-25T16:00:00-05:00",
+      "eps_estimate": 0.7,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
       "date": "2026-11-09T15:00:00-05:00",
       "eps_estimate": 0.74,
       "reported_eps": null,
       "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T16:00:00-05:00",
+      "eps_estimate": 0.74,
+      "reported_eps": 0.77,
+      "surprise_pct": 4.05
     },
     {
       "date": "2026-08-06T16:00:00-04:00",
@@ -262,15 +274,154 @@
       "ts": "2026-11-05T22:00:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/341148805",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/385690544",
+      "source": "SEC filing link",
+      "ts": "2026-08-06T00:00:00+00:00"
+    },
+    {
+      "title": "PRDO Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/prdo/transcripts/726723-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526449720/prdo-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526337919/prdo-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-05-07T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526211824/prdo-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526449730/0001193125-26-449730-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526449720/0001193125-26-449720-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526337926/0001193125-26-337926-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526337919/0001193125-26-337919-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-05-07T00:00:00+00:00",
+      "title": "10-Q - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526211837/0001193125-26-211837-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-05-07T00:00:00+00:00",
+      "title": "8-K - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526211824/0001193125-26-211824-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-02-19T00:00:00+00:00",
+      "title": "10-K - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526059331/0001193125-26-059331-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-02-19T00:00:00+00:00",
+      "title": "8-K - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312526059326/0001193125-26-059326-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-11-04T00:00:00+00:00",
+      "title": "10-Q - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312525264625/0001193125-25-264625-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-11-04T00:00:00+00:00",
+      "title": "8-K - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000119312525264617/0001193125-25-264617-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2025-07-31T00:00:00+00:00",
+      "title": "10-Q - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000095017025100876/0000950170-25-100876-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2025-07-31T00:00:00+00:00",
+      "title": "8-K - PERDOCEO EDUCATION Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046568/000095017025100874/0000950170-25-100874-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
     "source_policy": "free_public_only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-20T23:04:47.588782+00:00",
+  "updated_at_utc": "2026-12-27T21:07:19.375743+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

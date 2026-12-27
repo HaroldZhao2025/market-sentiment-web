@@ -153,7 +153,495 @@
       "surprise_pct": 42.51
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-08-05T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/sedg/transcripts/661307-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 34,
+        "scored_turn_count": 34,
+        "overall_sentiment": 0.113198,
+        "prepared_sentiment": 0.45396,
+        "qa_sentiment": 0.067763,
+        "qa_tone_shift": -0.386197,
+        "uncertainty_turn_rate": 0.147059,
+        "forward_looking_turn_rate": 0.411765,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 13,
+            "sentiment": 0.125233
+          },
+          {
+            "topic": "Demand",
+            "mentions": 9,
+            "sentiment": 0.29016
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 7,
+            "sentiment": 0.544387
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 3,
+            "sentiment": 0.653263
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": 0.328584
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": 0.921537
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": -0.009538,
+          "word_count": 107,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Erica Mannion",
+          "role": "Partner and Founder, Sapphire Investor Relations",
+          "section": "prepared",
+          "sentiment": -0.017697,
+          "word_count": 295,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 2,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "prepared",
+          "sentiment": 0.929286,
+          "word_count": 1247,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Thank you, Shuki, and good morning, everyone.",
+          "role": "I am very pleased to join SolarEdge and to speak with you today on my first earnings call as CFO of the company.",
+          "section": "prepared",
+          "sentiment": 0.913788,
+          "word_count": 1024,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.000468,
+          "word_count": 65,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Christine Cho",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": -0.05151,
+          "word_count": 50,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Maoz Sigron",
+          "role": "CFO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.699292,
+          "word_count": 65,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Christine Cho",
+          "role": "Analyst, Barclays",
+          "section": "qa",
+          "sentiment": -0.93349,
+          "word_count": 112,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": -0.015302,
+          "word_count": 127,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.051849,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Brian Lee",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": -0.001093,
+          "word_count": 98,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": -0.857321,
+          "word_count": 325,
+          "topic_hits": [
+            "Guidance",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 12,
+          "speaker": "Brian Lee",
+          "role": "Analyst, Goldman Sachs",
+          "section": "qa",
+          "sentiment": 0.048951,
+          "word_count": 130,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.180334,
+          "word_count": 322,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Philip Shen",
+          "role": "Analyst, Roth Capital Partners",
+          "section": "qa",
+          "sentiment": 0.023556,
+          "word_count": 171,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.06742,
+          "word_count": 294,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.01801,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Colin Rusch",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.527728,
+          "word_count": 54,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.756941,
+          "word_count": 150,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Colin Rusch",
+          "role": "Analyst, Oppenheimer",
+          "section": "qa",
+          "sentiment": 0.035186,
+          "word_count": 44,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.178396,
+          "word_count": 98,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.033416,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Corinne Blanchard",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.146298,
+          "word_count": 74,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 23,
+          "speaker": "Maoz Sigron",
+          "role": "CFO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.116715,
+          "word_count": 149,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Corinne Blanchard",
+          "role": "Analyst, Deutsche Bank",
+          "section": "qa",
+          "sentiment": 0.49579,
+          "word_count": 33,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.113431,
+          "word_count": 97,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.071812,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Maheep Mandloi",
+          "role": "Analyst, Mizuho",
+          "section": "qa",
+          "sentiment": 0.055021,
+          "word_count": 36,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.017308,
+          "word_count": 132,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 29,
+          "speaker": "Maheep Mandloi",
+          "role": "Analyst, Mizuho",
+          "section": "qa",
+          "sentiment": -0.511878,
+          "word_count": 37,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": -0.007417,
+          "word_count": 98,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.009027,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Shuki Nir",
+          "role": "CEO, SolarEdge",
+          "section": "qa",
+          "sentiment": 0.802156,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.020157,
+          "word_count": 64,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5632,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "SEDG Earnings Call: Q2 2026",
@@ -268,7 +756,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-21T14:48:47.843714+00:00",
+  "updated_at_utc": "2026-12-27T21:16:33.165084+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,
