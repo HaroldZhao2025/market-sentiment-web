@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "KIDS",
   "earnings_history": [
     {
@@ -51,7 +51,600 @@
       "surprise_pct": 10.34
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-10-27T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/kids/transcripts/723976-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 42,
+        "scored_turn_count": 42,
+        "overall_sentiment": 0.300626,
+        "prepared_sentiment": -0.00615,
+        "qa_sentiment": 0.332918,
+        "qa_tone_shift": 0.339068,
+        "uncertainty_turn_rate": 0.071429,
+        "forward_looking_turn_rate": 0.333333,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 15,
+            "sentiment": 0.205008
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 14,
+            "sentiment": -0.042056
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 12,
+            "sentiment": -0.172918
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 8,
+            "sentiment": -0.302894
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 2,
+            "sentiment": 0.696739
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": 0.218462
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.905154,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Thank you for joining today's call.",
+          "role": "With me from the company are David Bailey, President and Chief Executive Officer, and Fred Hite, Chief Operating and Financial Officer.",
+          "section": "prepared",
+          "sentiment": 0.898704,
+          "word_count": 268,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "prepared",
+          "sentiment": -0.907967,
+          "word_count": 2137,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Fred Hite",
+          "role": "COO and CFO, OrthoPediatrics",
+          "section": "prepared",
+          "sentiment": -0.92049,
+          "word_count": 858,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.893183,
+          "word_count": 50,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Caitlin Roberts",
+          "role": "Analyst, Canaccord Genuity",
+          "section": "qa",
+          "sentiment": -0.446723,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Caitlin Roberts",
+          "role": "Analyst, Canaccord Genuity",
+          "section": "qa",
+          "sentiment": 0.71963,
+          "word_count": 66,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 7,
+          "speaker": "Fred Hite",
+          "role": "COO and CFO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.895023,
+          "word_count": 277,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Caitlin Roberts",
+          "role": "Analyst, Canaccord Genuity",
+          "section": "qa",
+          "sentiment": 0.857692,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Fred Hite",
+          "role": "COO and CFO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.886048,
+          "word_count": 108,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 10,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.814427,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Rick Wise",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.210212,
+          "word_count": 115,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": 0.575301,
+          "word_count": 151,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Rick Wise",
+          "role": "Analyst, Stifel",
+          "section": "qa",
+          "sentiment": 0.51604,
+          "word_count": 152,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 14,
+          "speaker": "Fred Hite",
+          "role": "COO and CFO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.703266,
+          "word_count": 155,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.770705,
+          "word_count": 128,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.85454,
+          "word_count": 405,
+          "topic_hits": [
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.369531,
+          "word_count": 267,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.84898,
+          "word_count": 100,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": 0.423283,
+          "word_count": 639,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 20,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": 0.494774,
+          "word_count": 404,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.832487,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Mike Matson",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.726414,
+          "word_count": 62,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": 0.715225,
+          "word_count": 370,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Mike Matson",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.201053,
+          "word_count": 107,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Fred Hite",
+          "role": "COO and CFO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.496965,
+          "word_count": 135,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.866179,
+          "word_count": 18,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Ben Haynor",
+          "role": "Analyst, Lake Street Capital Markets",
+          "section": "qa",
+          "sentiment": 0.847042,
+          "word_count": 115,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": 0.558463,
+          "word_count": 357,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Ben Haynor",
+          "role": "Analyst, Lake Street Capital Markets",
+          "section": "qa",
+          "sentiment": 0.883115,
+          "word_count": 66,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": 0.480912,
+          "word_count": 417,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Ben Haynor",
+          "role": "Analyst, Lake Street Capital Markets",
+          "section": "qa",
+          "sentiment": -0.367476,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.769108,
+          "word_count": 202,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": 0.561035,
+          "word_count": 751,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Fred Hite",
+          "role": "COO and CFO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.381541,
+          "word_count": 213,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.839539,
+          "word_count": 16,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Ravi Misra",
+          "role": "Analyst, Truist Securities",
+          "section": "qa",
+          "sentiment": 0.818465,
+          "word_count": 119,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 37,
+          "speaker": "Fred Hite",
+          "role": "COO and CFO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.703174,
+          "word_count": 144,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 38,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": 0.89866,
+          "word_count": 438,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.888272,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "David Bailey",
+          "role": "President and CEO, OrthoPediatrics",
+          "section": "qa",
+          "sentiment": -0.169674,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.914664,
+          "word_count": 52,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 10090,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "OrthoPediatrics Corp. Q4 2025 Earnings Call Summary",
@@ -59,13 +652,34 @@
       "ts": "2026-02-27T13:30:00+00:00",
       "source": "Moby",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "KIDS Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/kids/transcripts/723976-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-27T00:00:00+00:00"
+    },
+    {
+      "title": "KIDS Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/kids/transcripts/658623-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-08-04T00:00:00+00:00"
+    },
+    {
+      "title": "KIDS Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/kids/transcripts/572356-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-30T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-27T03:04:22.033185+00:00"
 }

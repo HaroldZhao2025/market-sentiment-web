@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "KN",
   "earnings_history": [
     {
@@ -51,13 +51,549 @@
       "surprise_pct": null
     }
   ],
-  "calls": [],
-  "call_links": [],
+  "calls": [
+    {
+      "quarter": null,
+      "date": "2026-04-23T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/kn/transcripts/552698-q1-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 36,
+        "scored_turn_count": 36,
+        "overall_sentiment": 0.308674,
+        "prepared_sentiment": -0.010053,
+        "qa_sentiment": 0.348515,
+        "qa_tone_shift": 0.358568,
+        "uncertainty_turn_rate": 0.083333,
+        "forward_looking_turn_rate": 0.25,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 16,
+            "sentiment": 0.120252
+          },
+          {
+            "topic": "Demand",
+            "mentions": 14,
+            "sentiment": 0.165576
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 9,
+            "sentiment": -0.101717
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": -0.930149
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 1,
+            "sentiment": -0.922335
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.910144
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.909942,
+          "word_count": 110,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Sarah Cook",
+          "role": "VP of Investor Relations, Knowles",
+          "section": "prepared",
+          "sentiment": 0.910144,
+          "word_count": 307,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 2,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "prepared",
+          "sentiment": -0.922335,
+          "word_count": 870,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 3,
+          "speaker": "John Anderson",
+          "role": "SVP and CFO, Knowles",
+          "section": "prepared",
+          "sentiment": -0.937964,
+          "word_count": 750,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.906786,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Christopher Rolland",
+          "role": "Senior Equity Analyst, Susquehanna",
+          "section": "qa",
+          "sentiment": 0.525426,
+          "word_count": 72,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": -0.401727,
+          "word_count": 201,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 7,
+          "speaker": "Christopher Rolland",
+          "role": "Senior Equity Analyst, Susquehanna",
+          "section": "qa",
+          "sentiment": 0.462419,
+          "word_count": 86,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.893326,
+          "word_count": 13,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.722159,
+          "word_count": 179,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 10,
+          "speaker": "John Anderson",
+          "role": "SVP and CFO, Knowles",
+          "section": "qa",
+          "sentiment": -0.911077,
+          "word_count": 169,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 11,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": -0.306597,
+          "word_count": 52,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Christopher Rolland",
+          "role": "Senior Equity Analyst, Susquehanna",
+          "section": "qa",
+          "sentiment": -0.759379,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.841573,
+          "word_count": 70,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": -0.273296,
+          "word_count": 220,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.822894,
+          "word_count": 129,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.903139,
+          "word_count": 35,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Anthony Stoss",
+          "role": "Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.088391,
+          "word_count": 71,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.5482,
+          "word_count": 217,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "John Anderson",
+          "role": "SVP and CFO, Knowles",
+          "section": "qa",
+          "sentiment": -0.918783,
+          "word_count": 59,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Anthony Stoss",
+          "role": "Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.851053,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.574672,
+          "word_count": 142,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Anthony Stoss",
+          "role": "Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.889878,
+          "word_count": 61,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.753879,
+          "word_count": 169,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "John Anderson",
+          "role": "SVP and CFO, Knowles",
+          "section": "qa",
+          "sentiment": -0.472606,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "John Anderson",
+          "role": "SVP and CFO, Knowles",
+          "section": "qa",
+          "sentiment": 0.51851,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.689148,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Anthony Stoss",
+          "role": "Senior Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": -0.439376,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.890333,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Tristan Gerra",
+          "role": "Senior Research Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.854724,
+          "word_count": 62,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.137955,
+          "word_count": 228,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 31,
+          "speaker": "John Anderson",
+          "role": "SVP and CFO, Knowles",
+          "section": "qa",
+          "sentiment": 0.632749,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Tristan Gerra",
+          "role": "Senior Research Analyst, Baird",
+          "section": "qa",
+          "sentiment": 0.842435,
+          "word_count": 63,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Jeffrey Niew",
+          "role": "President and CEO, Knowles",
+          "section": "qa",
+          "sentiment": 0.760684,
+          "word_count": 201,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 34,
+          "speaker": "Tristan Gerra",
+          "role": "Senior Research Analyst, Baird",
+          "section": "qa",
+          "sentiment": -0.391172,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.916163,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 4890,
+      "transcript_text_redistributed": false
+    }
+  ],
+  "call_links": [
+    {
+      "title": "KN Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/kn/transcripts/714219-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-22T00:00:00+00:00"
+    },
+    {
+      "title": "KN Earnings Call: Q2 2026",
+      "url": "https://stockanalysis.com/stocks/kn/transcripts/653927-q2-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-07-23T00:00:00+00:00"
+    },
+    {
+      "title": "KN Earnings Call: Q1 2026",
+      "url": "https://stockanalysis.com/stocks/kn/transcripts/552698-q1-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-04-23T00:00:00+00:00"
+    }
+  ],
   "filing_fallback": [],
   "methodology": {
-    "source_policy": "Free public sources only",
+    "source_policy": "free_public_only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
-    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
-  }
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
+    "fulfillment_stage": 2
+  },
+  "updated_at_utc": "2026-12-27T03:02:50.295407+00:00"
 }
