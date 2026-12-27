@@ -153,7 +153,589 @@
       "surprise_pct": 61.9
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-08-04T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/ddd/transcripts/666633-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 43,
+        "scored_turn_count": 43,
+        "overall_sentiment": 0.238402,
+        "prepared_sentiment": 0.2803,
+        "qa_sentiment": 0.23526,
+        "qa_tone_shift": -0.04504,
+        "uncertainty_turn_rate": 0.139535,
+        "forward_looking_turn_rate": 0.232558,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 10,
+            "sentiment": 0.30692
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 7,
+            "sentiment": 0.506917
+          },
+          {
+            "topic": "Demand",
+            "mentions": 6,
+            "sentiment": 0.353605
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 4,
+            "sentiment": 0.47533
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 3,
+            "sentiment": 0.618316
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 3,
+            "sentiment": 0.343628
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 2,
+            "sentiment": 0.637858
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.013247,
+          "word_count": 87,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Monica Gould",
+          "role": "VP of Investor Relations, 3D Systems",
+          "section": "prepared",
+          "sentiment": -0.007428,
+          "word_count": 194,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "prepared",
+          "sentiment": 0.83508,
+          "word_count": 3083,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Phyllis Nordstrom",
+          "role": "CFO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.745806,
+          "word_count": 1596,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.006484,
+          "word_count": 102,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "James Ricchiuti",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.449989,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.599022,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "James Ricchiuti",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.066732,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.274063,
+          "word_count": 569,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "James Ricchiuti",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.05175,
+          "word_count": 44,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Phyllis Nordstrom",
+          "role": "CFO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.529911,
+          "word_count": 136,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "James Ricchiuti",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.328078,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.157955,
+          "word_count": 82,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "James Ricchiuti",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.737106,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.012904,
+          "word_count": 29,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Greg Palm",
+          "role": "Senior Research Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.193368,
+          "word_count": 39,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.36139,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Greg Palm",
+          "role": "Senior Research Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.002728,
+          "word_count": 76,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": -0.053754,
+          "word_count": 510,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 19,
+          "speaker": "Greg Palm",
+          "role": "Senior Research Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.130897,
+          "word_count": 43,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Greg Palm",
+          "role": "Senior Research Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": -0.000584,
+          "word_count": 54,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.123691,
+          "word_count": 321,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Greg Palm",
+          "role": "Senior Research Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": -0.073924,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Greg Palm",
+          "role": "Senior Research Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": -0.037896,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.162982,
+          "word_count": 159,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 25,
+          "speaker": "Phyllis Nordstrom",
+          "role": "CFO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.746558,
+          "word_count": 86,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Greg Palm",
+          "role": "Senior Research Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.207821,
+          "word_count": 80,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.161433,
+          "word_count": 182,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Greg Palm",
+          "role": "Senior Research Analyst, Craig-Hallum",
+          "section": "qa",
+          "sentiment": 0.160633,
+          "word_count": 13,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.002513,
+          "word_count": 30,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Kieran McCabe",
+          "role": "Analyst, Cantor Fitzgerald",
+          "section": "qa",
+          "sentiment": 0.187271,
+          "word_count": 53,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.726701,
+          "word_count": 74,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Kieran McCabe",
+          "role": "Analyst, Cantor Fitzgerald",
+          "section": "qa",
+          "sentiment": 0.161913,
+          "word_count": 101,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.123164,
+          "word_count": 318,
+          "topic_hits": [
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Kieran McCabe",
+          "role": "Analyst, Cantor Fitzgerald",
+          "section": "qa",
+          "sentiment": 0.332889,
+          "word_count": 95,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.196745,
+          "word_count": 268,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 36,
+          "speaker": "Kieran McCabe",
+          "role": "Analyst, Cantor Fitzgerald",
+          "section": "qa",
+          "sentiment": 0.001862,
+          "word_count": 61,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.033015,
+          "word_count": 379,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Kieran McCabe",
+          "role": "Analyst, Cantor Fitzgerald",
+          "section": "qa",
+          "sentiment": 0.771581,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.448309,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.000875,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Jeffrey Graves",
+          "role": "President and CEO, 3D Systems",
+          "section": "qa",
+          "sentiment": 0.412149,
+          "word_count": 165,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.020761,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 9281,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "DDD Earnings Call: Q2 2026",
@@ -267,7 +849,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-19T11:41:17.433577+00:00",
+  "updated_at_utc": "2026-12-27T16:39:53.928032+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

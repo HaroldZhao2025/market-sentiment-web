@@ -153,7 +153,160 @@
       "surprise_pct": 0.38
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-08-06T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/awr/transcripts/662553-q2-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 7,
+        "scored_turn_count": 7,
+        "overall_sentiment": 0.362839,
+        "prepared_sentiment": 0.480559,
+        "qa_sentiment": 0.20588,
+        "qa_tone_shift": -0.274679,
+        "uncertainty_turn_rate": 0.428571,
+        "forward_looking_turn_rate": 0.571429,
+        "topics": [
+          {
+            "topic": "Regulation & legal",
+            "mentions": 4,
+            "sentiment": 0.480559
+          },
+          {
+            "topic": "Demand",
+            "mentions": 3,
+            "sentiment": 0.643997
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": 0.643997
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 3,
+            "sentiment": 0.560569
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 2,
+            "sentiment": 0.497671
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": 0.732982
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": -0.009755,
+          "word_count": 333,
+          "topic_hits": [
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Bob Sprowls",
+          "role": "President and CEO, American States Water Company",
+          "section": "prepared",
+          "sentiment": 0.936649,
+          "word_count": 573,
+          "topic_hits": [
+            "Demand",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Eva Tang",
+          "role": "SVP of Finance and CFO, American States Water Company",
+          "section": "prepared",
+          "sentiment": 0.26236,
+          "word_count": 806,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Bob Sprowls",
+          "role": "President and CEO, American States Water Company",
+          "section": "prepared",
+          "sentiment": 0.732982,
+          "word_count": 1339,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.014855,
+          "word_count": 80,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Bob Sprowls",
+          "role": "President and CEO, American States Water Company",
+          "section": "qa",
+          "sentiment": 0.686364,
+          "word_count": 29,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.05387,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 3219,
+      "transcript_text_redistributed": false
+    }
+  ],
   "filing_fallback": [],
   "call_links": [
     {
@@ -270,7 +423,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-19T21:36:15.430067+00:00",
+  "updated_at_utc": "2026-12-27T16:48:37.013117+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

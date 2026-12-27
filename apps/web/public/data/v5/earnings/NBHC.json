@@ -3,10 +3,16 @@
   "symbol": "NBHC",
   "earnings_history": [
     {
-      "date": "2026-10-27T16:00:00-04:00",
-      "eps_estimate": 0.84,
+      "date": "2027-01-26T16:00:00-05:00",
+      "eps_estimate": 0.94,
       "reported_eps": null,
       "surprise_pct": null
+    },
+    {
+      "date": "2026-10-27T16:00:00-04:00",
+      "eps_estimate": 0.28,
+      "reported_eps": 0.06,
+      "surprise_pct": -78.57
     },
     {
       "date": "2026-07-21T16:00:00-04:00",
@@ -153,7 +159,587 @@
       "surprise_pct": 56.22
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-10-28T19:19:44+00:00",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/national-bank-holdings-nbhc-q3-2026-earnings-call-transcript/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 48,
+        "scored_turn_count": 48,
+        "overall_sentiment": 0.113531,
+        "prepared_sentiment": 0.113531,
+        "qa_sentiment": null,
+        "qa_tone_shift": null,
+        "uncertainty_turn_rate": 0.104167,
+        "forward_looking_turn_rate": 0.229167,
+        "topics": [
+          {
+            "topic": "Margins & costs",
+            "mentions": 12,
+            "sentiment": 0.106959
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 9,
+            "sentiment": 0.272273
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": 0.422724
+          },
+          {
+            "topic": "Demand",
+            "mentions": 2,
+            "sentiment": 0.09239
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 1,
+            "sentiment": 0.10147
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.10147
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.022103,
+          "word_count": 112,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": 0.10147,
+          "word_count": 369,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Aldis Birkans",
+          "section": "prepared",
+          "sentiment": 0.844604,
+          "word_count": 458,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 3,
+          "speaker": "Tim Laney",
+          "section": "prepared",
+          "sentiment": 0.032203,
+          "word_count": 26,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.011418,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Jeff Rulis",
+          "section": "prepared",
+          "sentiment": 0.209028,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Jeff Rulis",
+          "section": "prepared",
+          "sentiment": 0.066053,
+          "word_count": 56,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 7,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": 0.011268,
+          "word_count": 72,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Jeff Rulis",
+          "section": "prepared",
+          "sentiment": -0.026145,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Jeff Rulis",
+          "section": "prepared",
+          "sentiment": -0.118081,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Tim Laney",
+          "section": "prepared",
+          "sentiment": -0.202988,
+          "word_count": 302,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Aldis Birkans",
+          "section": "prepared",
+          "sentiment": 0.013543,
+          "word_count": 15,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 12,
+          "speaker": "Jeff Rulis",
+          "section": "prepared",
+          "sentiment": -0.009667,
+          "word_count": 49,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 13,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": 0.881946,
+          "word_count": 22,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 14,
+          "speaker": "Jeff Rulis",
+          "section": "prepared",
+          "sentiment": 0.018153,
+          "word_count": 55,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": 0.356745,
+          "word_count": 142,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 16,
+          "speaker": "Jeff Rulis",
+          "section": "prepared",
+          "sentiment": -0.013455,
+          "word_count": 44,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 17,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": -0.369374,
+          "word_count": 48,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.02851,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Kelly Motta",
+          "section": "prepared",
+          "sentiment": 0.496471,
+          "word_count": 7,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Kelly Motta",
+          "section": "prepared",
+          "sentiment": 0.184749,
+          "word_count": 60,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Aldis Birkans",
+          "section": "prepared",
+          "sentiment": 0.052856,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Kelly Motta",
+          "section": "prepared",
+          "sentiment": 0.092158,
+          "word_count": 67,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Aldis Birkans",
+          "section": "prepared",
+          "sentiment": 0.052252,
+          "word_count": 106,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Tim Laney",
+          "section": "prepared",
+          "sentiment": 0.000229,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Kelly Motta",
+          "section": "prepared",
+          "sentiment": 0.062134,
+          "word_count": 54,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": 0.030394,
+          "word_count": 36,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Aldis Birkans",
+          "section": "prepared",
+          "sentiment": -0.082234,
+          "word_count": 74,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Tim Laney",
+          "section": "prepared",
+          "sentiment": 0.76971,
+          "word_count": 73,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Kelly Motta",
+          "section": "prepared",
+          "sentiment": 0.129016,
+          "word_count": 72,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 30,
+          "speaker": "Aldis Birkans",
+          "section": "prepared",
+          "sentiment": -0.659824,
+          "word_count": 101,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Kelly Motta",
+          "section": "prepared",
+          "sentiment": 0.446865,
+          "word_count": 6,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.015089,
+          "word_count": 10,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Matthew Clark",
+          "section": "prepared",
+          "sentiment": 0.665174,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Matthew Clark",
+          "section": "prepared",
+          "sentiment": 0.046677,
+          "word_count": 28,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 35,
+          "speaker": "Aldis Birkans",
+          "section": "prepared",
+          "sentiment": -0.828199,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Matthew Clark",
+          "section": "prepared",
+          "sentiment": 0.020762,
+          "word_count": 37,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "Tim Laney",
+          "section": "prepared",
+          "sentiment": -0.007362,
+          "word_count": 86,
+          "topic_hits": [],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Matthew Clark",
+          "section": "prepared",
+          "sentiment": 0.014988,
+          "word_count": 31,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 39,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": -0.078501,
+          "word_count": 25,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 40,
+          "speaker": "Matthew Clark",
+          "section": "prepared",
+          "sentiment": 0.733581,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 41,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": 0.109461,
+          "word_count": 57,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 42,
+          "speaker": "Matthew Clark",
+          "section": "prepared",
+          "sentiment": 0.000843,
+          "word_count": 34,
+          "topic_hits": [
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 43,
+          "speaker": "Nicole Van Denabeele",
+          "section": "prepared",
+          "sentiment": 0.040864,
+          "word_count": 64,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
+          "speaker": "Matthew Clark",
+          "section": "prepared",
+          "sentiment": 0.487599,
+          "word_count": 9,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 45,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.017763,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 46,
+          "speaker": "Tim Laney",
+          "section": "prepared",
+          "sentiment": 0.758388,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 47,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.020233,
+          "word_count": 57,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 3188,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "NBHC Earnings Call: Q2 2026",
@@ -261,6 +847,18 @@
       "ts": "2026-10-29T03:34:50+00:00",
       "source": "MarketBeat",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "NBHC Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/nbhc/transcripts/712744-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-28T00:00:00+00:00"
+    },
+    {
+      "title": "National Bank Holdings (NBHC) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/national-bank-holdings-nbhc-q3-2026-earnings-call-transcript/",
+      "source": "Motley Fool",
+      "ts": "2026-10-28T19:19:44+00:00"
     }
   ],
   "filing_fallback": [],
@@ -269,7 +867,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-17T17:07:44.762297+00:00",
+  "updated_at_utc": "2026-12-27T16:41:06.330762+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

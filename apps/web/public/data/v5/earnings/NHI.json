@@ -3,6 +3,18 @@
   "symbol": "NHI",
   "earnings_history": [
     {
+      "date": "2027-02-25T16:00:00-05:00",
+      "eps_estimate": 0.79,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-09T16:00:00-05:00",
+      "eps_estimate": 4.08,
+      "reported_eps": 11.47,
+      "surprise_pct": 181.21
+    },
+    {
       "date": "2026-11-05T15:00:00-05:00",
       "eps_estimate": 4.56,
       "reported_eps": null,
@@ -153,7 +165,500 @@
       "surprise_pct": 0.52
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-11-10T22:51:21+00:00",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/nh-investors-nhi-q3-2026-earnings-call-transcript/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 39,
+        "scored_turn_count": 39,
+        "overall_sentiment": 0.178833,
+        "prepared_sentiment": 0.178833,
+        "qa_sentiment": null,
+        "qa_tone_shift": null,
+        "uncertainty_turn_rate": 0.051282,
+        "forward_looking_turn_rate": 0.358974,
+        "topics": [
+          {
+            "topic": "Guidance",
+            "mentions": 13,
+            "sentiment": 0.279384
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 6,
+            "sentiment": 0.275145
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 6,
+            "sentiment": 0.183877
+          },
+          {
+            "topic": "Demand",
+            "mentions": 3,
+            "sentiment": 0.568621
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 1,
+            "sentiment": 0.241216
+          },
+          {
+            "topic": "Regulation & legal",
+            "mentions": 1,
+            "sentiment": 0.190137
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.075493,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Dana Hambly",
+          "section": "prepared",
+          "sentiment": 0.009451,
+          "word_count": 203,
+          "topic_hits": [],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 2,
+          "speaker": "D. Mendelsohn",
+          "section": "prepared",
+          "sentiment": 0.557774,
+          "word_count": 621,
+          "topic_hits": [
+            "Guidance",
+            "Demand"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 3,
+          "speaker": "Kevin Pascoe",
+          "section": "prepared",
+          "sentiment": 0.241216,
+          "word_count": 521,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 4
+        },
+        {
+          "turn": 4,
+          "speaker": "Christian Maingot",
+          "section": "prepared",
+          "sentiment": 0.906874,
+          "word_count": 685,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 5,
+          "speaker": "Todd Siefert",
+          "section": "prepared",
+          "sentiment": 0.190137,
+          "word_count": 749,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation",
+            "Regulation & legal"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 6,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.035055,
+          "word_count": 14,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 7,
+          "speaker": "Juan Sanabria",
+          "section": "prepared",
+          "sentiment": 0.01868,
+          "word_count": 52,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 8,
+          "speaker": "Christian Maingot",
+          "section": "prepared",
+          "sentiment": -0.007702,
+          "word_count": 263,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 9,
+          "speaker": "Juan Sanabria",
+          "section": "prepared",
+          "sentiment": 0.454276,
+          "word_count": 61,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 10,
+          "speaker": "D. Mendelsohn",
+          "section": "prepared",
+          "sentiment": 0.11255,
+          "word_count": 176,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 11,
+          "speaker": "Juan Sanabria",
+          "section": "prepared",
+          "sentiment": 0.021497,
+          "word_count": 33,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "D. Mendelsohn",
+          "section": "prepared",
+          "sentiment": 0.059464,
+          "word_count": 46,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": -0.002757,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Jesus Garcia",
+          "section": "prepared",
+          "sentiment": 0.030999,
+          "word_count": 52,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 15,
+          "speaker": "Christian Maingot",
+          "section": "prepared",
+          "sentiment": 0.046661,
+          "word_count": 11,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 16,
+          "speaker": "Christian Maingot",
+          "section": "prepared",
+          "sentiment": 0.562793,
+          "word_count": 41,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "D. Mendelsohn",
+          "section": "prepared",
+          "sentiment": 0.114049,
+          "word_count": 71,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Kevin Pascoe",
+          "section": "prepared",
+          "sentiment": 0.638531,
+          "word_count": 98,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 19,
+          "speaker": "Jesus Garcia",
+          "section": "prepared",
+          "sentiment": 0.049833,
+          "word_count": 38,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Kevin Pascoe",
+          "section": "prepared",
+          "sentiment": 0.532262,
+          "word_count": 124,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 21,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.007507,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Andrew Reale",
+          "section": "prepared",
+          "sentiment": 0.355138,
+          "word_count": 58,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Christian Maingot",
+          "section": "prepared",
+          "sentiment": 0.083587,
+          "word_count": 426,
+          "topic_hits": [
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Andrew Reale",
+          "section": "prepared",
+          "sentiment": 0.015072,
+          "word_count": 48,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "D. Mendelsohn",
+          "section": "prepared",
+          "sentiment": -0.044108,
+          "word_count": 89,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.003825,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Austin Wurschmidt",
+          "section": "prepared",
+          "sentiment": 0.143685,
+          "word_count": 62,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 28,
+          "speaker": "Kevin Pascoe",
+          "section": "prepared",
+          "sentiment": 0.312203,
+          "word_count": 99,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 29,
+          "speaker": "Austin Wurschmidt",
+          "section": "prepared",
+          "sentiment": 0.071256,
+          "word_count": 40,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 30,
+          "speaker": "Christian Maingot",
+          "section": "prepared",
+          "sentiment": 0.412472,
+          "word_count": 62,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 31,
+          "speaker": "Austin Wurschmidt",
+          "section": "prepared",
+          "sentiment": 0.064491,
+          "word_count": 95,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "D. Mendelsohn",
+          "section": "prepared",
+          "sentiment": 0.256774,
+          "word_count": 56,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 33,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.010068,
+          "word_count": 12,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 34,
+          "speaker": "Robert Stevenson",
+          "section": "prepared",
+          "sentiment": -0.096239,
+          "word_count": 58,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 35,
+          "speaker": "Dana Hambly",
+          "section": "prepared",
+          "sentiment": 0.34168,
+          "word_count": 89,
+          "topic_hits": [
+            "Margins & costs"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.015735,
+          "word_count": 23,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 37,
+          "speaker": "D. Mendelsohn",
+          "section": "prepared",
+          "sentiment": 0.365787,
+          "word_count": 17,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 38,
+          "speaker": "Operator",
+          "section": "prepared",
+          "sentiment": 0.008425,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 5182,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "NHI Earnings Call: Q2 2026",
@@ -258,6 +763,12 @@
       "ts": "2026-11-10T22:31:00+00:00",
       "source": "The Motley Fool",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "NHI Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/nhi/transcripts/729889-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-11-10T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
@@ -269,7 +780,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-17T17:08:30.036407+00:00",
+  "updated_at_utc": "2026-12-27T16:41:41.585842+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,

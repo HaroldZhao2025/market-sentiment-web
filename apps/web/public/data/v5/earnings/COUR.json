@@ -141,7 +141,492 @@
       "surprise_pct": -7.73
     }
   ],
-  "calls": [],
+  "calls": [
+    {
+      "score_version": "prosus-finbert-pos-minus-neg-v2",
+      "quarter": null,
+      "date": "2026-10-29T00:00:00+00:00",
+      "source": "Stock Analysis / Quartr",
+      "source_url": "https://stockanalysis.com/stocks/cour/transcripts/718708-q3-2026/",
+      "source_type": "free_public_transcript",
+      "summary": {
+        "turn_count": 33,
+        "scored_turn_count": 33,
+        "overall_sentiment": 0.104084,
+        "prepared_sentiment": 0.322784,
+        "qa_sentiment": 0.082214,
+        "qa_tone_shift": -0.24057,
+        "uncertainty_turn_rate": 0.151515,
+        "forward_looking_turn_rate": 0.363636,
+        "topics": [
+          {
+            "topic": "Demand",
+            "mentions": 13,
+            "sentiment": 0.214703
+          },
+          {
+            "topic": "Guidance",
+            "mentions": 10,
+            "sentiment": -0.007498
+          },
+          {
+            "topic": "Macro & FX",
+            "mentions": 8,
+            "sentiment": 0.025399
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 7,
+            "sentiment": 0.22522
+          },
+          {
+            "topic": "Margins & costs",
+            "mentions": 6,
+            "sentiment": -0.001368
+          },
+          {
+            "topic": "Capital allocation",
+            "mentions": 3,
+            "sentiment": -0.351093
+          }
+        ]
+      },
+      "turns": [
+        {
+          "turn": 0,
+          "speaker": "Operator",
+          "role": "",
+          "section": "prepared",
+          "sentiment": 0.033262,
+          "word_count": 82,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 1,
+          "speaker": "Cam Carey",
+          "role": "VP of Investor Relations, Coursera",
+          "section": "prepared",
+          "sentiment": 0.008476,
+          "word_count": 248,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 2,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 2,
+          "speaker": "Greg Hart",
+          "role": "President and CEO, Coursera",
+          "section": "prepared",
+          "sentiment": 0.926613,
+          "word_count": 2122,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 3
+        },
+        {
+          "turn": 3,
+          "speaker": "Mike Foley",
+          "role": "CFO, Coursera",
+          "section": "qa",
+          "sentiment": -0.636592,
+          "word_count": 1802,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "AI & technology",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 3,
+          "forward_looking_hits": 5
+        },
+        {
+          "turn": 4,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.009047,
+          "word_count": 59,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 5,
+          "speaker": "Ryan MacDonald",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.081408,
+          "word_count": 111,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
+          "speaker": "Greg Hart",
+          "role": "President and CEO, Coursera",
+          "section": "qa",
+          "sentiment": 0.013523,
+          "word_count": 317,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "Margins & costs",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 7,
+          "speaker": "Ryan MacDonald",
+          "role": "Analyst, Needham & Company",
+          "section": "qa",
+          "sentiment": 0.040992,
+          "word_count": 131,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 8,
+          "speaker": "Greg Hart",
+          "role": "President and CEO, Coursera",
+          "section": "qa",
+          "sentiment": 0.228276,
+          "word_count": 332,
+          "topic_hits": [
+            "Demand",
+            "Margins & costs",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 9,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": -0.000237,
+          "word_count": 27,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 10,
+          "speaker": "Brian Peterson",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.014962,
+          "word_count": 76,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 11,
+          "speaker": "Mike Foley",
+          "role": "CFO, Coursera",
+          "section": "qa",
+          "sentiment": 0.009029,
+          "word_count": 123,
+          "topic_hits": [
+            "Guidance",
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 12,
+          "speaker": "Brian Peterson",
+          "role": "Analyst, Raymond James",
+          "section": "qa",
+          "sentiment": 0.147229,
+          "word_count": 38,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 13,
+          "speaker": "Mike Foley",
+          "role": "CFO, Coursera",
+          "section": "qa",
+          "sentiment": 0.696059,
+          "word_count": 141,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 14,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.009123,
+          "word_count": 20,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 15,
+          "speaker": "Stephen Sheldon",
+          "role": "Analyst, William Blair",
+          "section": "qa",
+          "sentiment": 0.173015,
+          "word_count": 80,
+          "topic_hits": [
+            "Guidance",
+            "Capital allocation"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 16,
+          "speaker": "Mike Foley",
+          "role": "CFO, Coursera",
+          "section": "qa",
+          "sentiment": -0.589702,
+          "word_count": 197,
+          "topic_hits": [
+            "Guidance",
+            "Margins & costs",
+            "Capital allocation",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 17,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.005608,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 18,
+          "speaker": "Nafeesa Gupta",
+          "role": "Analyst, Bank of America Securities",
+          "section": "qa",
+          "sentiment": 0.049671,
+          "word_count": 67,
+          "topic_hits": [
+            "Margins & costs",
+            "AI & technology",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 19,
+          "speaker": "Greg Hart",
+          "role": "President and CEO, Coursera",
+          "section": "qa",
+          "sentiment": 0.095686,
+          "word_count": 205,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 20,
+          "speaker": "Nafeesa Gupta",
+          "role": "Analyst, Bank of America Securities",
+          "section": "qa",
+          "sentiment": 0.058934,
+          "word_count": 36,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 21,
+          "speaker": "Greg Hart",
+          "role": "President and CEO, Coursera",
+          "section": "qa",
+          "sentiment": 0.134493,
+          "word_count": 132,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 22,
+          "speaker": "Nafeesa Gupta",
+          "role": "Analyst, Bank of America Securities",
+          "section": "qa",
+          "sentiment": 0.495333,
+          "word_count": 5,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 23,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.004401,
+          "word_count": 19,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 24,
+          "speaker": "Vigna Sean",
+          "role": "Analyst, JPMorgan",
+          "section": "qa",
+          "sentiment": 0.077369,
+          "word_count": 49,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 25,
+          "speaker": "Greg Hart",
+          "role": "President and CEO, Coursera",
+          "section": "qa",
+          "sentiment": 0.223781,
+          "word_count": 125,
+          "topic_hits": [
+            "Demand",
+            "Macro & FX"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 26,
+          "speaker": "Operator",
+          "role": "",
+          "section": "qa",
+          "sentiment": 0.004977,
+          "word_count": 21,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 27,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.074021,
+          "word_count": 80,
+          "topic_hits": [
+            "Demand"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 28,
+          "speaker": "Greg Hart",
+          "role": "President and CEO, Coursera",
+          "section": "qa",
+          "sentiment": 0.903856,
+          "word_count": 346,
+          "topic_hits": [
+            "Demand",
+            "AI & technology"
+          ],
+          "uncertainty_hits": 1,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 29,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": -0.746916,
+          "word_count": 79,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 1
+        },
+        {
+          "turn": 30,
+          "speaker": "Greg Hart",
+          "role": "President and CEO, Coursera",
+          "section": "qa",
+          "sentiment": 0.752611,
+          "word_count": 134,
+          "topic_hits": [
+            "Guidance"
+          ],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 2
+        },
+        {
+          "turn": 31,
+          "speaker": "Devin Au",
+          "role": "Analyst, KeyBanc Capital Markets",
+          "section": "qa",
+          "sentiment": 0.14394,
+          "word_count": 8,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 32,
+          "speaker": "Cam Carey",
+          "role": "VP of Investor Relations, Coursera",
+          "section": "qa",
+          "sentiment": -0.007479,
+          "word_count": 72,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        }
+      ],
+      "transcript_word_count": 7306,
+      "transcript_text_redistributed": false
+    }
+  ],
   "call_links": [
     {
       "title": "COUR Earnings Call: Q2 2026",
@@ -207,6 +692,12 @@
       "ts": "2026-07-29T07:00:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "COUR Earnings Call: Q3 2026",
+      "url": "https://stockanalysis.com/stocks/cour/transcripts/718708-q3-2026/",
+      "source": "Stock Analysis / Quartr",
+      "ts": "2026-10-29T00:00:00+00:00"
     }
   ],
   "filing_fallback": [],
@@ -215,7 +706,7 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-08-19T11:39:27.570939+00:00",
+  "updated_at_utc": "2026-12-27T16:38:52.661845+00:00",
   "issuer_mismatch_calls": [
     {
       "quarter": null,
