@@ -16,6 +16,8 @@ import requests
 import yfinance as yf
 from bs4 import BeautifulSoup
 
+from .finbert import SCORE_VERSION
+
 GOOGLE_NEWS_RSS = "https://news.google.com/rss/search"
 PUBLIC_UA = "market-sentiment-web/0.1 (+https://github.com/HaroldZhao2025/market-sentiment-web)"
 
@@ -180,13 +182,19 @@ def _save_score_cache(path: Path, cache: dict[str, float]) -> None:
     tmp.replace(path)
 
 
+def score_key(title: object) -> str:
+    # Do not reuse scores generated with the old hard-coded label order.
+    text = str(title or "")
+    return SCORE_VERSION + ":" + hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
 def score_news(items: list[dict[str, Any]], cache_path: Path, batch_size: int = 16) -> list[dict[str, Any]]:
     from .finbert import FinBERT
 
     cache = _load_score_cache(cache_path)
     missing: list[tuple[str, str]] = []
     for row in items:
-        key = hashlib.sha256(normalize_title(row.get("title")).encode("utf-8")).hexdigest()
+        key = score_key(row.get("title"))
         row["score_key"] = key
         if key not in cache:
             missing.append((key, str(row.get("title") or "")))
@@ -202,6 +210,7 @@ def score_news(items: list[dict[str, Any]], cache_path: Path, batch_size: int = 
         key = str(clean.pop("score_key", ""))
         score = cache.get(key)
         clean["s"] = round(float(score), 6) if score is not None else None
+        clean["score_version"] = SCORE_VERSION
         out.append(clean)
     return out
 

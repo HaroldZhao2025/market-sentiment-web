@@ -11,8 +11,10 @@ from market_sentiment.cli import build_v6_market
 def _load(path: Path) -> dict[str, Any]:
     try:
         value = json.loads(path.read_text(encoding="utf-8"))
-        return value if isinstance(value, dict) else {}
-    except Exception:
+        if not isinstance(value, dict):
+            raise ValueError(f"Invalid retained JSON object: {path}")
+        return value
+    except FileNotFoundError:
         return {}
 
 
@@ -30,7 +32,9 @@ def _ensure_list_field(path: Path, field: str) -> None:
             raise RuntimeError(f"Invalid retained event archive: {path}")
         return
     payload = _load(path)
-    if not isinstance(payload.get(field), list):
+    if field in payload and not isinstance(payload[field], list):
+        raise ValueError(f"Invalid retained {field}: {path}")
+    if field not in payload:
         payload[field] = []
         _write(path, payload)
 

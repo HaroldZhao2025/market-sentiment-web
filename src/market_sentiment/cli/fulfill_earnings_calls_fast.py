@@ -15,6 +15,7 @@ from market_sentiment.cli.fulfill_earnings_calls import (
     rows,
     symbol_rows,
 )
+from market_sentiment.earnings_store import merge_earnings, read_earnings
 from market_sentiment.edgar import fetch_earnings_evidence
 from market_sentiment.finbert import FinBERT
 from market_sentiment.free_transcripts import fulfill_public_transcript
@@ -37,20 +38,8 @@ def base_artifact(symbol: str, existing: object) -> dict[str, Any]:
 
 
 def merge_sec_fields(base: dict[str, Any], sec_base: dict[str, Any]) -> dict[str, Any]:
-    merged = dict(base)
-    if rows(sec_base.get("earnings_history")):
-        merged["earnings_history"] = rows(sec_base.get("earnings_history"))
-    if rows(sec_base.get("filing_fallback")):
-        merged["filing_fallback"] = rows(sec_base.get("filing_fallback"))
-    existing_links = rows(merged.get("call_links"))
-    seen = {str(row.get("url") or "") for row in existing_links}
-    for row in rows(sec_base.get("call_links")):
-        url = str(row.get("url") or "")
-        if url and url not in seen:
-            existing_links.append(row)
-            seen.add(url)
-    merged["call_links"] = existing_links
-    return merged
+    return merge_earnings(base, {k: sec_base[k] for k in (
+        "earnings_history", "filing_fallback", "call_links") if k in sec_base})
 
 
 def main() -> None:
@@ -99,7 +88,7 @@ def main() -> None:
         name = str(company.get("name") or symbol)
         print(f"[FAST CALL {index}/{len(targets)}] {symbol} {name}", flush=True)
 
-        existing = load_json(earnings_dir / f"{symbol}.json", {})
+        existing = read_earnings(earnings_dir / f"{symbol}.json")
         base = base_artifact(symbol, existing)
         news_payload = load_json(news_dir / f"{symbol}.json", {})
         news_rows = rows(news_payload.get("articles") if isinstance(news_payload, dict) else None)

@@ -227,6 +227,8 @@ def download_price_history(symbols: list[str], period: str = "2y") -> dict[str, 
         )
     except Exception:
         frame = pd.DataFrame()
+    if frame is None or (len(symbols) > 1 and not isinstance(frame.columns, pd.MultiIndex)):
+        return {}
     out: dict[str, tuple[list[str], list[float | None]]] = {}
     for symbol in symbols:
         series = close_series(frame, symbol)
@@ -236,7 +238,7 @@ def download_price_history(symbols: list[str], period: str = "2y") -> dict[str, 
         prices: list[float | None] = []
         for idx, value in series.items():
             number = finite(value)
-            if number is None:
+            if number is None or number <= 0:
                 continue
             stamp = pd.Timestamp(idx)
             dates.append(stamp.date().isoformat())
@@ -403,6 +405,8 @@ def main() -> None:
             fetched[symbol] = deduplicate_news([*public_items, *finnhub_items.get(symbol, [])])[: max(1, args.news_max_items)]
 
     scorer = ReusableNewsScorer(Path(args.score_cache), batch_size=48)
+    # Persist once per batch, not once per company for a growing archive.
+    scorer.defer_writes = True
     now = datetime.now(timezone.utc)
     universe_payload = load_json(v5 / "universe.json", {})
     universe_companies = rows(universe_payload.get("companies") if isinstance(universe_payload, dict) else None)
@@ -471,6 +475,7 @@ def main() -> None:
         attempts_path,
         {"schema_version": 1, "updated_at_utc": now.isoformat(), "symbols": attempts},
     )
+    scorer.flush()
     result = coverage(companies, news_dir, history_dir, attempts)
     atomic_json(v5 / "company_data_coverage.json", result)
 

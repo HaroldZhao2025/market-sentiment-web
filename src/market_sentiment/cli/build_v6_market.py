@@ -9,8 +9,10 @@ import pandas as pd
 import yfinance as yf
 
 from market_sentiment.cli.build_v5_market import atomic_json, close_series, finite, load_json
+from market_sentiment.earnings_store import merge_earnings, read_earnings
 from market_sentiment.edgar import fetch_earnings_evidence
 from market_sentiment.event_archive import load_article_archive, persist_event_archive
+from market_sentiment.news_freshness import news_refresh_metadata
 from market_sentiment.v5_earnings import build_free_earnings_intelligence
 from market_sentiment.v5_events import article_events, merge_event_store
 from market_sentiment.v5_news import collect_company_news, deduplicate_news
@@ -55,8 +57,9 @@ def priority_subset(
             missing.append(company)
     if limit >= len(companies):
         return missing + covered
-    rotated = rotation_subset(covered, len(covered), salt=salt)
-    return (missing + rotated)[:limit]
+    selected = rotation_subset(missing, limit, salt=salt)
+    remaining = limit - len(selected)
+    return selected + (rotation_subset(covered, remaining, salt=salt) if remaining else [])
 
 
 def earnings_call_links(news: list[dict[str, Any]], limit: int = 6) -> list[dict[str, Any]]:
@@ -97,6 +100,8 @@ def market_snapshots(tickers: list[str]) -> dict[str, dict[str, float | None]]:
             frame = yf.download(chunk, period="10d", interval="1d", auto_adjust=False, group_by="ticker", threads=True, progress=False)
         except Exception:
             frame = pd.DataFrame()
+        if frame is None or (len(chunk) > 1 and not isinstance(frame.columns, pd.MultiIndex)):
+            continue
         for ticker in chunk:
             series = close_series(frame, ticker)
             if series is None:
@@ -175,7 +180,9 @@ def main() -> None:
         company["sentiment"] = core_sentiment(public_root, ticker)
         if company["sentiment"] is None:
             company["sentiment"] = prior.get("sentiment")
-        company["news_count"] = prior.get("news_count")
+        for field in ("news_count", "latest_article_at_utc", "history_available"):
+            if field in prior:
+                company[field] = prior[field]
         company["earnings_available"] = (earnings_dir / f"{ticker}.json").exists()
 
     existing_news_files = len(list(news_dir.glob("*.json")))
@@ -186,6 +193,8 @@ def main() -> None:
     )
 
     scorer = ReusableNewsScorer(state_root / "headline_scores.json.gz", batch_size=32) if args.score_news else None
+    if scorer is not None:
+        scorer.defer_writes = True
     new_events: list[dict[str, Any]] = []
 
     for index, company in enumerate(refresh_companies, 1):
@@ -201,7 +210,8 @@ def main() -> None:
         old = old if isinstance(old, dict) else {}
         old_articles = object_rows(old.get("articles"))
         # This workflow's short refresh must not replace the deep company archive.
-        news = deduplicate_news([*old_articles, *news])
+        fetched = news
+        news = deduplicate_news([*old_articles, *fetched])
         if scorer is not None and news:
             news = scorer.score(news)
         elif news:
@@ -211,6 +221,8 @@ def main() -> None:
                     row["s"] = old_scores[row["title_key"]]
 
         scores = [value for value in (finite(row.get("s")) for row in news) if value is not None]
+        metadata = news_refresh_metadata(old, fetched, news, datetime.now(timezone.utc))
+        company["latest_article_at_utc"] = metadata["latest_article_at_utc"]
         atomic_json(
             news_dir / f"{ticker}.json",
             {
@@ -218,7 +230,7 @@ def main() -> None:
                 "schema_version": max(5, int(old.get("schema_version") or 5)),
                 "symbol": ticker,
                 "source_policy": "free_public_only",
-                "updated_at_utc": datetime.now(timezone.utc).isoformat(),
+                **metadata,
                 "article_count": len(news),
                 "scored_article_count": len(scores),
                 "sentiment_mean": sum(scores) / len(scores) if scores else None,
@@ -231,6 +243,9 @@ def main() -> None:
         new_events.extend(article_events(company, news))
         if index % 20 == 0:
             print(f"[NEWS] refreshed {index}/{len(refresh_companies)}")
+
+    if scorer is not None:
+        scorer.flush()
 
     effective_earnings_limit = max(args.earnings_limit, 25)
     earnings_targets = (
@@ -254,7 +269,9 @@ def main() -> None:
             object_rows(artifact.get("call_links")),
             earnings_call_links(news_rows),
         )
-        atomic_json(earnings_dir / f"{ticker}.json", artifact)
+        path = earnings_dir / f"{ticker}.json"
+        artifact = merge_earnings(read_earnings(path), artifact)
+        atomic_json(path, artifact)
         company_by_ticker[ticker]["earnings_available"] = bool(
             artifact.get("calls")
             or artifact.get("call_links")
@@ -275,16 +292,14 @@ def main() -> None:
             continue
         call_link_companies += 1
         earnings_path = earnings_dir / f"{ticker}.json"
-        artifact = load_json(earnings_path, {})
-        if not isinstance(artifact, dict):
-            artifact = {}
+        artifact = read_earnings(earnings_path)
         artifact.setdefault("schema_version", 5)
         artifact["symbol"] = ticker
         artifact.setdefault("earnings_history", [])
         artifact.setdefault("calls", [])
         artifact.setdefault("filing_fallback", [])
         artifact.setdefault("methodology", {"source_policy": "Free public sources only"})
-        artifact["call_links"] = _merge_call_links(object_rows(artifact.get("call_links")), links)
+        artifact = merge_earnings(artifact, {"call_links": links})
         atomic_json(earnings_path, artifact)
         company_by_ticker[ticker]["earnings_available"] = True
 

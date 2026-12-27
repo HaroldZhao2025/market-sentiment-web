@@ -39,7 +39,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 1
+          sparse-checkout: |
+            src/market_sentiment
+            apps/web/public/data/v5
+            apps/web/public/data/ticker
+            data/v5
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -52,7 +57,7 @@ jobs:
         run: |
           set -euo pipefail
           echo "HF_HOME=${RUNNER_TEMP}/hf-home" >> "$GITHUB_ENV"
-          pip install --no-cache-dir "numpy>=1.26,<3" "pandas>=2.1,<3" "requests>=2.31" "yfinance>=0.2.50" "beautifulsoup4>=4.12" "lxml>=5.2" "html5lib>=1.1"
+          pip install --no-cache-dir "numpy>=1.26,<2" "pandas>=2.1,<3" "requests>=2.31" "yfinance>=0.2.50" "beautifulsoup4>=4.12" "lxml>=5.2" "html5lib>=1.1"
           pip install --no-cache-dir "torch==2.3.1+cpu" --index-url https://download.pytorch.org/whl/cpu
           pip install --no-cache-dir "transformers==4.45.2" "tokenizers==0.20.3"
       - name: Refresh free public intelligence

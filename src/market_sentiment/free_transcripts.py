@@ -10,7 +10,8 @@ from urllib.parse import quote_plus, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-from .finbert import FinBERT
+from .finbert import FinBERT, SCORE_VERSION
+from .transcript_checks import issuer_matches, starts_qa
 from .v5_earnings import FORWARD_TERMS, TOPICS, UNCERTAINTY_TERMS, summarize_transcript
 
 UA = "market-sentiment-web/1.0 (+https://github.com/HaroldZhao2025/market-sentiment-web)"
@@ -48,7 +49,7 @@ class TranscriptCandidate:
     published: str = ""
 
 
-def _get(url: str, timeout: int = 30, params: dict[str, Any] | None = None) -> requests.Response | None:
+def _get(url: str, timeout: int = 10, params: dict[str, Any] | None = None) -> requests.Response | None:
     try:
         response = requests.get(url, params=params, headers={"User-Agent": UA}, timeout=timeout, allow_redirects=True)
         response.raise_for_status()
@@ -58,7 +59,13 @@ def _get(url: str, timeout: int = 30, params: dict[str, Any] | None = None) -> r
 
 
 def _allowed(url: str) -> bool:
-    host = (urlparse(url).hostname or "").lower().removeprefix("www.")
+    try:
+        parsed = urlparse(url)
+        host = (parsed.hostname or "").lower().removeprefix("www.")
+    except ValueError:
+        return False
+    if parsed.scheme != "https" or parsed.username is not None:
+        return False
     return any(host == allowed or host.endswith(f".{allowed}") for allowed in ALLOWED_PUBLIC_HOSTS)
 
 
@@ -82,9 +89,9 @@ def verified_candidates(symbol: str) -> list[TranscriptCandidate]:
 
 
 def _resolve_google_news_url(url: str) -> str:
-    if "news.google." not in url:
+    if not url.startswith("https://news.google.com/"):
         return url
-    response = _get(url, timeout=20)
+    response = _get(url, timeout=7)
     return response.url if response is not None else url
 
 
@@ -104,6 +111,8 @@ def yahoo_search_transcript_candidates(symbol: str, company_name: str = "", limi
         return []
     out: list[TranscriptCandidate] = []
     seen: set[str] = set()
+    if not isinstance(payload, dict):
+        return []
     for row in payload.get("news") or []:
         if not isinstance(row, dict):
             continue
@@ -129,9 +138,9 @@ def google_transcript_candidates(symbol: str, company_name: str = "", limit: int
     soup = BeautifulSoup(response.content, "xml")
     out: list[TranscriptCandidate] = []
     seen: set[str] = set()
-    for item in soup.find_all("item"):
+    for item in soup.find_all("item")[:limit * 2]:
         title = html.unescape(item.title.get_text(" ", strip=True) if item.title else "")
-        if not _looks_like_transcript(title):
+        if not _looks_like_transcript(title) or not issuer_matches(symbol, company_name, title):
             continue
         link = item.link.get_text(strip=True) if item.link else ""
         resolved = _resolve_google_news_url(link)
@@ -173,7 +182,7 @@ def discover_transcripts(symbol: str, company_name: str = "", news_rows: list[di
     out: list[TranscriptCandidate] = []
     seen: set[str] = set()
     for candidate in candidates:
-        if candidate.url in seen:
+        if candidate.url in seen or not issuer_matches(symbol, company_name, candidate.title, candidate.url):
             continue
         seen.add(candidate.url)
         out.append(candidate)
@@ -228,29 +237,14 @@ def _speaker_from_block(block: str) -> tuple[str, str] | None:
 
 
 def _starts_qa(block: str, speaker: str = "", text: str = "") -> bool:
-    haystack = f" {block.lower()} {speaker.lower()} {text.lower()} "
-    explicit = (
-        " questions & answers ",
-        " question-and-answer ",
-        " questions and answers ",
-        " we will now open the call for questions ",
-        " we'll now open the call for questions ",
-        " take questions ",
-        " first question ",
-        " our first question ",
-    )
-    if any(marker in haystack for marker in explicit):
-        return True
-    if speaker.lower() == "operator" and "question" in text.lower():
-        return True
-    return False
+    return starts_qa(text or block)
 
 
 def extract_public_transcript(candidate: TranscriptCandidate) -> dict[str, Any] | None:
     if not _allowed(candidate.url):
         return None
     response = _get(candidate.url)
-    if response is None:
+    if response is None or not _allowed(response.url):
         return None
     soup = BeautifulSoup(response.content, "lxml")
     blocks = _trim_to_transcript(_article_blocks(soup))
@@ -271,9 +265,6 @@ def extract_public_transcript(candidate: TranscriptCandidate) -> dict[str, Any] 
         pending_text = []
 
     for block in blocks:
-        if _starts_qa(block):
-            flush()
-            qa_started = True
         parsed = _speaker_from_block(block)
         if parsed:
             speaker, text = parsed
@@ -282,10 +273,10 @@ def extract_public_transcript(candidate: TranscriptCandidate) -> dict[str, Any] 
                 qa_started = True
             pending_speaker = speaker
             pending_text = [text]
+        elif _starts_qa(block):
+            flush()
+            qa_started = True
         elif pending_speaker and len(block.split()) >= 4:
-            if _starts_qa(block):
-                flush()
-                qa_started = True
             pending_text.append(block)
     flush()
     if len(turns) < 4:
@@ -319,7 +310,7 @@ def score_public_transcript(parsed: dict[str, Any], model: FinBERT | None = None
         safe_turns.append({"turn": index, "speaker": internal["speaker"], "section": internal["section"], "sentiment": internal["sentiment"], "word_count": len(text.split()), "topic_hits": topic_hits, "uncertainty_hits": _term_hits(text, UNCERTAINTY_TERMS), "forward_looking_hits": _term_hits(text, FORWARD_TERMS)})
     summary = summarize_transcript(scored_internal)
     candidate: TranscriptCandidate = parsed["candidate"]
-    return {"quarter": None, "date": candidate.published or None, "source": candidate.source, "source_url": candidate.url, "source_type": "free_public_transcript", "summary": summary, "turns": safe_turns, "transcript_word_count": int(parsed.get("word_count") or 0), "transcript_text_redistributed": False}
+    return {"score_version": SCORE_VERSION, "quarter": None, "date": candidate.published or None, "source": candidate.source, "source_url": candidate.url, "source_type": "free_public_transcript", "summary": summary, "turns": safe_turns, "transcript_word_count": int(parsed.get("word_count") or 0), "transcript_text_redistributed": False}
 
 
 def _complete_call(call: dict[str, Any]) -> bool:

@@ -7,6 +7,7 @@ from typing import Any
 
 from market_sentiment.broad_transcripts import fulfill_broad_transcript
 from market_sentiment.cli.build_v5_market import atomic_json, load_json
+from market_sentiment.earnings_store import complete_call, merge_earnings, read_earnings
 from market_sentiment.edgar import fetch_earnings_evidence
 from market_sentiment.finbert import FinBERT
 from market_sentiment.free_transcripts import fulfill_public_transcript
@@ -17,11 +18,6 @@ def rows(value: object) -> list[dict[str, Any]]:
     return [row for row in value if isinstance(row, dict)] if isinstance(value, list) else []
 
 
-def complete_call(call: dict[str, Any]) -> bool:
-    summary = call.get("summary") if isinstance(call.get("summary"), dict) else {}
-    return all(summary.get(key) is not None for key in ("overall_sentiment", "prepared_sentiment", "qa_sentiment", "qa_tone_shift"))
-
-
 def symbol_rows(public_root: Path) -> list[dict[str, Any]]:
     payload = load_json(public_root / "data" / "v5" / "universe.json", {})
     companies = rows(payload.get("companies") if isinstance(payload, dict) else None)
@@ -30,7 +26,7 @@ def symbol_rows(public_root: Path) -> list[dict[str, Any]]:
 
 
 def has_structured_call(path: Path) -> bool:
-    payload = load_json(path, {})
+    payload = read_earnings(path)
     return any(complete_call(call) for call in rows(payload.get("calls") if isinstance(payload, dict) else None))
 
 
@@ -47,7 +43,9 @@ def _parse_iso(value: object) -> datetime | None:
 
 def retry_eligible(meta: dict[str, Any], cooldown_hours: int, now: datetime) -> bool:
     last = _parse_iso(meta.get("last_attempt_utc"))
-    return last is None or now - last >= timedelta(hours=max(1, cooldown_hours))
+    misses = int(meta.get("miss_streak", meta.get("attempts")) or 0)
+    hours = 168 if misses >= 100 else 72 if misses >= 10 else 24 if misses >= 5 else 6 if misses >= 3 else 1
+    return last is None or last > now + timedelta(minutes=5) or now - last >= timedelta(hours=max(hours, cooldown_hours))
 
 
 def batch_targets(
@@ -83,7 +81,7 @@ def batch_targets(
     seen: set[str] = set()
     for symbol in priority_symbols:
         row = by_symbol.get(symbol.upper())
-        if row is None:
+        if row is None or symbol.upper() in seen:
             continue
         meta = attempts.get(symbol.upper()) if isinstance(attempts.get(symbol.upper()), dict) else {}
         if not meta or retry_eligible(meta, cooldown_hours, now):
@@ -100,25 +98,7 @@ def batch_targets(
 
 
 def merge_artifact(base: dict[str, Any], public_calls: list[dict[str, Any]], public_links: list[dict[str, Any]]) -> dict[str, Any]:
-    artifact = dict(base)
-    existing_calls = rows(artifact.get("calls"))
-    by_url = {str(call.get("source_url") or ""): call for call in existing_calls if call.get("source_url")}
-    for call in public_calls:
-        url = str(call.get("source_url") or "")
-        if url:
-            by_url[url] = call
-    combined = list(by_url.values())
-    combined.sort(key=lambda call: (not complete_call(call), str(call.get("date") or "")), reverse=False)
-    artifact["calls"] = combined
-
-    existing_links = rows(artifact.get("call_links"))
-    link_urls = {str(link.get("url") or "") for link in existing_links}
-    for link in public_links:
-        url = str(link.get("url") or "")
-        if url and url not in link_urls:
-            existing_links.append(link)
-            link_urls.add(url)
-    artifact["call_links"] = existing_links[:30]
+    artifact = merge_earnings(base, {"calls": public_calls, "call_links": public_links})
     artifact["schema_version"] = max(8, int(artifact.get("schema_version") or 0))
     artifact["updated_at_utc"] = datetime.now(timezone.utc).isoformat()
     artifact.setdefault("methodology", {})
@@ -226,7 +206,8 @@ def main() -> None:
         except Exception:
             sec_evidence = []
 
-        base = build_free_earnings_intelligence(symbol, sec_evidence)
+        base = merge_earnings(read_earnings(earnings_dir / f"{symbol}.json"),
+                              build_free_earnings_intelligence(symbol, sec_evidence))
         base_complete = any(complete_call(call) for call in rows(base.get("calls")))
         public_calls: list[dict[str, Any]] = []
         public_links: list[dict[str, Any]] = []

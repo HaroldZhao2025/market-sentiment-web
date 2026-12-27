@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -10,6 +11,7 @@ from typing import Any
 import pandas as pd
 import yfinance as yf
 
+from market_sentiment.earnings_store import merge_earnings, read_earnings
 from market_sentiment.edgar import fetch_earnings_docs
 from market_sentiment.v5_earnings import build_earnings_intelligence
 from market_sentiment.v5_events import article_events, merge_event_store
@@ -36,7 +38,7 @@ def finite(value: object) -> float | None:
         number = float(value)
     except (TypeError, ValueError):
         return None
-    return number if pd.notna(number) else None
+    return number if math.isfinite(number) else None
 
 
 def close_series(frame: pd.DataFrame, ticker: str) -> pd.Series | None:
@@ -47,9 +49,7 @@ def close_series(frame: pd.DataFrame, ticker: str) -> pd.Series | None:
         for key in ((ticker, "Close"), ("Close", ticker), (ticker.replace("-", "."), "Close"), ("Close", ticker.replace("-", "."))):
             if key in columns:
                 return pd.to_numeric(frame[key], errors="coerce")
-        matches = [column for column in columns if "Close" in tuple(str(x) for x in column)]
-        if len(matches) == 1:
-            return pd.to_numeric(frame[matches[0]], errors="coerce")
+        return None  # One surviving Close column may belong to a different symbol.
     elif "Close" in columns:
         return pd.to_numeric(frame["Close"], errors="coerce")
     return None
@@ -63,6 +63,8 @@ def market_snapshots(tickers: list[str]) -> dict[str, dict[str, float | None]]:
             frame = yf.download(chunk, period="10d", interval="1d", auto_adjust=False, group_by="ticker", threads=True, progress=False)
         except Exception:
             frame = pd.DataFrame()
+        if frame is None or (len(chunk) > 1 and not isinstance(frame.columns, pd.MultiIndex)):
+            continue
         for ticker in chunk:
             series = close_series(frame, ticker)
             if series is None:
@@ -206,7 +208,9 @@ def main() -> None:
             "methodology": {"transcript_status": "No transcript API key configured; SEC filing fallback only"},
         }
         artifact["filing_fallback"] = build_sec_fallback(ticker)
-        atomic_json(v5_public / "earnings" / f"{ticker}.json", artifact)
+        path = v5_public / "earnings" / f"{ticker}.json"
+        artifact = merge_earnings(read_earnings(path), artifact)
+        atomic_json(path, artifact)
         company_by_ticker[ticker]["earnings_available"] = bool(artifact.get("calls") or artifact.get("filing_fallback") or artifact.get("earnings_history"))
 
     existing_events = load_json(state_root / "events.json", load_json(v5_public / "events.json", {}))

@@ -1,8 +1,17 @@
 name: Python Source CI
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "src/market_sentiment/**"
+      - "tests/test_earnings_recovery.py"
+      - "tests/test_market_reliability.py"
+      - ".github/workflows/python-source-ci.yml"
   pull_request:
     paths:
+      - "tests/test_earnings_recovery.py"
+      - "tests/test_market_reliability.py"
       - "src/market_sentiment/**"
       - ".github/workflows/python-source-ci.yml"
       - ".github/workflows/extended-intelligence.yml"
@@ -24,6 +33,8 @@ jobs:
             src/market_sentiment
             tests/test_history_stability.py
             tests/test_event_archive.py
+            tests/test_earnings_recovery.py
+            tests/test_market_reliability.py
             .github/workflows/extended-intelligence.yml
             .github/workflows/earnings-call-fulfillment.yml
           sparse-checkout-cone-mode: false
@@ -35,7 +46,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install lightweight runtime dependency
-        run: pip install --disable-pip-version-check --no-cache-dir yfinance beautifulsoup4 lxml
+        run: pip install --disable-pip-version-check --no-cache-dir yfinance beautifulsoup4 lxml requests "pandas>=2.1,<3"
 
       - name: Compile market sentiment source
         run: python -m compileall -q src/market_sentiment
@@ -46,6 +57,13 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_history_stability.py' -v
           python -m unittest discover -s tests -p 'test_event_archive.py' -v
+
+      - name: Test scoring, issuer matching, data retention and retry scheduling
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m unittest discover -s tests -p 'test_earnings_recovery.py' -v
+          python -m unittest discover -s tests -p 'test_market_reliability.py' -v
 
       - name: Validate S&P metadata helpers
         env:

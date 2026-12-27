@@ -8,18 +8,14 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
+from .finbert import SCORE_VERSION
+from .transcript_checks import starts_qa, ticker_slug
+
 UA = "market-sentiment-web/1.0 (+https://github.com/HaroldZhao2025/market-sentiment-web)"
 ROLE_TERMS = (
     "chief executive", "chief financial", "ceo", "cfo", "president", "vice president", "vp ", "vp of",
     "director", "investor relations", "analyst", "chairman", "founder", "officer", "partner", "managing",
     "research", "evp", "svp", "treasurer", "controller", "secretary",
-)
-QA_START_TERMS = (
-    "we will now begin the question-and-answer", "we'll now begin the question-and-answer",
-    "we will now open the call for questions", "we'll now open the call for questions",
-    "we will now take questions", "we'll now take questions", "our first question comes",
-    "the first question comes", "our first question is", "first question is from",
-    "begin the q&a", "begin the question-and-answer", "open the call to questions",
 )
 TOPICS: dict[str, tuple[str, ...]] = {
     "Guidance": ("guidance", "outlook", "forecast", "expect", "next quarter", "full year"),
@@ -56,7 +52,7 @@ def _get(url: str, timeout: int = 25) -> requests.Response | None:
 
 
 def _clean_symbol(symbol: str) -> str:
-    return symbol.lower().replace(".", "-").replace("/", "-")
+    return ticker_slug(symbol).lower()
 
 
 def _date_from_text(text: str) -> str:
@@ -96,9 +92,14 @@ def stockanalysis_candidates(symbol: str, limit: int = 3) -> list[BroadCandidate
     return out
 
 
+def marketbeat_heading(ticker: str, heading: str) -> bool:
+    token = re.escape(ticker_slug(ticker)).replace(r"\-", r"[. -]")
+    return bool(re.search(r"(?<![A-Z0-9])" + token + r"(?![A-Z0-9])", heading.upper()))
+
+
 def marketbeat_candidates(symbol: str, limit: int = 2) -> list[BroadCandidate]:
-    ticker = symbol.upper()
-    variants = [ticker, ticker.replace("-", ".")]
+    ticker = ticker_slug(symbol)
+    variants = list(dict.fromkeys((ticker, ticker.replace("-", "."))))
     exchanges = ("NASDAQ", "NYSE", "AMEX")
     for exchange in exchanges:
         for variant in variants:
@@ -109,7 +110,7 @@ def marketbeat_candidates(symbol: str, limit: int = 2) -> list[BroadCandidate]:
             soup = BeautifulSoup(response.content, "lxml")
             h1 = soup.find("h1")
             heading = h1.get_text(" ", strip=True) if h1 else ""
-            if ticker.replace("-", ".") not in heading.upper() and f"({ticker})" not in heading.upper():
+            if not marketbeat_heading(ticker, heading):
                 continue
             out: list[BroadCandidate] = []
             seen: set[str] = set()
@@ -169,10 +170,7 @@ def _looks_like_name(text: str) -> bool:
 
 
 def _starts_qa(text: str) -> bool:
-    lower = " ".join(text.lower().split())
-    if "will follow" in lower or "after the prepared remarks" in lower:
-        return False
-    return any(term in lower for term in QA_START_TERMS)
+    return starts_qa(text)
 
 
 def _stockanalysis_turns(soup: BeautifulSoup) -> list[dict[str, Any]]:
@@ -209,6 +207,11 @@ def _stockanalysis_turns(soup: BeautifulSoup) -> list[dict[str, Any]]:
     while i < len(lines):
         text = lines[i]
         next_text = lines[i + 1] if i + 1 < len(lines) else ""
+        if not qa and _starts_qa(text) and len(text.split()) <= 4:
+            flush()
+            qa = True
+            i += 1
+            continue
         is_speaker = text == "Operator" or (_looks_like_name(text) and _looks_like_role(next_text))
         if is_speaker:
             flush()
@@ -244,7 +247,7 @@ def _marketbeat_turns(soup: BeautifulSoup) -> list[dict[str, Any]]:
             if j < 0:
                 break
             candidate = lines[j]
-            if _looks_like_name(candidate):
+            if _looks_like_name(candidate) and not _looks_like_role(candidate):
                 speaker_idx = j
                 speaker = candidate
                 if j + 1 < idx and _looks_like_role(lines[j + 1]):
@@ -260,7 +263,7 @@ def _marketbeat_turns(soup: BeautifulSoup) -> list[dict[str, Any]]:
         text = " ".join(text_parts).strip()
         if len(text.split()) < 5:
             continue
-        if _starts_qa(text):
+        if _starts_qa(text) or any(_starts_qa(part) for part in text_parts):
             qa = True
         turns.append({"speaker": speaker, "role": role, "section": "qa" if qa else "prepared", "text": text})
     return turns
@@ -272,9 +275,9 @@ def extract_broad_transcript(candidate: BroadCandidate) -> dict[str, Any] | None
         return None
     soup = BeautifulSoup(response.content, "lxml")
     host = (urlparse(response.url).hostname or urlparse(candidate.url).hostname or "").lower()
-    if "stockanalysis.com" in host:
+    if host.removeprefix("www.") == "stockanalysis.com":
         turns = _stockanalysis_turns(soup)
-    elif "marketbeat.com" in host:
+    elif host.removeprefix("www.") == "marketbeat.com":
         turns = _marketbeat_turns(soup)
     else:
         return None
@@ -367,6 +370,7 @@ def score_broad_transcript(parsed: dict[str, Any], model: SentimentScorer) -> di
     summary = _summarize_transcript(internal)
     candidate: BroadCandidate = parsed["candidate"]
     return {
+        "score_version": SCORE_VERSION,
         "quarter": None,
         "date": candidate.published or None,
         "source": candidate.source,

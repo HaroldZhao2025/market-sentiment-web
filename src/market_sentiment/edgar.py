@@ -5,6 +5,8 @@ import re
 import time
 from urllib.parse import urljoin
 
+from .transcript_checks import ticker_slug
+
 import pandas as pd
 import requests
 from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
@@ -59,13 +61,12 @@ def _get(url: str, params: dict | None = None, sleep: float = 0.2):
 def _atom_entries_for_ticker(ticker: str) -> list:
     url = (
         "https://www.sec.gov/cgi-bin/browse-edgar"
-        f"?CIK={ticker}&owner=exclude&action=getcompany&output=atom"
+        f"?CIK={ticker_slug(ticker)}&owner=exclude&action=getcompany&output=atom"
     )
-    try:
-        response = _get(url)
-    except Exception:
-        return []
+    response = _get(url)
     soup = BeautifulSoup(response.content, features="xml")
+    if soup.find("feed") is None:
+        raise ValueError("EDGAR returned an invalid feed")
     return soup.find_all("entry") or []
 
 

@@ -7,7 +7,8 @@ from typing import Any
 import pandas as pd
 import yfinance as yf
 
-from .finbert import FinBERT
+from .finbert import FinBERT, SCORE_VERSION
+from .transcript_checks import starts_qa
 
 TOPICS: dict[str, tuple[str, ...]] = {
     "Guidance": ("guidance", "outlook", "forecast", "expect", "next quarter", "full year"),
@@ -21,7 +22,6 @@ TOPICS: dict[str, tuple[str, ...]] = {
 
 UNCERTAINTY_TERMS = ("uncertain", "uncertainty", "volatile", "challenging", "risk", "headwind", "visibility", "cautious", "pressure")
 FORWARD_TERMS = ("expect", "forecast", "outlook", "guidance", "anticipate", "next quarter", "full year", "going forward", "we believe")
-QA_MARKERS = ("question-and-answer", "question and answer", "questions and answers", "q&a", "operator instructions")
 
 
 def finite(value: object) -> float | None:
@@ -106,8 +106,7 @@ def _sec_transcript_turns(text: str, model: FinBERT) -> list[dict[str, Any]]:
     texts: list[str] = []
     sections: list[str] = []
     for part in parts[:200]:
-        lower = part.lower()
-        if any(marker in lower for marker in QA_MARKERS):
+        if starts_qa(part):
             qa_started = True
         texts.append(part)
         sections.append("qa" if qa_started else "prepared")
@@ -159,6 +158,7 @@ def build_free_earnings_intelligence(symbol: str, sec_evidence: list[dict[str, A
             continue
         calls.append(
             {
+                "score_version": SCORE_VERSION,
                 "quarter": None,
                 "date": str(row.get("ts") or "") or None,
                 "source": "SEC EDGAR transcript exhibit",

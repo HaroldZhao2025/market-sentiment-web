@@ -19,7 +19,7 @@ def _fast_get(url: str, timeout: int = 7):
 
 
 def _marketbeat_candidates_parallel(symbol: str, limit: int = 2):
-    ticker = symbol.upper()
+    ticker = broad.ticker_slug(symbol)
     variants = list(dict.fromkeys((ticker, ticker.replace("-", "."))))
     exchanges = ("NASDAQ", "NYSE", "AMEX")
     urls = [
@@ -42,11 +42,11 @@ def _marketbeat_candidates_parallel(symbol: str, limit: int = 2):
             if response is not None:
                 valid.append((url, response))
 
-    for index_url, response in valid:
+    for index_url, response in sorted(valid, key=lambda pair: urls.index(pair[0])):
         soup = BeautifulSoup(response.content, "lxml")
         h1 = soup.find("h1")
         heading = h1.get_text(" ", strip=True) if h1 else ""
-        if ticker.replace("-", ".") not in heading.upper() and f"({ticker})" not in heading.upper():
+        if not broad.marketbeat_heading(ticker, heading):
             continue
         out = []
         seen: set[str] = set()

@@ -1,50 +1,52 @@
-# src/market_sentiment/finbert.py
+"""Shared scoring contract for company news and earnings calls."""
 from __future__ import annotations
 
-from typing import List
-import torch
-from transformers import AutoTokenizer, AutoModelForSequenceClassification
+import math
+from collections.abc import Mapping
 
-__all__ = ["FinBERT"]
+SCORE_VERSION = "prosus-finbert-pos-minus-neg-v2"
+
+
+def sentiment_columns(id2label: Mapping) -> tuple[int, int]:
+    # Model configs may serialize column numbers as strings.
+    columns = {str(label).strip().lower(): int(i) for i, label in id2label.items()}
+    if (len(id2label) != 3 or set(columns) != {"positive", "neutral", "negative"}
+            or set(columns.values()) != {0, 1, 2}):
+        raise ValueError("Expected FinBERT positive, negative and neutral columns")
+    return columns["positive"], columns["negative"]
 
 
 class FinBERT:
-    """
-    Wrapper for ProsusAI/finbert that returns a single sentiment score per text:
-        S = P(positive) - P(negative)  in [-1, 1]
-    """
+    """P(positive) - P(negative), independent of the model's output order."""
 
     def __init__(self, model_name: str = "ProsusAI/finbert"):
-        # Use CPU in CI. HF cache is controlled by your workflow.
+        # Keep offline validation and scheduling independent of ML dependencies.
+        import torch
+        from transformers import AutoTokenizer, AutoModelForSequenceClassification
+
         self.device = torch.device("cpu")
         self.tokenizer = AutoTokenizer.from_pretrained(model_name, use_fast=True)
         self.model = AutoModelForSequenceClassification.from_pretrained(model_name)
+        self.positive, self.negative = sentiment_columns(self.model.config.id2label)
         self.model.to(self.device)
         self.model.eval()
 
-    @torch.no_grad()
-    def score(self, texts: List[str], batch_size: int = 16) -> List[float]:
-        """
-        Returns one float per input:
-            S = softmax(logits)[positive] - softmax(logits)[negative]
-        """
+    def score(self, texts: list[str], batch_size: int = 16) -> list[float]:
         if not texts:
             return []
-        # Ensure strings
-        texts = ["" if t is None else str(t) for t in texts]
+        import torch
 
-        out: List[float] = []
-        for i in range(0, len(texts), batch_size):
-            batch = texts[i : i + batch_size]
-            enc = self.tokenizer(
-                batch, padding=True, truncation=True, max_length=256, return_tensors="pt"
-            )
-            enc = {k: v.to(self.device) for k, v in enc.items()}
-            logits = self.model(**enc).logits  # [B, 3]
-            probs = torch.softmax(logits, dim=-1)
-
-            # FinBERT labels: ['negative', 'neutral', 'positive']
-            s = (probs[:, 2] - probs[:, 0]).cpu().tolist()
-            out.extend(float(v) for v in s)
-
+        out: list[float] = []
+        with torch.no_grad():
+            for i in range(0, len(texts), batch_size):
+                batch = ["" if t is None else str(t) for t in texts[i:i + batch_size]]
+                enc = self.tokenizer(
+                    batch, padding=True, truncation=True, max_length=256, return_tensors="pt"
+                )
+                logits = self.model(**{k: v.to(self.device) for k, v in enc.items()}).logits
+                probs = torch.softmax(logits, dim=-1)
+                scores = (probs[:, self.positive] - probs[:, self.negative]).cpu().tolist()
+                if len(scores) != len(batch) or any(not math.isfinite(x) or abs(x) > 1 for x in scores):
+                    raise ValueError("Invalid FinBERT batch")
+                out.extend(float(x) for x in scores)
         return out

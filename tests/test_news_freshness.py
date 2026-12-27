@@ -134,6 +134,8 @@ class FulfillmentEntrypointTests(unittest.TestCase):
             def now(cls, tz=None):
                 return NOW
         class StubScorer:
+            def flush(self):
+                pass
             def __init__(self, *args, **kwargs):
                 pass
             def score(self, rows):
