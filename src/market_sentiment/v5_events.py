@@ -51,6 +51,7 @@ def article_events(company: dict[str, Any], news: list[dict[str, Any]]) -> list[
             "date": day,
             "theme": theme,
             "sentiment": article.get("s"),
+            "score_version": article.get("score_version"),
             "source": str(article.get("source") or article.get("provider") or ""),
             "title": title,
             "url": str(article.get("url") or ""),

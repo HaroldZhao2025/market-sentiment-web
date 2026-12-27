@@ -1,5 +1,6 @@
 import type { EarningsArtifact } from "../app/earnings/[symbol]/EarningsIntelligenceClient";
 import type { SeriesIn } from "../app/ticker/[symbol]/TickerClientV2";
+import { currentNewsArchive } from "./company-scores";
 import { mergeCompanyNews } from "./company-news";
 import { fetchCompanyJson } from "./company-data";
 
@@ -50,7 +51,7 @@ export async function loadEarningsArtifact(symbol: string, signal?: AbortSignal)
 }
 
 export function assembleCompanyWorkspace(core: any, rich: any, extendedHistory: any, earnings: EarningsArtifact) {
-  const { news, total: newsTotal, latestArticleAt } = mergeCompanyNews(rich, core);
+  const { news, total: newsTotal, latestArticleAt } = mergeCompanyNews(currentNewsArchive(rich), core);
   const extendedSeries = extendedHistory ? buildSeries(extendedHistory) : null;
   const coreSeries = core ? buildSeries(core) : null;
   const series = extendedSeries && extendedSeries.date.length > 0 ? extendedSeries : coreSeries;

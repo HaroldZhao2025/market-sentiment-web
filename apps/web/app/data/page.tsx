@@ -11,7 +11,8 @@ const endpoints = [
   { name: "Company daily history", path: "/data/v5/history/AAPL.json", shape: "CompanyHistory", description: "Extended daily price history with observed sentiment and explicit sentiment_observed flags." },
   { name: "Company data coverage", path: "/data/v5/company_data_coverage.json", shape: "CompanyDataCoverage", description: "Universe-wide news/history readiness and per-company fulfillment status." },
   { name: "Company earnings", path: "/data/v5/earnings/AAPL.json", shape: "EarningsArtifact", description: "EPS history, structured call diagnostics when a free transcript is available, public source links and filing evidence." },
-  { name: "Earnings coverage", path: "/data/v5/earnings_coverage.json", shape: "EarningsCoverage", description: "Complete, partial, link-only and missing structured-call coverage across the company universe." },
+  { name: "Earnings coverage", path: "/data/v5/earnings_coverage.json", shape: "EarningsCoverage", description: "Separate counts for complete calls and companies with verified current scores." },
+  { name: "Earnings fulfillment", path: "/data/v5/earnings_fulfillment_status.json", shape: "EarningsBatch", description: "Latest batch results, verified rescores, exclusions and SEC availability." },
   { name: "Event instances", path: "/data/v5/event_instances.json", shape: "EventStoreV3", description: "Persistent company/theme events clustered from retained article evidence." },
   { name: "Multi-index sentiment", path: "/data/v5/index_sentiment.json", shape: "IndexSentiment", description: "Observed sentiment for S&P 500, MidCap 400, SmallCap 600, Composite 1500 and the broader U.S. layer." },
   { name: "Core ticker list", path: "/data/_tickers.json", shape: "string[]", description: "Symbols with original S&P-core ticker snapshots." },
@@ -25,7 +26,7 @@ const endpoints = [
 const principles = [
   ["Missing stays missing", "No-news observations are not converted to neutral zero."],
   ["Universe boundary", "Broader company coverage does not alter S&P 500 weighting, attribution, portfolio or Research Lab contracts."],
-  ["Coverage is published", "Company news/history and earnings coverage are explicit artifacts, not hidden assumptions."],
+  ["Current scores", "For v5 news articles and earnings calls, use records marked score_version = prosus-finbert-pos-minus-neg-v2. A complete call may still be awaiting rescoring."],
   ["Transcript restraint", "Public artifacts keep derived call metrics and source URLs, not third-party transcript body text."],
 ];
 

@@ -133,7 +133,7 @@ class PublicationTests(unittest.TestCase):
 
     def test_local_gzip_matches_raw(self):
         _, get, _ = self.fixture()
-        self.assertEqual(verify(SITE, SNAP, get), {"pages": 7, "company_files": 9, "archive_shards": 1, "earnings_summaries": 2})
+        self.assertEqual(verify(SITE, SNAP, get), {"pages": 8, "company_files": 9, "archive_shards": 1, "earnings_summaries": 2})
 
     def test_rejects_changed_earnings_bytes_even_with_current_manifest(self):
         for name in ("earnings_coverage", "earnings_fulfillment_status"):
@@ -141,6 +141,20 @@ class PublicationTests(unittest.TestCase):
             files[SITE + "/data/v5/" + name + ".json"] += b" "
             with self.assertRaisesRegex(ValueError, "Stale earnings summary"):
                 verify(SITE, SNAP, get)
+
+    def test_companies_page_must_separate_legacy_from_current_scores(self):
+        files, get, _ = self.fixture()
+        key = "data/v5/earnings_coverage.json"
+        coverage = json.loads(files[RAW + key])
+        coverage.update(schema_version=2, current_score_company_count=0, legacy_complete_call_count=1)
+        coverage["companies"][0]["current_score_calls"] = 0
+        files[RAW + key] = files[SITE + "/" + key] = json.dumps(coverage).encode()
+        html = b'<html><section data-complete-call-companies="1" data-current-score-companies="0"></section></html>'
+        files[SITE + "/companies/"] = html
+        self.assertEqual(verify(SITE, SNAP, get)["earnings_summaries"], 2)
+        files[SITE + "/companies/"] = html.replace(b'="0"', b'="1"')
+        with self.assertRaisesRegex(ValueError, "Live Companies page"):
+            verify(SITE, SNAP, get)
 
     def test_all_data_remote(self):
         _, get, _ = self.fixture([*["data/v5/" + kind for kind in KINDS], ARCHIVE])

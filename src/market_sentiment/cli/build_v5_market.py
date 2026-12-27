@@ -21,9 +21,18 @@ from market_sentiment.v5_universe import build_extended_universe
 
 def load_json(path: Path, default: Any) -> Any:
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
+        raw = path.read_text(encoding="utf-8")
+    except FileNotFoundError:
         return default
+    # Corrupt or unreadable evidence must not turn into an empty first run.
+    result = json.loads(raw)
+    if path.parent.name in {"news", "history"}:
+        if not isinstance(result, dict) or (result.get("symbol") and result["symbol"] != path.stem):
+            raise ValueError(f"Invalid retained company data: {path}")
+        if path.parent.name == "news" and (not isinstance(result.get("articles"), list)
+                                          or not all(isinstance(row, dict) for row in result["articles"])):
+            raise ValueError(f"Invalid retained article archive: {path}")
+    return result
 
 
 def atomic_json(path: Path, obj: Any) -> None:

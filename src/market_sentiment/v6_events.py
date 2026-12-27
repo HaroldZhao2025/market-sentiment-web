@@ -6,6 +6,8 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
+from .finbert import SCORE_VERSION
+
 
 def finite(value: object) -> float | None:
     try:
@@ -45,6 +47,12 @@ def cluster_event_instances(events: list[dict[str, Any]], window_days: int = 2) 
         if not symbol or not theme or day is None:
             continue
         clean = dict(row)
+        # Original values remain in the article archive. Do not combine
+        # legacy label order with current scores in the public event view.
+        score = row.get("sentiment")
+        if (row.get("score_version") != SCORE_VERSION or type(score) not in (int, float)
+                or not math.isfinite(score) or abs(score) > 1):
+            clean["sentiment"] = None
         clean["_parsed_day"] = day
         grouped[(symbol, theme)].append(clean)
 
@@ -83,6 +91,8 @@ def cluster_event_instances(events: list[dict[str, Any]], window_days: int = 2) 
                     "start_date": min(row["_parsed_day"] for row in cluster).date().isoformat(),
                     "end_date": max(row["_parsed_day"] for row in cluster).date().isoformat(),
                     "article_count": len(cluster),
+                    "scored_article_count": len(scores),
+                    "score_version": SCORE_VERSION if scores else None,
                     "source_count": len(sources),
                     "sources": sources,
                     "sentiment_mean": round(mean, 6) if mean is not None else None,
@@ -95,6 +105,7 @@ def cluster_event_instances(events: list[dict[str, Any]], window_days: int = 2) 
                             "url": row.get("url"),
                             "source": row.get("source"),
                             "sentiment": row.get("sentiment"),
+                            "score_version": SCORE_VERSION if row.get("sentiment") is not None else None,
                         }
                         for row in ordered
                     ],

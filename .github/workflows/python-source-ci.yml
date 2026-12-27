@@ -7,6 +7,9 @@ on:
       - "src/market_sentiment/**"
       - "tests/test_earnings_recovery.py"
       - "tests/test_market_reliability.py"
+      - "apps/web/lib/company-scores.ts"
+      - "apps/web/lib/company-news.ts"
+      - "tests/test_company_scores.mjs"
       - "tests/test_rescore_queue.py"
       - "tests/test_issuer_integrity.py"
       - "tests/test_edgar_recovery.py"
@@ -15,6 +18,9 @@ on:
     paths:
       - "tests/test_earnings_recovery.py"
       - "tests/test_market_reliability.py"
+      - "apps/web/lib/company-scores.ts"
+      - "apps/web/lib/company-news.ts"
+      - "tests/test_company_scores.mjs"
       - "tests/test_rescore_queue.py"
       - "tests/test_issuer_integrity.py"
       - "tests/test_edgar_recovery.py"
@@ -41,6 +47,9 @@ jobs:
             tests/test_event_archive.py
             tests/test_earnings_recovery.py
             tests/test_market_reliability.py
+            apps/web/lib/company-scores.ts
+            apps/web/lib/company-news.ts
+            tests/test_company_scores.mjs
             tests/test_rescore_queue.py
             tests/test_issuer_integrity.py
             tests/test_edgar_recovery.py
@@ -48,6 +57,13 @@ jobs:
             .github/workflows/earnings-call-fulfillment.yml
           sparse-checkout-cone-mode: false
           fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Test company scoring and archive compatibility
+        run: node --test tests/test_company_scores.mjs
 
       - name: Setup Python
         uses: actions/setup-python@v5

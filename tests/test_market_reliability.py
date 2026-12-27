@@ -35,6 +35,38 @@ class Reliability(TestCase):
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)
 
+    def test_retained_archive_is_not_treated_as_missing_after_a_read_error(self):
+        from market_sentiment.cli.build_v5_market import load_json
+        for folder in ("history", "news"):
+            path = self.root / folder / "A.json"
+            path.parent.mkdir()
+            self.assertEqual(load_json(path, {}), {})
+            for data in ('{"date": [', 'null', '{"symbol": "B"}'):
+                path.write_text(data)
+                with self.assertRaises(ValueError):
+                    load_json(path, {})
+                self.assertEqual(path.read_text(), data)
+
+    def test_event_aggregation_excludes_legacy_scores_but_preserves_evidence(self):
+        from market_sentiment.v5_events import article_events
+        from market_sentiment.v6_events import build_event_store_v3
+        articles = [
+            dict(ts="2026-12-10", title="Earnings outlook", s=.9),
+            dict(ts="2026-12-11", title="Earnings report", s=-.3, score_version=SCORE_VERSION),
+            dict(ts="2026-12-12", title="Earnings update", s=0, score_version=SCORE_VERSION),
+        ]
+        events = article_events({"ticker": "ABC"}, articles)
+        store = build_event_store_v3({"events": events})
+        self.assertEqual(store["article_events"][0]["sentiment"], .9)
+        item, = store["event_instances"]
+        self.assertEqual(item["article_count"], 3)
+        self.assertEqual(item["scored_article_count"], 2)
+        self.assertEqual(item["sentiment_mean"], -.15)
+        self.assertEqual(item["sentiment_disagreement"], .15)
+        self.assertIsNone(item["articles"][-1]["sentiment"])
+        unscored, = build_event_store_v3({"events": events[:1]})["event_instances"]
+        self.assertIsNone(unscored["sentiment_mean"])
+
     def test_real_model_order_and_permutation(self):
         for order, values in [
             ({"0": "positive", "1": "negative", "2": "neutral"}, [.75, .1, .15]),

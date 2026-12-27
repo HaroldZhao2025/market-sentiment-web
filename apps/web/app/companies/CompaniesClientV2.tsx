@@ -17,6 +17,7 @@ export type CompanyRowV2 = {
   earnings_available?: boolean;
   call_status?: "complete" | "partial" | "link_only" | "no_structured_call";
   complete_calls?: number;
+  current_score_calls?: number;
   structured_calls?: number;
   call_links?: number;
   call_source?: string;
@@ -24,7 +25,7 @@ export type CompanyRowV2 = {
 
 type Props = { rows: CompanyRowV2[]; generatedAt?: string | null; coverageGeneratedAt?: string | null };
 type SortKey = "ticker" | "return" | "sentiment" | "news" | "calls";
-type CallFilter = "All" | "Complete" | "Partial" | "Link only" | "Searching";
+type CallFilter = "All" | "Call ready" | "Rescoring pending" | "Partial" | "Link only" | "Searching";
 
 const PAGE_SIZE = 60;
 
@@ -48,22 +49,22 @@ function sentiment(value: number | null) {
 }
 
 function callLabel(row: CompanyRowV2) {
-  if (row.call_status === "complete") return "Call ready";
+  if (row.call_status === "complete") return row.current_score_calls ? "Call ready" : "Rescoring pending";
   if (row.call_status === "partial") return "Partial call";
   if (row.call_status === "link_only") return "Transcript link";
   return "Searching";
 }
 
 function callBadge(row: CompanyRowV2) {
-  if (row.call_status === "complete") return "border-emerald-400/25 bg-emerald-400/10 text-emerald-300";
-  if (row.call_status === "partial") return "border-amber-400/20 bg-amber-400/10 text-amber-300";
+  if (row.call_status === "complete" && row.current_score_calls) return "border-emerald-400/25 bg-emerald-400/10 text-emerald-300";
+  if (row.call_status === "partial" || row.call_status === "complete") return "border-amber-400/20 bg-amber-400/10 text-amber-300";
   if (row.call_status === "link_only") return "border-sky-400/20 bg-sky-400/10 text-sky-300";
   return "border-white/10 bg-white/[0.03] text-neutral-600";
 }
 
 function matchesCallFilter(row: CompanyRowV2, filter: CallFilter) {
   if (filter === "All") return true;
-  if (filter === "Complete") return row.call_status === "complete";
+  if (filter === "Call ready" || filter === "Rescoring pending") return callLabel(row) === filter;
   if (filter === "Partial") return row.call_status === "partial";
   if (filter === "Link only") return row.call_status === "link_only";
   return !row.call_status || row.call_status === "no_structured_call";
@@ -92,8 +93,8 @@ export default function CompaniesClientV2({ rows, generatedAt, coverageGenerated
     });
     return result.slice().sort((a, b) => {
       if (sort === "ticker") return a.ticker.localeCompare(b.ticker);
-      const av = sort === "return" ? finite(a.return_1d) : sort === "sentiment" ? finite(a.sentiment) : sort === "news" ? finite(a.news_count) : finite(a.complete_calls);
-      const bv = sort === "return" ? finite(b.return_1d) : sort === "sentiment" ? finite(b.sentiment) : sort === "news" ? finite(b.news_count) : finite(b.complete_calls);
+      const av = sort === "return" ? finite(a.return_1d) : sort === "sentiment" ? finite(a.sentiment) : sort === "news" ? finite(a.news_count) : finite(a.current_score_calls);
+      const bv = sort === "return" ? finite(b.return_1d) : sort === "sentiment" ? finite(b.sentiment) : sort === "news" ? finite(b.news_count) : finite(b.current_score_calls);
       if (av == null && bv == null) return a.ticker.localeCompare(b.ticker);
       if (av == null) return 1;
       if (bv == null) return -1;
@@ -121,8 +122,8 @@ export default function CompaniesClientV2({ rows, generatedAt, coverageGenerated
           <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search company or ticker" className="rounded-xl border border-white/10 bg-black/30 px-4 py-2.5 text-sm text-white outline-none placeholder:text-neutral-600" />
           <select value={universe} onChange={(e) => setUniverse(e.target.value)} className="rounded-xl border border-white/10 bg-neutral-900 px-3 py-2.5 text-sm text-neutral-300 outline-none">{universes.map((value) => <option key={value}>{value}</option>)}</select>
           <select value={sector} onChange={(e) => setSector(e.target.value)} className="rounded-xl border border-white/10 bg-neutral-900 px-3 py-2.5 text-sm text-neutral-300 outline-none">{sectors.map((value) => <option key={value}>{value}</option>)}</select>
-          <select value={callFilter} onChange={(e) => setCallFilter(e.target.value as CallFilter)} className="rounded-xl border border-white/10 bg-neutral-900 px-3 py-2.5 text-sm text-neutral-300 outline-none"><option>All</option><option>Complete</option><option>Partial</option><option>Link only</option><option>Searching</option></select>
-          <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)} className="rounded-xl border border-white/10 bg-neutral-900 px-3 py-2.5 text-sm text-neutral-300 outline-none"><option value="ticker">Alphabetical</option><option value="return">1D return</option><option value="sentiment">Sentiment</option><option value="news">News attention</option><option value="calls">Call coverage</option></select>
+          <select value={callFilter} onChange={(e) => setCallFilter(e.target.value as CallFilter)} className="rounded-xl border border-white/10 bg-neutral-900 px-3 py-2.5 text-sm text-neutral-300 outline-none"><option>All</option><option>Call ready</option><option>Rescoring pending</option><option>Partial</option><option>Link only</option><option>Searching</option></select>
+          <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)} className="rounded-xl border border-white/10 bg-neutral-900 px-3 py-2.5 text-sm text-neutral-300 outline-none"><option value="ticker">Alphabetical</option><option value="return">1D return</option><option value="sentiment">Sentiment</option><option value="news">News attention</option><option value="calls">Scored calls</option></select>
           <div className="grid grid-cols-2 rounded-xl border border-white/10 bg-neutral-900 p-1 text-xs">
             <button type="button" onClick={() => setView("table")} className={`rounded-lg px-3 py-2 transition ${view === "table" ? "bg-white/10 text-white" : "text-neutral-500 hover:text-neutral-300"}`}>Table</button>
             <button type="button" onClick={() => setView("cards")} className={`rounded-lg px-3 py-2 transition ${view === "cards" ? "bg-white/10 text-white" : "text-neutral-500 hover:text-neutral-300"}`}>Cards</button>
@@ -168,7 +169,7 @@ export default function CompaniesClientV2({ rows, generatedAt, coverageGenerated
                   <div><div className="text-[9px] uppercase tracking-wider text-neutral-700">1D</div><div className={`mt-1 font-mono text-xs ${tone(ret)}`}>{pct(ret)}</div></div>
                   <div><div className="text-[9px] uppercase tracking-wider text-neutral-700">Sent.</div><div className={`mt-1 font-mono text-xs ${tone(sent)}`}>{sentiment(sent)}</div></div>
                   <div><div className="text-[9px] uppercase tracking-wider text-neutral-700">News</div><div className="mt-1 font-mono text-xs text-neutral-400">{finite(row.news_count)?.toFixed(0) ?? "—"}</div></div>
-                  <div><div className="text-[9px] uppercase tracking-wider text-neutral-700">Calls</div><div className="mt-1 font-mono text-xs text-neutral-300">{row.complete_calls || 0}</div></div>
+                  <div><div className="text-[9px] uppercase tracking-wider text-neutral-700">Scored calls</div><div className="mt-1 font-mono text-xs text-neutral-300">{row.current_score_calls || 0}</div></div>
                 </div>
               </article>
             );

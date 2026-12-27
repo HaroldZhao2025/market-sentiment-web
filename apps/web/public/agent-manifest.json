@@ -5,6 +5,8 @@
   "base_path": "/market-sentiment-web",
   "source_policy": "free_public_only",
   "principles": {
+    "v5_score_version": "prosus-finbert-pos-minus-neg-v2",
+    "v5_score_use": "For company news and calls, use only records with this score_version. For call analysis require four finite summary metrics. Ignore quarantined calls and links. Unversioned values are historical and pending verification.",
     "article_sentiment": "P(positive) - P(negative)",
     "no_news": "missing, not neutral zero",
     "sp500_sentiment": "renormalized cap-weighted mean across observed constituents only",
@@ -48,7 +50,13 @@
     {
       "id": "earnings_coverage",
       "path": "/data/v5/earnings_coverage.json",
-      "description": "Complete, partial, link-only and missing structured-call coverage across the company universe",
+      "description": "complete_company_count measures structural completeness. current_score_company_count counts companies with at least one verified complete call.",
+      "format": "json"
+    },
+    {
+      "id": "earnings_fulfillment_status",
+      "path": "/data/v5/earnings_fulfillment_status.json",
+      "description": "Latest earnings batch, verified rescores, exclusions and SEC availability",
       "format": "json"
     },
     {

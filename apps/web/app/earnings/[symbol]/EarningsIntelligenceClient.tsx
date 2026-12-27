@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { CURRENT_SCORE_VERSION } from "../../../lib/company-scores";
 import { useLanguage } from "../../../components/LanguageProvider";
 
 type EarningsHistory = { date?: string; eps_estimate?: number | null; reported_eps?: number | null; surprise_pct?: number | null };
@@ -37,9 +38,6 @@ function tone(value: number | null) {
 function signed(value: number | null, digits = 3) { return value == null ? "—" : `${value > 0 ? "+" : ""}${value.toFixed(digits)}`; }
 function pct(value: number | null, digits = 1) { return value == null ? "—" : `${value > 0 ? "+" : ""}${(value * 100).toFixed(digits)}%`; }
 function dateOnly(value?: string | null) { return value ? value.slice(0, 10) : "—"; }
-// Keep in sync with market_sentiment.finbert.SCORE_VERSION. Legacy values
-// used a different label mapping and cannot be compared to current scores.
-const CURRENT_SCORE_VERSION = "prosus-finbert-pos-minus-neg-v2";
 function completeCall(call: Call) {
   const summary = call.summary ?? {};
   return [summary.overall_sentiment, summary.prepared_sentiment, summary.qa_sentiment, summary.qa_tone_shift].every((value) => typeof value === "number" && Number.isFinite(value));

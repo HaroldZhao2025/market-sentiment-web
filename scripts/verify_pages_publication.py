@@ -20,7 +20,7 @@ RAW_PREFIX = "https://raw.githubusercontent.com/HaroldZhao2025/market-sentiment-
 MAX_BYTES = 100_000_000
 SAMPLES = ("AAPL", "MSFT", "AA")
 KINDS = ("news", "history", "earnings")
-ROUTES = ("", "sp500/", "agent/", "data/", "ticker/AAPL/", "earnings/AAPL/", "ticker/AA/")
+ROUTES = ("", "sp500/", "companies/", "agent/", "data/", "ticker/AAPL/", "earnings/AAPL/", "ticker/AA/")
 ARCHIVE = "data/v5/event_archive"
 
 
@@ -81,8 +81,12 @@ def verify(site: str, snapshot: str, get=get_bytes, attempt: int = 1) -> dict[st
     remote = set(manifest["company_data_delivery"]["remote_only_groups"])
     resources = {r["id"]: r for r in manifest["resources"]}
     metrics = {"pages": 0, "company_files": 0, "archive_shards": 0}
+    company_page = b""
     for path in ROUTES:
-        if b"<html" not in get(pages(path))[:4096].lower():
+        page = get(pages(path))
+        if path == "companies/":
+            company_page = page
+        if b"<html" not in page[:4096].lower():
             raise ValueError(f"Live page is not HTML: {path}")
         metrics["pages"] += 1
     for kind in KINDS:
@@ -119,6 +123,14 @@ def verify(site: str, snapshot: str, get=get_bytes, attempt: int = 1) -> dict[st
     if (len(coverage["companies"]) != coverage["company_count"]
             or sum(r["status"] == "complete" for r in coverage["companies"]) != coverage["complete_company_count"]):
         raise ValueError("Invalid published earnings totals")
+    if coverage.get("schema_version", 1) >= 2:
+        ready = sum(r["current_score_calls"] > 0 for r in coverage["companies"])
+        if (ready != coverage["current_score_company_count"]
+                or f'data-current-score-companies="{ready}"'.encode() not in company_page
+                or f'data-complete-call-companies="{coverage["complete_company_count"]}"'.encode() not in company_page):
+            raise ValueError("Live Companies page does not match verified earnings coverage")
+        print(f"LIVE COMPANY SCORES | current={ready} legacy_calls={coverage['legacy_complete_call_count']}",
+              flush=True)
     metrics["earnings_summaries"] = len(summaries)
     print(f"LIVE EARNINGS | batch={batch['batch_index']} "
           f"complete={coverage['complete_company_count']}/{coverage['company_count']} "
