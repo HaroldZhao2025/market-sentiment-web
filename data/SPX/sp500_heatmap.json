@@ -6,7 +6,7 @@
   "symbol": "SPX",
   "name": "S&P 500 Index",
   "asof": "2026-12-24",
-  "updated_at_utc": "2026-12-27T13:20:43.200715+00:00",
+  "updated_at_utc": "2026-12-27T15:36:17.799272+00:00",
   "aggregation": {
     "article_level": "deduplicate ticker/day news across Finnhub, Yahoo Finance and public RSS, then FinBERT P(pos)-P(neg)",
     "ticker_day": "equal-weight mean of unique headline scores",
@@ -20,14 +20,14 @@
     "missing_name": 0,
     "missing_classification": 0,
     "missing_price": 0,
-    "missing_sentiment": 126,
+    "missing_sentiment": 125,
     "yfinance_name_fallbacks": 5,
     "metadata_cache_ttl_days": 7,
-    "observed_sentiment": 373,
-    "nonzero_observed_sentiment": 373,
-    "unique_news_count": 1078,
-    "coverage_market_cap": 0.93337779,
-    "coverage_tickers": 0.74749499
+    "observed_sentiment": 374,
+    "nonzero_observed_sentiment": 374,
+    "unique_news_count": 1079,
+    "coverage_market_cap": 0.9344797,
+    "coverage_tickers": 0.749499
   },
   "tiles": [
     {
@@ -1777,8 +1777,8 @@
       "date": "2026-12-24",
       "price": 177.33999633789062,
       "return_1d": 0.016042186086071553,
-      "sentiment": null,
-      "n_total": 0
+      "sentiment": 0.013927,
+      "n_total": 1
     },
     {
       "symbol": "DD",
