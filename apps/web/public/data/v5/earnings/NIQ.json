@@ -1,7 +1,44 @@
 {
   "schema_version": 8,
   "symbol": "NIQ",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-26T08:00:00-05:00",
+      "eps_estimate": 0.46,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-12T07:00:00-05:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.3,
+      "surprise_pct": 25.38
+    },
+    {
+      "date": "2026-08-10T16:00:00-04:00",
+      "eps_estimate": 0.2,
+      "reported_eps": 0.27,
+      "surprise_pct": 32.99
+    },
+    {
+      "date": "2026-05-14T07:00:00-04:00",
+      "eps_estimate": 0.1,
+      "reported_eps": 0.15,
+      "surprise_pct": 51.0
+    },
+    {
+      "date": "2026-02-27T07:00:00-05:00",
+      "eps_estimate": 0.29,
+      "reported_eps": 0.2,
+      "surprise_pct": -30.9
+    },
+    {
+      "date": "2025-11-13T07:00:00-05:00",
+      "eps_estimate": 0.07,
+      "reported_eps": 0.03,
+      "surprise_pct": -55.75
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1682,11 +1719,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-12T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2054696/000162828026073088/niqpressrelease-q326.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2054696/000162828026055207/niqpressrelease-q226.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99"
+    },
+    {
+      "ts": "2026-11-12T00:00:00+00:00",
+      "title": "10-Q - NIQ Global Intelligence plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/2054696/000162828026073089/0001628280-26-073089-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-12T00:00:00+00:00",
+      "title": "8-K - NIQ Global Intelligence plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/2054696/000162828026073088/0001628280-26-073088-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "10-Q - NIQ Global Intelligence plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/2054696/000162828026055223/0001628280-26-055223-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "8-K - NIQ Global Intelligence plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/2054696/000162828026055207/0001628280-26-055207-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:09:59.782861+00:00"
 }

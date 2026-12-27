@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "NE",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-10T16:00:00-05:00",
+      "eps_estimate": null,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-26T16:00:00-04:00",
+      "eps_estimate": 0.23,
+      "reported_eps": -0.57,
+      "surprise_pct": -351.77
+    },
+    {
+      "date": "2026-07-27T17:00:00-04:00",
+      "eps_estimate": 0.18,
+      "reported_eps": 0.01,
+      "surprise_pct": -94.56
+    },
+    {
+      "date": "2026-04-26T16:00:00-04:00",
+      "eps_estimate": 0.21,
+      "reported_eps": 0.26,
+      "surprise_pct": 26.2
+    },
+    {
+      "date": "2026-02-11T16:00:00-05:00",
+      "eps_estimate": 0.15,
+      "reported_eps": 0.09,
+      "surprise_pct": -41.15
+    },
+    {
+      "date": "2025-10-27T16:00:00-04:00",
+      "eps_estimate": 0.3,
+      "reported_eps": 0.19,
+      "surprise_pct": -35.86
+    },
+    {
+      "date": "2025-08-05T16:00:00-04:00",
+      "eps_estimate": 0.49,
+      "reported_eps": 0.13,
+      "surprise_pct": -73.23
+    },
+    {
+      "date": "2025-04-28T16:00:00-04:00",
+      "eps_estimate": 0.38,
+      "reported_eps": 0.26,
+      "surprise_pct": -32.37
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1206,11 +1255,79 @@
       "provider": "yahoo_public"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-26T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000147/exhibit991-q32026pressrele.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-26T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000147/noblecorporationplcslide.htm",
+      "source": "SEC EDGAR",
+      "document_type": "webcast_or_replay",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-07-27T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000138/exhibit991-q22026pressrele.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-27T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000138/noblecorporationplcslide.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "10-Q - Noble Corp plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000150/0001895262-26-000150-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-26T00:00:00+00:00",
+      "title": "8-K - Noble Corp plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000147/0001895262-26-000147-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "10-Q - Noble Corp plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000141/0001895262-26-000141-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-27T00:00:00+00:00",
+      "title": "8-K - Noble Corp plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000189526226000138/0001895262-26-000138-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T18:43:55.724709+00:00"
 }

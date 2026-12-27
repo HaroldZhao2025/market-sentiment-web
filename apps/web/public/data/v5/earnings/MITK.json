@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "MITK",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-04T16:00:00-05:00",
+      "eps_estimate": 0.26,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-12-10T16:00:00-05:00",
+      "eps_estimate": 0.16,
+      "reported_eps": 0.19,
+      "surprise_pct": 22.58
+    },
+    {
+      "date": "2026-08-06T16:00:00-04:00",
+      "eps_estimate": 0.28,
+      "reported_eps": 0.34,
+      "surprise_pct": 23.19
+    },
+    {
+      "date": "2026-05-07T16:00:00-04:00",
+      "eps_estimate": 0.36,
+      "reported_eps": 0.38,
+      "surprise_pct": 7.04
+    },
+    {
+      "date": "2026-02-05T16:00:00-05:00",
+      "eps_estimate": 0.18,
+      "reported_eps": 0.26,
+      "surprise_pct": 42.86
+    },
+    {
+      "date": "2025-12-11T16:00:00-05:00",
+      "eps_estimate": 0.18,
+      "reported_eps": 0.24,
+      "surprise_pct": 33.33
+    },
+    {
+      "date": "2025-08-07T16:00:00-04:00",
+      "eps_estimate": 0.19,
+      "reported_eps": 0.22,
+      "surprise_pct": 16.82
+    },
+    {
+      "date": "2025-05-08T16:00:00-04:00",
+      "eps_estimate": 0.26,
+      "reported_eps": 0.36,
+      "surprise_pct": 39.36
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -810,13 +859,71 @@
       "ts": "2026-12-11T06:57:27+00:00",
       "source": "Motley Fool",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investors.miteksystems.com",
+      "source": "SEC filing link",
+      "ts": "2026-12-10T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/mitk-20260930xexx991xq426e.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000035/mitk-20260630xexx991xq326e.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "8-K - MITEK SYSTEMS INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/0000807863-26-000048-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "10-K - MITEK SYSTEMS INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000047/0000807863-26-000047-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - MITEK SYSTEMS INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000036/0000807863-26-000036-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - MITEK SYSTEMS INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000035/0000807863-26-000035-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:03:26.956813+00:00"
 }

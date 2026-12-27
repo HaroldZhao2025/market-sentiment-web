@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "NGVC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-04T16:00:00-05:00",
+      "eps_estimate": 0.47,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-19T16:00:00-05:00",
+      "eps_estimate": 0.56,
+      "reported_eps": 0.49,
+      "surprise_pct": -13.41
+    },
+    {
+      "date": "2026-08-06T16:00:00-04:00",
+      "eps_estimate": 0.52,
+      "reported_eps": 0.48,
+      "surprise_pct": -7.69
+    },
+    {
+      "date": "2026-05-07T16:00:00-04:00",
+      "eps_estimate": 0.55,
+      "reported_eps": 0.58,
+      "surprise_pct": 5.45
+    },
+    {
+      "date": "2026-02-05T16:00:00-05:00",
+      "eps_estimate": 0.46,
+      "reported_eps": 0.49,
+      "surprise_pct": 6.52
+    },
+    {
+      "date": "2025-11-20T16:00:00-05:00",
+      "eps_estimate": 0.42,
+      "reported_eps": 0.51,
+      "surprise_pct": 21.43
+    },
+    {
+      "date": "2024-08-08T16:00:00-04:00",
+      "eps_estimate": 0.14,
+      "reported_eps": 0.4,
+      "surprise_pct": 185.71
+    },
+    {
+      "date": "2024-05-09T16:00:00-04:00",
+      "eps_estimate": 0.29,
+      "reported_eps": 0.35,
+      "surprise_pct": 20.69
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -699,13 +748,79 @@
       "ts": "2026-11-20T08:00:00+00:00",
       "source": "Seeking Alpha",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "http://Investors.NaturalGrocers.com",
+      "source": "SEC filing link",
+      "ts": "2026-11-19T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-19T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926037715/ex_1047600.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-19T00:00:00+00:00",
+      "title": "EXHIBIT 99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926037715/ex_1047651_source.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926026263/ex_999263.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "10-K - Natural Grocers by Vitamin Cottage, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926039368/0001437749-26-039368-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-11-19T00:00:00+00:00",
+      "title": "8-K - Natural Grocers by Vitamin Cottage, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926037715/0001437749-26-037715-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - Natural Grocers by Vitamin Cottage, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926026263/0001437749-26-026263-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - Natural Grocers by Vitamin Cottage, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926026255/0001437749-26-026255-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:09:15.291499+00:00"
 }

@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "MGRC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-24T16:00:00-05:00",
+      "eps_estimate": 1.92,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-28T16:00:00-04:00",
+      "eps_estimate": 1.85,
+      "reported_eps": 2.0,
+      "surprise_pct": 8.33
+    },
+    {
+      "date": "2026-07-29T16:00:00-04:00",
+      "eps_estimate": 1.46,
+      "reported_eps": 1.32,
+      "surprise_pct": -9.59
+    },
+    {
+      "date": "2026-04-29T16:00:00-04:00",
+      "eps_estimate": 1.13,
+      "reported_eps": 1.1,
+      "surprise_pct": -2.49
+    },
+    {
+      "date": "2026-02-25T16:00:00-05:00",
+      "eps_estimate": 1.71,
+      "reported_eps": 2.03,
+      "surprise_pct": 18.45
+    },
+    {
+      "date": "2025-10-23T16:00:00-04:00",
+      "eps_estimate": 1.82,
+      "reported_eps": 1.72,
+      "surprise_pct": -5.36
+    },
+    {
+      "date": "2025-07-24T16:00:00-04:00",
+      "eps_estimate": 1.22,
+      "reported_eps": 1.47,
+      "surprise_pct": 19.9
+    },
+    {
+      "date": "2025-04-24T16:00:00-04:00",
+      "eps_estimate": 0.92,
+      "reported_eps": 1.15,
+      "surprise_pct": 25.34
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1196,13 +1245,77 @@
       "ts": "2026-10-29T05:29:20+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investors.mgrc.com/",
+      "source": "SEC filing link",
+      "ts": "2026-10-28T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investors.mgrc.com/events-and-presentations",
+      "source": "SEC filing link",
+      "ts": "2026-10-28T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/752714/000119312526436105/mgrc-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/752714/000119312526323611/mgrc-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - MCGRATH RENTCORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/752714/000119312526436106/0001193125-26-436106-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "8-K - MCGRATH RENTCORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/752714/000119312526436105/0001193125-26-436105-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - MCGRATH RENTCORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/752714/000119312526323614/0001193125-26-323614-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - MCGRATH RENTCORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/752714/000119312526323611/0001193125-26-323611-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:02:33.313278+00:00"
 }

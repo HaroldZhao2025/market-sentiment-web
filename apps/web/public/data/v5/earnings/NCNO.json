@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "NCNO",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-30T16:00:00-04:00",
+      "eps_estimate": 0.33,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-12-01T16:00:00-05:00",
+      "eps_estimate": 0.33,
+      "reported_eps": 0.27,
+      "surprise_pct": -17.07
+    },
+    {
+      "date": "2026-08-25T16:00:00-04:00",
+      "eps_estimate": 0.27,
+      "reported_eps": 0.26,
+      "surprise_pct": -3.38
+    },
+    {
+      "date": "2026-05-27T16:00:00-04:00",
+      "eps_estimate": 0.28,
+      "reported_eps": 0.34,
+      "surprise_pct": 23.86
+    },
+    {
+      "date": "2026-03-31T16:00:00-04:00",
+      "eps_estimate": 0.21,
+      "reported_eps": 0.37,
+      "surprise_pct": 72.23
+    },
+    {
+      "date": "2025-12-03T16:00:00-05:00",
+      "eps_estimate": 0.21,
+      "reported_eps": 0.31,
+      "surprise_pct": 49.94
+    },
+    {
+      "date": "2025-08-26T16:00:00-04:00",
+      "eps_estimate": 0.14,
+      "reported_eps": 0.22,
+      "surprise_pct": 58.07
+    },
+    {
+      "date": "2025-05-28T16:00:00-04:00",
+      "eps_estimate": 0.16,
+      "reported_eps": 0.16,
+      "surprise_pct": 1.8
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1926,13 +1975,71 @@
       "ts": "2026-12-02T13:30:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investor.ncino.com/news-events/events-and-presentations",
+      "source": "SEC filing link",
+      "ts": "2026-12-01T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-12-01T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/thirdquarterfy27earningspr.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-25T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000099/secondquarterfy27earningsp.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-01T00:00:00+00:00",
+      "title": "10-Q - nCino, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000127/0001902733-26-000127-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-12-01T00:00:00+00:00",
+      "title": "8-K - nCino, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/0001902733-26-000126-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-25T00:00:00+00:00",
+      "title": "10-Q - nCino, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000101/0001902733-26-000101-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-25T00:00:00+00:00",
+      "title": "8-K - nCino, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000099/0001902733-26-000099-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:08:02.590778+00:00"
 }

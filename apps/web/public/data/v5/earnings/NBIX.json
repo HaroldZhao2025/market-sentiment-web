@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "NBIX",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-11T16:00:00-05:00",
+      "eps_estimate": 2.77,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-02T16:00:00-05:00",
+      "eps_estimate": 2.75,
+      "reported_eps": 3.29,
+      "surprise_pct": 19.83
+    },
+    {
+      "date": "2026-07-30T16:00:00-04:00",
+      "eps_estimate": 1.96,
+      "reported_eps": 2.85,
+      "surprise_pct": 45.44
+    },
+    {
+      "date": "2026-05-05T16:00:00-04:00",
+      "eps_estimate": 1.7,
+      "reported_eps": 1.94,
+      "surprise_pct": 14.36
+    },
+    {
+      "date": "2026-02-11T16:00:00-05:00",
+      "eps_estimate": 2.3,
+      "reported_eps": 1.88,
+      "surprise_pct": -18.13
+    },
+    {
+      "date": "2025-10-28T16:00:00-04:00",
+      "eps_estimate": 2.07,
+      "reported_eps": 2.17,
+      "surprise_pct": 4.89
+    },
+    {
+      "date": "2025-07-30T16:00:00-04:00",
+      "eps_estimate": 1.5,
+      "reported_eps": 1.65,
+      "surprise_pct": 9.64
+    },
+    {
+      "date": "2025-05-05T16:00:00-04:00",
+      "eps_estimate": 1.09,
+      "reported_eps": 0.7,
+      "surprise_pct": -36.02
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1446,11 +1495,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000053/q3-2026xearningsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000035/q2-2026xearningsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "10-Q - NEUROCRINE BIOSCIENCES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/0000914475-26-000054-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "8-K - NEUROCRINE BIOSCIENCES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000053/0000914475-26-000053-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-31T00:00:00+00:00",
+      "title": "10-Q - NEUROCRINE BIOSCIENCES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000037/0000914475-26-000037-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "8-K - NEUROCRINE BIOSCIENCES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000035/0000914475-26-000035-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T18:43:00.262714+00:00"
 }

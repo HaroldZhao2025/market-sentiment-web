@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "NABL",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-18T08:00:00-05:00",
+      "eps_estimate": 0.11,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T07:00:00-05:00",
+      "eps_estimate": 0.1,
+      "reported_eps": 0.12,
+      "surprise_pct": 16.13
+    },
+    {
+      "date": "2026-08-10T07:00:00-04:00",
+      "eps_estimate": 0.1,
+      "reported_eps": 0.1,
+      "surprise_pct": 1.7
+    },
+    {
+      "date": "2026-05-07T07:00:00-04:00",
+      "eps_estimate": 0.09,
+      "reported_eps": 0.09,
+      "surprise_pct": 2.27
+    },
+    {
+      "date": "2026-02-19T07:00:00-05:00",
+      "eps_estimate": 0.1,
+      "reported_eps": 0.06,
+      "surprise_pct": -40.0
+    },
+    {
+      "date": "2025-11-06T07:00:00-05:00",
+      "eps_estimate": 0.09,
+      "reported_eps": 0.13,
+      "surprise_pct": 44.44
+    },
+    {
+      "date": "2025-08-07T07:00:00-04:00",
+      "eps_estimate": 0.09,
+      "reported_eps": 0.11,
+      "surprise_pct": 25.0
+    },
+    {
+      "date": "2025-05-08T07:00:00-04:00",
+      "eps_estimate": 0.06,
+      "reported_eps": 0.08,
+      "surprise_pct": 37.15
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1345,13 +1394,71 @@
       "ts": "2026-11-07T08:00:00+00:00",
       "source": "MarketBeat",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "http://investors.n-able.com",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834488/000183448826000057/nabl-20260930x8kxex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834488/000183448826000044/nabl-20260630x8kxex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - N-able, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834488/000183448826000058/0001834488-26-000058-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - N-able, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834488/000183448826000057/0001834488-26-000057-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "10-Q - N-able, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834488/000183448826000047/0001834488-26-000047-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "8-K - N-able, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834488/000183448826000044/0001834488-26-000044-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T18:42:38.939312+00:00"
 }

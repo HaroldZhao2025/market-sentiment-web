@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "MYRG",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-24T16:00:00-05:00",
+      "eps_estimate": 3.34,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-28T16:00:00-04:00",
+      "eps_estimate": 2.98,
+      "reported_eps": 3.82,
+      "surprise_pct": 28.4
+    },
+    {
+      "date": "2026-07-29T16:00:00-04:00",
+      "eps_estimate": 2.64,
+      "reported_eps": 3.17,
+      "surprise_pct": 19.88
+    },
+    {
+      "date": "2026-04-29T16:00:00-04:00",
+      "eps_estimate": 2.05,
+      "reported_eps": 2.99,
+      "surprise_pct": 45.65
+    },
+    {
+      "date": "2026-02-25T16:00:00-05:00",
+      "eps_estimate": 1.86,
+      "reported_eps": 2.33,
+      "surprise_pct": 25.46
+    },
+    {
+      "date": "2025-10-29T16:00:00-04:00",
+      "eps_estimate": 1.92,
+      "reported_eps": 2.05,
+      "surprise_pct": 7.05
+    },
+    {
+      "date": "2025-07-30T16:00:00-04:00",
+      "eps_estimate": 1.52,
+      "reported_eps": 1.7,
+      "surprise_pct": 12.14
+    },
+    {
+      "date": "2025-04-30T16:00:00-04:00",
+      "eps_estimate": 1.2,
+      "reported_eps": 1.45,
+      "surprise_pct": 21.0
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -723,11 +772,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000051/myrg-2026930x8kxexx991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000041/myrg-2026630x8kxexx991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - MYR GROUP INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000052/0000700923-26-000052-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "8-K - MYR GROUP INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000051/0000700923-26-000051-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - MYR GROUP INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000042/0000700923-26-000042-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - MYR GROUP INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000041/0000700923-26-000041-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 2
+    "fulfillment_stage": 2,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T22:31:28.985174+00:00"
 }

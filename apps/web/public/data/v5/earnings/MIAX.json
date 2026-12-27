@@ -1,7 +1,44 @@
 {
   "schema_version": 8,
   "symbol": "MIAX",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-24T16:00:00-05:00",
+      "eps_estimate": 0.42,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-29T16:00:00-04:00",
+      "eps_estimate": 0.37,
+      "reported_eps": 0.45,
+      "surprise_pct": 22.11
+    },
+    {
+      "date": "2026-08-05T16:00:00-04:00",
+      "eps_estimate": 0.41,
+      "reported_eps": 0.48,
+      "surprise_pct": 17.6
+    },
+    {
+      "date": "2026-05-06T16:00:00-04:00",
+      "eps_estimate": 0.36,
+      "reported_eps": 0.42,
+      "surprise_pct": 16.13
+    },
+    {
+      "date": "2026-02-25T16:00:00-05:00",
+      "eps_estimate": 0.41,
+      "reported_eps": 0.52,
+      "surprise_pct": 27.56
+    },
+    {
+      "date": "2025-11-05T16:00:00-05:00",
+      "eps_estimate": 0.3,
+      "reported_eps": 0.42,
+      "surprise_pct": 39.51
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1290,11 +1327,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1438472/000143847226000044/miax3q26earningsreleasef.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1438472/000143847226000040/miaxq22026earningsreleas.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "10-Q - MIAMI INTERNATIONAL HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1438472/000162828026068667/0001628280-26-068667-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "8-K - MIAMI INTERNATIONAL HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1438472/000143847226000044/0001438472-26-000044-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-07T00:00:00+00:00",
+      "title": "10-Q - MIAMI INTERNATIONAL HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1438472/000162828026054575/0001628280-26-054575-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "8-K - MIAMI INTERNATIONAL HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1438472/000143847226000040/0001438472-26-000040-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:02:59.838092+00:00"
 }

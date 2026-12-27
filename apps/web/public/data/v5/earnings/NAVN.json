@@ -1,7 +1,44 @@
 {
   "schema_version": 8,
   "symbol": "NAVN",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-24T16:00:00-04:00",
+      "eps_estimate": 0.01,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-12-08T16:00:00-05:00",
+      "eps_estimate": 0.12,
+      "reported_eps": 0.16,
+      "surprise_pct": 38.78
+    },
+    {
+      "date": "2026-09-09T16:00:00-04:00",
+      "eps_estimate": 0.04,
+      "reported_eps": 0.05,
+      "surprise_pct": 27.78
+    },
+    {
+      "date": "2026-06-10T16:00:00-04:00",
+      "eps_estimate": 0.01,
+      "reported_eps": 0.08,
+      "surprise_pct": 1074.74
+    },
+    {
+      "date": "2026-03-25T16:00:00-04:00",
+      "eps_estimate": -0.11,
+      "reported_eps": 0.02,
+      "surprise_pct": 117.62
+    },
+    {
+      "date": "2025-12-15T16:00:00-05:00",
+      "eps_estimate": -0.17,
+      "reported_eps": 0.14,
+      "surprise_pct": 181.87
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1479,11 +1516,63 @@
       "provider": "yahoo_public"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-12-08T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-09-09T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026061136/exhibit991-earningspressre.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "10-Q - Navan, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026078437/0001628280-26-078437-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-12-08T00:00:00+00:00",
+      "title": "8-K - Navan, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-09-10T00:00:00+00:00",
+      "title": "10-Q - Navan, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026061416/0001628280-26-061416-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-09-09T00:00:00+00:00",
+      "title": "8-K - Navan, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026061136/0001628280-26-061136-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T22:07:19.054375+00:00"
 }
