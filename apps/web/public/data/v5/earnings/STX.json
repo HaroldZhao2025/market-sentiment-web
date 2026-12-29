@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "STX",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-26T16:00:00-05:00",
+      "eps_estimate": 9.27,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-27T16:00:00-04:00",
+      "eps_estimate": 7.43,
+      "reported_eps": 7.68,
+      "surprise_pct": 3.36
+    },
+    {
+      "date": "2026-07-28T16:00:00-04:00",
+      "eps_estimate": 5.09,
+      "reported_eps": 5.71,
+      "surprise_pct": 12.09
+    },
+    {
+      "date": "2026-04-28T16:00:00-04:00",
+      "eps_estimate": 3.51,
+      "reported_eps": 4.1,
+      "surprise_pct": 16.76
+    },
+    {
+      "date": "2026-01-27T16:00:00-05:00",
+      "eps_estimate": 2.84,
+      "reported_eps": 3.11,
+      "surprise_pct": 9.58
+    },
+    {
+      "date": "2025-10-28T16:00:00-04:00",
+      "eps_estimate": 2.4,
+      "reported_eps": 2.61,
+      "surprise_pct": 8.76
+    },
+    {
+      "date": "2025-07-29T16:00:00-04:00",
+      "eps_estimate": 2.44,
+      "reported_eps": 2.59,
+      "surprise_pct": 6.01
+    },
+    {
+      "date": "2025-04-29T16:00:00-04:00",
+      "eps_estimate": 1.74,
+      "reported_eps": 1.9,
+      "surprise_pct": 9.21
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1331,11 +1380,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000153/stxq42026pressreleasefinan.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "10-Q - Seagate Technology Holdings plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/0001137789-26-000309-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "8-K - Seagate Technology Holdings plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/0001137789-26-000300-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "10-K - Seagate Technology Holdings plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000159/0001137789-26-000159-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "8-K - Seagate Technology Holdings plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000153/0001137789-26-000153-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:09:00.798546+00:00"
 }

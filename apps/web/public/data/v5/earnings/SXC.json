@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SXC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-16T08:00:00-05:00",
+      "eps_estimate": 0.1,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-27T07:00:00-04:00",
+      "eps_estimate": 0.11,
+      "reported_eps": 0.27,
+      "surprise_pct": 144.73
+    },
+    {
+      "date": "2026-07-30T07:00:00-04:00",
+      "eps_estimate": 0.08,
+      "reported_eps": 0.16,
+      "surprise_pct": 98.88
+    },
+    {
+      "date": "2026-04-30T07:00:00-04:00",
+      "eps_estimate": 0.08,
+      "reported_eps": 0.02,
+      "surprise_pct": -81.12
+    },
+    {
+      "date": "2026-02-17T07:00:00-05:00",
+      "eps_estimate": 0.1,
+      "reported_eps": -0.11,
+      "surprise_pct": -208.3
+    },
+    {
+      "date": "2025-11-04T07:00:00-05:00",
+      "eps_estimate": 0.16,
+      "reported_eps": 0.36,
+      "surprise_pct": 122.43
+    },
+    {
+      "date": "2025-07-30T07:00:00-04:00",
+      "eps_estimate": 0.15,
+      "reported_eps": 0.07,
+      "surprise_pct": -53.13
+    },
+    {
+      "date": "2025-04-30T07:00:00-04:00",
+      "eps_estimate": 0.17,
+      "reported_eps": 0.21,
+      "surprise_pct": 23.18
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -791,13 +840,103 @@
       "ts": "2026-10-27T18:32:08+00:00",
       "source": "The Globe and Mail",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://www.suncoke.com/en/investors/overview",
+      "source": "SEC filing link",
+      "ts": "2026-10-27T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000047/sxcearningsrelease2026q3.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000047/q3_2026sxcearningsdeckxv.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000047/sxcq32026dividenddeclarati.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000032/sxcearningsrelease2026q2.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000032/exhibit992_xq2x2026sxcea.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000032/sxcq22026dividenddeclarati.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "10-Q - SunCoke Energy, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000049/0001514705-26-000049-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "8-K - SunCoke Energy, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000047/0001514705-26-000047-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "10-Q - SunCoke Energy, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000034/0001514705-26-000034-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "8-K - SunCoke Energy, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000032/0001514705-26-000032-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:16:56.115008+00:00"
 }

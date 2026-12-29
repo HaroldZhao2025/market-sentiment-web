@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "STAA",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-02T16:00:00-05:00",
+      "eps_estimate": 0.13,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T16:00:00-05:00",
+      "eps_estimate": 0.2,
+      "reported_eps": 0.19,
+      "surprise_pct": -2.02
+    },
+    {
+      "date": "2026-08-12T16:00:00-04:00",
+      "eps_estimate": 0.23,
+      "reported_eps": 0.25,
+      "surprise_pct": 9.71
+    },
+    {
+      "date": "2026-05-13T16:00:00-04:00",
+      "eps_estimate": 0.08,
+      "reported_eps": 0.29,
+      "surprise_pct": 266.75
+    },
+    {
+      "date": "2026-03-03T16:00:00-05:00",
+      "eps_estimate": 0.17,
+      "reported_eps": 0.01,
+      "surprise_pct": -95.19
+    },
+    {
+      "date": "2025-11-05T16:00:00-05:00",
+      "eps_estimate": 0.28,
+      "reported_eps": 0.47,
+      "surprise_pct": 68.34
+    },
+    {
+      "date": "2025-08-06T16:00:00-04:00",
+      "eps_estimate": -0.56,
+      "reported_eps": -0.13,
+      "surprise_pct": 77.02
+    },
+    {
+      "date": "2025-05-07T16:00:00-04:00",
+      "eps_estimate": -0.6,
+      "reported_eps": -1.0,
+      "surprise_pct": -66.94
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1265,13 +1314,77 @@
       "ts": "2026-11-05T13:30:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=IDONdcqb",
+      "source": "SEC filing link",
+      "ts": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=lb5LeYQ0",
+      "source": "SEC filing link",
+      "ts": "2026-08-12T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/718937/000071893726000040/staa-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "webcast_or_replay",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-12T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/718937/000071893726000036/staa-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "webcast_or_replay",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "10-Q - STAAR SURGICAL CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/718937/000071893726000041/0000718937-26-000041-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - STAAR SURGICAL CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/718937/000071893726000040/0000718937-26-000040-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-12T00:00:00+00:00",
+      "title": "10-Q - STAAR SURGICAL CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/718937/000071893726000037/0000718937-26-000037-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-12T00:00:00+00:00",
+      "title": "8-K - STAAR SURGICAL CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/718937/000071893726000036/0000718937-26-000036-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:06:51.391927+00:00"
 }

@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SVV",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-18T16:00:00-05:00",
+      "eps_estimate": 0.18,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T16:00:00-05:00",
+      "eps_estimate": 0.15,
+      "reported_eps": 0.16,
+      "surprise_pct": 4.2
+    },
+    {
+      "date": "2026-08-06T16:00:00-04:00",
+      "eps_estimate": 0.14,
+      "reported_eps": 0.14,
+      "surprise_pct": -1.2
+    },
+    {
+      "date": "2026-05-06T16:00:00-04:00",
+      "eps_estimate": 0.02,
+      "reported_eps": 0.02,
+      "surprise_pct": -5.75
+    },
+    {
+      "date": "2026-02-19T16:00:00-05:00",
+      "eps_estimate": 0.15,
+      "reported_eps": 0.15,
+      "surprise_pct": -1.52
+    },
+    {
+      "date": "2025-10-30T16:00:00-04:00",
+      "eps_estimate": 0.14,
+      "reported_eps": 0.14,
+      "surprise_pct": 0.31
+    },
+    {
+      "date": "2025-07-31T16:00:00-04:00",
+      "eps_estimate": 0.12,
+      "reported_eps": 0.14,
+      "surprise_pct": 15.44
+    },
+    {
+      "date": "2025-05-01T16:00:00-04:00",
+      "eps_estimate": null,
+      "reported_eps": 0.02,
+      "surprise_pct": 396.28
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1425,13 +1474,77 @@
       "ts": "2026-11-06T07:30:44+00:00",
       "source": "Motley Fool",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.savers.com/esg",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.savers.com/events-and-presentations/default.aspx",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000072/pressreleaseex991_q3fy26xn.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000059/pressreleaseex991_q2fy26xa.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - Savers Value Village, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000074/0001883313-26-000074-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - Savers Value Village, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000072/0001883313-26-000072-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - Savers Value Village, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000060/0001883313-26-000060-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - Savers Value Village, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000059/0001883313-26-000059-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:16:38.921373+00:00"
 }

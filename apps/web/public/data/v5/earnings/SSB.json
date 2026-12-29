@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SSB",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-21T16:00:00-05:00",
+      "eps_estimate": 2.42,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-21T16:00:00-04:00",
+      "eps_estimate": 2.4,
+      "reported_eps": 2.3,
+      "surprise_pct": -4.19
+    },
+    {
+      "date": "2026-07-23T16:00:00-04:00",
+      "eps_estimate": 2.29,
+      "reported_eps": 2.35,
+      "surprise_pct": 2.42
+    },
+    {
+      "date": "2026-04-23T16:00:00-04:00",
+      "eps_estimate": 2.21,
+      "reported_eps": 2.28,
+      "surprise_pct": 3.03
+    },
+    {
+      "date": "2026-01-22T16:00:00-05:00",
+      "eps_estimate": 2.28,
+      "reported_eps": 2.47,
+      "surprise_pct": 8.25
+    },
+    {
+      "date": "2025-10-22T16:00:00-04:00",
+      "eps_estimate": 2.2,
+      "reported_eps": 2.58,
+      "surprise_pct": 17.17
+    },
+    {
+      "date": "2025-07-24T15:00:00-04:00",
+      "eps_estimate": 2.02,
+      "reported_eps": 2.3,
+      "surprise_pct": 13.6
+    },
+    {
+      "date": "2025-04-24T16:00:00-04:00",
+      "eps_estimate": 1.64,
+      "reported_eps": 2.15,
+      "surprise_pct": 30.79
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1349,13 +1398,93 @@
       "ts": "2026-04-27T21:36:25+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://help.events.q4inc.com/eahc/international-dial-in-numbers",
+      "source": "SEC filing link",
+      "ts": "2026-10-21T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://southstatecorporation.q4ir.com/SEC-Filings/Documents/default.aspx",
+      "source": "SEC filing link",
+      "ts": "2026-10-21T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-21T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/764038/000119312526427824/ssb-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-21T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/764038/000119312526427824/ssb-ex99_2.htm",
+      "source": "SEC EDGAR",
+      "document_type": "presentation",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/764038/000110465926086278/ssb-20260723xex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/764038/000110465926086278/ssb-20260723xex99d2.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-30T00:00:00+00:00",
+      "title": "10-Q - SouthState Bank Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/764038/000119312526439976/0001193125-26-439976-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-21T00:00:00+00:00",
+      "title": "8-K - SouthState Bank Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/764038/000119312526427824/0001193125-26-427824-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-31T00:00:00+00:00",
+      "title": "10-Q - SouthState Bank Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/764038/000110465926089026/0001104659-26-089026-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "8-K - SouthState Bank Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/764038/000110465926086278/0001104659-26-086278-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:05:56.700451+00:00"
 }

@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "STZ",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-06T16:00:00-05:00",
+      "eps_estimate": 2.72,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-06T16:00:00-04:00",
+      "eps_estimate": 3.55,
+      "reported_eps": 3.74,
+      "surprise_pct": 5.47
+    },
+    {
+      "date": "2026-06-30T16:00:00-04:00",
+      "eps_estimate": 3.2,
+      "reported_eps": 3.43,
+      "surprise_pct": 7.13
+    },
+    {
+      "date": "2026-04-08T16:00:00-04:00",
+      "eps_estimate": 1.71,
+      "reported_eps": 1.9,
+      "surprise_pct": 10.79
+    },
+    {
+      "date": "2026-01-07T16:00:00-05:00",
+      "eps_estimate": 2.63,
+      "reported_eps": 3.06,
+      "surprise_pct": 16.21
+    },
+    {
+      "date": "2025-10-06T16:00:00-04:00",
+      "eps_estimate": 3.41,
+      "reported_eps": 3.63,
+      "surprise_pct": 6.51
+    },
+    {
+      "date": "2025-07-01T16:00:00-04:00",
+      "eps_estimate": 3.29,
+      "reported_eps": 3.22,
+      "surprise_pct": -2.27
+    },
+    {
+      "date": "2025-04-09T16:00:00-04:00",
+      "eps_estimate": 2.27,
+      "reported_eps": 2.63,
+      "surprise_pct": 15.94
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -982,11 +1031,47 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000039/stzex991_83120268kearnings.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-06T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000039/stzex992_10620268k.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-07T00:00:00+00:00",
+      "title": "10-Q - CONSTELLATION BRANDS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000040/0000016918-26-000040-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-06T00:00:00+00:00",
+      "title": "8-K - CONSTELLATION BRANDS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000039/0000016918-26-000039-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:09:15.006169+00:00"
 }

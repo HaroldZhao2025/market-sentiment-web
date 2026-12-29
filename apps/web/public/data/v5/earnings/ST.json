@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "ST",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-18T16:00:00-05:00",
+      "eps_estimate": 0.97,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-27T16:00:00-04:00",
+      "eps_estimate": 0.96,
+      "reported_eps": 1.13,
+      "surprise_pct": 18.15
+    },
+    {
+      "date": "2026-07-29T16:00:00-04:00",
+      "eps_estimate": 0.93,
+      "reported_eps": 0.98,
+      "surprise_pct": 4.92
+    },
+    {
+      "date": "2026-04-28T16:00:00-04:00",
+      "eps_estimate": 0.84,
+      "reported_eps": 0.86,
+      "surprise_pct": 2.79
+    },
+    {
+      "date": "2026-02-19T16:00:00-05:00",
+      "eps_estimate": 0.86,
+      "reported_eps": 0.88,
+      "surprise_pct": 2.08
+    },
+    {
+      "date": "2025-10-28T16:00:00-04:00",
+      "eps_estimate": 0.85,
+      "reported_eps": 0.89,
+      "surprise_pct": 4.61
+    },
+    {
+      "date": "2025-07-29T16:00:00-04:00",
+      "eps_estimate": 0.84,
+      "reported_eps": 0.87,
+      "surprise_pct": 4.0
+    },
+    {
+      "date": "2025-05-08T16:00:00-04:00",
+      "eps_estimate": 0.72,
+      "reported_eps": 0.78,
+      "surprise_pct": 8.32
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1140,11 +1189,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.1 - PRESS RELEASE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729426000050/q326pressrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EX-99.1 PRESS RELEASE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729426000043/q226pressrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "10-Q - Sensata Technologies Holding plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729426000051/0001477294-26-000051-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "8-K - Sensata Technologies Holding plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729426000050/0001477294-26-000050-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - Sensata Technologies Holding plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729426000044/0001477294-26-000044-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - Sensata Technologies Holding plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729426000043/0001477294-26-000043-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:06:30.619342+00:00"
 }

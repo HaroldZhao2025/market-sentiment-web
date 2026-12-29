@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SSD",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-08T16:00:00-05:00",
+      "eps_estimate": 1.39,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-26T16:00:00-04:00",
+      "eps_estimate": 2.4,
+      "reported_eps": 2.68,
+      "surprise_pct": 11.67
+    },
+    {
+      "date": "2026-07-27T16:00:00-04:00",
+      "eps_estimate": 2.69,
+      "reported_eps": 3.0,
+      "surprise_pct": 11.25
+    },
+    {
+      "date": "2026-04-27T16:00:00-04:00",
+      "eps_estimate": 1.84,
+      "reported_eps": 2.14,
+      "surprise_pct": 16.31
+    },
+    {
+      "date": "2026-02-09T16:00:00-05:00",
+      "eps_estimate": 1.26,
+      "reported_eps": 1.33,
+      "surprise_pct": 5.29
+    },
+    {
+      "date": "2025-10-27T16:00:00-04:00",
+      "eps_estimate": 2.34,
+      "reported_eps": 2.33,
+      "surprise_pct": -0.44
+    },
+    {
+      "date": "2025-07-28T16:00:00-04:00",
+      "eps_estimate": 2.26,
+      "reported_eps": 2.47,
+      "surprise_pct": 9.19
+    },
+    {
+      "date": "2025-04-28T16:00:00-04:00",
+      "eps_estimate": 1.54,
+      "reported_eps": 1.86,
+      "surprise_pct": 20.53
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1224,13 +1273,95 @@
       "ts": "2026-04-28T12:30:00+00:00",
       "source": "Moby",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://viavid.webcasts.com/starthere.jsp?",
+      "source": "SEC filing link",
+      "ts": "2026-10-26T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-26T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026067288/q32026ex991earningsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-26T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026067288/exhibit992ssdpr-sharerep.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-26T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026067288/exhibit993ssdinvestorpre.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-07-27T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026049817/q22026ex991pressrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-27T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026049817/exhibit992ssdinvestorpre.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - Simpson Manufacturing Co., Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026071101/0001628280-26-071101-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-26T00:00:00+00:00",
+      "title": "8-K - Simpson Manufacturing Co., Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026067288/0001628280-26-067288-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - Simpson Manufacturing Co., Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026054396/0001628280-26-054396-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-27T00:00:00+00:00",
+      "title": "8-K - Simpson Manufacturing Co., Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/920371/000162828026049817/0001628280-26-049817-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:06:13.934910+00:00"
 }

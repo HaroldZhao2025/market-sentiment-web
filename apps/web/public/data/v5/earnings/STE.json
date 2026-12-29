@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "STE",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-03T16:00:00-05:00",
+      "eps_estimate": 2.79,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T16:00:00-05:00",
+      "eps_estimate": 2.68,
+      "reported_eps": 2.94,
+      "surprise_pct": 9.83
+    },
+    {
+      "date": "2026-08-05T16:00:00-04:00",
+      "eps_estimate": 2.49,
+      "reported_eps": 2.59,
+      "surprise_pct": 3.89
+    },
+    {
+      "date": "2026-05-11T16:00:00-04:00",
+      "eps_estimate": 2.85,
+      "reported_eps": 2.83,
+      "surprise_pct": -0.65
+    },
+    {
+      "date": "2026-02-04T16:00:00-05:00",
+      "eps_estimate": 2.53,
+      "reported_eps": 2.53,
+      "surprise_pct": -0.1
+    },
+    {
+      "date": "2025-11-05T16:00:00-05:00",
+      "eps_estimate": 2.35,
+      "reported_eps": 2.47,
+      "surprise_pct": 5.05
+    },
+    {
+      "date": "2025-08-06T16:00:00-04:00",
+      "eps_estimate": 2.26,
+      "reported_eps": 2.34,
+      "surprise_pct": 3.37
+    },
+    {
+      "date": "2025-05-14T16:00:00-04:00",
+      "eps_estimate": 2.6,
+      "reported_eps": 2.74,
+      "surprise_pct": 5.44
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -858,11 +907,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026070220/ste9302026ex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026053412/ste6302026ex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - STERIS plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026070997/0001628280-26-070997-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - STERIS plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026070220/0001628280-26-070220-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-07T00:00:00+00:00",
+      "title": "10-Q - STERIS plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026054830/0001628280-26-054830-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "8-K - STERIS plc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026053412/0001628280-26-053412-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:07:38.965229+00:00"
 }

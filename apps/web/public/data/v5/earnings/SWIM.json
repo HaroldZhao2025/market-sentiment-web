@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "SWIM",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-09T16:00:00-05:00",
+      "eps_estimate": -0.04,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-03T16:00:00-05:00",
+      "eps_estimate": 0.15,
+      "reported_eps": 0.18,
+      "surprise_pct": 17.64
+    },
+    {
+      "date": "2026-08-04T16:00:00-04:00",
+      "eps_estimate": 0.16,
+      "reported_eps": 0.14,
+      "surprise_pct": -11.94
+    },
+    {
+      "date": "2026-05-05T16:00:00-04:00",
+      "eps_estimate": -0.04,
+      "reported_eps": -0.04,
+      "surprise_pct": 8.13
+    },
+    {
+      "date": "2026-03-03T16:00:00-05:00",
+      "eps_estimate": -0.08,
+      "reported_eps": -0.04,
+      "surprise_pct": 47.67
+    },
+    {
+      "date": "2025-11-04T16:00:00-05:00",
+      "eps_estimate": 0.1,
+      "reported_eps": 0.08,
+      "surprise_pct": -13.62
+    },
+    {
+      "date": "2025-08-05T16:00:00-04:00",
+      "eps_estimate": 0.13,
+      "reported_eps": 0.12,
+      "surprise_pct": -7.77
+    },
+    {
+      "date": "2025-05-06T16:00:00-04:00",
+      "eps_estimate": -0.05,
+      "reported_eps": -0.05,
+      "surprise_pct": -6.61
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -575,11 +624,63 @@
       "transcript_text_redistributed": false
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "EX-99",
+      "url": "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000039/swim-20261103xexhibit99.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "EX-99",
+      "url": "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000033/swim-20260804xexhibit99.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "10-Q - Latham Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1833197/000162828026069797/0001628280-26-069797-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "8-K - Latham Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000039/0001833197-26-000039-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "10-Q - Latham Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1833197/000162828026052925/0001628280-26-052925-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "8-K - Latham Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000033/0001833197-26-000033-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 2
+    "fulfillment_stage": 2,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "call_links": [
     {
@@ -641,6 +742,18 @@
       "ts": "2026-10-06T20:05:00+00:00",
       "source": "GlobeNewswire",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.lathampool.com",
+      "source": "SEC filing link",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.lathampool.com/",
+      "source": "SEC filing link",
+      "ts": "2026-08-04T00:00:00+00:00"
     }
   ],
   "updated_at_utc": "2026-12-14T05:21:23.273015+00:00"
