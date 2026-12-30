@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "UIS",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-23T16:00:00-05:00",
+      "eps_estimate": 1.02,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T16:00:00-05:00",
+      "eps_estimate": -0.21,
+      "reported_eps": -0.12,
+      "surprise_pct": 42.31
+    },
+    {
+      "date": "2026-07-29T16:00:00-04:00",
+      "eps_estimate": -0.04,
+      "reported_eps": -0.08,
+      "surprise_pct": -90.48
+    },
+    {
+      "date": "2026-05-05T16:00:00-04:00",
+      "eps_estimate": -0.26,
+      "reported_eps": -0.14,
+      "surprise_pct": 46.15
+    },
+    {
+      "date": "2026-02-24T16:00:00-05:00",
+      "eps_estimate": 0.69,
+      "reported_eps": 0.86,
+      "surprise_pct": 25.0
+    },
+    {
+      "date": "2025-11-05T16:00:00-05:00",
+      "eps_estimate": 0.01,
+      "reported_eps": -0.08,
+      "surprise_pct": -1166.67
+    },
+    {
+      "date": "2025-07-30T16:00:00-04:00",
+      "eps_estimate": -0.28,
+      "reported_eps": 0.19,
+      "surprise_pct": 166.67
+    },
+    {
+      "date": "2025-04-30T16:00:00-04:00",
+      "eps_estimate": -0.22,
+      "reported_eps": -0.05,
+      "surprise_pct": 77.61
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1261,11 +1310,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/746838/000074683826000037/q32026earningsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/746838/000074683826000025/q22026earningsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - UNISYS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/746838/000074683826000039/0000746838-26-000039-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - UNISYS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/746838/000074683826000037/0000746838-26-000037-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "10-Q - UNISYS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/746838/000074683826000027/0000746838-26-000027-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - UNISYS CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/746838/000074683826000025/0000746838-26-000025-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:39:54.133189+00:00"
 }

@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "TYL",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-10T16:00:00-05:00",
+      "eps_estimate": 3.42,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-28T16:00:00-04:00",
+      "eps_estimate": 3.49,
+      "reported_eps": 3.52,
+      "surprise_pct": 0.95
+    },
+    {
+      "date": "2026-07-29T16:00:00-04:00",
+      "eps_estimate": 3.07,
+      "reported_eps": 3.08,
+      "surprise_pct": 0.36
+    },
+    {
+      "date": "2026-04-29T16:00:00-04:00",
+      "eps_estimate": 3.01,
+      "reported_eps": 3.09,
+      "surprise_pct": 2.73
+    },
+    {
+      "date": "2026-02-11T16:00:00-05:00",
+      "eps_estimate": 2.73,
+      "reported_eps": 2.64,
+      "surprise_pct": -3.28
+    },
+    {
+      "date": "2025-10-29T16:00:00-04:00",
+      "eps_estimate": 2.86,
+      "reported_eps": 2.97,
+      "surprise_pct": 3.9
+    },
+    {
+      "date": "2025-07-30T16:00:00-04:00",
+      "eps_estimate": 2.78,
+      "reported_eps": 2.91,
+      "surprise_pct": 4.78
+    },
+    {
+      "date": "2025-04-23T16:00:00-04:00",
+      "eps_estimate": 2.56,
+      "reported_eps": 2.78,
+      "surprise_pct": 8.72
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1676,11 +1725,63 @@
       "provider": "yahoo_public"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000056/a991earningsrelease-9302026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000048/a991earningsrelease-6302026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - TYLER TECHNOLOGIES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000058/0000860731-26-000058-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "8-K - TYLER TECHNOLOGIES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000056/0000860731-26-000056-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - TYLER TECHNOLOGIES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000050/0000860731-26-000050-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - TYLER TECHNOLOGIES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000048/0000860731-26-000048-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:40:32.519057+00:00"
 }

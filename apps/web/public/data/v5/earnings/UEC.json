@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "UEC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-09T08:00:00-05:00",
+      "eps_estimate": -0.07,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-12-10T06:00:00-05:00",
+      "eps_estimate": -0.01,
+      "reported_eps": -0.09,
+      "surprise_pct": -1250.67
+    },
+    {
+      "date": "2026-09-29T06:00:00-04:00",
+      "eps_estimate": -0.05,
+      "reported_eps": -0.12,
+      "surprise_pct": -140.0
+    },
+    {
+      "date": "2026-06-09T06:00:00-04:00",
+      "eps_estimate": -0.01,
+      "reported_eps": -0.07,
+      "surprise_pct": -575.0
+    },
+    {
+      "date": "2026-03-10T06:00:00-04:00",
+      "eps_estimate": -0.01,
+      "reported_eps": -0.04,
+      "surprise_pct": -272.0
+    },
+    {
+      "date": "2025-12-10T06:00:00-05:00",
+      "eps_estimate": -0.01,
+      "reported_eps": -0.05,
+      "surprise_pct": -262.0
+    },
+    {
+      "date": "2025-09-24T06:00:00-04:00",
+      "eps_estimate": -0.04,
+      "reported_eps": -0.07,
+      "surprise_pct": -79.0
+    },
+    {
+      "date": "2025-06-02T06:00:00-04:00",
+      "eps_estimate": -0.04,
+      "reported_eps": -0.07,
+      "surprise_pct": -75.0
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1116,11 +1165,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/ex_1056496.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-09-29T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031416/ex_1020503.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "8-K - URANIUM ENERGY CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/0001437749-26-039288-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-12-10T00:00:00+00:00",
+      "title": "10-Q - URANIUM ENERGY CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039279/0001437749-26-039279-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-09-29T00:00:00+00:00",
+      "title": "8-K - URANIUM ENERGY CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031416/0001437749-26-031416-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-09-29T00:00:00+00:00",
+      "title": "10-K - URANIUM ENERGY CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/0001437749-26-031414-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:39:30.834435+00:00"
 }

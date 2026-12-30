@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "UFPT",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-23T16:00:00-05:00",
+      "eps_estimate": 2.53,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-03T16:00:00-05:00",
+      "eps_estimate": 2.69,
+      "reported_eps": 2.88,
+      "surprise_pct": 7.26
+    },
+    {
+      "date": "2026-08-03T16:00:00-04:00",
+      "eps_estimate": 2.56,
+      "reported_eps": 2.92,
+      "surprise_pct": 14.17
+    },
+    {
+      "date": "2026-05-04T16:00:00-04:00",
+      "eps_estimate": 2.31,
+      "reported_eps": 2.48,
+      "surprise_pct": 7.36
+    },
+    {
+      "date": "2026-02-24T16:00:00-05:00",
+      "eps_estimate": 2.24,
+      "reported_eps": 2.44,
+      "surprise_pct": 9.17
+    },
+    {
+      "date": "2025-11-03T16:00:00-05:00",
+      "eps_estimate": 2.17,
+      "reported_eps": 2.39,
+      "surprise_pct": 10.01
+    },
+    {
+      "date": "2025-08-04T16:00:00-04:00",
+      "eps_estimate": 2.25,
+      "reported_eps": 2.5,
+      "surprise_pct": 11.11
+    },
+    {
+      "date": "2025-05-06T09:00:00-04:00",
+      "eps_estimate": 2.01,
+      "reported_eps": 2.47,
+      "surprise_pct": 22.89
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -724,13 +773,71 @@
       "ts": "2026-11-04T21:14:17+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ufpt.com/investors/",
+      "source": "SEC filing link",
+      "ts": "2026-11-03T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026069511/ufpt-20261103x8kxexx991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026051846/ufpt-20260803x8kxexx991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - UFP TECHNOLOGIES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026071504/0001628280-26-071504-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "8-K - UFP TECHNOLOGIES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026069511/0001628280-26-069511-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - UFP TECHNOLOGIES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026054428/0001628280-26-054428-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "8-K - UFP TECHNOLOGIES INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026051846/0001628280-26-051846-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:42:45.954760+00:00"
 }

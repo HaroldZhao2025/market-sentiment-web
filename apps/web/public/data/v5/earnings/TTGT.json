@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "TTGT",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-11T08:00:00-05:00",
+      "eps_estimate": 0.4,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-06T07:00:00-05:00",
+      "eps_estimate": 0.26,
+      "reported_eps": 0.21,
+      "surprise_pct": -18.54
+    },
+    {
+      "date": "2026-08-06T16:00:00-04:00",
+      "eps_estimate": 0.15,
+      "reported_eps": -0.19,
+      "surprise_pct": -227.82
+    },
+    {
+      "date": "2026-05-07T16:00:00-04:00",
+      "eps_estimate": 0.04,
+      "reported_eps": -0.26,
+      "surprise_pct": -747.5
+    },
+    {
+      "date": "2026-03-11T16:00:00-04:00",
+      "eps_estimate": 0.35,
+      "reported_eps": 0.06,
+      "surprise_pct": -82.0
+    },
+    {
+      "date": "2025-11-10T16:00:00-05:00",
+      "eps_estimate": 0.2,
+      "reported_eps": -0.09,
+      "surprise_pct": -143.26
+    },
+    {
+      "date": "2025-08-12T07:00:00-04:00",
+      "eps_estimate": 0.18,
+      "reported_eps": -0.28,
+      "surprise_pct": -257.07
+    },
+    {
+      "date": "2025-07-14T08:00:00-04:00",
+      "eps_estimate": 0.16,
+      "reported_eps": -0.77,
+      "surprise_pct": -580.65
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -519,11 +568,87 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526450761/ttgt-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526432963/ttgt-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526338041/ttgt-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - TechTarget, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526450764/0001193125-26-450764-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "8-K - TechTarget, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526450761/0001193125-26-450761-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "8-K - TechTarget, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526432963/0001193125-26-432963-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - TechTarget, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526338065/0001193125-26-338065-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - TechTarget, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526338041/0001193125-26-338041-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - TechTarget, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526324176/0001193125-26-324176-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:37:38.357670+00:00"
 }

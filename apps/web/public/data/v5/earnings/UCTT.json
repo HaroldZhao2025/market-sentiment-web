@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "UCTT",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-23T16:00:00-05:00",
+      "eps_estimate": 1.25,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-27T16:00:00-04:00",
+      "eps_estimate": 0.94,
+      "reported_eps": 1.15,
+      "surprise_pct": 22.65
+    },
+    {
+      "date": "2026-08-03T16:00:00-04:00",
+      "eps_estimate": 0.53,
+      "reported_eps": 0.7,
+      "surprise_pct": 31.89
+    },
+    {
+      "date": "2026-04-28T16:00:00-04:00",
+      "eps_estimate": 0.26,
+      "reported_eps": 0.31,
+      "surprise_pct": 18.1
+    },
+    {
+      "date": "2026-02-23T16:00:00-05:00",
+      "eps_estimate": 0.23,
+      "reported_eps": 0.22,
+      "surprise_pct": -2.22
+    },
+    {
+      "date": "2025-10-28T16:00:00-04:00",
+      "eps_estimate": 0.22,
+      "reported_eps": 0.28,
+      "surprise_pct": 28.74
+    },
+    {
+      "date": "2025-07-28T16:00:00-04:00",
+      "eps_estimate": 0.27,
+      "reported_eps": 0.27,
+      "surprise_pct": null
+    },
+    {
+      "date": "2025-04-28T16:00:00-04:00",
+      "eps_estimate": 0.31,
+      "reported_eps": 0.28,
+      "surprise_pct": -10.4
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -718,13 +767,71 @@
       "ts": "2026-10-28T07:00:00+00:00",
       "source": "The Motley Fool",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "http://uct.com/investors/events/",
+      "source": "SEC filing link",
+      "ts": "2026-10-27T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026067578/q32026pressrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026051853/q22026pressrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - Ultra Clean Holdings, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026067880/0001628280-26-067880-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "8-K - Ultra Clean Holdings, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026067578/0001628280-26-067578-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "10-Q - Ultra Clean Holdings, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026052540/0001628280-26-052540-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "8-K - Ultra Clean Holdings, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026051853/0001628280-26-051853-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T20:42:02.377642+00:00"
 }

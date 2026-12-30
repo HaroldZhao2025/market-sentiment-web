@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "ULCC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-11T08:00:00-05:00",
+      "eps_estimate": null,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-28T08:00:00-04:00",
+      "eps_estimate": -0.06,
+      "reported_eps": 0.18,
+      "surprise_pct": 380.64
+    },
+    {
+      "date": "2026-07-29T08:00:00-04:00",
+      "eps_estimate": -0.47,
+      "reported_eps": -0.1,
+      "surprise_pct": 78.77
+    },
+    {
+      "date": "2026-05-05T08:00:00-04:00",
+      "eps_estimate": -0.36,
+      "reported_eps": -0.3,
+      "surprise_pct": 16.95
+    },
+    {
+      "date": "2026-02-11T08:00:00-05:00",
+      "eps_estimate": 0.13,
+      "reported_eps": 0.23,
+      "surprise_pct": 71.85
+    },
+    {
+      "date": "2025-11-05T16:00:00-05:00",
+      "eps_estimate": -0.37,
+      "reported_eps": -0.34,
+      "surprise_pct": 7.67
+    },
+    {
+      "date": "2025-08-05T07:00:00-04:00",
+      "eps_estimate": -0.28,
+      "reported_eps": -0.31,
+      "surprise_pct": -10.98
+    },
+    {
+      "date": "2025-05-01T16:00:00-04:00",
+      "eps_estimate": -0.21,
+      "reported_eps": -0.19,
+      "surprise_pct": 10.86
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1569,13 +1618,71 @@
       "ts": "2026-10-28T21:28:44+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.flyfrontier.com/news-and-events/events",
+      "source": "SEC filing link",
+      "ts": "2026-10-28T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000102/frontier_earningsreleasexq.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000086/frontier_earningsreleasexq.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - Frontier Group Holdings, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/0001670076-26-000103-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "8-K - Frontier Group Holdings, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000102/0001670076-26-000102-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - Frontier Group Holdings, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000087/0001670076-26-000087-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - Frontier Group Holdings, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000086/0001670076-26-000086-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:40:21.608502+00:00"
 }

@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "U",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-10T08:00:00-05:00",
+      "eps_estimate": 0.53,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T07:00:00-05:00",
+      "eps_estimate": 0.35,
+      "reported_eps": 0.44,
+      "surprise_pct": 27.54
+    },
+    {
+      "date": "2026-08-06T07:00:00-04:00",
+      "eps_estimate": 0.25,
+      "reported_eps": 0.28,
+      "surprise_pct": 12.41
+    },
+    {
+      "date": "2026-05-07T07:00:00-04:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.23,
+      "surprise_pct": -4.24
+    },
+    {
+      "date": "2026-02-11T07:00:00-05:00",
+      "eps_estimate": 0.21,
+      "reported_eps": 0.24,
+      "surprise_pct": 14.84
+    },
+    {
+      "date": "2025-11-05T07:00:00-05:00",
+      "eps_estimate": 0.17,
+      "reported_eps": 0.2,
+      "surprise_pct": 19.55
+    },
+    {
+      "date": "2025-08-06T07:00:00-04:00",
+      "eps_estimate": 0.15,
+      "reported_eps": 0.18,
+      "surprise_pct": 21.98
+    },
+    {
+      "date": "2025-05-07T07:00:00-04:00",
+      "eps_estimate": 0.11,
+      "reported_eps": 0.24,
+      "surprise_pct": 121.89
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1286,13 +1335,71 @@
       "ts": "2026-05-17T15:40:55+00:00",
       "source": "StockStory",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investors.unity.com",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000053/a2026q3ex-991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000041/a2026q2ex-991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - Unity Software Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000055/0001810806-26-000055-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - Unity Software Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000053/0001810806-26-000053-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - Unity Software Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000043/0001810806-26-000043-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - Unity Software Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000041/0001810806-26-000041-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:39:09.098121+00:00"
 }

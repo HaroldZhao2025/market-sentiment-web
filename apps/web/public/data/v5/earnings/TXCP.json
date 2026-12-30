@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "TXCP",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-21T16:00:00-05:00",
+      "eps_estimate": 2.02,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-21T16:00:00-04:00",
+      "eps_estimate": 1.95,
+      "reported_eps": 2.35,
+      "surprise_pct": 20.51
+    },
+    {
+      "date": "2026-07-22T12:00:00-04:00",
+      "eps_estimate": 1.86,
+      "reported_eps": 1.88,
+      "surprise_pct": 1.27
+    },
+    {
+      "date": "2026-04-23T06:00:00-04:00",
+      "eps_estimate": 1.41,
+      "reported_eps": 1.58,
+      "surprise_pct": 12.42
+    },
+    {
+      "date": "2026-01-22T06:00:00-05:00",
+      "eps_estimate": 1.77,
+      "reported_eps": 2.08,
+      "surprise_pct": 17.83
+    },
+    {
+      "date": "2025-10-22T16:00:00-04:00",
+      "eps_estimate": 1.77,
+      "reported_eps": 2.18,
+      "surprise_pct": 22.93
+    },
+    {
+      "date": "2025-07-17T06:00:00-04:00",
+      "eps_estimate": 1.29,
+      "reported_eps": 1.63,
+      "surprise_pct": 26.63
+    },
+    {
+      "date": "2025-04-17T06:00:00-04:00",
+      "eps_estimate": 0.95,
+      "reported_eps": 0.92,
+      "surprise_pct": -3.44
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -897,11 +946,79 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-21T00:00:00+00:00",
+      "title": "EX-99.1 EARNINGS RELEASE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077428/000107742826000078/a10212026exhibit991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-21T00:00:00+00:00",
+      "title": "EX-99.2 EARNINGS PRESENTATION",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077428/000107742826000078/texascapitalq32026earnin.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-07-22T00:00:00+00:00",
+      "title": "EX-99.1 EARNINGS RELEASE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077428/000107742826000056/a07222026exhibit991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-22T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077428/000107742826000056/a2q2026_earningsxpresent.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-22T00:00:00+00:00",
+      "title": "10-Q - TEXAS CAPITAL BANCSHARES INC/TX",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077428/000107742826000080/0001077428-26-000080-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-21T00:00:00+00:00",
+      "title": "8-K - TEXAS CAPITAL BANCSHARES INC/TX",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077428/000107742826000078/0001077428-26-000078-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "10-Q - TEXAS CAPITAL BANCSHARES INC/TX",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077428/000107742826000059/0001077428-26-000059-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-22T00:00:00+00:00",
+      "title": "8-K - TEXAS CAPITAL BANCSHARES INC/TX",
+      "url": "https://www.sec.gov/Archives/edgar/data/1077428/000107742826000056/0001077428-26-000056-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-12-13T15:41:12.554120+00:00"
 }
