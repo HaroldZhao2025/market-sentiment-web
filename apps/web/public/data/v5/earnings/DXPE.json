@@ -163,47 +163,47 @@
       "summary": {
         "turn_count": 12,
         "scored_turn_count": 12,
-        "overall_sentiment": 0.527484,
-        "prepared_sentiment": 0.295936,
-        "qa_sentiment": 0.604667,
-        "qa_tone_shift": 0.308731,
+        "overall_sentiment": 0.179926,
+        "prepared_sentiment": 0.317426,
+        "qa_sentiment": 0.134092,
+        "qa_tone_shift": -0.183333,
         "uncertainty_turn_rate": 0.083333,
         "forward_looking_turn_rate": 0.333333,
         "topics": [
           {
-            "topic": "Capital allocation",
-            "mentions": 4,
-            "sentiment": 0.285182
-          },
-          {
             "topic": "Guidance",
             "mentions": 4,
-            "sentiment": 0.084428
+            "sentiment": 0.414663
           },
           {
             "topic": "Margins & costs",
             "mentions": 4,
-            "sentiment": 0.027384
+            "sentiment": 0.399358
           },
           {
-            "topic": "AI & technology",
-            "mentions": 2,
-            "sentiment": 0.636916
+            "topic": "Capital allocation",
+            "mentions": 4,
+            "sentiment": 0.324936
           },
           {
             "topic": "Demand",
             "mentions": 2,
-            "sentiment": -0.00302
+            "sentiment": 0.463066
+          },
+          {
+            "topic": "AI & technology",
+            "mentions": 2,
+            "sentiment": 0.14423
           },
           {
             "topic": "Macro & FX",
             "mentions": 1,
-            "sentiment": 0.90882
+            "sentiment": -0.013893
           },
           {
             "topic": "Regulation & legal",
             "mentions": 1,
-            "sentiment": 0.90882
+            "sentiment": -0.013893
           }
         ]
       },
@@ -213,7 +213,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "prepared",
-          "sentiment": 0.893848,
+          "sentiment": 0.026144,
           "word_count": 69,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -224,7 +224,7 @@
           "speaker": "Kent Yee",
           "role": "CFO, DXP Enterprises",
           "section": "prepared",
-          "sentiment": 0.90882,
+          "sentiment": -0.013893,
           "word_count": 1760,
           "topic_hits": [
             "Guidance",
@@ -243,7 +243,7 @@
           "speaker": "Kent Yee",
           "role": "CFO, DXP Enterprises",
           "section": "prepared",
-          "sentiment": -0.914859,
+          "sentiment": 0.940026,
           "word_count": 1572,
           "topic_hits": [
             "Guidance",
@@ -259,7 +259,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "qa",
-          "sentiment": 0.908238,
+          "sentiment": 0.008112,
           "word_count": 90,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -270,7 +270,7 @@
           "speaker": "Zach Marriott",
           "role": "Analyst, Stephens",
           "section": "qa",
-          "sentiment": 0.818999,
+          "sentiment": 0.067549,
           "word_count": 41,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -281,7 +281,7 @@
           "speaker": "Kent Yee",
           "role": "CFO, DXP Enterprises",
           "section": "qa",
-          "sentiment": 0.793108,
+          "sentiment": 0.034299,
           "word_count": 80,
           "topic_hits": [
             "Guidance"
@@ -294,7 +294,7 @@
           "speaker": "Zach Marriott",
           "role": "Analyst, Stephens",
           "section": "qa",
-          "sentiment": 0.56493,
+          "sentiment": -0.026925,
           "word_count": 39,
           "topic_hits": [
             "Margins & costs"
@@ -307,7 +307,7 @@
           "speaker": "Kent Yee",
           "role": "CFO, DXP Enterprises",
           "section": "qa",
-          "sentiment": -0.449356,
+          "sentiment": 0.698222,
           "word_count": 121,
           "topic_hits": [
             "Guidance",
@@ -321,7 +321,7 @@
           "speaker": "Zach Marriott",
           "role": "Analyst, Stephens",
           "section": "qa",
-          "sentiment": 0.781754,
+          "sentiment": 0.071259,
           "word_count": 38,
           "topic_hits": [
             "Capital allocation"
@@ -334,7 +334,7 @@
           "speaker": "Kent Yee",
           "role": "CFO, DXP Enterprises",
           "section": "qa",
-          "sentiment": 0.365012,
+          "sentiment": 0.302353,
           "word_count": 100,
           "topic_hits": [
             "AI & technology",
@@ -348,7 +348,7 @@
           "speaker": "Zach Marriott",
           "role": "Analyst, Stephens",
           "section": "qa",
-          "sentiment": 0.751268,
+          "sentiment": 0.097134,
           "word_count": 10,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -359,7 +359,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "qa",
-          "sentiment": 0.908051,
+          "sentiment": -0.045172,
           "word_count": 64,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -367,7 +367,8 @@
         }
       ],
       "transcript_word_count": 3984,
-      "transcript_text_redistributed": false
+      "transcript_text_redistributed": false,
+      "score_version": "prosus-finbert-pos-minus-neg-v2"
     }
   ],
   "call_links": [
@@ -489,5 +490,5 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 2
   },
-  "updated_at_utc": "2026-09-16T00:32:57.285819+00:00"
+  "updated_at_utc": "2026-12-30T08:44:35.684893+00:00"
 }
