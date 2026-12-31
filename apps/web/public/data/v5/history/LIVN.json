@@ -2,7 +2,7 @@
   "schema_version": 2,
   "symbol": "LIVN",
   "source_policy": "free_public_only",
-  "updated_at_utc": "2026-12-29T04:01:45.717423+00:00",
+  "updated_at_utc": "2026-12-31T22:30:06.815861+00:00",
   "price_source": "Yahoo Finance public market data via yfinance",
   "sentiment_source": "Scored retained Yahoo public + Google News RSS evidence; missing days remain missing",
   "date": [
@@ -1272,7 +1272,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
   ],
   "price": [
     82.3499984741211,
@@ -2541,7 +2544,10 @@
     96.26000213623047,
     96.63999938964844,
     96.04000091552734,
-    96.16000366210938
+    96.16000366210938,
+    96.12000274658203,
+    94.5,
+    94.9000015258789
   ],
   "sentiment": [
     null,
@@ -3207,7 +3213,7 @@
     null,
     null,
     null,
-    null,
+    0.812397,
     null,
     null,
     null,
@@ -3810,7 +3816,10 @@
     0.485861,
     0.882705,
     0.572844,
-    0.022098
+    0.022098,
+    null,
+    null,
+    0.059395
   ],
   "sentiment_observed": [
     false,
@@ -4476,7 +4485,7 @@
     false,
     false,
     false,
-    false,
+    true,
     false,
     false,
     false,
@@ -5079,6 +5088,9 @@
     true,
     true,
     true,
+    true,
+    false,
+    false,
     true
   ],
   "history_policy": "published-vintage-v1",
