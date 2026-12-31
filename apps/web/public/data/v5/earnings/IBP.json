@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 8,
   "symbol": "IBP",
   "earnings_history": [
     {
@@ -161,44 +161,44 @@
       "source_url": "https://finance.yahoo.com/m/59a5af94-be98-399e-bea1-89c33e8d9885/ibp-%28ibp%29-q2-2026-earnings.html",
       "source_type": "free_public_transcript",
       "summary": {
-        "turn_count": 63,
-        "scored_turn_count": 63,
-        "overall_sentiment": 0.511272,
-        "prepared_sentiment": 0.247861,
-        "qa_sentiment": 0.53398,
-        "qa_tone_shift": 0.286119,
-        "uncertainty_turn_rate": 0.15873,
-        "forward_looking_turn_rate": 0.206349,
+        "turn_count": 65,
+        "scored_turn_count": 65,
+        "overall_sentiment": 0.094361,
+        "prepared_sentiment": 0.114535,
+        "qa_sentiment": 0.09268,
+        "qa_tone_shift": -0.021855,
+        "uncertainty_turn_rate": 0.153846,
+        "forward_looking_turn_rate": 0.2,
         "topics": [
           {
             "topic": "Margins & costs",
             "mentions": 17,
-            "sentiment": 0.184805
+            "sentiment": 0.172377
           },
           {
             "topic": "Demand",
             "mentions": 13,
-            "sentiment": 0.078022
+            "sentiment": 0.245086
           },
           {
             "topic": "Guidance",
             "mentions": 10,
-            "sentiment": 0.046174
+            "sentiment": 0.075706
           },
           {
             "topic": "Capital allocation",
             "mentions": 3,
-            "sentiment": 0.133041
+            "sentiment": -0.004475
           },
           {
             "topic": "Macro & FX",
             "mentions": 1,
-            "sentiment": -0.891261
+            "sentiment": 0.926212
           },
           {
             "topic": "AI & technology",
             "mentions": 1,
-            "sentiment": 0.247485
+            "sentiment": 0.260224
           }
         ]
       },
@@ -207,7 +207,7 @@
           "turn": 0,
           "speaker": "Operator",
           "section": "prepared",
-          "sentiment": 0.82687,
+          "sentiment": 0.067996,
           "word_count": 43,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -217,7 +217,7 @@
           "turn": 1,
           "speaker": "Ryan Ricketts",
           "section": "prepared",
-          "sentiment": 0.912702,
+          "sentiment": -0.014496,
           "word_count": 232,
           "topic_hits": [
             "Guidance"
@@ -229,7 +229,7 @@
           "turn": 2,
           "speaker": "Jeffrey Edwards",
           "section": "prepared",
-          "sentiment": -0.891261,
+          "sentiment": 0.926212,
           "word_count": 619,
           "topic_hits": [
             "Guidance",
@@ -243,7 +243,7 @@
           "turn": 3,
           "speaker": "Michael Miller",
           "section": "prepared",
-          "sentiment": -0.154707,
+          "sentiment": -0.619071,
           "word_count": 677,
           "topic_hits": [
             "Guidance",
@@ -258,7 +258,7 @@
           "turn": 4,
           "speaker": "Jeffrey Edwards",
           "section": "prepared",
-          "sentiment": 0.545702,
+          "sentiment": 0.212036,
           "word_count": 43,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -266,9 +266,19 @@
         },
         {
           "turn": 5,
+          "speaker": "Operator",
+          "section": "qa",
+          "sentiment": 0.020702,
+          "word_count": 22,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 6,
           "speaker": "Susan Maklari",
           "section": "qa",
-          "sentiment": 0.792639,
+          "sentiment": -0.007419,
           "word_count": 75,
           "topic_hits": [
             "Demand"
@@ -277,10 +287,10 @@
           "forward_looking_hits": 1
         },
         {
-          "turn": 6,
+          "turn": 7,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.035929,
+          "sentiment": -0.912304,
           "word_count": 184,
           "topic_hits": [
             "Guidance"
@@ -289,10 +299,10 @@
           "forward_looking_hits": 1
         },
         {
-          "turn": 7,
+          "turn": 8,
           "speaker": "Susan Maklari",
           "section": "qa",
-          "sentiment": 0.606478,
+          "sentiment": 0.17031,
           "word_count": 110,
           "topic_hits": [
             "Guidance",
@@ -302,10 +312,10 @@
           "forward_looking_hits": 1
         },
         {
-          "turn": 8,
+          "turn": 9,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": -0.788385,
+          "sentiment": 0.825489,
           "word_count": 469,
           "topic_hits": [
             "Guidance",
@@ -316,20 +326,20 @@
           "forward_looking_hits": 2
         },
         {
-          "turn": 9,
+          "turn": 10,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.891559,
+          "sentiment": 0.004842,
           "word_count": 10,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 10,
+          "turn": 11,
           "speaker": "Richard Reid",
           "section": "qa",
-          "sentiment": 0.7824,
+          "sentiment": 0.078368,
           "word_count": 77,
           "topic_hits": [
             "Margins & costs"
@@ -338,10 +348,10 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 11,
+          "turn": 12,
           "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.169388,
+          "sentiment": -0.634315,
           "word_count": 175,
           "topic_hits": [
             "Demand"
@@ -350,10 +360,10 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 12,
+          "turn": 13,
           "speaker": "Richard Reid",
           "section": "qa",
-          "sentiment": 0.376721,
+          "sentiment": 0.199433,
           "word_count": 96,
           "topic_hits": [
             "Margins & costs"
@@ -362,10 +372,10 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 13,
+          "turn": 14,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": -0.099019,
+          "sentiment": -0.367136,
           "word_count": 148,
           "topic_hits": [
             "Margins & costs"
@@ -374,30 +384,30 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 14,
+          "turn": 15,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.89657,
+          "sentiment": 0.00889,
           "word_count": 10,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 15,
+          "turn": 16,
           "speaker": "Stephen Kim",
           "section": "qa",
-          "sentiment": 0.489942,
+          "sentiment": 0.214386,
           "word_count": 89,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 16,
+          "turn": 17,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": -0.810125,
+          "sentiment": 0.875422,
           "word_count": 347,
           "topic_hits": [
             "Guidance",
@@ -408,10 +418,10 @@
           "forward_looking_hits": 2
         },
         {
-          "turn": 17,
+          "turn": 18,
           "speaker": "Stephen Kim",
           "section": "qa",
-          "sentiment": 0.725686,
+          "sentiment": 0.042538,
           "word_count": 97,
           "topic_hits": [
             "Guidance",
@@ -421,10 +431,10 @@
           "forward_looking_hits": 1
         },
         {
-          "turn": 18,
+          "turn": 19,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": -0.59903,
+          "sentiment": 0.739306,
           "word_count": 177,
           "topic_hits": [
             "Demand",
@@ -434,40 +444,40 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 19,
+          "turn": 20,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.903504,
+          "sentiment": 0.000327,
           "word_count": 9,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 20,
+          "turn": 21,
           "speaker": "Philip Ng",
           "section": "qa",
-          "sentiment": 0.626282,
+          "sentiment": 0.170128,
           "word_count": 79,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 21,
+          "turn": 22,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.804192,
+          "sentiment": 0.080527,
           "word_count": 27,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 22,
+          "turn": 23,
           "speaker": "Brad Wheeler",
           "section": "qa",
-          "sentiment": 0.339959,
+          "sentiment": 0.309801,
           "word_count": 71,
           "topic_hits": [
             "Demand"
@@ -476,40 +486,30 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 23,
+          "turn": 24,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.882857,
+          "sentiment": -0.004821,
           "word_count": 7,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 24,
+          "turn": 25,
           "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.71694,
+          "sentiment": 0.125713,
           "word_count": 38,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 25,
+          "turn": 26,
           "speaker": "Philip Ng",
           "section": "qa",
-          "sentiment": 0.661037,
-          "word_count": 60,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 26,
-          "speaker": "Michael Miller",
-          "section": "qa",
-          "sentiment": -0.613115,
+          "sentiment": 0.149817,
           "word_count": 60,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -517,89 +517,99 @@
         },
         {
           "turn": 27,
-          "speaker": "Operator",
+          "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.897813,
-          "word_count": 10,
+          "sentiment": 0.792279,
+          "word_count": 60,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 28,
-          "speaker": "Keith Hughes",
+          "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.795337,
-          "word_count": 73,
+          "sentiment": 0.005943,
+          "word_count": 10,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 29,
-          "speaker": "Jeffrey Edwards",
+          "speaker": "Keith Hughes",
           "section": "qa",
-          "sentiment": 0.401343,
-          "word_count": 65,
+          "sentiment": 0.080054,
+          "word_count": 73,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 30,
-          "speaker": "Keith Hughes",
+          "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.871468,
-          "word_count": 24,
+          "sentiment": 0.280407,
+          "word_count": 65,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 31,
-          "speaker": "Jeffrey Edwards",
+          "speaker": "Keith Hughes",
           "section": "qa",
-          "sentiment": 0.723287,
-          "word_count": 17,
+          "sentiment": 0.005482,
+          "word_count": 24,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 32,
-          "speaker": "Operator",
+          "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.908089,
-          "word_count": 9,
+          "sentiment": 0.122914,
+          "word_count": 17,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 33,
-          "speaker": "Ethan Roberts",
+          "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.552891,
-          "word_count": 69,
+          "sentiment": -0.001429,
+          "word_count": 9,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 34,
-          "speaker": "Jeffrey Edwards",
+          "speaker": "Ethan Roberts",
           "section": "qa",
-          "sentiment": -0.109596,
-          "word_count": 296,
+          "sentiment": 0.18149,
+          "word_count": 69,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 35,
+          "speaker": "Jeffrey Edwards",
+          "section": "qa",
+          "sentiment": -0.121043,
+          "word_count": 296,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 36,
           "speaker": "Ethan Roberts",
           "section": "qa",
-          "sentiment": 0.281041,
+          "sentiment": 0.341596,
           "word_count": 99,
           "topic_hits": [
             "Margins & costs",
@@ -609,10 +619,10 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 36,
+          "turn": 37,
           "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.27279,
+          "sentiment": 0.26405,
           "word_count": 259,
           "topic_hits": [
             "Margins & costs",
@@ -622,20 +632,20 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 37,
+          "turn": 38,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.883355,
+          "sentiment": 0.001915,
           "word_count": 10,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 38,
+          "turn": 39,
           "speaker": "Kenneth Zener",
           "section": "qa",
-          "sentiment": 0.848437,
+          "sentiment": -0.035404,
           "word_count": 118,
           "topic_hits": [
             "Margins & costs"
@@ -644,50 +654,50 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 39,
+          "turn": 40,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.834347,
+          "sentiment": -0.096545,
           "word_count": 33,
-          "topic_hits": [],
-          "uncertainty_hits": 0,
-          "forward_looking_hits": 0
-        },
-        {
-          "turn": 40,
-          "speaker": "Kenneth Zener",
-          "section": "qa",
-          "sentiment": 0.739277,
-          "word_count": 69,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 41,
-          "speaker": "Michael Miller",
+          "speaker": "Kenneth Zener",
           "section": "qa",
-          "sentiment": 0.531467,
-          "word_count": 84,
+          "sentiment": 0.064914,
+          "word_count": 69,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 42,
-          "speaker": "Kenneth Zener",
+          "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.897763,
-          "word_count": 33,
+          "sentiment": 0.185083,
+          "word_count": 84,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
           "turn": 43,
+          "speaker": "Kenneth Zener",
+          "section": "qa",
+          "sentiment": 0.012836,
+          "word_count": 33,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 44,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.806133,
+          "sentiment": 0.012781,
           "word_count": 145,
           "topic_hits": [
             "Demand"
@@ -696,20 +706,20 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 44,
+          "turn": 45,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.892235,
+          "sentiment": -0.001813,
           "word_count": 11,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 45,
+          "turn": 46,
           "speaker": "Michael Dahl",
           "section": "qa",
-          "sentiment": 0.150158,
+          "sentiment": -0.679367,
           "word_count": 58,
           "topic_hits": [
             "Guidance",
@@ -719,20 +729,20 @@
           "forward_looking_hits": 1
         },
         {
-          "turn": 46,
+          "turn": 47,
           "speaker": "Michael Dahl",
           "section": "qa",
-          "sentiment": 0.696899,
+          "sentiment": -0.044646,
           "word_count": 134,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 47,
+          "turn": 48,
           "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.247485,
+          "sentiment": 0.260224,
           "word_count": 171,
           "topic_hits": [
             "AI & technology"
@@ -741,10 +751,10 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 48,
+          "turn": 49,
           "speaker": "Michael Dahl",
           "section": "qa",
-          "sentiment": 0.871891,
+          "sentiment": 0.004229,
           "word_count": 41,
           "topic_hits": [
             "Demand"
@@ -753,70 +763,70 @@
           "forward_looking_hits": 1
         },
         {
-          "turn": 49,
+          "turn": 50,
           "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.611758,
+          "sentiment": 0.160578,
           "word_count": 25,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 50,
+          "turn": 51,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.894077,
+          "sentiment": 0.017052,
           "word_count": 11,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 51,
+          "turn": 52,
           "speaker": "Adam Baumgarten",
           "section": "qa",
-          "sentiment": 0.771107,
+          "sentiment": 0.038176,
           "word_count": 30,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 52,
+          "turn": 53,
           "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.63738,
+          "sentiment": 0.031549,
           "word_count": 124,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 53,
+          "turn": 54,
           "speaker": "Adam Baumgarten",
           "section": "qa",
-          "sentiment": 0.828117,
+          "sentiment": 0.062636,
           "word_count": 47,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 54,
+          "turn": 55,
           "speaker": "Brad Wheeler",
           "section": "qa",
-          "sentiment": 0.815504,
+          "sentiment": 0.061432,
           "word_count": 105,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 55,
+          "turn": 56,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.271449,
+          "sentiment": 0.341197,
           "word_count": 44,
           "topic_hits": [
             "Margins & costs"
@@ -825,20 +835,20 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 56,
+          "turn": 57,
           "speaker": "Adam Baumgarten",
           "section": "qa",
-          "sentiment": 0.778521,
+          "sentiment": 0.095398,
           "word_count": 14,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 57,
+          "turn": 58,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.434024,
+          "sentiment": 0.263956,
           "word_count": 117,
           "topic_hits": [
             "Demand",
@@ -848,20 +858,20 @@
           "forward_looking_hits": 1
         },
         {
-          "turn": 58,
+          "turn": 59,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.905634,
+          "sentiment": 0.007073,
           "word_count": 10,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         },
         {
-          "turn": 59,
+          "turn": 60,
           "speaker": "Kurt Yinger",
           "section": "qa",
-          "sentiment": 0.704058,
+          "sentiment": 0.085931,
           "word_count": 72,
           "topic_hits": [
             "Demand",
@@ -871,10 +881,10 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 60,
+          "turn": 61,
           "speaker": "Michael Miller",
           "section": "qa",
-          "sentiment": 0.139703,
+          "sentiment": 0.403797,
           "word_count": 169,
           "topic_hits": [
             "Demand",
@@ -884,10 +894,20 @@
           "forward_looking_hits": 0
         },
         {
-          "turn": 61,
+          "turn": 62,
+          "speaker": "Operator",
+          "section": "qa",
+          "sentiment": -0.001366,
+          "word_count": 24,
+          "topic_hits": [],
+          "uncertainty_hits": 0,
+          "forward_looking_hits": 0
+        },
+        {
+          "turn": 63,
           "speaker": "Jeffrey Edwards",
           "section": "qa",
-          "sentiment": 0.675264,
+          "sentiment": 0.142332,
           "word_count": 20,
           "topic_hits": [
             "Guidance"
@@ -896,18 +916,19 @@
           "forward_looking_hits": 1
         },
         {
-          "turn": 62,
+          "turn": 64,
           "speaker": "Operator",
           "section": "qa",
-          "sentiment": 0.717917,
+          "sentiment": 0.12512,
           "word_count": 195,
           "topic_hits": [],
           "uncertainty_hits": 0,
           "forward_looking_hits": 0
         }
       ],
-      "transcript_word_count": 6840,
-      "transcript_text_redistributed": false
+      "transcript_word_count": 6886,
+      "transcript_text_redistributed": false,
+      "score_version": "prosus-finbert-pos-minus-neg-v2"
     }
   ],
   "call_links": [
@@ -1015,7 +1036,7 @@
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
     "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",
-    "fulfillment": "SEC exhibits plus free public transcript pages; transcript text is analyzed transiently and not redistributed."
+    "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed."
   },
-  "updated_at_utc": "2026-08-15T03:48:36.977645+00:00"
+  "updated_at_utc": "2026-12-31T18:14:48.647188+00:00"
 }

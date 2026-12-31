@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at_utc": "2026-12-31T10:49:04.664308+00:00",
+  "updated_at_utc": "2026-12-31T18:24:03.851393+00:00",
   "symbols": {
     "MSFT": {
       "attempts": 1,
@@ -4437,8 +4437,8 @@
       }
     },
     "CE": {
-      "attempts": 260,
-      "last_attempt_utc": "2026-12-30T16:42:01.458344+00:00",
+      "attempts": 261,
+      "last_attempt_utc": "2026-12-31T18:22:54.301468+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 3,
@@ -4446,7 +4446,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "8d0463511d01f44965d1dbd40abad42d7a00826cbc450831f75ebd8de8c5f6bd",
       "outcome": "link_only",
-      "miss_streak": 6
+      "miss_streak": 7
     },
     "CEG": {
       "attempts": 3,
@@ -10083,8 +10083,8 @@
       }
     },
     "GME": {
-      "attempts": 260,
-      "last_attempt_utc": "2026-12-30T16:42:26.524273+00:00",
+      "attempts": 261,
+      "last_attempt_utc": "2026-12-31T18:23:16.321825+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 3,
@@ -10092,7 +10092,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "576faa67d85c29da5de202babf0f69b038d0f8e377014f17f45b6befb02df851",
       "outcome": "link_only",
-      "miss_streak": 6
+      "miss_streak": 7
     },
     "GMED": {
       "attempts": 2,
@@ -10221,8 +10221,8 @@
       }
     },
     "GOOG": {
-      "attempts": 51,
-      "last_attempt_utc": "2026-12-31T10:48:59.331815+00:00",
+      "attempts": 52,
+      "last_attempt_utc": "2026-12-31T18:22:37.347555+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
@@ -10230,7 +10230,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "",
       "outcome": "link_only",
-      "miss_streak": 3
+      "miss_streak": 4
     },
     "GPC": {
       "attempts": 2,
@@ -11559,7 +11559,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "d0bef6007f961d2de86618714cef6e42bf58a461778b80497aa71eb95a6a7f55": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IBM": {
       "attempts": 1,
@@ -11568,7 +11577,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "fabe74defc5bef214f898415af399c7d1c267645563762ca0ec83a1f0103d499": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IBOC": {
       "attempts": 253,
@@ -11586,7 +11604,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "432600130dcb45709cc91983da7f665c712bfe4f604b6bda950c7b24a6966480": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "ICUI": {
       "attempts": 199,
@@ -11595,7 +11622,16 @@
       "latest_source": "Motley Fool",
       "broad_candidates": 3,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat+yahoo_motley_google"
+      "search_path": "stockanalysis+marketbeat+yahoo_motley_google",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "3349b506aac5e5ed1d96be8e50587e42c4403157ef09ba38ac0f1e6655fee27a": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IDA": {
       "attempts": 1,
@@ -11604,7 +11640,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "9e7f20e09e93eea7f3ec27e001f05e45a9cf26d25743e4a720a3f5e3cf65f03f": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IDCC": {
       "attempts": 1,
@@ -11613,7 +11658,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "23be8fcaed5b9feefa1fecbb3314eee9e631d1dce6faaf73007fce7089af4ceb": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IDXX": {
       "attempts": 72,
@@ -11622,7 +11676,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "7805bb4defd658091eb8e9792e8753134bc80b8b82a29a31ae78ba17bf5be751": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IESC": {
       "attempts": 253,
@@ -11640,7 +11703,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "47633d9253785f6696874caa9c68bdefb0dff15b9d22fa7058a425b2e698b770": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IFF": {
       "attempts": 1,
@@ -11649,7 +11721,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "51b755a7a3336d085374674614739f43c7b06a8a63474740d08bd7741f1e9749": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IIPR": {
       "attempts": 1,
@@ -11658,7 +11739,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "7b559711c89304561eb2589773d5e217d2efaa35b16b1d88d50ec3fe91080b42": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "ILMN": {
       "attempts": 167,
@@ -11667,7 +11757,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "5dd75282ac8a043378ca7baf1ba1f78a5f48d8b4d8e73622dc923380041ee797": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INCY": {
       "attempts": 72,
@@ -11676,7 +11775,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "04f880e8a395ae74df69b996adaba9c8bb0f5e134bae96c9133fc96ae8da22a9": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "INDB": {
       "attempts": 1,
@@ -11685,7 +11793,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "4be5a0ef4d6c1b63140e0518b5cbfb2e9f4acf9212d6c9d79827db00cda05b10": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "INDV": {
       "attempts": 176,
@@ -11703,7 +11820,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "7acc2350673cdb9df66ae92f465f00f541d2f85f6222ed0cbbfc0224479b62a0": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "INSW": {
       "attempts": 2,
@@ -11712,7 +11838,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "7f53df0e1d08364b1e74b8a6ccbb5a568b8227e97a58d8f09ee6f9c2d8167937": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INTC": {
       "attempts": 72,
@@ -11721,7 +11856,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "e0bdc382d246792b123bdc5bb79c820916551750d45ac715542fb18ba5d71244": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INTU": {
       "attempts": 207,
@@ -11730,7 +11874,16 @@
       "latest_source": "Motley Fool",
       "broad_candidates": 3,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat+yahoo_motley_google"
+      "search_path": "stockanalysis+marketbeat+yahoo_motley_google",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "2131579fa40b01acf2c830a99320b458a4be38eda1db3fbf6786d3dea8e5db00": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INVA": {
       "attempts": 253,
@@ -11748,7 +11901,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "c55d01bb0ea3d9a8c71c3f06842c3188ebc8406f2827fc300dbe993d0b57164f": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "INVX": {
       "attempts": 72,
@@ -11757,7 +11919,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "868b3e4fe069a45bc5c3e7a3f7f953091e11544458466b0e4738f066e4ee6043": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IP": {
       "attempts": 1,
@@ -11766,7 +11937,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "0393ae121fe6ebd1d7671489cec339de0c288345243547655d2d640c7fd91fa3": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IPGP": {
       "attempts": 1,
@@ -11775,7 +11955,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "25c4a8cc4c68a14ca62f6ddb355c9b9ae3305a9f03928ab2f876600b95a1566e": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IQV": {
       "attempts": 1,
@@ -11784,7 +11973,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "d4fced963b14d2ea9df80324fa20a48acd7d885f8f94c77c6d58eb034bc36347": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IR": {
       "attempts": 1,
@@ -11793,7 +11991,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "5ce54b86de535a01f13ecc0f78af7fa39be925ca3761bbb69ecf090230e9fd3c": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IRDM": {
       "attempts": 72,
@@ -11802,7 +12009,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "c1c597910b89a4a2b52eaa095befb4b8990fda223b1a2a9a8825b1ebdfbeb209": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IRM": {
       "attempts": 17,
@@ -11811,7 +12027,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "e7e90bd36e45e4b6f4ec393fcf66f8fa95f8790dfa2dc3fe1c7ad0f31983428e": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IRT": {
       "attempts": 1,
@@ -11820,7 +12045,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "fc2fa911008c2573bb84963c253283d2ff74c24afc11433b996987a3a24ba125": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "ISRG": {
       "attempts": 148,
@@ -11829,7 +12063,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "33ed5115d7bc6f2f919a25cd912e83116dad64a4e275fe7c2a15d8111b762114": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IT": {
       "attempts": 1,
@@ -11838,7 +12081,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "87fc2f96d24756a86f47d92739d7db1806deb6ad4db3e07ef9d946d1c9166bac": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "ITGR": {
       "attempts": 72,
@@ -11847,11 +12099,20 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "144a3e5600d17f6f5db0235035527166043019e7272e5dccd2f6f14e145e77dd": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "ITRI": {
-      "attempts": 260,
-      "last_attempt_utc": "2026-12-30T16:42:56.889821+00:00",
+      "attempts": 261,
+      "last_attempt_utc": "2026-12-31T18:23:44.775011+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 3,
@@ -11859,7 +12120,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "fed76b47eb9e63ae3e54e07e4c28f63c4f98af7f4283f25225973b88fe3da581",
       "outcome": "partial",
-      "miss_streak": 6
+      "miss_streak": 7
     },
     "ITT": {
       "attempts": 1,
@@ -11868,7 +12129,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "f3c6cb226e8d82734319a9a7917cf5ac42bf4d38170ce8efe28cf37907d949a2": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "ITW": {
       "attempts": 1,
@@ -11877,7 +12147,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "3ecdbaad4273c3ca5d5ed0681311b60e20f180861a5c12d40cabb77b6d29f45c": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IVT": {
       "attempts": 1,
@@ -11886,7 +12165,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "83a3c99534b8565141d273da861958673b6aaaaede4de1c8179285855560fba7": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IVZ": {
       "attempts": 1,
@@ -11895,7 +12183,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "4501436c9c4e3bd066bc35c3ab420c243a8c791a2805af6bfda7350593b93251": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "J": {
       "attempts": 1,
@@ -11904,7 +12201,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "e14f1045166f429e6517bed17af3b3abc8c9c36a7d4e3f3c230debbde4c3a305": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JAZZ": {
       "attempts": 72,
@@ -11913,7 +12219,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "79a6d9c563583d392629907333b1d9bc4043c1627fc989bf8a3ae0ef757f5ebf": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JBGS": {
       "attempts": 253,
@@ -11931,7 +12246,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "ce4a4fa9cd6d3a0c7135b6175fdc4dbbbeed6a09dd3855d05d836a3d0c55ba84": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JBL": {
       "attempts": 72,
@@ -11940,7 +12264,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "b1e460fd6f971dc43978e3f646f937f8ec231f7880775d38be1e902270f14370": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JBLU": {
       "attempts": 1,
@@ -11949,7 +12282,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "25971b3948b447d24ee6198596f9788b21dc04076f15db9a70d7411139cd3adb": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JBSS": {
       "attempts": 1,
@@ -11958,7 +12300,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "cee3d069f25eabaeb138269e389a2015ad6a3a73416f70e4a5fd53e51dddd886": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JBTM": {
       "attempts": 1,
@@ -11967,7 +12318,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "60d4b120e82715cf4630382259dffd717d52dcad50e0b1f603d26cedf7fdcf35": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JCI": {
       "attempts": 1,
@@ -11976,7 +12336,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "cd0cbd5dae949cecef9538904aa77862d1150dae114eabf850174ca920f73e88": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JEF": {
       "attempts": 253,
@@ -11994,7 +12363,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "2ab80d911501194c0280edeb5b02a85fec8aa7ad379c986c1454ded0f6d6f908": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JKHY": {
       "attempts": 1,
@@ -12003,7 +12381,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "57ab34716d9cbf8267ab3d2baf593fc376c12f9e474d4f4f5de769731523c848": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JLL": {
       "attempts": 1,
@@ -12012,7 +12399,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "0e6dd793a174dae0557f9279e05e346f7ce76998ac2c68fd29bb334ecd42bea5": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JNJ": {
       "attempts": 1,
@@ -12021,7 +12417,16 @@
       "latest_source": "MarketBeat",
       "broad_candidates": 4,
       "last_stage": 1,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "585b20c8d864078f37f33c68db23cfd17513bbfb0023230660c4a7feecbe9ce2": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "JOE": {
       "attempts": 254,
@@ -12567,8 +12972,8 @@
       "search_path": "stockanalysis+marketbeat"
     },
     "LIF": {
-      "attempts": 62,
-      "last_attempt_utc": "2026-12-30T16:41:46.826119+00:00",
+      "attempts": 63,
+      "last_attempt_utc": "2026-12-31T18:22:42.786521+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 3,
@@ -12576,7 +12981,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "3d53f579106a3fb2f5702b2f11646e54afbb2c04dbf5708de90bedd285ef25b8",
       "outcome": "link_only",
-      "miss_streak": 6
+      "miss_streak": 7
     },
     "LII": {
       "attempts": 56,
@@ -12639,8 +13044,8 @@
       "search_path": "stockanalysis+marketbeat"
     },
     "LLY": {
-      "attempts": 62,
-      "last_attempt_utc": "2026-12-30T16:41:50.531251+00:00",
+      "attempts": 63,
+      "last_attempt_utc": "2026-12-31T18:22:45.905629+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 3,
@@ -12648,7 +13053,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "02d90dba6ff2aa4a04cf14ed98371eed6cae4f8569714225e779c8cf269733a6",
       "outcome": "link_only",
-      "miss_streak": 6
+      "miss_streak": 7
     },
     "LMAT": {
       "attempts": 1,
@@ -20991,14 +21396,14 @@
       }
     },
     "BATRA": {
-      "attempts": 80,
-      "last_attempt_utc": "2026-12-30T16:41:53.167300+00:00",
+      "attempts": 81,
+      "last_attempt_utc": "2026-12-31T18:22:48.224597+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
       "last_stage": 3,
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
-      "miss_streak": 6,
+      "miss_streak": 7,
       "evidence_key": "",
       "outcome": "link_only"
     },
@@ -23610,8 +24015,8 @@
       }
     },
     "DIN": {
-      "attempts": 260,
-      "last_attempt_utc": "2026-12-30T16:42:22.722833+00:00",
+      "attempts": 261,
+      "last_attempt_utc": "2026-12-31T18:23:13.066728+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 3,
@@ -23619,7 +24024,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "5e89944c917bc9b430348cbbbc676953c2f299daad6577ccc7e4962bc1056fe5",
       "outcome": "partial",
-      "miss_streak": 6
+      "miss_streak": 7
     },
     "DJCO": {
       "attempts": 253,
@@ -25164,14 +25569,14 @@
       "search_path": "stockanalysis+marketbeat"
     },
     "FWONA": {
-      "attempts": 80,
-      "last_attempt_utc": "2026-12-30T16:41:56.059171+00:00",
+      "attempts": 81,
+      "last_attempt_utc": "2026-12-31T18:22:50.622398+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
       "last_stage": 3,
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
-      "miss_streak": 6,
+      "miss_streak": 7,
       "evidence_key": "",
       "outcome": "link_only"
     },
@@ -25890,8 +26295,8 @@
       }
     },
     "HBT": {
-      "attempts": 20,
-      "last_attempt_utc": "2026-12-31T10:46:58.452610+00:00",
+      "attempts": 21,
+      "last_attempt_utc": "2026-12-31T18:22:34.590593+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
@@ -25899,7 +26304,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "",
       "outcome": "link_only",
-      "miss_streak": 2
+      "miss_streak": 3
     },
     "HCKT": {
       "attempts": 17,
@@ -26451,7 +26856,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 1,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "f80ba3e22771247e6033c33b697dc8dd37bec1983534afde9076fc23f283dc19": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IBTA": {
       "attempts": 72,
@@ -26460,7 +26874,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 4,
       "last_stage": 3,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "66e127f75fc0ee8fa71b50f44cbe139c29e9010a618cb4d18bc13825456b84f1": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "ICFI": {
       "attempts": 2,
@@ -26469,7 +26892,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "45039853721f5388e56edf49e3f94430193cc2cf822852cf6963682cb9c47bc7": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IDR": {
       "attempts": 253,
@@ -26487,7 +26919,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "3812e58ac7c2e0193ca695abe8551bb6016eb9861aca1353446e65720256d584": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IDYA": {
       "attempts": 254,
@@ -26517,7 +26958,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "4073d6f8dadff0228733ea76aff5ebf0b3f80f62bcd9604d783e11e3940d0380": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IIIN": {
       "attempts": 2,
@@ -26526,7 +26976,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "24704a7a72946b4802833bcf261628f11eb06d2919b596259f729bf6bf36aeb9": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IIIV": {
       "attempts": 2,
@@ -26535,7 +26994,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "b356b0acfe75986d9b9e8945e1da25ec61288b5fb46aea03e703c4affba400f7": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "ILPT": {
       "attempts": 2,
@@ -26544,7 +27012,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "44eab2cbd00c8295ae1891b488dc5b6e5367d675db7d89000e986388e694613b": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IMAX": {
       "attempts": 2,
@@ -26553,7 +27030,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "43f991f357764809dff7060b6ef9e1ecd06f50a488b6a88bbd60b177af2cd4e0": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IMKTA": {
       "attempts": 253,
@@ -26607,7 +27093,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "2440388900de190d8b16c16f4dac6915e254219de0f38bbf44516022a418e735": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
     },
     "IMXI": {
       "attempts": 11,
@@ -26628,7 +27123,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "75bcd421a5282502f8a66ed8037e3defbe905fa892f64cbdd838a61d1761226f": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INBX": {
       "attempts": 12,
@@ -26661,7 +27165,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "3a7897cd15c913b5b799c572239b177f3bb3e830df12cd728bda58d3e96e87a4": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INGM": {
       "attempts": 11,
@@ -26682,7 +27195,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "ba722347509f9c8ec96731d10ce871d3dd02d1b605495bd734331252bc699e90": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INH": {
       "attempts": 26,
@@ -26703,7 +27225,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "1d39e82f705e16119594b79840b674cca66aa4a977f9625e2b49e4a0d06e5107": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INOD": {
       "attempts": 2,
@@ -26712,7 +27243,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "1d1757b9723d5ef0f35eae6060bffb6cfc25c805ede7eac1ebd8b50f3216e5fd": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INR": {
       "attempts": 2,
@@ -26721,7 +27261,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "443cdd4b15c152354bdb6d26db1b06bed46cf24132d3c680d3071fe438e4f5ea": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INSE": {
       "attempts": 1,
@@ -26739,7 +27288,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "bc28086605841b6313692710459a856727c173df98fcea367754b45a2010cf1b": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "INTA": {
       "attempts": 2,
@@ -26748,7 +27306,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "dc4639b2fd78e7ed3c864074229aef194a3d9e2f80637b28e30060154b994ad0": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IONQ": {
       "attempts": 2,
@@ -26757,7 +27324,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "5c325bacc5cd470d36d02c2369a5af716e1f9cd3759b29910dd598129a92626c": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IONS": {
       "attempts": 2,
@@ -26766,7 +27342,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "2b5a584c24be776008c2188975a403313663f3df7b0f34fa2a164a931b95049d": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IOT": {
       "attempts": 11,
@@ -26787,7 +27372,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "2ce51191d19fd631da1407bd64326de52acc9bea8de08d713208c7ac431d17d9": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IPI": {
       "attempts": 2,
@@ -26796,7 +27390,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "391736a22ba5d18388d71919a1a02001e980295b0ad42cf5256466feddbfd7ad": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IREN": {
       "attempts": 11,
@@ -26817,7 +27420,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "431c98c997071310d2abaabb1c4e74883cceab7cf6531bea3b1bc7f9eeea04c7": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IRON": {
       "attempts": 12,
@@ -26838,7 +27450,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "dfd3f8b6df353e15f250bc3ffa102d685c4a28528c4dbe5bd916378968e36059": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "IRWD": {
       "attempts": 2,
@@ -26847,7 +27468,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "3a63b7c8cd8085a1a86c2b7b367a94fd01aeb331ed7a302972f6405a3db09c93": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "ITIC": {
       "attempts": 12,
@@ -26868,7 +27498,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "dc0c28b2752f75d7aca416123c26e509835ceeb9140d94f2476e4864ecabb967": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JACK": {
       "attempts": 2,
@@ -26877,7 +27516,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "b7965c0b357856fad130e78c54889be5836ad6a13f0c4b6f2db61d715aa1820c": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JAKK": {
       "attempts": 2,
@@ -26886,7 +27534,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "1072d0e3a7d130498c3447c0b8735ec4b1c221c8c01bac2fd72560008235135d": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JAN": {
       "attempts": 2,
@@ -26895,7 +27552,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "d26758a3836a552502d03ac666d62b3420b275861c259331ec963e6e45703d46": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JANX": {
       "attempts": 12,
@@ -26952,7 +27618,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "0cd822164b51833a63c91ff2c895cac2d657843a5664fe6ffa22389b1ca95373": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JOUT": {
       "attempts": 3,
@@ -27315,8 +27990,8 @@
       "search_path": "stockanalysis+marketbeat"
     },
     "LILAK": {
-      "attempts": 15,
-      "last_attempt_utc": "2026-12-31T10:46:50.662770+00:00",
+      "attempts": 16,
+      "last_attempt_utc": "2026-12-31T18:22:30.632815+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
@@ -27324,7 +27999,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "",
       "outcome": "link_only",
-      "miss_streak": 3
+      "miss_streak": 4
     },
     "LINC": {
       "attempts": 1,
@@ -27912,8 +28587,8 @@
       "miss_streak": 0
     },
     "MNPR": {
-      "attempts": 15,
-      "last_attempt_utc": "2026-12-31T10:46:52.866528+00:00",
+      "attempts": 16,
+      "last_attempt_utc": "2026-12-31T18:22:32.627046+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
@@ -27921,7 +28596,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "",
       "outcome": "link_only",
-      "miss_streak": 3
+      "miss_streak": 4
     },
     "MNRO": {
       "attempts": 1,
@@ -29667,8 +30342,8 @@
       "search_path": "stockanalysis+marketbeat+yahoo_motley_google+sec_edgar"
     },
     "RICK": {
-      "attempts": 260,
-      "last_attempt_utc": "2026-12-30T16:43:17.013180+00:00",
+      "attempts": 261,
+      "last_attempt_utc": "2026-12-31T18:24:03.851365+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 3,
@@ -29676,7 +30351,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "a9d5c294df0d0c2cb3e194eb27512499edac63a0c4d36e4daee2a3fdf21e11e7",
       "outcome": "partial",
-      "miss_streak": 6
+      "miss_streak": 7
     },
     "RIG": {
       "attempts": 199,
@@ -30018,8 +30693,8 @@
       "search_path": "stockanalysis+marketbeat"
     },
     "SEB": {
-      "attempts": 13,
-      "last_attempt_utc": "2026-12-30T16:41:03.756332+00:00",
+      "attempts": 14,
+      "last_attempt_utc": "2026-12-31T18:22:26.061772+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
@@ -30027,7 +30702,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "",
       "outcome": "link_only",
-      "miss_streak": 5
+      "miss_streak": 6
     },
     "SEG": {
       "attempts": 1,
@@ -31656,8 +32331,8 @@
       "search_path": "stockanalysis+marketbeat"
     },
     "WTM": {
-      "attempts": 14,
-      "last_attempt_utc": "2026-12-31T10:46:48.014750+00:00",
+      "attempts": 15,
+      "last_attempt_utc": "2026-12-31T18:22:28.538768+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
@@ -31665,7 +32340,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "",
       "outcome": "link_only",
-      "miss_streak": 3
+      "miss_streak": 4
     },
     "WTTR": {
       "attempts": 1,
@@ -32310,7 +32985,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "da59db1a14260a176e36423abffdfc28d89f2bf8512d7811f3810eaa1efe4fb5": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JBS": {
       "attempts": 2,
@@ -32319,7 +33003,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "a553ba9f5be606b32b9ef8ec234b1f7009d57b12f54aa9212c97f77448071f45": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JHX": {
       "attempts": 2,
@@ -32328,7 +33021,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 3,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "c5ff3d53c01ca2c222585fa1ae1ab264bd83feebf0304675a79922afe064d9a0": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "JMKE": {
       "attempts": 2,
@@ -32337,7 +33039,16 @@
       "latest_source": "Stock Analysis / Quartr",
       "broad_candidates": 2,
       "last_stage": 2,
-      "search_path": "stockanalysis+marketbeat"
+      "search_path": "stockanalysis+marketbeat",
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "3c9ff33c2a7e84c82da3d8e2eae7007d874ad3b7d27fb54af299d46b623eada2": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
     },
     "LCLN": {
       "attempts": 54,
@@ -32460,8 +33171,8 @@
       "search_path": "stockanalysis+marketbeat"
     },
     "PBLS": {
-      "attempts": 57,
-      "last_attempt_utc": "2026-12-31T10:49:01.302968+00:00",
+      "attempts": 58,
+      "last_attempt_utc": "2026-12-31T18:22:39.278482+00:00",
       "complete": false,
       "latest_source": "",
       "broad_candidates": 0,
@@ -32469,7 +33180,7 @@
       "search_path": "retained+stockanalysis+marketbeat+yahoo_motley_google+sec_edgar",
       "evidence_key": "",
       "outcome": "link_only",
-      "miss_streak": 3
+      "miss_streak": 4
     },
     "PBYI": {
       "attempts": 1,
@@ -32867,6 +33578,61 @@
       "rescore_documents": {
         "de50cb4eabf2a267cb99b29a7d9c92f07b4414c28ceb8cad6c138c14c0971225": {
           "at": "2026-12-27T20:16:44.751323+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
+    },
+    "IBP": {
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "20266471a824bccfdec3cb2e64751f59653e034db89c0ea005ea5dbc12e71bf6": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
+    },
+    "ICHR": {
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "32d646742da2cf5843dcae39d63ad4a53096a0fbd2c39486af0090c6222ab148": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
+    },
+    "INSP": {
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "c942eabce89f51c6b27eb90b8a4e87380869aaec9b8016c74d8f08679567c081": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "corrected"
+        }
+      }
+    },
+    "IOSP": {
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "source_unavailable_or_incomplete",
+      "rescore_documents": {
+        "821f717368bdea303a2928e4be9df5df604841ea7ec7a81a16f4c3e656ff2069": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
+          "version": "prosus-finbert-pos-minus-neg-v2",
+          "status": "source_unavailable_or_incomplete"
+        }
+      }
+    },
+    "IPAR": {
+      "last_rescore_utc": "2026-12-31T18:14:17.829441+00:00",
+      "rescore_status": "corrected",
+      "rescore_documents": {
+        "81f9cd6a073c490851ffa632e2d446cb2fca1eb81664d6f7daee8d5927b0e782": {
+          "at": "2026-12-31T18:14:17.829441+00:00",
           "version": "prosus-finbert-pos-minus-neg-v2",
           "status": "corrected"
         }

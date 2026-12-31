@@ -61,37 +61,37 @@
       "summary": {
         "turn_count": 14,
         "scored_turn_count": 14,
-        "overall_sentiment": 0.107165,
-        "prepared_sentiment": -0.290656,
-        "qa_sentiment": 0.215662,
-        "qa_tone_shift": 0.506318,
+        "overall_sentiment": 0.408962,
+        "prepared_sentiment": 0.467546,
+        "qa_sentiment": 0.399198,
+        "qa_tone_shift": -0.068348,
         "uncertainty_turn_rate": 0.214286,
         "forward_looking_turn_rate": 0.5,
         "topics": [
           {
             "topic": "Guidance",
             "mentions": 6,
-            "sentiment": -0.295704
+            "sentiment": 0.605254
           },
           {
             "topic": "Margins & costs",
             "mentions": 5,
-            "sentiment": -0.426511
+            "sentiment": 0.668862
           },
           {
             "topic": "AI & technology",
             "mentions": 5,
-            "sentiment": -0.205216
+            "sentiment": 0.577123
           },
           {
             "topic": "Capital allocation",
             "mentions": 4,
-            "sentiment": -0.156093
+            "sentiment": 0.553048
           },
           {
             "topic": "Demand",
             "mentions": 3,
-            "sentiment": -0.182463
+            "sentiment": 0.569467
           }
         ]
       },
@@ -101,7 +101,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "prepared",
-          "sentiment": 0.917436,
+          "sentiment": -0.002304,
           "word_count": 260,
           "topic_hits": [
             "Guidance"
@@ -114,7 +114,7 @@
           "speaker": "Bob Dechant",
           "role": "CEO, IBEX",
           "section": "prepared",
-          "sentiment": -0.924238,
+          "sentiment": 0.937395,
           "word_count": 1234,
           "topic_hits": [
             "Guidance",
@@ -130,8 +130,8 @@
           "turn": 2,
           "speaker": "Taylor Greenwald",
           "role": "CFO, IBEX",
-          "section": "prepared",
-          "sentiment": -0.865165,
+          "section": "qa",
+          "sentiment": 0.894488,
           "word_count": 1512,
           "topic_hits": [
             "Guidance",
@@ -147,7 +147,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "qa",
-          "sentiment": 0.898205,
+          "sentiment": 0.018062,
           "word_count": 51,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -158,7 +158,7 @@
           "speaker": "David Koning",
           "role": "Analyst, Baird",
           "section": "qa",
-          "sentiment": 0.386472,
+          "sentiment": 0.282726,
           "word_count": 89,
           "topic_hits": [
             "AI & technology"
@@ -171,7 +171,7 @@
           "speaker": "Bob Dechant",
           "role": "CEO, IBEX",
           "section": "qa",
-          "sentiment": -0.097496,
+          "sentiment": 0.524196,
           "word_count": 529,
           "topic_hits": [
             "Demand",
@@ -186,7 +186,7 @@
           "speaker": "David Koning",
           "role": "Analyst, Baird",
           "section": "qa",
-          "sentiment": 0.69648,
+          "sentiment": 0.04592,
           "word_count": 83,
           "topic_hits": [
             "Guidance",
@@ -200,7 +200,7 @@
           "speaker": "Taylor Greenwald",
           "role": "CFO, IBEX",
           "section": "qa",
-          "sentiment": -0.942135,
+          "sentiment": 0.94231,
           "word_count": 111,
           "topic_hits": [
             "Guidance",
@@ -214,7 +214,7 @@
           "speaker": "David Koning",
           "role": "Analyst, Baird",
           "section": "qa",
-          "sentiment": 0.690685,
+          "sentiment": 0.133499,
           "word_count": 32,
           "topic_hits": [
             "Capital allocation"
@@ -227,7 +227,7 @@
           "speaker": "Taylor Greenwald",
           "role": "CFO, IBEX",
           "section": "qa",
-          "sentiment": 0.474346,
+          "sentiment": 0.246809,
           "word_count": 183,
           "topic_hits": [
             "Demand",
@@ -242,7 +242,7 @@
           "speaker": "David Koning",
           "role": "Analyst, Baird",
           "section": "qa",
-          "sentiment": -0.883263,
+          "sentiment": 0.898856,
           "word_count": 6,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -253,7 +253,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "qa",
-          "sentiment": 0.891915,
+          "sentiment": 0.029799,
           "word_count": 19,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -264,7 +264,7 @@
           "speaker": "Bob Dechant",
           "role": "CEO, IBEX",
           "section": "qa",
-          "sentiment": -0.656602,
+          "sentiment": 0.813715,
           "word_count": 92,
           "topic_hits": [
             "Guidance"
@@ -277,7 +277,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "qa",
-          "sentiment": 0.913677,
+          "sentiment": -0.040004,
           "word_count": 59,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -285,7 +285,8 @@
         }
       ],
       "transcript_word_count": 4260,
-      "transcript_text_redistributed": false
+      "transcript_text_redistributed": false,
+      "score_version": "prosus-finbert-pos-minus-neg-v2"
     }
   ],
   "call_links": [
@@ -359,5 +360,5 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 2
   },
-  "updated_at_utc": "2026-12-23T01:37:40.925784+00:00"
+  "updated_at_utc": "2026-12-31T18:14:27.330651+00:00"
 }
