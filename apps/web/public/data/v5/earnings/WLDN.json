@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WLDN",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-25T16:00:00-05:00",
+      "eps_estimate": 0.98,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T16:00:00-05:00",
+      "eps_estimate": 1.07,
+      "reported_eps": 1.2,
+      "surprise_pct": 12.68
+    },
+    {
+      "date": "2026-08-06T16:00:00-04:00",
+      "eps_estimate": 1.22,
+      "reported_eps": 2.07,
+      "surprise_pct": 70.37
+    },
+    {
+      "date": "2026-05-07T16:00:00-04:00",
+      "eps_estimate": 0.81,
+      "reported_eps": 0.91,
+      "surprise_pct": 13.04
+    },
+    {
+      "date": "2026-02-26T16:00:00-05:00",
+      "eps_estimate": 0.79,
+      "reported_eps": 1.57,
+      "surprise_pct": 98.73
+    },
+    {
+      "date": "2025-11-06T16:00:00-05:00",
+      "eps_estimate": 0.81,
+      "reported_eps": 1.21,
+      "surprise_pct": 49.38
+    },
+    {
+      "date": "2025-08-07T16:00:00-04:00",
+      "eps_estimate": 0.72,
+      "reported_eps": 1.5,
+      "surprise_pct": 109.79
+    },
+    {
+      "date": "2025-05-08T16:00:00-04:00",
+      "eps_estimate": 0.44,
+      "reported_eps": 0.63,
+      "surprise_pct": 43.18
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -776,13 +825,71 @@
       "ts": "2026-11-06T11:17:56+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.willdangroup.com/events-presentations",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926123346/wldn-ex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926092028/wldn-20260806xex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - Willdan Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926123492/0001104659-26-123492-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - Willdan Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926123346/0001104659-26-123346-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-07T00:00:00+00:00",
+      "title": "10-Q - Willdan Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926092196/0001104659-26-092196-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - Willdan Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926092028/0001104659-26-092028-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:59:39.393171+00:00"
 }

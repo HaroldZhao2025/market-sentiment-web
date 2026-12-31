@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WKC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-18T16:00:00-05:00",
+      "eps_estimate": 0.6,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-29T16:00:00-04:00",
+      "eps_estimate": 0.96,
+      "reported_eps": 0.99,
+      "surprise_pct": 3.48
+    },
+    {
+      "date": "2026-07-23T16:00:00-04:00",
+      "eps_estimate": 0.75,
+      "reported_eps": 1.29,
+      "surprise_pct": 72.0
+    },
+    {
+      "date": "2026-04-23T16:00:00-04:00",
+      "eps_estimate": 0.31,
+      "reported_eps": 0.75,
+      "surprise_pct": 139.36
+    },
+    {
+      "date": "2026-02-19T16:00:00-05:00",
+      "eps_estimate": 0.47,
+      "reported_eps": 0.3,
+      "surprise_pct": -36.17
+    },
+    {
+      "date": "2025-10-23T16:00:00-04:00",
+      "eps_estimate": 0.61,
+      "reported_eps": 0.54,
+      "surprise_pct": -10.99
+    },
+    {
+      "date": "2025-07-31T16:00:00-04:00",
+      "eps_estimate": 0.48,
+      "reported_eps": 0.59,
+      "surprise_pct": 22.07
+    },
+    {
+      "date": "2025-04-24T16:00:00-04:00",
+      "eps_estimate": 0.45,
+      "reported_eps": 0.48,
+      "surprise_pct": 7.14
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -803,13 +852,72 @@
       "ts": "2026-10-30T14:53:41+00:00",
       "source": "The Globe and Mail",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "World Kinect Q3 Earnings Call Highlights - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9leE1CM1ZyZVhCNDdONU1JNWtDMW5CNnZIR1lkR3VINEtjNTJKeXBPU29DcklfNnpvcXhkMnM1emFwbG1Fd3QyWVpocWJWX0NXY1NDbDcyLW1pTGpiSjdvNVRPamJzOGdma3BqSWw1VFJ1NmpsS0tzZ25TSkY?oc=5",
+      "ts": "2026-10-31T07:00:00+00:00",
+      "source": "Nasdaq",
+      "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000054/a2026q38-kexx991earnings.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000035/a2026q28-kexx991earnings.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-30T00:00:00+00:00",
+      "title": "10-Q - WORLD KINECT CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000059/0000789460-26-000059-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "8-K - WORLD KINECT CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000054/0000789460-26-000054-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-24T00:00:00+00:00",
+      "title": "10-Q - WORLD KINECT CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000040/0000789460-26-000040-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "8-K - WORLD KINECT CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000035/0000789460-26-000035-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T21:11:26.108175+00:00"
 }

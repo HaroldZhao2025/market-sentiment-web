@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WMT",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-18T08:00:00-05:00",
+      "eps_estimate": 0.78,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-19T06:00:00-05:00",
+      "eps_estimate": 0.64,
+      "reported_eps": 0.65,
+      "surprise_pct": 2.16
+    },
+    {
+      "date": "2026-08-20T06:00:00-04:00",
+      "eps_estimate": 0.74,
+      "reported_eps": 0.81,
+      "surprise_pct": 9.27
+    },
+    {
+      "date": "2026-05-21T06:00:00-04:00",
+      "eps_estimate": 0.66,
+      "reported_eps": 0.66,
+      "surprise_pct": 0.19
+    },
+    {
+      "date": "2026-02-19T06:00:00-05:00",
+      "eps_estimate": 0.73,
+      "reported_eps": 0.74,
+      "surprise_pct": 1.79
+    },
+    {
+      "date": "2025-11-20T06:00:00-05:00",
+      "eps_estimate": 0.6,
+      "reported_eps": 0.62,
+      "surprise_pct": 3.11
+    },
+    {
+      "date": "2025-08-21T06:00:00-04:00",
+      "eps_estimate": 0.74,
+      "reported_eps": 0.68,
+      "surprise_pct": -7.97
+    },
+    {
+      "date": "2025-05-15T06:00:00-04:00",
+      "eps_estimate": 0.58,
+      "reported_eps": 0.61,
+      "surprise_pct": 5.64
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1786,11 +1835,79 @@
       "provider": "yahoo_public"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-19T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-19T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningspresentationfy27.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-08-20T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/earningsreleasefy27q2.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-20T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/earningspresentationfy27.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-11-30T00:00:00+00:00",
+      "title": "10-Q - Walmart Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-19T00:00:00+00:00",
+      "title": "8-K - Walmart Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/0000104169-26-000168-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-28T00:00:00+00:00",
+      "title": "10-Q - Walmart Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/0000104169-26-000154-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-20T00:00:00+00:00",
+      "title": "8-K - Walmart Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/0000104169-26-000145-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T21:13:55.337414+00:00"
 }

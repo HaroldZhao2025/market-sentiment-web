@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WPC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-09T16:00:00-05:00",
+      "eps_estimate": 0.76,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-27T16:00:00-04:00",
+      "eps_estimate": 0.66,
+      "reported_eps": 0.77,
+      "surprise_pct": 17.33
+    },
+    {
+      "date": "2026-07-28T16:00:00-04:00",
+      "eps_estimate": 0.72,
+      "reported_eps": 0.92,
+      "surprise_pct": 27.71
+    },
+    {
+      "date": "2026-04-28T16:00:00-04:00",
+      "eps_estimate": 0.63,
+      "reported_eps": 0.71,
+      "surprise_pct": 13.81
+    },
+    {
+      "date": "2026-02-10T16:00:00-05:00",
+      "eps_estimate": 0.67,
+      "reported_eps": 0.66,
+      "surprise_pct": -2.26
+    },
+    {
+      "date": "2025-10-28T16:00:00-04:00",
+      "eps_estimate": 0.64,
+      "reported_eps": 0.67,
+      "surprise_pct": 3.78
+    },
+    {
+      "date": "2025-07-29T16:00:00-04:00",
+      "eps_estimate": 0.64,
+      "reported_eps": 0.8,
+      "surprise_pct": 25.74
+    },
+    {
+      "date": "2025-04-29T16:00:00-04:00",
+      "eps_estimate": 0.6,
+      "reported_eps": 0.59,
+      "surprise_pct": -0.69
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1571,11 +1620,95 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000129/wpc2026q38-kerexh991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000129/wpc2026q3supplementalexh992.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000129/investorpresentation3q26.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000114/wpc2026q28-kerexh991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000114/wpc2026q2supplementalexh992.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000114/investorpresentation2q26.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - W. P. Carey Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000132/0001025378-26-000132-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-27T00:00:00+00:00",
+      "title": "8-K - W. P. Carey Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000129/0001025378-26-000129-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - W. P. Carey Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000119/0001025378-26-000119-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-28T00:00:00+00:00",
+      "title": "8-K - W. P. Carey Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1025378/000102537826000114/0001025378-26-000114-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T21:14:40.319967+00:00"
 }

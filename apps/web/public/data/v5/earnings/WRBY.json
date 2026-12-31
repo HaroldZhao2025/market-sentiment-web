@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WRBY",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-25T08:00:00-05:00",
+      "eps_estimate": 0.09,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T06:00:00-05:00",
+      "eps_estimate": 0.09,
+      "reported_eps": 0.12,
+      "surprise_pct": 30.2
+    },
+    {
+      "date": "2026-08-06T06:00:00-04:00",
+      "eps_estimate": 0.11,
+      "reported_eps": 0.15,
+      "surprise_pct": 30.03
+    },
+    {
+      "date": "2026-05-07T06:00:00-04:00",
+      "eps_estimate": 0.11,
+      "reported_eps": 0.11,
+      "surprise_pct": 3.76
+    },
+    {
+      "date": "2026-02-26T06:00:00-05:00",
+      "eps_estimate": 0.05,
+      "reported_eps": 0.02,
+      "surprise_pct": -58.29
+    },
+    {
+      "date": "2025-11-06T06:00:00-05:00",
+      "eps_estimate": 0.09,
+      "reported_eps": 0.12,
+      "surprise_pct": 38.14
+    },
+    {
+      "date": "2025-08-07T06:00:00-04:00",
+      "eps_estimate": 0.07,
+      "reported_eps": 0.08,
+      "surprise_pct": 6.01
+    },
+    {
+      "date": "2025-05-08T06:00:00-04:00",
+      "eps_estimate": 0.11,
+      "reported_eps": 0.14,
+      "surprise_pct": 27.16
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1548,11 +1597,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1504776/000150477626000022/warbyparkerincearningsrele.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1504776/000150477626000015/warbyparkerincearningsrele.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - Warby Parker Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1504776/000150477626000025/0001504776-26-000025-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - Warby Parker Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1504776/000150477626000022/0001504776-26-000022-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - Warby Parker Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1504776/000150477626000019/0001504776-26-000019-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - Warby Parker Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1504776/000150477626000015/0001504776-26-000015-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T21:15:34.438076+00:00"
 }

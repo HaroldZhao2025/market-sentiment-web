@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WNC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-03T08:00:00-05:00",
+      "eps_estimate": -0.62,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-29T06:00:00-04:00",
+      "eps_estimate": -0.45,
+      "reported_eps": -0.63,
+      "surprise_pct": -38.46
+    },
+    {
+      "date": "2026-07-29T06:00:00-04:00",
+      "eps_estimate": -0.56,
+      "reported_eps": -0.53,
+      "surprise_pct": 5.36
+    },
+    {
+      "date": "2026-05-01T06:00:00-04:00",
+      "eps_estimate": -1.01,
+      "reported_eps": -1.17,
+      "surprise_pct": -15.9
+    },
+    {
+      "date": "2026-02-04T06:00:00-05:00",
+      "eps_estimate": -0.76,
+      "reported_eps": -0.93,
+      "surprise_pct": -21.64
+    },
+    {
+      "date": "2025-10-30T06:00:00-04:00",
+      "eps_estimate": -0.39,
+      "reported_eps": -0.51,
+      "surprise_pct": -31.47
+    },
+    {
+      "date": "2025-07-25T06:00:00-04:00",
+      "eps_estimate": -0.34,
+      "reported_eps": -0.15,
+      "surprise_pct": 55.42
+    },
+    {
+      "date": "2025-04-30T06:00:00-04:00",
+      "eps_estimate": -0.28,
+      "reported_eps": -0.58,
+      "surprise_pct": -107.14
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -977,13 +1026,101 @@
       "ts": "2025-01-10T08:00:00+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/756116794",
+      "source": "SEC filing link",
+      "ts": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/138395025",
+      "source": "SEC filing link",
+      "ts": "2026-07-29T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000087952626000101/wnc-20260930xex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000087952626000087/wnc-20260630xex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-14T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000119312526303153/d32775dex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-14T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000119312526303153/d32775dex992.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "10-Q - WABASH NATIONAL Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000087952626000104/0000879526-26-000104-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "8-K - WABASH NATIONAL Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000087952626000101/0000879526-26-000101-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - WABASH NATIONAL Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000087952626000089/0000879526-26-000089-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - WABASH NATIONAL Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000087952626000087/0000879526-26-000087-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-14T00:00:00+00:00",
+      "title": "8-K - WABASH NATIONAL Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/879526/000119312526303153/0001193125-26-303153-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:59:58.049552+00:00"
 }

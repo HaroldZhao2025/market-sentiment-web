@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WK",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-18T16:00:00-05:00",
+      "eps_estimate": 0.78,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T16:00:00-05:00",
+      "eps_estimate": 0.8,
+      "reported_eps": 0.72,
+      "surprise_pct": -9.81
+    },
+    {
+      "date": "2026-08-04T16:00:00-04:00",
+      "eps_estimate": 0.63,
+      "reported_eps": 0.77,
+      "surprise_pct": 21.35
+    },
+    {
+      "date": "2026-05-05T16:00:00-04:00",
+      "eps_estimate": 0.65,
+      "reported_eps": 0.77,
+      "surprise_pct": 17.57
+    },
+    {
+      "date": "2026-02-19T16:00:00-05:00",
+      "eps_estimate": 0.69,
+      "reported_eps": 0.78,
+      "surprise_pct": 13.13
+    },
+    {
+      "date": "2025-11-05T16:00:00-05:00",
+      "eps_estimate": 0.39,
+      "reported_eps": 0.55,
+      "surprise_pct": 42.7
+    },
+    {
+      "date": "2025-07-31T16:00:00-04:00",
+      "eps_estimate": 0.05,
+      "reported_eps": 0.19,
+      "surprise_pct": 256.47
+    },
+    {
+      "date": "2025-05-01T16:00:00-04:00",
+      "eps_estimate": 0.07,
+      "reported_eps": 0.14,
+      "surprise_pct": 94.93
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1277,13 +1326,71 @@
       "ts": "2026-11-06T09:17:32+00:00",
       "source": "GuruFocus.com",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investor.workiva.com/news-events/events",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1445305/000144530526000084/q32026exhibit991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1445305/000144530526000059/q22026exhibit991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - WORKIVA INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1445305/000144530526000085/0001445305-26-000085-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - WORKIVA INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1445305/000144530526000084/0001445305-26-000084-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "10-Q - WORKIVA INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1445305/000144530526000060/0001445305-26-000060-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "8-K - WORKIVA INC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1445305/000144530526000059/0001445305-26-000059-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T23:59:24.494983+00:00"
 }

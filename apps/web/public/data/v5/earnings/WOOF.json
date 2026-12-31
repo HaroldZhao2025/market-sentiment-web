@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WOOF",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-10T16:00:00-05:00",
+      "eps_estimate": 0.04,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-12-08T16:00:00-05:00",
+      "eps_estimate": 0.04,
+      "reported_eps": 0.03,
+      "surprise_pct": -34.1
+    },
+    {
+      "date": "2026-09-02T16:00:00-04:00",
+      "eps_estimate": 0.07,
+      "reported_eps": 0.15,
+      "surprise_pct": 111.68
+    },
+    {
+      "date": "2026-06-03T16:00:00-04:00",
+      "eps_estimate": 0.03,
+      "reported_eps": 0.03,
+      "surprise_pct": -12.67
+    },
+    {
+      "date": "2026-03-11T16:00:00-04:00",
+      "eps_estimate": 0.04,
+      "reported_eps": 0.04,
+      "surprise_pct": 8.66
+    },
+    {
+      "date": "2025-11-25T16:00:00-05:00",
+      "eps_estimate": 0.02,
+      "reported_eps": 0.04,
+      "surprise_pct": 73.88
+    },
+    {
+      "date": "2025-08-28T16:00:00-04:00",
+      "eps_estimate": 0.02,
+      "reported_eps": 0.07,
+      "surprise_pct": 217.74
+    },
+    {
+      "date": "2025-06-05T16:00:00-04:00",
+      "eps_estimate": -0.01,
+      "reported_eps": 0.02,
+      "surprise_pct": 237.86
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1213,13 +1262,71 @@
       "ts": "2026-12-09T14:00:00+00:00",
       "source": "TradingView",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.petco.com/news-and-events/events-and-presentations",
+      "source": "SEC filing link",
+      "ts": "2026-12-08T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-12-08T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-09-02T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526380189/woof-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-09T00:00:00+00:00",
+      "title": "10-Q - Petco Health & Wellness Company, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526492038/0001193125-26-492038-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-12-08T00:00:00+00:00",
+      "title": "8-K - Petco Health & Wellness Company, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/0001193125-26-491021-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-09-04T00:00:00+00:00",
+      "title": "10-Q - Petco Health & Wellness Company, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526383639/0001193125-26-383639-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-09-02T00:00:00+00:00",
+      "title": "8-K - Petco Health & Wellness Company, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526380189/0001193125-26-380189-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-18T00:00:29.143335+00:00"
 }

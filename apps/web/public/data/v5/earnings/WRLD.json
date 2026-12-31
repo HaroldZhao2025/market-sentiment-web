@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WRLD",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-27T08:00:00-05:00",
+      "eps_estimate": 1.04,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-23T07:00:00-04:00",
+      "eps_estimate": 0.78,
+      "reported_eps": 1.92,
+      "surprise_pct": 146.15
+    },
+    {
+      "date": "2026-07-24T07:00:00-04:00",
+      "eps_estimate": 0.58,
+      "reported_eps": 1.33,
+      "surprise_pct": 129.31
+    },
+    {
+      "date": "2026-04-30T07:00:00-04:00",
+      "eps_estimate": 7.74,
+      "reported_eps": 7.7,
+      "surprise_pct": -0.52
+    },
+    {
+      "date": "2026-01-27T07:00:00-05:00",
+      "eps_estimate": 0.93,
+      "reported_eps": -0.19,
+      "surprise_pct": -120.43
+    },
+    {
+      "date": "2025-10-23T07:00:00-04:00",
+      "eps_estimate": 1.11,
+      "reported_eps": -0.38,
+      "surprise_pct": -134.23
+    },
+    {
+      "date": "2025-07-24T07:00:00-04:00",
+      "eps_estimate": 2.16,
+      "reported_eps": 0.25,
+      "surprise_pct": -88.43
+    },
+    {
+      "date": "2025-04-29T07:00:00-04:00",
+      "eps_estimate": 5.84,
+      "reported_eps": 8.13,
+      "surprise_pct": 39.33
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -335,13 +384,77 @@
       "ts": "2026-10-23T16:43:59+00:00",
       "source": "AOL.com",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=035RXwGf",
+      "source": "SEC filing link",
+      "ts": "2026-10-23T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://event.choruscall.com/mediaframe/webcast.html?webcastid=5a6pOxq2",
+      "source": "SEC filing link",
+      "ts": "2026-07-24T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-23T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/108385/000143774926033331/ex_1030266.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-24T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/108385/000143774926024363/ex_992357.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "10-Q - WORLD ACCEPTANCE CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/108385/000010838526000043/0000108385-26-000043-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-23T00:00:00+00:00",
+      "title": "8-K - WORLD ACCEPTANCE CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/108385/000143774926033331/0001437749-26-033331-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - WORLD ACCEPTANCE CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/108385/000010838526000034/0000108385-26-000034-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-24T00:00:00+00:00",
+      "title": "8-K - WORLD ACCEPTANCE CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/108385/000143774926024363/0001437749-26-024363-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T21:15:38.598837+00:00"
 }

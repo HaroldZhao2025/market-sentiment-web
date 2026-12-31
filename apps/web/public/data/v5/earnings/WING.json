@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WING",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-17T08:00:00-05:00",
+      "eps_estimate": 0.7,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-28T07:00:00-04:00",
+      "eps_estimate": 1.02,
+      "reported_eps": 1.08,
+      "surprise_pct": 5.7
+    },
+    {
+      "date": "2026-07-29T07:00:00-04:00",
+      "eps_estimate": 1.02,
+      "reported_eps": 1.18,
+      "surprise_pct": 15.4
+    },
+    {
+      "date": "2026-04-29T07:00:00-04:00",
+      "eps_estimate": 1.03,
+      "reported_eps": 1.18,
+      "surprise_pct": 15.09
+    },
+    {
+      "date": "2026-02-18T07:00:00-05:00",
+      "eps_estimate": 0.83,
+      "reported_eps": 1.0,
+      "surprise_pct": 19.98
+    },
+    {
+      "date": "2025-11-04T07:00:00-05:00",
+      "eps_estimate": 0.92,
+      "reported_eps": 1.09,
+      "surprise_pct": 19.04
+    },
+    {
+      "date": "2025-07-30T07:00:00-04:00",
+      "eps_estimate": 0.87,
+      "reported_eps": 1.0,
+      "surprise_pct": 15.0
+    },
+    {
+      "date": "2025-04-30T08:00:00-04:00",
+      "eps_estimate": 0.87,
+      "reported_eps": 1.03,
+      "surprise_pct": 18.5
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1249,11 +1298,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026050401/a991wingearningsreleasefin.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - Wingstop Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/0001628280-26-067883-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "8-K - Wingstop Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/0001628280-26-067723-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "10-Q - Wingstop Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026050580/0001628280-26-050580-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-29T00:00:00+00:00",
+      "title": "8-K - Wingstop Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026050401/0001628280-26-050401-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T21:11:13.024776+00:00"
 }

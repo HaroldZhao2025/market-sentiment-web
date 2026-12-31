@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WMS",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-04T08:00:00-05:00",
+      "eps_estimate": 1.08,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T06:00:00-05:00",
+      "eps_estimate": 1.79,
+      "reported_eps": 1.88,
+      "surprise_pct": 5.2
+    },
+    {
+      "date": "2026-08-06T06:00:00-04:00",
+      "eps_estimate": 2.12,
+      "reported_eps": 2.49,
+      "surprise_pct": 17.37
+    },
+    {
+      "date": "2026-05-21T06:00:00-04:00",
+      "eps_estimate": 0.97,
+      "reported_eps": 1.07,
+      "surprise_pct": 10.59
+    },
+    {
+      "date": "2026-02-05T06:00:00-05:00",
+      "eps_estimate": 1.11,
+      "reported_eps": 1.27,
+      "surprise_pct": 14.71
+    },
+    {
+      "date": "2025-11-06T06:00:00-05:00",
+      "eps_estimate": 1.64,
+      "reported_eps": 1.98,
+      "surprise_pct": 20.49
+    },
+    {
+      "date": "2025-08-07T06:00:00-04:00",
+      "eps_estimate": 1.76,
+      "reported_eps": 1.95,
+      "surprise_pct": 10.9
+    },
+    {
+      "date": "2025-05-15T06:00:00-04:00",
+      "eps_estimate": 1.1,
+      "reported_eps": 1.03,
+      "surprise_pct": -6.19
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1655,13 +1704,103 @@
       "ts": "2026-11-08T12:14:05+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://investors.ads-pipe.com/events-and-presentations",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000043/wms-11052026x8kex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000043/ex992-q2fy27_vfinal.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000043/wms-11052026x8kex993.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000034/wms-08062026x8kex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000034/q1fy27earningspresentati.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000034/wms-08062026x8kex993.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - ADVANCED DRAINAGE SYSTEMS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000046/0001604028-26-000046-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - ADVANCED DRAINAGE SYSTEMS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000043/0001604028-26-000043-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - ADVANCED DRAINAGE SYSTEMS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000037/0001604028-26-000037-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - ADVANCED DRAINAGE SYSTEMS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000034/0001604028-26-000034-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T21:13:29.802081+00:00"
 }

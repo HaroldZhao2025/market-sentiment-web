@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WRB",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-01-25T16:00:00-05:00",
+      "eps_estimate": 1.2,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-19T16:00:00-04:00",
+      "eps_estimate": 1.16,
+      "reported_eps": 1.17,
+      "surprise_pct": 0.46
+    },
+    {
+      "date": "2026-07-20T16:00:00-04:00",
+      "eps_estimate": 1.08,
+      "reported_eps": 1.27,
+      "surprise_pct": 17.34
+    },
+    {
+      "date": "2026-04-21T16:00:00-04:00",
+      "eps_estimate": 1.14,
+      "reported_eps": 1.3,
+      "surprise_pct": 14.13
+    },
+    {
+      "date": "2026-01-26T16:00:00-05:00",
+      "eps_estimate": 1.12,
+      "reported_eps": 1.13,
+      "surprise_pct": 0.45
+    },
+    {
+      "date": "2025-10-20T16:00:00-04:00",
+      "eps_estimate": 1.12,
+      "reported_eps": 1.28,
+      "surprise_pct": 14.04
+    },
+    {
+      "date": "2025-07-21T16:00:00-04:00",
+      "eps_estimate": 1.02,
+      "reported_eps": 1.05,
+      "surprise_pct": 2.49
+    },
+    {
+      "date": "2025-04-21T16:00:00-04:00",
+      "eps_estimate": 0.99,
+      "reported_eps": 1.01,
+      "surprise_pct": 2.39
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1635,13 +1684,77 @@
       "ts": "2024-10-22T07:00:00+00:00",
       "source": "Investing.com India",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.berkley.com/events-and-presentations/default.aspx",
+      "source": "SEC filing link",
+      "ts": "2026-10-19T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.berkley.com/investor-relations/financial-information/quarterly-results/default.aspx",
+      "source": "SEC filing link",
+      "ts": "2026-10-19T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-19T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000046/wrb93020268-kex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-20T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000033/wrb63020268-kex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "10-Q - BERKLEY W R CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000048/0000011544-26-000048-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-19T00:00:00+00:00",
+      "title": "8-K - BERKLEY W R CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000046/0000011544-26-000046-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-31T00:00:00+00:00",
+      "title": "10-Q - BERKLEY W R CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000036/0000011544-26-000036-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-20T00:00:00+00:00",
+      "title": "8-K - BERKLEY W R CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000033/0000011544-26-000033-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T21:15:08.634818+00:00"
 }

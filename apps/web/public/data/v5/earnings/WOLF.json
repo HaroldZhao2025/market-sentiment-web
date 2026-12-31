@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "WOLF",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-03T16:00:00-05:00",
+      "eps_estimate": -1.62,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T16:00:00-05:00",
+      "eps_estimate": -1.98,
+      "reported_eps": -2.03,
+      "surprise_pct": -2.27
+    },
+    {
+      "date": "2026-08-19T16:00:00-04:00",
+      "eps_estimate": -2.45,
+      "reported_eps": -2.26,
+      "surprise_pct": 7.76
+    },
+    {
+      "date": "2026-05-05T16:00:00-04:00",
+      "eps_estimate": -3.78,
+      "reported_eps": -3.26,
+      "surprise_pct": 13.76
+    },
+    {
+      "date": "2026-02-04T16:00:00-05:00",
+      "eps_estimate": -0.73,
+      "reported_eps": -6.11,
+      "surprise_pct": -731.29
+    },
+    {
+      "date": "2025-10-29T16:00:00-04:00",
+      "eps_estimate": -0.75,
+      "reported_eps": -0.55,
+      "surprise_pct": 26.67
+    },
+    {
+      "date": "2025-08-25T16:00:00-04:00",
+      "eps_estimate": -0.72,
+      "reported_eps": -0.77,
+      "surprise_pct": -6.99
+    },
+    {
+      "date": "2025-08-20T16:00:00-04:00",
+      "eps_estimate": -0.81,
+      "reported_eps": null,
+      "surprise_pct": null
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -638,11 +687,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/ex991q1-27.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-19T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000049/ex991q4-26.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - WOLFSPEED, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000081/0000895419-26-000081-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - WOLFSPEED, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/0000895419-26-000075-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-20T00:00:00+00:00",
+      "title": "10-K - WOLFSPEED, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/0000895419-26-000054-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-08-19T00:00:00+00:00",
+      "title": "8-K - WOLFSPEED, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000049/0000895419-26-000049-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-18T00:00:08.341059+00:00"
 }
