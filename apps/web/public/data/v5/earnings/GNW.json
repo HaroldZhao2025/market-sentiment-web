@@ -163,42 +163,42 @@
       "summary": {
         "turn_count": 14,
         "scored_turn_count": 14,
-        "overall_sentiment": 0.499249,
-        "prepared_sentiment": 0.290255,
-        "qa_sentiment": 0.582847,
-        "qa_tone_shift": 0.292592,
+        "overall_sentiment": 0.09276,
+        "prepared_sentiment": 0.275339,
+        "qa_sentiment": 0.042965,
+        "qa_tone_shift": -0.232374,
         "uncertainty_turn_rate": 0.214286,
         "forward_looking_turn_rate": 0.285714,
         "topics": [
           {
             "topic": "Guidance",
             "mentions": 3,
-            "sentiment": 0.080898
+            "sentiment": -0.026516
           },
           {
             "topic": "Demand",
             "mentions": 2,
-            "sentiment": -0.333716
+            "sentiment": -0.032644
           },
           {
             "topic": "Margins & costs",
             "mentions": 2,
-            "sentiment": -0.333716
+            "sentiment": -0.032644
           },
           {
             "topic": "Capital allocation",
             "mentions": 2,
-            "sentiment": -0.333716
+            "sentiment": -0.032644
           },
           {
             "topic": "Macro & FX",
             "mentions": 2,
-            "sentiment": -0.333716
+            "sentiment": -0.032644
           },
           {
             "topic": "Regulation & legal",
             "mentions": 2,
-            "sentiment": -0.333716
+            "sentiment": -0.032644
           }
         ]
       },
@@ -208,7 +208,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "prepared",
-          "sentiment": 0.910858,
+          "sentiment": 0.015303,
           "word_count": 79,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -219,7 +219,7 @@
           "speaker": "Christine Jewell",
           "role": "Head of Investor Relations, Genworth Financial",
           "section": "prepared",
-          "sentiment": 0.917594,
+          "sentiment": 0.00131,
           "word_count": 240,
           "topic_hits": [],
           "uncertainty_hits": 1,
@@ -230,7 +230,7 @@
           "speaker": "Tom McInerney",
           "role": "President and CEO, Genworth Financial",
           "section": "prepared",
-          "sentiment": -0.659044,
+          "sentiment": 0.809405,
           "word_count": 1432,
           "topic_hits": [
             "Guidance",
@@ -247,8 +247,8 @@
           "turn": 3,
           "speaker": "Jerome Upton",
           "role": "CFO, Genworth Financial",
-          "section": "prepared",
-          "sentiment": -0.008389,
+          "section": "qa",
+          "sentiment": -0.874694,
           "word_count": 2217,
           "topic_hits": [
             "Guidance",
@@ -266,7 +266,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "qa",
-          "sentiment": 0.894257,
+          "sentiment": -0.037456,
           "word_count": 82,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -277,7 +277,7 @@
           "speaker": "Ryan Krueger",
           "role": "Analyst, KBW",
           "section": "qa",
-          "sentiment": 0.776032,
+          "sentiment": 0.087278,
           "word_count": 77,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -288,7 +288,7 @@
           "speaker": "Jerome Upton",
           "role": "CFO, Genworth Financial",
           "section": "qa",
-          "sentiment": 0.611722,
+          "sentiment": -0.151981,
           "word_count": 153,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -299,7 +299,7 @@
           "speaker": "Tom McInerney",
           "role": "President and CEO, Genworth Financial",
           "section": "qa",
-          "sentiment": -0.550437,
+          "sentiment": 0.758508,
           "word_count": 35,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -310,7 +310,7 @@
           "speaker": "Ryan Krueger",
           "role": "Analyst, KBW",
           "section": "qa",
-          "sentiment": 0.839851,
+          "sentiment": 0.051296,
           "word_count": 9,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -321,7 +321,7 @@
           "speaker": "Ryan Krueger",
           "role": "Analyst, KBW",
           "section": "qa",
-          "sentiment": 0.910126,
+          "sentiment": -0.014258,
           "word_count": 92,
           "topic_hits": [
             "Guidance"
@@ -334,7 +334,7 @@
           "speaker": "Ryan Krueger",
           "role": "Analyst, KBW",
           "section": "qa",
-          "sentiment": -0.080993,
+          "sentiment": 0.519432,
           "word_count": 6,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -345,7 +345,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "qa",
-          "sentiment": 0.898708,
+          "sentiment": 0.008603,
           "word_count": 34,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -356,7 +356,7 @@
           "speaker": "Tom McInerney",
           "role": "President and CEO, Genworth Financial",
           "section": "qa",
-          "sentiment": 0.622718,
+          "sentiment": 0.169486,
           "word_count": 66,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -367,7 +367,7 @@
           "speaker": "Operator",
           "role": "",
           "section": "qa",
-          "sentiment": 0.906485,
+          "sentiment": -0.043594,
           "word_count": 67,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -375,7 +375,8 @@
         }
       ],
       "transcript_word_count": 4589,
-      "transcript_text_redistributed": false
+      "transcript_text_redistributed": false,
+      "score_version": "prosus-finbert-pos-minus-neg-v2"
     }
   ],
   "call_links": [
@@ -449,5 +450,5 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 2
   },
-  "updated_at_utc": "2026-12-17T07:06:17.008711+00:00"
+  "updated_at_utc": "2026-12-31T03:11:33.182566+00:00"
 }
