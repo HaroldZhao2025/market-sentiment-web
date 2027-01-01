@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LINC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-22T08:00:00-05:00",
+      "eps_estimate": 0.42,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-09T08:00:00-05:00",
+      "eps_estimate": 0.12,
+      "reported_eps": 0.15,
+      "surprise_pct": 22.95
+    },
+    {
+      "date": "2026-08-10T08:00:00-04:00",
+      "eps_estimate": -0.01,
+      "reported_eps": 0.06,
+      "surprise_pct": 1100.0
+    },
+    {
+      "date": "2026-05-11T08:00:00-04:00",
+      "eps_estimate": 0.04,
+      "reported_eps": 0.14,
+      "surprise_pct": 250.0
+    },
+    {
+      "date": "2026-02-23T08:00:00-05:00",
+      "eps_estimate": 0.42,
+      "reported_eps": 0.5,
+      "surprise_pct": 20.05
+    },
+    {
+      "date": "2025-11-10T08:00:00-05:00",
+      "eps_estimate": 0.12,
+      "reported_eps": 0.2,
+      "surprise_pct": 68.67
+    },
+    {
+      "date": "2025-08-11T08:00:00-04:00",
+      "eps_estimate": 0.04,
+      "reported_eps": 0.09,
+      "surprise_pct": 143.14
+    },
+    {
+      "date": "2025-05-12T08:00:00-04:00",
+      "eps_estimate": 0.04,
+      "reported_eps": 0.11,
+      "surprise_pct": 223.71
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1410,11 +1459,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286613/000114036126042792/ef20085242_ex99-1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286613/000114036126031997/ef20079845_ex99-1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "10-Q - LINCOLN EDUCATIONAL SERVICES CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286613/000114036126042810/0001140361-26-042810-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "8-K - LINCOLN EDUCATIONAL SERVICES CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286613/000114036126042792/0001140361-26-042792-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "8-K - LINCOLN EDUCATIONAL SERVICES CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286613/000114036126031997/0001140361-26-031997-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-10T00:00:00+00:00",
+      "title": "10-Q - LINCOLN EDUCATIONAL SERVICES CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286613/000114036126031995/0001140361-26-031995-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T21:48:11.152708+00:00"
 }

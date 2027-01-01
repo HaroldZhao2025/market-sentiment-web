@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "KYMR",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-25T08:00:00-05:00",
+      "eps_estimate": -1.27,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-29T07:00:00-04:00",
+      "eps_estimate": -1.27,
+      "reported_eps": -1.32,
+      "surprise_pct": -4.26
+    },
+    {
+      "date": "2026-08-05T07:00:00-04:00",
+      "eps_estimate": -0.74,
+      "reported_eps": -0.62,
+      "surprise_pct": 15.98
+    },
+    {
+      "date": "2026-04-30T07:00:00-04:00",
+      "eps_estimate": -0.86,
+      "reported_eps": -0.71,
+      "surprise_pct": 17.05
+    },
+    {
+      "date": "2026-02-26T07:00:00-05:00",
+      "eps_estimate": -0.77,
+      "reported_eps": -0.98,
+      "surprise_pct": -27.09
+    },
+    {
+      "date": "2025-11-04T07:00:00-05:00",
+      "eps_estimate": -0.78,
+      "reported_eps": -0.94,
+      "surprise_pct": -20.26
+    },
+    {
+      "date": "2025-08-11T07:00:00-04:00",
+      "eps_estimate": -0.8,
+      "reported_eps": -0.95,
+      "surprise_pct": -19.13
+    },
+    {
+      "date": "2025-05-09T07:00:00-04:00",
+      "eps_estimate": -0.91,
+      "reported_eps": -0.82,
+      "surprise_pct": 9.9
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1594,11 +1643,63 @@
       "provider": "yahoo_public"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/kymr-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526333834/kymr-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "10-Q - Kymera Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436975/0001193125-26-436975-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-29T00:00:00+00:00",
+      "title": "8-K - Kymera Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/0001193125-26-436965-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "10-Q - Kymera Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526333849/0001193125-26-333849-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "8-K - Kymera Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526333834/0001193125-26-333834-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T21:45:04.902560+00:00"
 }

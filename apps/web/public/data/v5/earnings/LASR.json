@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LASR",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-25T16:00:00-05:00",
+      "eps_estimate": 0.21,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T16:00:00-05:00",
+      "eps_estimate": 0.05,
+      "reported_eps": 0.16,
+      "surprise_pct": 242.83
+    },
+    {
+      "date": "2026-08-06T16:00:00-04:00",
+      "eps_estimate": 0.14,
+      "reported_eps": 0.15,
+      "surprise_pct": 6.3
+    },
+    {
+      "date": "2026-05-07T16:00:00-04:00",
+      "eps_estimate": 0.08,
+      "reported_eps": 0.2,
+      "surprise_pct": 136.85
+    },
+    {
+      "date": "2026-02-26T16:00:00-05:00",
+      "eps_estimate": 0.11,
+      "reported_eps": 0.14,
+      "surprise_pct": 27.27
+    },
+    {
+      "date": "2025-11-06T16:00:00-05:00",
+      "eps_estimate": 0.02,
+      "reported_eps": 0.08,
+      "surprise_pct": 409.23
+    },
+    {
+      "date": "2025-08-07T16:00:00-04:00",
+      "eps_estimate": -0.09,
+      "reported_eps": 0.06,
+      "surprise_pct": 166.67
+    },
+    {
+      "date": "2025-05-08T16:00:00-04:00",
+      "eps_estimate": -0.19,
+      "reported_eps": -0.04,
+      "surprise_pct": 78.67
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1125,13 +1174,83 @@
       "ts": "2026-11-06T13:30:00+00:00",
       "source": "Moby",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "http://investors.nlight.net",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/340012307",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/189677464",
+      "source": "SEC filing link",
+      "ts": "2026-08-06T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124796/000112479626000041/exhibit991-q32026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124796/000112479626000035/exhibit991-q22026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-06T00:00:00+00:00",
+      "title": "10-Q - NLIGHT, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124796/000112479626000043/0001124796-26-000043-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - NLIGHT, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124796/000112479626000041/0001124796-26-000041-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-07T00:00:00+00:00",
+      "title": "10-Q - NLIGHT, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124796/000112479626000038/0001124796-26-000038-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "8-K - NLIGHT, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124796/000112479626000035/0001124796-26-000035-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T21:46:06.157531+00:00"
 }

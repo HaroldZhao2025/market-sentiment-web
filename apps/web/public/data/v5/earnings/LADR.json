@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LADR",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-04T08:00:00-05:00",
+      "eps_estimate": 0.25,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-16T08:00:00-04:00",
+      "eps_estimate": 0.33,
+      "reported_eps": 0.35,
+      "surprise_pct": 5.53
+    },
+    {
+      "date": "2026-07-23T08:00:00-04:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.24,
+      "surprise_pct": 1.82
+    },
+    {
+      "date": "2026-04-23T08:00:00-04:00",
+      "eps_estimate": 0.22,
+      "reported_eps": 0.22,
+      "surprise_pct": -0.65
+    },
+    {
+      "date": "2026-02-05T08:00:00-05:00",
+      "eps_estimate": 0.24,
+      "reported_eps": 0.17,
+      "surprise_pct": -28.31
+    },
+    {
+      "date": "2025-10-23T08:00:00-04:00",
+      "eps_estimate": 0.23,
+      "reported_eps": 0.25,
+      "surprise_pct": 8.7
+    },
+    {
+      "date": "2025-07-24T08:00:00-04:00",
+      "eps_estimate": 0.22,
+      "reported_eps": 0.23,
+      "surprise_pct": 3.6
+    },
+    {
+      "date": "2025-04-24T08:00:00-04:00",
+      "eps_estimate": 0.22,
+      "reported_eps": 0.2,
+      "surprise_pct": -8.26
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1193,13 +1242,71 @@
       "ts": "2026-10-16T20:48:34+00:00",
       "source": "Yahoo Finance",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "http://ir.laddercapital.com",
+      "source": "SEC filing link",
+      "ts": "2026-10-16T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-16T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577670/000157767026000050/a2026-q3earningsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "presentation",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577670/000157767026000032/a2026-q2earningsrelease.htm",
+      "source": "SEC EDGAR",
+      "document_type": "presentation",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-26T00:00:00+00:00",
+      "title": "10-Q - Ladder Capital Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577670/000157767026000055/0001577670-26-000055-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-16T00:00:00+00:00",
+      "title": "8-K - Ladder Capital Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577670/000157767026000050/0001577670-26-000050-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-27T00:00:00+00:00",
+      "title": "10-Q - Ladder Capital Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577670/000157767026000040/0001577670-26-000040-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-23T00:00:00+00:00",
+      "title": "8-K - Ladder Capital Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577670/000157767026000032/0001577670-26-000032-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T21:45:25.097031+00:00"
 }

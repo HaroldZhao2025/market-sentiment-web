@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LIND",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-25T08:00:00-05:00",
+      "eps_estimate": -0.27,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-03T07:00:00-05:00",
+      "eps_estimate": 0.46,
+      "reported_eps": 0.4,
+      "surprise_pct": -12.3
+    },
+    {
+      "date": "2026-08-03T07:00:00-04:00",
+      "eps_estimate": -0.11,
+      "reported_eps": -0.01,
+      "surprise_pct": 87.18
+    },
+    {
+      "date": "2026-05-05T07:00:00-04:00",
+      "eps_estimate": 0.01,
+      "reported_eps": 0.09,
+      "surprise_pct": 1093.63
+    },
+    {
+      "date": "2026-02-26T07:00:00-05:00",
+      "eps_estimate": -0.31,
+      "reported_eps": -0.38,
+      "surprise_pct": -20.36
+    },
+    {
+      "date": "2025-11-04T08:00:00-05:00",
+      "eps_estimate": 0.22,
+      "reported_eps": 0.42,
+      "surprise_pct": 87.85
+    },
+    {
+      "date": "2025-08-04T07:00:00-04:00",
+      "eps_estimate": -0.29,
+      "reported_eps": -0.17,
+      "surprise_pct": 41.47
+    },
+    {
+      "date": "2025-05-06T07:00:00-04:00",
+      "eps_estimate": -0.12,
+      "reported_eps": 0.03,
+      "surprise_pct": 122.99
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -851,13 +900,95 @@
       "ts": "2026-11-03T19:22:07+00:00",
       "source": "MarketBeat",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/416185057",
+      "source": "SEC filing link",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://help.events.q4inc.com/eahc/international-dial-in-numbers",
+      "source": "SEC filing link",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/analyst/416185057?pwd=BmWfj6ho",
+      "source": "SEC filing link",
+      "ts": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/attendee/736341126",
+      "source": "SEC filing link",
+      "ts": "2026-08-03T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/analyst/736341126?pwd=ezWQ4MYr",
+      "source": "SEC filing link",
+      "ts": "2026-08-03T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "EXHIBIT 99.1 - EARNINGS PRESS RELEASE DATED AUGUST 3, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926034519/ex_1021914.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "EXHIBIT 99.1 - EARNINGS PRESS RELEASE DATED AUGUST 3, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926025309/ex_969381.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "10-Q - LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926034680/0001437749-26-034680-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-03T00:00:00+00:00",
+      "title": "8-K - LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926034519/0001437749-26-034519-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "10-Q - LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926025462/0001437749-26-025462-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "8-K - LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926025309/0001437749-26-025309-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T21:48:24.869551+00:00"
 }

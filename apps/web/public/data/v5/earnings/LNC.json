@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LNC",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-18T08:00:00-05:00",
+      "eps_estimate": 2.06,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T06:00:00-05:00",
+      "eps_estimate": 1.95,
+      "reported_eps": 1.72,
+      "surprise_pct": -11.96
+    },
+    {
+      "date": "2026-07-30T06:00:00-04:00",
+      "eps_estimate": 1.96,
+      "reported_eps": 2.24,
+      "surprise_pct": 14.52
+    },
+    {
+      "date": "2026-05-06T06:00:00-04:00",
+      "eps_estimate": 1.6,
+      "reported_eps": 1.66,
+      "surprise_pct": 4.01
+    },
+    {
+      "date": "2026-02-12T06:00:00-05:00",
+      "eps_estimate": 1.9,
+      "reported_eps": 2.21,
+      "surprise_pct": 16.51
+    },
+    {
+      "date": "2025-10-30T06:00:00-04:00",
+      "eps_estimate": 1.87,
+      "reported_eps": 2.04,
+      "surprise_pct": 9.34
+    },
+    {
+      "date": "2025-07-31T06:00:00-04:00",
+      "eps_estimate": 1.88,
+      "reported_eps": 2.36,
+      "surprise_pct": 25.68
+    },
+    {
+      "date": "2025-05-08T06:00:00-04:00",
+      "eps_estimate": 1.52,
+      "reported_eps": 1.6,
+      "surprise_pct": 4.97
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1393,13 +1442,103 @@
       "ts": "2025-08-12T07:00:00+00:00",
       "source": "stockstory.org",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "http://www.lincolnfinancial.com/investor",
+      "source": "SEC filing link",
+      "ts": "2026-11-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000070/a3q2026lncearningspr.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000070/statsupp3q26.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000070/a3q2026investorsupplemen.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000058/a2q2026lncearningspr.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000058/statsuppdocument2q26.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000058/a2q2026investorsupplemen.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.3"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - LINCOLN NATIONAL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000072/0000059558-26-000072-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "8-K - LINCOLN NATIONAL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000070/0000059558-26-000070-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "10-Q - LINCOLN NATIONAL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000060/0000059558-26-000060-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "8-K - LINCOLN NATIONAL CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000058/0000059558-26-000058-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T17:58:30.706352+00:00"
 }

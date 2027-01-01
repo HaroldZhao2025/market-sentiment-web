@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LOPE",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-17T16:00:00-05:00",
+      "eps_estimate": 3.65,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-04T16:00:00-05:00",
+      "eps_estimate": 1.76,
+      "reported_eps": 1.77,
+      "surprise_pct": 0.38
+    },
+    {
+      "date": "2026-07-30T16:00:00-04:00",
+      "eps_estimate": 1.67,
+      "reported_eps": 1.81,
+      "surprise_pct": 8.17
+    },
+    {
+      "date": "2026-04-30T16:00:00-04:00",
+      "eps_estimate": 2.78,
+      "reported_eps": 2.86,
+      "surprise_pct": 2.88
+    },
+    {
+      "date": "2026-02-18T16:00:00-05:00",
+      "eps_estimate": 3.2,
+      "reported_eps": 3.21,
+      "surprise_pct": 0.47
+    },
+    {
+      "date": "2025-11-05T16:00:00-05:00",
+      "eps_estimate": 1.78,
+      "reported_eps": 1.78,
+      "surprise_pct": null
+    },
+    {
+      "date": "2025-08-06T16:00:00-04:00",
+      "eps_estimate": 1.38,
+      "reported_eps": 1.53,
+      "surprise_pct": 11.14
+    },
+    {
+      "date": "2025-05-06T16:00:00-04:00",
+      "eps_estimate": 2.51,
+      "reported_eps": 2.57,
+      "surprise_pct": 2.25
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -938,11 +987,63 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434588/000110465926122660/lope-ex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434588/000110465926088669/lope-20260730xex99d1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "10-Q - Grand Canyon Education, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434588/000110465926122668/0001104659-26-122668-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - Grand Canyon Education, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434588/000110465926122660/0001104659-26-122660-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "10-Q - Grand Canyon Education, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434588/000110465926088674/0001104659-26-088674-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-30T00:00:00+00:00",
+      "title": "8-K - Grand Canyon Education, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434588/000110465926088669/0001104659-26-088669-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T17:59:01.764190+00:00"
 }

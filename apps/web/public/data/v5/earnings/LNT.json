@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LNT",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-18T16:00:00-05:00",
+      "eps_estimate": 0.5,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-29T18:00:00-04:00",
+      "eps_estimate": 1.31,
+      "reported_eps": 1.52,
+      "surprise_pct": 16.22
+    },
+    {
+      "date": "2026-07-30T18:00:00-04:00",
+      "eps_estimate": 0.58,
+      "reported_eps": 0.65,
+      "surprise_pct": 12.23
+    },
+    {
+      "date": "2026-04-30T18:00:00-04:00",
+      "eps_estimate": 0.8,
+      "reported_eps": 0.82,
+      "surprise_pct": 2.85
+    },
+    {
+      "date": "2026-02-19T18:00:00-05:00",
+      "eps_estimate": 0.58,
+      "reported_eps": 0.6,
+      "surprise_pct": 2.67
+    },
+    {
+      "date": "2025-11-06T18:00:00-05:00",
+      "eps_estimate": 1.19,
+      "reported_eps": 1.12,
+      "surprise_pct": -5.8
+    },
+    {
+      "date": "2025-08-07T18:00:00-04:00",
+      "eps_estimate": 0.64,
+      "reported_eps": 0.68,
+      "surprise_pct": 6.0
+    },
+    {
+      "date": "2025-05-08T18:00:00-04:00",
+      "eps_estimate": 0.71,
+      "reported_eps": 0.83,
+      "surprise_pct": 16.9
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1115,11 +1164,47 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-30T00:00:00+00:00",
+      "title": "10-Q - ALLIANT ENERGY CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/352541/000035254126000047/0000352541-26-000047-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-30T00:00:00+00:00",
+      "title": "8-K - ALLIANT ENERGY CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/352541/000035254126000045/0000352541-26-000045-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-31T00:00:00+00:00",
+      "title": "10-Q - ALLIANT ENERGY CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/352541/000035254126000043/0000352541-26-000043-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-31T00:00:00+00:00",
+      "title": "8-K - ALLIANT ENERGY CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/352541/000035254126000042/0000352541-26-000042-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T17:58:47.499246+00:00"
 }

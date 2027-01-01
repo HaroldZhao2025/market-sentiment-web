@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LCID",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-23T16:00:00-05:00",
+      "eps_estimate": -1.95,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-09T16:00:00-05:00",
+      "eps_estimate": -2.21,
+      "reported_eps": -2.3,
+      "surprise_pct": -4.19
+    },
+    {
+      "date": "2026-08-04T16:00:00-04:00",
+      "eps_estimate": -2.41,
+      "reported_eps": -2.78,
+      "surprise_pct": -15.35
+    },
+    {
+      "date": "2026-05-05T16:00:00-04:00",
+      "eps_estimate": -2.3,
+      "reported_eps": -2.82,
+      "surprise_pct": -22.79
+    },
+    {
+      "date": "2026-02-24T16:00:00-05:00",
+      "eps_estimate": -2.67,
+      "reported_eps": -3.08,
+      "surprise_pct": -15.18
+    },
+    {
+      "date": "2025-11-05T16:00:00-05:00",
+      "eps_estimate": -2.2,
+      "reported_eps": -2.65,
+      "surprise_pct": -20.56
+    },
+    {
+      "date": "2025-08-05T16:00:00-04:00",
+      "eps_estimate": -2.17,
+      "reported_eps": -2.4,
+      "surprise_pct": -10.77
+    },
+    {
+      "date": "2025-05-06T16:00:00-04:00",
+      "eps_estimate": -2.33,
+      "reported_eps": -2.0,
+      "surprise_pct": 14.11
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1502,13 +1551,93 @@
       "ts": "2026-11-12T20:14:55+00:00",
       "source": "MarketBeat",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.lucidmotors.com",
+      "source": "SEC filing link",
+      "ts": "2026-10-05T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.lucidmotors.com/ir-resources/email-alerts",
+      "source": "SEC filing link",
+      "ts": "2026-10-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072158/q3fy26ex991earnings.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026064910/q3fy26ex991-productionandd.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026052548/q2fy26ex991earnings.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "10-Q - Lucid Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/0001628280-26-072216-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-09T00:00:00+00:00",
+      "title": "8-K - Lucid Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072158/0001628280-26-072158-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-10-05T00:00:00+00:00",
+      "title": "8-K - Lucid Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026064910/0001628280-26-064910-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "10-Q - Lucid Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026052606/0001628280-26-052606-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-04T00:00:00+00:00",
+      "title": "8-K - Lucid Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026052548/0001628280-26-052548-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T21:46:49.356760+00:00"
 }

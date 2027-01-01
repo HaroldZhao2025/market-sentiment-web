@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "LB",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-24T16:00:00-05:00",
+      "eps_estimate": 0.43,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-05T06:00:00-05:00",
+      "eps_estimate": 0.42,
+      "reported_eps": 0.44,
+      "surprise_pct": 4.76
+    },
+    {
+      "date": "2026-08-06T06:00:00-04:00",
+      "eps_estimate": 0.37,
+      "reported_eps": 0.4,
+      "surprise_pct": 8.11
+    },
+    {
+      "date": "2026-05-07T06:00:00-04:00",
+      "eps_estimate": 0.31,
+      "reported_eps": 0.23,
+      "surprise_pct": -25.81
+    },
+    {
+      "date": "2026-02-26T06:00:00-05:00",
+      "eps_estimate": 0.32,
+      "reported_eps": 0.54,
+      "surprise_pct": 67.45
+    },
+    {
+      "date": "2025-11-12T17:00:00-05:00",
+      "eps_estimate": 0.29,
+      "reported_eps": 0.11,
+      "surprise_pct": -63.47
+    },
+    {
+      "date": "2025-08-05T06:00:00-04:00",
+      "eps_estimate": 0.39,
+      "reported_eps": 0.1,
+      "surprise_pct": -74.82
+    },
+    {
+      "date": "2025-05-08T06:00:00-04:00",
+      "eps_estimate": 0.36,
+      "reported_eps": 0.2,
+      "surprise_pct": -44.44
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -558,13 +607,77 @@
       "ts": "2026-08-06T23:01:08+00:00",
       "source": "GuruFocus.com",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/analyst/108208093?pwd=Gl2YMlcj",
+      "source": "SEC filing link",
+      "ts": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://events.q4inc.com/analyst/893270445?pwd=4vCD3ryz",
+      "source": "SEC filing link",
+      "ts": "2026-08-05T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526447285/lb-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526335296/lb-ex99_1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-05T00:00:00+00:00",
+      "title": "10-Q - LandBridge Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526447758/0001193125-26-447758-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-04T00:00:00+00:00",
+      "title": "8-K - LandBridge Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526447285/0001193125-26-447285-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-06T00:00:00+00:00",
+      "title": "10-Q - LandBridge Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526335650/0001193125-26-335650-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-05T00:00:00+00:00",
+      "title": "8-K - LandBridge Corp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526335296/0001193125-26-335296-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-12-31T23:50:51.187006+00:00"
 }
