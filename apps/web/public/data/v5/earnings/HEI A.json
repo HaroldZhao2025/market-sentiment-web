@@ -47,9 +47,58 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-12-15T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-25T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000018/a07312026ex991earningsrele.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-17T00:00:00+00:00",
+      "title": "10-K - HEICO CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000025/0000046619-26-000025-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-12-15T00:00:00+00:00",
+      "title": "8-K - HEICO CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-27T00:00:00+00:00",
+      "title": "10-Q - HEICO CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000020/0000046619-26-000020-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-25T00:00:00+00:00",
+      "title": "8-K - HEICO CORP",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000018/0000046619-26-000018-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
     "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
     "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed.",

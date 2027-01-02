@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "ZS",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-25T08:00:00-05:00",
+      "eps_estimate": 1.2,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-23T05:00:00-05:00",
+      "eps_estimate": 1.16,
+      "reported_eps": 1.23,
+      "surprise_pct": 5.94
+    },
+    {
+      "date": "2026-09-03T16:00:00-04:00",
+      "eps_estimate": 1.09,
+      "reported_eps": 1.19,
+      "surprise_pct": 9.18
+    },
+    {
+      "date": "2026-05-26T16:00:00-04:00",
+      "eps_estimate": 1.01,
+      "reported_eps": 1.08,
+      "surprise_pct": 7.11
+    },
+    {
+      "date": "2026-02-26T16:00:00-05:00",
+      "eps_estimate": 0.9,
+      "reported_eps": 1.01,
+      "surprise_pct": 12.56
+    },
+    {
+      "date": "2025-11-25T16:00:00-05:00",
+      "eps_estimate": 0.86,
+      "reported_eps": 0.96,
+      "surprise_pct": 11.42
+    },
+    {
+      "date": "2025-09-02T16:00:00-04:00",
+      "eps_estimate": 0.8,
+      "reported_eps": 0.89,
+      "surprise_pct": 11.03
+    },
+    {
+      "date": "2025-05-29T16:00:00-04:00",
+      "eps_estimate": 0.76,
+      "reported_eps": 0.84,
+      "surprise_pct": 10.78
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1330,13 +1379,71 @@
       "ts": "2026-11-24T13:30:00+00:00",
       "source": "Moby",
       "provider": "yahoo_public"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.zscaler.com",
+      "source": "SEC filing link",
+      "ts": "2026-09-03T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-23T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-09-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-02T00:00:00+00:00",
+      "title": "10-Q - Zscaler, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/0001713683-26-000257-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-23T00:00:00+00:00",
+      "title": "8-K - Zscaler, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/0001193125-26-470942-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-09-03T00:00:00+00:00",
+      "title": "10-K - Zscaler, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/0001713683-26-000157-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-K"
+    },
+    {
+      "ts": "2026-09-03T00:00:00+00:00",
+      "title": "8-K - Zscaler, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/0001713683-26-000156-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-12-27T20:16:46.260124+00:00",
   "issuer_mismatch_links": [

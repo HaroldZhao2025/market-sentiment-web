@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "KREF",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-02-09T16:00:00-05:00",
+      "eps_estimate": -0.24,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-10-28T16:00:00-04:00",
+      "eps_estimate": 0.05,
+      "reported_eps": -2.64,
+      "surprise_pct": -5657.89
+    },
+    {
+      "date": "2026-07-21T16:00:00-04:00",
+      "eps_estimate": -0.47,
+      "reported_eps": -0.58,
+      "surprise_pct": -22.75
+    },
+    {
+      "date": "2026-04-22T16:00:00-04:00",
+      "eps_estimate": -0.37,
+      "reported_eps": -0.96,
+      "surprise_pct": -160.13
+    },
+    {
+      "date": "2026-02-03T16:00:00-05:00",
+      "eps_estimate": 0.13,
+      "reported_eps": 0.22,
+      "surprise_pct": 65.0
+    },
+    {
+      "date": "2025-10-21T16:00:00-04:00",
+      "eps_estimate": 0.02,
+      "reported_eps": -0.03,
+      "surprise_pct": -266.67
+    },
+    {
+      "date": "2025-07-22T16:00:00-04:00",
+      "eps_estimate": -0.08,
+      "reported_eps": -0.04,
+      "surprise_pct": 48.72
+    },
+    {
+      "date": "2025-04-23T16:00:00-04:00",
+      "eps_estimate": 0.17,
+      "reported_eps": 0.25,
+      "surprise_pct": 47.06
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -924,11 +973,79 @@
       "provider": "google_news_rss"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631596/000162828026067907/a202609-exhibit99x1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631596/000162828026067907/q326krefsupplemental.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-07-21T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631596/000162828026049023/a202606-exhibit99x1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-07-21T00:00:00+00:00",
+      "title": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631596/000162828026049023/q226krefsupplemental.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.2"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "10-Q - KKR Real Estate Finance Trust Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631596/000162828026067912/0001628280-26-067912-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-10-28T00:00:00+00:00",
+      "title": "8-K - KKR Real Estate Finance Trust Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631596/000162828026067907/0001628280-26-067907-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-07-21T00:00:00+00:00",
+      "title": "10-Q - KKR Real Estate Finance Trust Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631596/000162828026049028/0001628280-26-049028-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-07-21T00:00:00+00:00",
+      "title": "8-K - KKR Real Estate Finance Trust Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631596/000162828026049023/0001628280-26-049023-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T21:43:12.203736+00:00"
 }

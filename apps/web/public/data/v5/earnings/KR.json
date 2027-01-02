@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "KR",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-04T08:00:00-05:00",
+      "eps_estimate": 1.2,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-12-03T07:00:00-05:00",
+      "eps_estimate": 1.16,
+      "reported_eps": 1.23,
+      "surprise_pct": 5.72
+    },
+    {
+      "date": "2026-09-11T06:00:00-04:00",
+      "eps_estimate": 1.05,
+      "reported_eps": 1.09,
+      "surprise_pct": 3.56
+    },
+    {
+      "date": "2026-06-18T06:00:00-04:00",
+      "eps_estimate": 1.59,
+      "reported_eps": 1.58,
+      "surprise_pct": -0.83
+    },
+    {
+      "date": "2026-03-05T06:00:00-05:00",
+      "eps_estimate": 1.2,
+      "reported_eps": 1.28,
+      "surprise_pct": 6.47
+    },
+    {
+      "date": "2025-12-04T08:00:00-05:00",
+      "eps_estimate": 1.03,
+      "reported_eps": 1.05,
+      "surprise_pct": 1.69
+    },
+    {
+      "date": "2025-09-11T08:00:00-04:00",
+      "eps_estimate": 1.0,
+      "reported_eps": 1.04,
+      "surprise_pct": 4.25
+    },
+    {
+      "date": "2025-06-20T08:00:00-04:00",
+      "eps_estimate": 1.46,
+      "reported_eps": 1.49,
+      "surprise_pct": 2.23
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1361,11 +1410,63 @@
       "provider": "yahoo_public"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-12-03T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-09-11T00:00:00+00:00",
+      "title": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926106890/tm2625060d1_ex99-1.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-11T00:00:00+00:00",
+      "title": "10-Q - KROGER CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926136547/0001104659-26-136547-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-12-03T00:00:00+00:00",
+      "title": "8-K - KROGER CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/0001104659-26-134087-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-09-18T00:00:00+00:00",
+      "title": "10-Q - KROGER CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926108926/0001104659-26-108926-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-09-11T00:00:00+00:00",
+      "title": "8-K - KROGER CO",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926106890/0001104659-26-106890-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-15T17:09:35.787425+00:00"
 }

@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "KOS",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-01T08:00:00-05:00",
+      "eps_estimate": 0.12,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-11-02T02:00:00-05:00",
+      "eps_estimate": 0.14,
+      "reported_eps": 0.06,
+      "surprise_pct": -55.88
+    },
+    {
+      "date": "2026-08-03T02:00:00-04:00",
+      "eps_estimate": 0.09,
+      "reported_eps": 0.11,
+      "surprise_pct": 27.91
+    },
+    {
+      "date": "2026-05-05T02:00:00-04:00",
+      "eps_estimate": 0.02,
+      "reported_eps": -0.07,
+      "surprise_pct": -450.0
+    },
+    {
+      "date": "2026-03-02T02:00:00-05:00",
+      "eps_estimate": -0.09,
+      "reported_eps": -0.16,
+      "surprise_pct": -74.54
+    },
+    {
+      "date": "2025-11-03T02:00:00-05:00",
+      "eps_estimate": -0.13,
+      "reported_eps": -0.15,
+      "surprise_pct": -11.94
+    },
+    {
+      "date": "2025-08-04T02:00:00-04:00",
+      "eps_estimate": -0.09,
+      "reported_eps": -0.19,
+      "surprise_pct": -115.91
+    },
+    {
+      "date": "2025-05-06T02:00:00-04:00",
+      "eps_estimate": -0.09,
+      "reported_eps": -0.22,
+      "surprise_pct": -134.04
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -1404,13 +1453,71 @@
       "ts": "2025-01-22T08:00:00+00:00",
       "source": "Stock Titan",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "http://investors.kosmosenergy.com/investor-events",
+      "source": "SEC filing link",
+      "ts": "2026-11-02T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000056/kos_ex99x1-q3x2026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000046/kos_ex99x1-q2x2026.htm",
+      "source": "SEC EDGAR",
+      "document_type": "exhibit_99",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "10-Q - Kosmos Energy Ltd.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000061/0001509991-26-000061-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-11-02T00:00:00+00:00",
+      "title": "8-K - Kosmos Energy Ltd.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000056/0001509991-26-000056-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "10-Q - Kosmos Energy Ltd.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000049/0001509991-26-000049-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-08-03T00:00:00+00:00",
+      "title": "8-K - Kosmos Energy Ltd.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000046/0001509991-26-000046-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-17T21:42:56.255463+00:00"
 }

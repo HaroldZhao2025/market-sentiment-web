@@ -1,7 +1,56 @@
 {
   "schema_version": 8,
   "symbol": "ZUMZ",
-  "earnings_history": [],
+  "earnings_history": [
+    {
+      "date": "2027-03-11T16:00:00-05:00",
+      "eps_estimate": 1.07,
+      "reported_eps": null,
+      "surprise_pct": null
+    },
+    {
+      "date": "2026-12-03T16:00:00-05:00",
+      "eps_estimate": 0.07,
+      "reported_eps": 0.27,
+      "surprise_pct": 285.71
+    },
+    {
+      "date": "2026-09-10T16:00:00-04:00",
+      "eps_estimate": -0.14,
+      "reported_eps": -0.17,
+      "surprise_pct": -21.43
+    },
+    {
+      "date": "2026-06-04T16:00:00-04:00",
+      "eps_estimate": -0.81,
+      "reported_eps": -0.82,
+      "surprise_pct": -1.65
+    },
+    {
+      "date": "2026-03-12T16:00:00-04:00",
+      "eps_estimate": 1.08,
+      "reported_eps": 1.16,
+      "surprise_pct": 7.74
+    },
+    {
+      "date": "2025-12-04T16:00:00-05:00",
+      "eps_estimate": 0.27,
+      "reported_eps": 0.55,
+      "surprise_pct": 106.25
+    },
+    {
+      "date": "2025-09-04T16:00:00-04:00",
+      "eps_estimate": -0.11,
+      "reported_eps": -0.06,
+      "surprise_pct": 43.75
+    },
+    {
+      "date": "2025-06-05T16:00:00-04:00",
+      "eps_estimate": -0.77,
+      "reported_eps": -0.79,
+      "surprise_pct": -3.04
+    }
+  ],
   "calls": [
     {
       "quarter": null,
@@ -881,13 +930,71 @@
       "ts": "2026-12-04T00:03:39+00:00",
       "source": "GuruFocus",
       "provider": "google_news_rss"
+    },
+    {
+      "title": "Public webcast / investor-relations link",
+      "url": "https://ir.zumiez.com",
+      "source": "SEC filing link",
+      "ts": "2026-12-03T00:00:00+00:00"
     }
   ],
-  "filing_fallback": [],
+  "filing_fallback": [
+    {
+      "ts": "2026-12-03T00:00:00+00:00",
+      "title": "PRESS RELEASE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/exh_991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-09-10T00:00:00+00:00",
+      "title": "PRESS RELEASE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326005980/exh_991.htm",
+      "source": "SEC EDGAR",
+      "document_type": "earnings_release",
+      "sec_form_type": "EX-99.1"
+    },
+    {
+      "ts": "2026-12-03T00:00:00+00:00",
+      "title": "8-K - Zumiez Inc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/0001171843-26-007891-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-12-03T00:00:00+00:00",
+      "title": "10-Q - Zumiez Inc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526486921/0001193125-26-486921-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    },
+    {
+      "ts": "2026-09-10T00:00:00+00:00",
+      "title": "8-K - Zumiez Inc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326005980/0001171843-26-005980-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "8-K"
+    },
+    {
+      "ts": "2026-09-10T00:00:00+00:00",
+      "title": "10-Q - Zumiez Inc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526387835/0001193125-26-387835-index.htm",
+      "source": "SEC EDGAR",
+      "document_type": "filing",
+      "sec_form_type": "10-Q"
+    }
+  ],
   "methodology": {
-    "source_policy": "free_public_only",
+    "source_policy": "Free public sources only",
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
-    "fulfillment_stage": 1
+    "fulfillment_stage": 1,
+    "structured_transcript_source": "SEC transcript exhibits and free public transcript pages",
+    "transcript_missing": "Absence of a free public transcript is preserved as missing; filings are never relabeled as calls.",
+    "turn_sentiment": "ProsusAI/FinBERT P(positive) - P(negative) on transcript turns; third-party transcript text is not redistributed."
   },
   "updated_at_utc": "2026-08-18T00:06:17.443867+00:00"
 }
