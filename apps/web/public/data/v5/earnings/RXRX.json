@@ -151,37 +151,37 @@
       "summary": {
         "turn_count": 15,
         "scored_turn_count": 15,
-        "overall_sentiment": 0.35726,
-        "prepared_sentiment": 0.025103,
-        "qa_sentiment": 0.523338,
-        "qa_tone_shift": 0.498235,
+        "overall_sentiment": 0.301948,
+        "prepared_sentiment": 0.471879,
+        "qa_sentiment": 0.216983,
+        "qa_tone_shift": -0.254896,
         "uncertainty_turn_rate": 0.333333,
         "forward_looking_turn_rate": 0.533333,
         "topics": [
           {
-            "topic": "AI & technology",
+            "topic": "Demand",
             "mentions": 7,
-            "sentiment": 0.289165
+            "sentiment": 0.442195
           },
           {
             "topic": "Guidance",
             "mentions": 7,
-            "sentiment": 0.211612
+            "sentiment": 0.376541
           },
           {
-            "topic": "Demand",
+            "topic": "AI & technology",
             "mentions": 7,
-            "sentiment": 0.084316
+            "sentiment": 0.339787
           },
           {
             "topic": "Regulation & legal",
             "mentions": 3,
-            "sentiment": 0.687936
+            "sentiment": 0.134943
           },
           {
             "topic": "Margins & costs",
             "mentions": 2,
-            "sentiment": -0.211421
+            "sentiment": 0.589696
           }
         ]
       },
@@ -191,7 +191,7 @@
           "speaker": "Najat Khan",
           "role": "CEO and President, Recursion Pharmaceuticals",
           "section": "prepared",
-          "sentiment": -0.031915,
+          "sentiment": 0.501411,
           "word_count": 661,
           "topic_hits": [
             "Demand",
@@ -205,7 +205,7 @@
           "speaker": "I underscore that.",
           "role": "You know, it's one thing to announce partnerships.",
           "section": "prepared",
-          "sentiment": 0.45064,
+          "sentiment": 0.258736,
           "word_count": 1715,
           "topic_hits": [
             "Guidance",
@@ -221,7 +221,7 @@
           "speaker": "Vicki Goodman",
           "role": "Chief Medical Officer, Recursion Pharmaceuticals",
           "section": "prepared",
-          "sentiment": 0.380304,
+          "sentiment": 0.295155,
           "word_count": 770,
           "topic_hits": [
             "Guidance",
@@ -236,7 +236,7 @@
           "speaker": "Najat Khan",
           "role": "CEO and President, Recursion Pharmaceuticals",
           "section": "prepared",
-          "sentiment": 0.199967,
+          "sentiment": 0.383437,
           "word_count": 2073,
           "topic_hits": [
             "Guidance",
@@ -251,7 +251,7 @@
           "speaker": "Ben Taylor",
           "role": "CFO, Recursion Pharmaceuticals",
           "section": "prepared",
-          "sentiment": -0.873482,
+          "sentiment": 0.920655,
           "word_count": 168,
           "topic_hits": [
             "Guidance",
@@ -266,7 +266,7 @@
           "speaker": "Najat Khan",
           "role": "CEO and President, Recursion Pharmaceuticals",
           "section": "qa",
-          "sentiment": 0.00131,
+          "sentiment": 0.484865,
           "word_count": 616,
           "topic_hits": [
             "Guidance",
@@ -281,7 +281,7 @@
           "speaker": "Vicki Goodman",
           "role": "Chief Medical Officer, Recursion Pharmaceuticals",
           "section": "qa",
-          "sentiment": 0.36575,
+          "sentiment": 0.280163,
           "word_count": 150,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -292,7 +292,7 @@
           "speaker": "Najat Khan",
           "role": "CEO and President, Recursion Pharmaceuticals",
           "section": "qa",
-          "sentiment": 0.702296,
+          "sentiment": 0.128441,
           "word_count": 288,
           "topic_hits": [
             "Regulation & legal"
@@ -305,7 +305,7 @@
           "speaker": "Vicki Goodman",
           "role": "Chief Medical Officer, Recursion Pharmaceuticals",
           "section": "qa",
-          "sentiment": 0.502356,
+          "sentiment": 0.234552,
           "word_count": 102,
           "topic_hits": [
             "Regulation & legal"
@@ -318,7 +318,7 @@
           "speaker": "Najat Khan",
           "role": "CEO and President, Recursion Pharmaceuticals",
           "section": "qa",
-          "sentiment": 0.859156,
+          "sentiment": 0.041836,
           "word_count": 97,
           "topic_hits": [
             "Guidance",
@@ -332,7 +332,7 @@
           "speaker": "Najat Khan",
           "role": "CEO and President, Recursion Pharmaceuticals",
           "section": "qa",
-          "sentiment": 0.560458,
+          "sentiment": 0.203804,
           "word_count": 772,
           "topic_hits": [
             "AI & technology"
@@ -345,7 +345,7 @@
           "speaker": "From Gil and Sean on partnership strategy.",
           "role": "Any expected guidance for a potential clinical opt-in from partners?",
           "section": "qa",
-          "sentiment": 0.86652,
+          "sentiment": 0.034453,
           "word_count": 16,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -356,7 +356,7 @@
           "speaker": "Ben Taylor",
           "role": "CFO, Recursion Pharmaceuticals",
           "section": "qa",
-          "sentiment": 0.46339,
+          "sentiment": 0.251104,
           "word_count": 221,
           "topic_hits": [
             "Guidance",
@@ -371,7 +371,7 @@
           "speaker": "Najat Khan",
           "role": "CEO and President, Recursion Pharmaceuticals",
           "section": "qa",
-          "sentiment": 0.086225,
+          "sentiment": 0.441837,
           "word_count": 22,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -382,7 +382,7 @@
           "speaker": "Last question.",
           "role": "You've generated over $500 million in partner-related payments to date.",
           "section": "qa",
-          "sentiment": 0.825918,
+          "sentiment": 0.068772,
           "word_count": 208,
           "topic_hits": [],
           "uncertainty_hits": 0,
@@ -390,7 +390,8 @@
         }
       ],
       "transcript_word_count": 7879,
-      "transcript_text_redistributed": false
+      "transcript_text_redistributed": false,
+      "score_version": "prosus-finbert-pos-minus-neg-v2"
     }
   ],
   "call_links": [
@@ -506,5 +507,5 @@
     "fulfillment": "Free public transcript sweep: Stock Analysis/Quartr public pages, MarketBeat public transcripts, Yahoo/Motley Fool public pages, and SEC exhibits. Transcript text is analyzed transiently and not redistributed.",
     "fulfillment_stage": 3
   },
-  "updated_at_utc": "2026-09-09T18:51:48.727644+00:00"
+  "updated_at_utc": "2027-01-02T15:55:03.561180+00:00"
 }
